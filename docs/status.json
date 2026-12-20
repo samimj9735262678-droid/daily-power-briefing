@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-20 23:58 IST",
+  "last_successful_run": "2026-12-21 00:50 IST",
   "ai_meta": {
     "mode": "extractive_fallback",
     "model": null,
@@ -7,9 +7,11 @@
     "daily_requests_total": 0,
     "daily_requests_limit": 20,
     "articles_ai_summarized": 0,
-    "articles_extractive": 21,
+    "articles_cached": 0,
+    "articles_extractive": 30,
     "circuit_breaker_triggered": false,
-    "notice": "No GEMINI_API_KEY configured; used zero-cost extractive summaries."
+    "notice": "No GEMINI_API_KEY configured; used enhanced zero-cost extractive summaries.",
+    "excerpts_enriched": 0
   },
   "email_result": {
     "sent": false,
@@ -21,18 +23,50 @@
       "source_id": "pib_power",
       "source_name": "PIB India – Power & MNRE",
       "reliability": "Tier 1 (Official)",
-      "status": "failed",
-      "fetched_entries": 0,
-      "kept_entries": 0,
-      "error": "HTTP 403"
+      "status": "ok",
+      "fetched_entries": 100,
+      "kept_entries": 35,
+      "used_fallback": true,
+      "error": "Fallback used (HTTP 403)"
     },
     {
-      "source_id": "google_news_cerc_cea_grid",
-      "source_name": "Regulatory & Grid Watch (CERC / CEA / GRID-INDIA / MoP)",
+      "source_id": "cerc_recent_orders",
+      "source_name": "CERC – Recent Orders & Regulations",
+      "reliability": "Tier 1 (Official Regulator)",
+      "status": "ok",
+      "fetched_entries": 30,
+      "kept_entries": 16,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "source_id": "cerc_draft_regulations",
+      "source_name": "CERC – Draft Regulations & Consultations",
+      "reliability": "Tier 1 (Official Regulator)",
+      "status": "ok",
+      "fetched_entries": 25,
+      "kept_entries": 3,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "source_id": "cea_updates",
+      "source_name": "CEA – Official Updates & Guidelines",
+      "reliability": "Tier 1 (Official Authority)",
+      "status": "ok",
+      "fetched_entries": 16,
+      "kept_entries": 15,
+      "used_fallback": true,
+      "error": "Fallback used (HTTPSConnectionPool(host='www.cea.nic.in', port=443): Max retries exceeded with url: /?lang=en (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] cer)"
+    },
+    {
+      "source_id": "google_news_grid_india_mop",
+      "source_name": "GRID-INDIA / MoP / MNRE / RLDC Watch",
       "reliability": "Tier 1 (Official/Curated)",
       "status": "ok",
       "fetched_entries": 100,
-      "kept_entries": 2,
+      "kept_entries": 35,
+      "used_fallback": false,
       "error": null
     },
     {
@@ -40,8 +74,9 @@
       "source_name": "Indian Power Markets Watch (GNA / DSM / SCED / IEX)",
       "reliability": "Tier 2 (Specialist)",
       "status": "ok",
-      "fetched_entries": 100,
-      "kept_entries": 0,
+      "fetched_entries": 6,
+      "kept_entries": 6,
+      "used_fallback": false,
       "error": null
     },
     {
@@ -49,8 +84,19 @@
       "source_name": "India Grid Security, BESS & Transmission",
       "reliability": "Tier 2 (Specialist)",
       "status": "ok",
-      "fetched_entries": 100,
-      "kept_entries": 1,
+      "fetched_entries": 38,
+      "kept_entries": 12,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "source_id": "et_energyworld_power",
+      "source_name": "ET Energyworld – Power",
+      "reliability": "Tier 2 (Indian Specialist)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 0,
+      "used_fallback": false,
       "error": null
     },
     {
@@ -60,6 +106,7 @@
       "status": "ok",
       "fetched_entries": 10,
       "kept_entries": 0,
+      "used_fallback": false,
       "error": null
     },
     {
@@ -69,42 +116,67 @@
       "status": "ok",
       "fetched_entries": 10,
       "kept_entries": 0,
+      "used_fallback": false,
       "error": null
     },
     {
-      "source_id": "et_energyworld",
-      "source_name": "ET Energyworld",
-      "reliability": "Tier 2 (Indian Business)",
+      "source_id": "et_energyworld_renewable",
+      "source_name": "ET Energyworld – Renewable",
+      "reliability": "Tier 2 (Indian Specialist)",
       "status": "ok",
-      "fetched_entries": 10,
+      "fetched_entries": 20,
       "kept_entries": 2,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "source_id": "et_energyworld_oil_gas",
+      "source_name": "ET Energyworld – Oil & Gas",
+      "reliability": "Tier 2 (Indian Specialist)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 3,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "source_id": "et_energyworld_coal",
+      "source_name": "ET Energyworld – Coal",
+      "reliability": "Tier 2 (Indian Specialist)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 1,
+      "used_fallback": false,
       "error": null
     },
     {
       "source_id": "iea_news",
       "source_name": "IEA (International Energy Agency)",
       "reliability": "Tier 1 (Multilateral)",
-      "status": "failed",
-      "fetched_entries": 0,
-      "kept_entries": 0,
-      "error": "HTTP 403"
+      "status": "ok",
+      "fetched_entries": 54,
+      "kept_entries": 28,
+      "used_fallback": true,
+      "error": "Fallback used (HTTP 403)"
     },
     {
-      "source_id": "irena_news",
-      "source_name": "IRENA",
+      "source_id": "irena_world_bank_energy",
+      "source_name": "IRENA & World Bank – Energy Transition",
       "reliability": "Tier 1 (Multilateral)",
       "status": "ok",
-      "fetched_entries": 23,
+      "fetched_entries": 0,
       "kept_entries": 0,
+      "used_fallback": false,
       "error": null
     },
     {
-      "source_id": "world_bank_energy",
-      "source_name": "World Bank – Energy & Infrastructure",
-      "reliability": "Tier 1 (Multilateral)",
+      "source_id": "google_news_indian_dailies_power",
+      "source_name": "Indian Express / BS / FE – Power & Energy",
+      "reliability": "Tier 1 (Financial & National Dailies)",
       "status": "ok",
       "fetched_entries": 100,
-      "kept_entries": 0,
+      "kept_entries": 4,
+      "used_fallback": false,
       "error": null
     },
     {
@@ -113,26 +185,9 @@
       "reliability": "Tier 1 (National Daily)",
       "status": "ok",
       "fetched_entries": 60,
-      "kept_entries": 7,
+      "kept_entries": 6,
+      "used_fallback": false,
       "error": null
-    },
-    {
-      "source_id": "indian_express_business",
-      "source_name": "The Indian Express – Business",
-      "reliability": "Tier 1 (National Daily)",
-      "status": "failed",
-      "fetched_entries": 0,
-      "kept_entries": 0,
-      "error": "HTTP 403"
-    },
-    {
-      "source_id": "business_standard",
-      "source_name": "Business Standard – Economy & Companies",
-      "reliability": "Tier 1 (Financial Daily)",
-      "status": "failed",
-      "fetched_entries": 0,
-      "kept_entries": 0,
-      "error": "HTTP 403"
     },
     {
       "source_id": "livemint_economy",
@@ -141,16 +196,8 @@
       "status": "ok",
       "fetched_entries": 35,
       "kept_entries": 5,
+      "used_fallback": false,
       "error": null
-    },
-    {
-      "source_id": "financial_express",
-      "source_name": "Financial Express – Economy",
-      "reliability": "Tier 2 (Financial Daily)",
-      "status": "failed",
-      "fetched_entries": 0,
-      "kept_entries": 0,
-      "error": "HTTP 403"
     },
     {
       "source_id": "the_hindu_international",
@@ -158,7 +205,8 @@
       "reliability": "Tier 1 (National Daily)",
       "status": "ok",
       "fetched_entries": 60,
-      "kept_entries": 37,
+      "kept_entries": 36,
+      "used_fallback": false,
       "error": null
     },
     {
@@ -168,6 +216,7 @@
       "status": "ok",
       "fetched_entries": 22,
       "kept_entries": 17,
+      "used_fallback": false,
       "error": null
     },
     {
@@ -177,6 +226,7 @@
       "status": "ok",
       "fetched_entries": 30,
       "kept_entries": 2,
+      "used_fallback": false,
       "error": null
     },
     {
@@ -185,29 +235,30 @@
       "reliability": "Tier 1 (Wire Services)",
       "status": "ok",
       "fetched_entries": 100,
-      "kept_entries": 0,
+      "kept_entries": 35,
+      "used_fallback": false,
       "error": null
     },
     {
-      "source_id": "google_news_sp_global_power",
-      "source_name": "Global Power & Energy Watch (S&P Global / FT / Bloomberg public)",
+      "source_id": "google_news_global_power_specialist",
+      "source_name": "Global Power & Transition (S&P / Bloomberg / FT public)",
       "reliability": "Tier 2 (Global Specialist)",
       "status": "ok",
       "fetched_entries": 100,
-      "kept_entries": 2,
+      "kept_entries": 35,
+      "used_fallback": false,
       "error": null
     }
   ],
   "counts": {
-    "total_curated": 21,
-    "power_sector": 5,
-    "regulatory_orders": 0,
-    "energy_sector": 5,
-    "business_economy": 6,
-    "international_relations": 5,
-    "total_fetched": 75,
-    "duplicates_removed": 0,
-    "sources_ok": 15,
-    "sources_total": 20
+    "total_curated": 30,
+    "power_energy": 21,
+    "regulatory_orders": 17,
+    "business_economy": 5,
+    "international_relations": 4,
+    "total_fetched": 296,
+    "duplicates_removed": 119,
+    "sources_ok": 23,
+    "sources_total": 23
   }
 }

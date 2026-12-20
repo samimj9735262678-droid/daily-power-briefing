@@ -1,0 +1,2043 @@
+{
+  "date": "2026-12-21",
+  "generated_at_ist": "2026-12-21 00:50 IST",
+  "total_words": 4116,
+  "reading_time_minutes": 22,
+  "estimated_pages": 10,
+  "max_printable_pages": 10,
+  "counts": {
+    "total_curated": 30,
+    "power_energy": 21,
+    "regulatory_orders": 17,
+    "business_economy": 5,
+    "international_relations": 4,
+    "total_fetched": 296,
+    "duplicates_removed": 119,
+    "sources_ok": 23,
+    "sources_total": 23
+  },
+  "ai_meta": {
+    "mode": "extractive_fallback",
+    "model": null,
+    "requests_made_this_run": 0,
+    "daily_requests_total": 0,
+    "daily_requests_limit": 20,
+    "articles_ai_summarized": 0,
+    "articles_cached": 0,
+    "articles_extractive": 30,
+    "circuit_breaker_triggered": false,
+    "notice": "No GEMINI_API_KEY configured; used enhanced zero-cost extractive summaries.",
+    "excerpts_enriched": 0
+  },
+  "executive_brief": [
+    {
+      "article_id": "d5e4dbbad27583232fb2",
+      "title": "CERC Order: Petition under Sections 14 and 15 of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other related matt",
+      "url": "https://cercind.gov.in/2026/Orders/566-TL-2026-I.pdf",
+      "source_id": "cerc_recent_orders",
+      "source_name": "CERC – Recent Orders & Regulations",
+      "source_type": "official",
+      "reliability": "Tier 1 (Official Regulator)",
+      "reliability_score": 5,
+      "published_at": "2026-12-16 09:00 IST",
+      "published_ts": 1797391800.0,
+      "raw_snippet": "Official CERC order listing — 641 | 566/TL/2026 | Petition under Sections 14 and 15 of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other related matters) Regulations, 2024 with respect to Transmission License to Fatehgarh-II Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited). Fatehgarh II Transmission Limited | 16.12.2026 |",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 49.0,
+      "tags": [
+        "CERC"
+      ],
+      "summary_bullets": [
+        "Official CERC order listing — 641 | 566/TL/2026 | Petition under Sections 14 and 15 of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other related matters) Regulations, 2024 with respect to Transmission License to Fatehgarh-II Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited).",
+        "Fatehgarh II Transmission Limited | 16.12.2026 |"
+      ],
+      "background_context": "Published by CERC – Recent Orders & Regulations (Tier 1 (Official Regulator)) on 2026-12-16 09:00 IST. Official CERC order listing — 641 | 566/TL/2026 | Petition under Sections 14 and 15 of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other related matters) Regulations, 2024 with respect to Transmission License to Fatehgarh-II Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited). Fatehgarh II Transmission Limited | 16.12.2026 |",
+      "key_figures": [],
+      "why_it_matters": "Direct regulatory or policy action involving CERC. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+      "fact_status": "Confirmed official fact",
+      "relevant_mechanisms": [
+        "CERC"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "afa7670f33c2c638aa72",
+      "title": "CERC Order: Petition for approval under Section 62 read with Regulation 79(1)(d) of Electricity Act, 2003 and under Regulation 15(1)(a) and Regulation 23 of the Central Electricity Regulatory Commission (Conduct of Busin",
+      "url": "https://cercind.gov.in/2026/Orders/562-TT-2025.pdf",
+      "source_id": "cerc_recent_orders",
+      "source_name": "CERC – Recent Orders & Regulations",
+      "source_type": "official",
+      "reliability": "Tier 1 (Official Regulator)",
+      "reliability_score": 5,
+      "published_at": "2029-03-31 09:00 IST",
+      "published_ts": 1869622200.0,
+      "raw_snippet": "Official CERC order listing — 619 | 562/TT/2025 | Petition for approval under Section 62 read with Regulation 79(1)(d) of Electricity Act, 2003 and under Regulation 15(1)(a) and Regulation 23 of the Central Electricity Regulatory Commission (Conduct of Business) Regulations, 2023 and the Central Electricity Regulatory Commission (Terms and Conditions of Tariff) Regulations, 2024 for the determination of the transmission tariff from the proposed COD to 31.3.2029 for 2 Nos. 220",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 46.5,
+      "tags": [
+        "CERC"
+      ],
+      "summary_bullets": [
+        "Official CERC order listing — 619 | 562/TT/2025 | Petition for approval under Section 62 read with Regulation 79(1)(d) of Electricity Act, 2003 and under Regulation 15(1)(a) and Regulation 23 of the Central Electricity Regulatory Commission (Conduct of Business) Regulations, 2023 and the Central Electricity Regulatory Commission (Terms and Conditions of Tariff) Regulations, 2024 for the determination of the transmission tariff from the proposed COD to 31.3.2029 for 2 Nos."
+      ],
+      "background_context": "Published by CERC – Recent Orders & Regulations (Tier 1 (Official Regulator)) on 2029-03-31 09:00 IST. Only a brief public excerpt was available from the feed; refer to the original source for full tables and annexures.",
+      "key_figures": [],
+      "why_it_matters": "Direct regulatory or policy action involving CERC. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+      "fact_status": "Confirmed official fact",
+      "relevant_mechanisms": [
+        "CERC"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "7cb7f77d219432b7b80f",
+      "title": "CERC Order: Petition Under Section 62 and 79 (1) (a) of the Electricity Act, 2003 read with Chapter-V of the CERC (Conduct of Business) Regulations, 1999 and Chapter-3, Regulation-9 of the CERC (Terms and Conditions of T",
+      "url": "https://cercind.gov.in/2026/orders/409-GT-2020.pdf",
+      "source_id": "cerc_recent_orders",
+      "source_name": "CERC – Recent Orders & Regulations",
+      "source_type": "official",
+      "reliability": "Tier 1 (Official Regulator)",
+      "reliability_score": 5,
+      "published_at": "2026-12-21 00:50 IST",
+      "published_ts": 1797794429.594587,
+      "raw_snippet": "Official CERC order listing — 621 | 409/GT/2020 | Petition Under Section 62 and 79 (1) (a) of the Electricity Act, 2003 read with Chapter-V of the CERC (Conduct of Business) Regulations, 1999 and Chapter-3, Regulation-9 of the CERC (Terms and Conditions of Tariff) Regulations, 2019 for approval of tariff of Bongaigaon Thermal Power Station (3 x 250 MW) for the period from 1.4.2019 to 31.3.2024. NTPC Limited | 14.12.2026 | 14.12.2026 | Generation",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 46.1,
+      "tags": [
+        "CERC"
+      ],
+      "summary_bullets": [
+        "Official CERC order listing — 621 | 409/GT/2020 | Petition Under Section 62 and 79 (1) (a) of the Electricity Act, 2003 read with Chapter-V of the CERC (Conduct of Business) Regulations, 1999 and Chapter-3, Regulation-9 of the CERC (Terms and Conditions of Tariff) Regulations, 2019 for approval of tariff of Bongaigaon Thermal Power Station (3 x 250 MW) for the period from 1.4.2019 to 31.3.2024.",
+        "NTPC Limited | 14.12.2026 | 14.12.2026 | Generation"
+      ],
+      "background_context": "Published by CERC – Recent Orders & Regulations (Tier 1 (Official Regulator)) on 2026-12-21 00:50 IST. Official CERC order listing — 621 | 409/GT/2020 | Petition Under Section 62 and 79 (1) (a) of the Electricity Act, 2003 read with Chapter-V of the CERC (Conduct of Business) Regulations, 1999 and Chapter-3, Regulation-9 of the CERC (Terms and Conditions of Tariff) Regulations, 2019 for approval of tariff of Bongaigaon Thermal Power Station (3 x 250 MW) for the period from 1.4.2019 to 31.3.2024. NTPC Limited | 14.12.2026 | 14.12.2026 | Generation",
+      "key_figures": [
+        "250 MW"
+      ],
+      "why_it_matters": "Direct regulatory or policy action involving CERC (key figures noted: 250 MW). Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+      "fact_status": "Confirmed official fact",
+      "relevant_mechanisms": [
+        "CERC"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "9ca5d1f84a1d994f4174",
+      "title": "CERC Order: Petition under Regulation 13 read with Regulation 7 and 8 of the Central Electricity Regulatory Commission (Deviation Settlement Mechanism and Related Matters) Regulations, 2014, and Regulations 7(10) and 7(1",
+      "url": "https://cercind.gov.in/2026/Orders/180-MP-2019.pdf",
+      "source_id": "cerc_recent_orders",
+      "source_name": "CERC – Recent Orders & Regulations",
+      "source_type": "official",
+      "reliability": "Tier 1 (Official Regulator)",
+      "reliability_score": 5,
+      "published_at": "2026-12-21 00:50 IST",
+      "published_ts": 1797794429.594587,
+      "raw_snippet": "Official CERC order listing — 634 | 180/MP/2019 | Petition under Regulation 13 read with Regulation 7 and 8 of the Central Electricity Regulatory Commission (Deviation Settlement Mechanism and Related Matters) Regulations, 2014, and Regulations 7(10) and 7(11a) of the Central Electricity Regulatory Commission (Deviation Settlement Mechanism and Related Matters) (Fourth Amendment) Regulations, 2018, as inserted vide Amendment dated 20.11.2018, and read with Regulations 111 and",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 43.5,
+      "tags": [
+        "CERC"
+      ],
+      "summary_bullets": [
+        "Official CERC order listing — 634 | 180/MP/2019 | Petition under Regulation 13 read with Regulation 7 and 8 of the Central Electricity Regulatory Commission (Deviation Settlement Mechanism and Related Matters) Regulations, 2014, and Regulations 7(10) and 7(11a) of the Central Electricity Regulatory Commission (Deviation Settlement Mechanism and Related Matters) (Fourth Amendment) Regulations, 2018, as inserted vide Amendment dated 20.11.2018, and read with Regulations 111 and"
+      ],
+      "background_context": "Published by CERC – Recent Orders & Regulations (Tier 1 (Official Regulator)) on 2026-12-21 00:50 IST. Only a brief public excerpt was available from the feed; refer to the original source for full tables and annexures.",
+      "key_figures": [],
+      "why_it_matters": "Direct regulatory or policy action involving CERC. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+      "fact_status": "Confirmed official fact",
+      "relevant_mechanisms": [
+        "CERC"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "e4df96e82f5c5cbe7ab1",
+      "title": "CEA APPLICATION",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qbmhncm9mZzJSQS1GaWE0Yzd3cXl1UGVTancxQ21uOTFvU1hsaW10MS1CV0xwMm5Wd2ttSTVCY0x1TGVMOXVoMzE2clBvb2gzd3ZqNjhB?oc=5",
+      "source_id": "cea_updates",
+      "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+      "source_type": "official_html",
+      "reliability": "Tier 1 (Official Authority)",
+      "reliability_score": 5,
+      "published_at": "2026-12-16 13:30 IST",
+      "published_ts": 1797408000.0,
+      "raw_snippet": "CEA APPLICATION - Grid Management Central Electricity Authority",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 38.0,
+      "tags": [
+        "CEA"
+      ],
+      "summary_bullets": [
+        "CEA APPLICATION - Grid Management Central Electricity Authority"
+      ],
+      "background_context": "Published by Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-16 13:30 IST. Only a brief public excerpt was available from the feed; refer to the original source for full tables and annexures.",
+      "key_figures": [],
+      "why_it_matters": "Direct regulatory or policy action involving CEA. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "CEA"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "6008ea6aa4b82340a9bb",
+      "title": "Nagreeka Capital & Infrastructure Ltd (NCIL.BO) | Stock Price & Latest News",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NMFVzLXJXenhDQ1NYUTZnZHpsdklMWkFEemFSLTlBdTFMQU9JRDF3a2o3amtWWkREcXJTX3dkbUc0dkNUNXFUTHBFX0lweFVuQW9vd0l2c3l1RHEtdUJnXzNtYW9pSXQzSkVDQVJiVQ?oc=5",
+      "source_id": "google_news_reuters_ap_geopolitics",
+      "source_name": "Reuters / AP – India & Energy Geopolitics",
+      "source_type": "international_aggregator",
+      "reliability": "Tier 1 (Wire Services)",
+      "reliability_score": 5,
+      "published_at": "2026-12-20 06:21 IST",
+      "published_ts": 1797727905.0,
+      "raw_snippet": "",
+      "default_category": "international_relations",
+      "category": "business_economy",
+      "is_regulatory_order": false,
+      "priority_score": 12.72,
+      "tags": [],
+      "summary_bullets": [
+        "Headline report (Reuters / AP – India & Energy Geopolitics): Nagreeka Capital & Infrastructure Ltd (NCIL.BO) | Stock Price & Latest News.",
+        "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+        "Click 'Read original source' below for full data, quotes, and official document details."
+      ],
+      "background_context": "Indexed from Reuters / AP – India & Energy Geopolitics (Tier 1 (Wire Services)) on 2026-12-20 06:21 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+      "key_figures": [],
+      "why_it_matters": "Macroeconomic, industrial, or PSU capital-allocation signal relevant to India's electricity demand trajectory, industrial load growth, and utility financing costs.",
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "f50f3c9893c160ad510f",
+      "title": "China taps more copper concentrate from Russia even as total imports fall",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZVZ6czBITzFtLXVNbmRZQUdTYjhQOU80eXpVdXlQQ0RpVzQxTGp1a1VLMEFtdUF2OWdhZGtDeW84bnByYmJfNXhPRllRcVowTUhIeGd4Zm51elJ2X1JSV2R4ekNWNHBIS3ItMDRSQ0c4SE1TRDdsWk9JVTJOSFRQSHNWZXJHWWZxZmRFTzJVdDdGMUF2dk9wcl9DMTFXZXhqMzk5dDNIUUs1a3ZhWkJMWFJReE42dkZTLU5Wdmt3?oc=5",
+      "source_id": "google_news_reuters_ap_geopolitics",
+      "source_name": "Reuters / AP – India & Energy Geopolitics",
+      "source_type": "international_aggregator",
+      "reliability": "Tier 1 (Wire Services)",
+      "reliability_score": 5,
+      "published_at": "2026-12-20 16:07 IST",
+      "published_ts": 1797763070.0,
+      "raw_snippet": "",
+      "default_category": "international_relations",
+      "category": "international_relations",
+      "is_regulatory_order": false,
+      "priority_score": 12.68,
+      "tags": [],
+      "summary_bullets": [
+        "Headline report (Reuters / AP – India & Energy Geopolitics): China taps more copper concentrate from Russia even as total imports fall.",
+        "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+        "Click 'Read original source' below for full data, quotes, and official document details."
+      ],
+      "background_context": "Indexed from Reuters / AP – India & Energy Geopolitics (Tier 1 (Wire Services)) on 2026-12-20 16:07 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+      "key_figures": [],
+      "why_it_matters": "Geopolitical or international trade development with potential knock-on effects on India's energy security, LNG/coal shipping, or cross-border power partnerships.",
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [],
+      "summarized_by": "extractive"
+    }
+  ],
+  "regulatory_orders": [
+    {
+      "article_id": "d5e4dbbad27583232fb2",
+      "title": "CERC Order: Petition under Sections 14 and 15 of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other related matt",
+      "url": "https://cercind.gov.in/2026/Orders/566-TL-2026-I.pdf",
+      "source_id": "cerc_recent_orders",
+      "source_name": "CERC – Recent Orders & Regulations",
+      "source_type": "official",
+      "reliability": "Tier 1 (Official Regulator)",
+      "reliability_score": 5,
+      "published_at": "2026-12-16 09:00 IST",
+      "published_ts": 1797391800.0,
+      "raw_snippet": "Official CERC order listing — 641 | 566/TL/2026 | Petition under Sections 14 and 15 of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other related matters) Regulations, 2024 with respect to Transmission License to Fatehgarh-II Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited). Fatehgarh II Transmission Limited | 16.12.2026 |",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 49.0,
+      "tags": [
+        "CERC"
+      ],
+      "summary_bullets": [
+        "Official CERC order listing — 641 | 566/TL/2026 | Petition under Sections 14 and 15 of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other related matters) Regulations, 2024 with respect to Transmission License to Fatehgarh-II Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited).",
+        "Fatehgarh II Transmission Limited | 16.12.2026 |"
+      ],
+      "background_context": "Published by CERC – Recent Orders & Regulations (Tier 1 (Official Regulator)) on 2026-12-16 09:00 IST. Official CERC order listing — 641 | 566/TL/2026 | Petition under Sections 14 and 15 of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other related matters) Regulations, 2024 with respect to Transmission License to Fatehgarh-II Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited). Fatehgarh II Transmission Limited | 16.12.2026 |",
+      "key_figures": [],
+      "why_it_matters": "Direct regulatory or policy action involving CERC. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+      "fact_status": "Confirmed official fact",
+      "relevant_mechanisms": [
+        "CERC"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "afa7670f33c2c638aa72",
+      "title": "CERC Order: Petition for approval under Section 62 read with Regulation 79(1)(d) of Electricity Act, 2003 and under Regulation 15(1)(a) and Regulation 23 of the Central Electricity Regulatory Commission (Conduct of Busin",
+      "url": "https://cercind.gov.in/2026/Orders/562-TT-2025.pdf",
+      "source_id": "cerc_recent_orders",
+      "source_name": "CERC – Recent Orders & Regulations",
+      "source_type": "official",
+      "reliability": "Tier 1 (Official Regulator)",
+      "reliability_score": 5,
+      "published_at": "2029-03-31 09:00 IST",
+      "published_ts": 1869622200.0,
+      "raw_snippet": "Official CERC order listing — 619 | 562/TT/2025 | Petition for approval under Section 62 read with Regulation 79(1)(d) of Electricity Act, 2003 and under Regulation 15(1)(a) and Regulation 23 of the Central Electricity Regulatory Commission (Conduct of Business) Regulations, 2023 and the Central Electricity Regulatory Commission (Terms and Conditions of Tariff) Regulations, 2024 for the determination of the transmission tariff from the proposed COD to 31.3.2029 for 2 Nos. 220",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 46.5,
+      "tags": [
+        "CERC"
+      ],
+      "summary_bullets": [
+        "Official CERC order listing — 619 | 562/TT/2025 | Petition for approval under Section 62 read with Regulation 79(1)(d) of Electricity Act, 2003 and under Regulation 15(1)(a) and Regulation 23 of the Central Electricity Regulatory Commission (Conduct of Business) Regulations, 2023 and the Central Electricity Regulatory Commission (Terms and Conditions of Tariff) Regulations, 2024 for the determination of the transmission tariff from the proposed COD to 31.3.2029 for 2 Nos."
+      ],
+      "background_context": "Published by CERC – Recent Orders & Regulations (Tier 1 (Official Regulator)) on 2029-03-31 09:00 IST. Only a brief public excerpt was available from the feed; refer to the original source for full tables and annexures.",
+      "key_figures": [],
+      "why_it_matters": "Direct regulatory or policy action involving CERC. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+      "fact_status": "Confirmed official fact",
+      "relevant_mechanisms": [
+        "CERC"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "7cb7f77d219432b7b80f",
+      "title": "CERC Order: Petition Under Section 62 and 79 (1) (a) of the Electricity Act, 2003 read with Chapter-V of the CERC (Conduct of Business) Regulations, 1999 and Chapter-3, Regulation-9 of the CERC (Terms and Conditions of T",
+      "url": "https://cercind.gov.in/2026/orders/409-GT-2020.pdf",
+      "source_id": "cerc_recent_orders",
+      "source_name": "CERC – Recent Orders & Regulations",
+      "source_type": "official",
+      "reliability": "Tier 1 (Official Regulator)",
+      "reliability_score": 5,
+      "published_at": "2026-12-21 00:50 IST",
+      "published_ts": 1797794429.594587,
+      "raw_snippet": "Official CERC order listing — 621 | 409/GT/2020 | Petition Under Section 62 and 79 (1) (a) of the Electricity Act, 2003 read with Chapter-V of the CERC (Conduct of Business) Regulations, 1999 and Chapter-3, Regulation-9 of the CERC (Terms and Conditions of Tariff) Regulations, 2019 for approval of tariff of Bongaigaon Thermal Power Station (3 x 250 MW) for the period from 1.4.2019 to 31.3.2024. NTPC Limited | 14.12.2026 | 14.12.2026 | Generation",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 46.1,
+      "tags": [
+        "CERC"
+      ],
+      "summary_bullets": [
+        "Official CERC order listing — 621 | 409/GT/2020 | Petition Under Section 62 and 79 (1) (a) of the Electricity Act, 2003 read with Chapter-V of the CERC (Conduct of Business) Regulations, 1999 and Chapter-3, Regulation-9 of the CERC (Terms and Conditions of Tariff) Regulations, 2019 for approval of tariff of Bongaigaon Thermal Power Station (3 x 250 MW) for the period from 1.4.2019 to 31.3.2024.",
+        "NTPC Limited | 14.12.2026 | 14.12.2026 | Generation"
+      ],
+      "background_context": "Published by CERC – Recent Orders & Regulations (Tier 1 (Official Regulator)) on 2026-12-21 00:50 IST. Official CERC order listing — 621 | 409/GT/2020 | Petition Under Section 62 and 79 (1) (a) of the Electricity Act, 2003 read with Chapter-V of the CERC (Conduct of Business) Regulations, 1999 and Chapter-3, Regulation-9 of the CERC (Terms and Conditions of Tariff) Regulations, 2019 for approval of tariff of Bongaigaon Thermal Power Station (3 x 250 MW) for the period from 1.4.2019 to 31.3.2024. NTPC Limited | 14.12.2026 | 14.12.2026 | Generation",
+      "key_figures": [
+        "250 MW"
+      ],
+      "why_it_matters": "Direct regulatory or policy action involving CERC (key figures noted: 250 MW). Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+      "fact_status": "Confirmed official fact",
+      "relevant_mechanisms": [
+        "CERC"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "9ca5d1f84a1d994f4174",
+      "title": "CERC Order: Petition under Regulation 13 read with Regulation 7 and 8 of the Central Electricity Regulatory Commission (Deviation Settlement Mechanism and Related Matters) Regulations, 2014, and Regulations 7(10) and 7(1",
+      "url": "https://cercind.gov.in/2026/Orders/180-MP-2019.pdf",
+      "source_id": "cerc_recent_orders",
+      "source_name": "CERC – Recent Orders & Regulations",
+      "source_type": "official",
+      "reliability": "Tier 1 (Official Regulator)",
+      "reliability_score": 5,
+      "published_at": "2026-12-21 00:50 IST",
+      "published_ts": 1797794429.594587,
+      "raw_snippet": "Official CERC order listing — 634 | 180/MP/2019 | Petition under Regulation 13 read with Regulation 7 and 8 of the Central Electricity Regulatory Commission (Deviation Settlement Mechanism and Related Matters) Regulations, 2014, and Regulations 7(10) and 7(11a) of the Central Electricity Regulatory Commission (Deviation Settlement Mechanism and Related Matters) (Fourth Amendment) Regulations, 2018, as inserted vide Amendment dated 20.11.2018, and read with Regulations 111 and",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 43.5,
+      "tags": [
+        "CERC"
+      ],
+      "summary_bullets": [
+        "Official CERC order listing — 634 | 180/MP/2019 | Petition under Regulation 13 read with Regulation 7 and 8 of the Central Electricity Regulatory Commission (Deviation Settlement Mechanism and Related Matters) Regulations, 2014, and Regulations 7(10) and 7(11a) of the Central Electricity Regulatory Commission (Deviation Settlement Mechanism and Related Matters) (Fourth Amendment) Regulations, 2018, as inserted vide Amendment dated 20.11.2018, and read with Regulations 111 and"
+      ],
+      "background_context": "Published by CERC – Recent Orders & Regulations (Tier 1 (Official Regulator)) on 2026-12-21 00:50 IST. Only a brief public excerpt was available from the feed; refer to the original source for full tables and annexures.",
+      "key_figures": [],
+      "why_it_matters": "Direct regulatory or policy action involving CERC. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+      "fact_status": "Confirmed official fact",
+      "relevant_mechanisms": [
+        "CERC"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "e4df96e82f5c5cbe7ab1",
+      "title": "CEA APPLICATION",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qbmhncm9mZzJSQS1GaWE0Yzd3cXl1UGVTancxQ21uOTFvU1hsaW10MS1CV0xwMm5Wd2ttSTVCY0x1TGVMOXVoMzE2clBvb2gzd3ZqNjhB?oc=5",
+      "source_id": "cea_updates",
+      "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+      "source_type": "official_html",
+      "reliability": "Tier 1 (Official Authority)",
+      "reliability_score": 5,
+      "published_at": "2026-12-16 13:30 IST",
+      "published_ts": 1797408000.0,
+      "raw_snippet": "CEA APPLICATION - Grid Management Central Electricity Authority",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 38.0,
+      "tags": [
+        "CEA"
+      ],
+      "summary_bullets": [
+        "CEA APPLICATION - Grid Management Central Electricity Authority"
+      ],
+      "background_context": "Published by Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-16 13:30 IST. Only a brief public excerpt was available from the feed; refer to the original source for full tables and annexures.",
+      "key_figures": [],
+      "why_it_matters": "Direct regulatory or policy action involving CEA. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "CEA"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "845c547b49ea4f707de3",
+      "title": "CEA APPLICATION - Renewable Project Monitoring",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6SDVtQjB1M2tuU0I4bHNUeVFYQ3pnYXA4NFhDR3hobWtpT3BXUzJGM2hLTkdaRFlTYmhEZkRRczZfTkNDVm5ScFc5SzNER0ZIdndwVm5B?oc=5",
+      "source_id": "cea_updates",
+      "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+      "source_type": "official_html",
+      "reliability": "Tier 1 (Official Authority)",
+      "reliability_score": 5,
+      "published_at": "2026-12-18 13:30 IST",
+      "published_ts": 1797580800.0,
+      "raw_snippet": "",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 30.3,
+      "tags": [
+        "CEA"
+      ],
+      "summary_bullets": [
+        "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): CEA APPLICATION - Renewable Project Monitoring.",
+        "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+        "Click 'Read original source' below for full data, quotes, and official document details."
+      ],
+      "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-18 13:30 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+      "key_figures": [],
+      "why_it_matters": "Direct regulatory or policy action involving CEA. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "CEA"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "caf20d4971f34a953989",
+      "title": "CEA APPLICATION - Power Data Management & Load Forecasting",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MTDRmUlI5d2doX1MyQzREaFBtTlJlV0Y2eDZBTXZ1RjZSaDFvc2tGSDRTWU9WOFJhcmV6Y0JEVXBKSC1yUk8xMXZEelp1VWM4V0N5VGJ3?oc=5",
+      "source_id": "cea_updates",
+      "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+      "source_type": "official_html",
+      "reliability": "Tier 1 (Official Authority)",
+      "reliability_score": 5,
+      "published_at": "2026-12-16 13:30 IST",
+      "published_ts": 1797408000.0,
+      "raw_snippet": "",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 29.3,
+      "tags": [
+        "CEA"
+      ],
+      "summary_bullets": [
+        "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): CEA APPLICATION - Power Data Management & Load Forecasting.",
+        "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+        "Click 'Read original source' below for full data, quotes, and official document details."
+      ],
+      "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-16 13:30 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+      "key_figures": [],
+      "why_it_matters": "Direct regulatory or policy action involving CEA. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "CEA"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "e44dedc66dde36ec138b",
+      "title": "Draft Regulation / Discussion Paper",
+      "url": "https://cercind.gov.in/Draft_reg.html",
+      "source_id": "cerc_draft_regulations",
+      "source_name": "CERC – Draft Regulations & Consultations",
+      "source_type": "official",
+      "reliability": "Tier 1 (Official Regulator)",
+      "reliability_score": 5,
+      "published_at": "2026-12-21 00:50 IST",
+      "published_ts": 1797794429.594587,
+      "raw_snippet": "Official CERC consultation/draft document — Draft Regulation / Discussion Paper",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 27.8,
+      "tags": [
+        "CERC"
+      ],
+      "summary_bullets": [
+        "Official CERC consultation/draft document — Draft Regulation / Discussion Paper"
+      ],
+      "background_context": "Published by CERC – Draft Regulations & Consultations (Tier 1 (Official Regulator)) on 2026-12-21 00:50 IST. Only a brief public excerpt was available from the feed; refer to the original source for full tables and annexures.",
+      "key_figures": [],
+      "why_it_matters": "Direct regulatory or policy action involving CERC. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+      "fact_status": "Confirmed official fact",
+      "relevant_mechanisms": [
+        "CERC"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "4cee954b3c1f90c4b541",
+      "title": "CERC Draft: Consolidated Regulation",
+      "url": "https://cercind.gov.in/updated_consolidated_reg.html",
+      "source_id": "cerc_draft_regulations",
+      "source_name": "CERC – Draft Regulations & Consultations",
+      "source_type": "official",
+      "reliability": "Tier 1 (Official Regulator)",
+      "reliability_score": 5,
+      "published_at": "2026-12-21 00:50 IST",
+      "published_ts": 1797794429.594587,
+      "raw_snippet": "Official CERC consultation/draft document — Consolidated Regulation",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 27.8,
+      "tags": [
+        "CERC"
+      ],
+      "summary_bullets": [
+        "Official CERC consultation/draft document — Consolidated Regulation"
+      ],
+      "background_context": "Published by CERC – Draft Regulations & Consultations (Tier 1 (Official Regulator)) on 2026-12-21 00:50 IST. Only a brief public excerpt was available from the feed; refer to the original source for full tables and annexures.",
+      "key_figures": [],
+      "why_it_matters": "Direct regulatory or policy action involving CERC. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+      "fact_status": "Confirmed official fact",
+      "relevant_mechanisms": [
+        "CERC"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "dacd3a4a8636614a7ed8",
+      "title": "CEA APPLICATION - Financial & Commercial Appraisal",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YelNUbFY1RG5qMFJISzZOc0ZMQVVrQ3VCQzFzZ2M1MTlTczNoZGctblRwcVhPcWZHNFFnTVh5WTdpd2k1M1J3bUxWVVMzdHNsMVBBSnBn?oc=5",
+      "source_id": "cea_updates",
+      "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+      "source_type": "official_html",
+      "reliability": "Tier 1 (Official Authority)",
+      "reliability_score": 5,
+      "published_at": "2026-12-17 13:30 IST",
+      "published_ts": 1797494400.0,
+      "raw_snippet": "",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 26.3,
+      "tags": [
+        "CEA"
+      ],
+      "summary_bullets": [
+        "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): CEA APPLICATION - Financial & Commercial Appraisal.",
+        "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+        "Click 'Read original source' below for full data, quotes, and official document details."
+      ],
+      "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-17 13:30 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+      "key_figures": [],
+      "why_it_matters": "Direct regulatory or policy action involving CEA. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "CEA"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "d1f1a63bebe346066bda",
+      "title": "CEA APPLICATION - Human Resource Development",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82Z2RWeWN2S1gtcDlxSXBDa0h5STVGaHl1WS1DZzRnLWFlZ21yd3FtYnJyZDRNOGI4QTJ5ZE1wdEkzRVdPTXVxVVJQcHJ1cnhuQmQ5M2J3?oc=5",
+      "source_id": "cea_updates",
+      "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+      "source_type": "official_html",
+      "reliability": "Tier 1 (Official Authority)",
+      "reliability_score": 5,
+      "published_at": "2026-12-17 13:30 IST",
+      "published_ts": 1797494400.0,
+      "raw_snippet": "",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 26.3,
+      "tags": [
+        "CEA"
+      ],
+      "summary_bullets": [
+        "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): CEA APPLICATION - Human Resource Development.",
+        "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+        "Click 'Read original source' below for full data, quotes, and official document details."
+      ],
+      "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-17 13:30 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+      "key_figures": [],
+      "why_it_matters": "Direct regulatory or policy action involving CEA. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "CEA"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "950df82121d6c8abc08f",
+      "title": "CEA APPLICATION - Power System Planning & Appraisal-I",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfcFhFQ0R1cGR3Mm5US25VRW1QcFg4djZCNW9ZdGZBNDRvWjJpYThPeGgwekljVTV0ZUNwWWdmWnJSOWFTbm5ZUXltQ3RyVnc2c3Joc2dR?oc=5",
+      "source_id": "cea_updates",
+      "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+      "source_type": "official_html",
+      "reliability": "Tier 1 (Official Authority)",
+      "reliability_score": 5,
+      "published_at": "2026-12-16 13:30 IST",
+      "published_ts": 1797408000.0,
+      "raw_snippet": "",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 26.3,
+      "tags": [
+        "CEA"
+      ],
+      "summary_bullets": [
+        "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): CEA APPLICATION - Power System Planning & Appraisal-I.",
+        "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+        "Click 'Read original source' below for full data, quotes, and official document details."
+      ],
+      "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-16 13:30 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+      "key_figures": [],
+      "why_it_matters": "Direct regulatory or policy action involving CEA. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "CEA"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "8c8a4977b5572226c7b8",
+      "title": "CEA APPLICATION - Integrated Resource Planning-I",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00VEE1NnNzcUxVcjY5RXJ5NFVnU3lUcTF4T2JtMzQ5Y2JmeUwzVTJvSjAtZ3VWQnRkd29FeTFpcUF4THMtQmVrS2N0TzdRYUdaMVVYeC13?oc=5",
+      "source_id": "cea_updates",
+      "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+      "source_type": "official_html",
+      "reliability": "Tier 1 (Official Authority)",
+      "reliability_score": 5,
+      "published_at": "2026-12-16 13:30 IST",
+      "published_ts": 1797408000.0,
+      "raw_snippet": "",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 26.3,
+      "tags": [
+        "CEA"
+      ],
+      "summary_bullets": [
+        "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): CEA APPLICATION - Integrated Resource Planning-I.",
+        "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+        "Click 'Read original source' below for full data, quotes, and official document details."
+      ],
+      "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-16 13:30 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+      "key_figures": [],
+      "why_it_matters": "Direct regulatory or policy action involving CEA. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "CEA"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "d5b70857147fe6a1ff4d",
+      "title": "CEA APPLICATION - Hydro Project Planning & Investigation",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VS2QxdlpYTWpKR0dDTnNMc09LZXJUUUdORlRCLUtVV1IzMHNjNTBlMGxRLWtaSEVQMllCYTJDYlZZOGpuXy1WaFlERGYxVnVTc0hVWV93?oc=5",
+      "source_id": "cea_updates",
+      "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+      "source_type": "official_html",
+      "reliability": "Tier 1 (Official Authority)",
+      "reliability_score": 5,
+      "published_at": "2026-12-16 13:30 IST",
+      "published_ts": 1797408000.0,
+      "raw_snippet": "",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 26.3,
+      "tags": [
+        "CEA"
+      ],
+      "summary_bullets": [
+        "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): CEA APPLICATION - Hydro Project Planning & Investigation.",
+        "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+        "Click 'Read original source' below for full data, quotes, and official document details."
+      ],
+      "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-16 13:30 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+      "key_figures": [],
+      "why_it_matters": "Direct regulatory or policy action involving CEA. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "CEA"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "5258b9ae7f80979c0b4f",
+      "title": "CEA APPLICATION - Power System Engineering & Technology Development",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OaXN2R181XzRnRElZZ1hTQUk0RmJDYXdCQWVzMWhpWldCbF9xbDJVT3oyX2dFSEZWcjFlTVYteGdHWnVkNlk3WnZqNkYzSW9BRG1kb1Bn?oc=5",
+      "source_id": "cea_updates",
+      "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+      "source_type": "official_html",
+      "reliability": "Tier 1 (Official Authority)",
+      "reliability_score": 5,
+      "published_at": "2026-12-15 13:30 IST",
+      "published_ts": 1797321600.0,
+      "raw_snippet": "",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 26.3,
+      "tags": [
+        "CEA"
+      ],
+      "summary_bullets": [
+        "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): CEA APPLICATION - Power System Engineering & Technology Development.",
+        "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+        "Click 'Read original source' below for full data, quotes, and official document details."
+      ],
+      "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-15 13:30 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+      "key_figures": [],
+      "why_it_matters": "Direct regulatory or policy action involving CEA. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "CEA"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "0026703d8bcb7dcad86c",
+      "title": "Contact Us - Central Electricity Authority",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvbzQ5d3pPN1VUTXh3eC1rc212OWxub3RwSWtycDhWaTVZVDV5cklEWHIzVk1XUHlnMWVPa2tUNlV0WnVKRjVCZDdLTEVvZw?oc=5",
+      "source_id": "cea_updates",
+      "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+      "source_type": "official_html",
+      "reliability": "Tier 1 (Official Authority)",
+      "reliability_score": 5,
+      "published_at": "2026-12-18 13:30 IST",
+      "published_ts": 1797580800.0,
+      "raw_snippet": "",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 26.0,
+      "tags": [],
+      "summary_bullets": [
+        "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): Contact Us - Central Electricity Authority.",
+        "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+        "Click 'Read original source' below for full data, quotes, and official document details."
+      ],
+      "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-18 13:30 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+      "key_figures": [],
+      "why_it_matters": "Direct regulatory or policy action involving Indian power-sector governance. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "abe3705fe87271948341",
+      "title": "Transmission Lines",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYlMycVE0TlFuVkExMEpra21FcTRQS2FHNUMwVFlaNW9ha2t1M0JjZmM2S1NtbGNwYllzNWI2LTk5dVFSZGlUaW5qdGtMWW5OYVZrUlN4UmlNNmtHYXd2dWl3ekRDUTh2aUJUb2p3SlYzczZ4N1RZbVZ6cThSZDRQVDBFY1VnNDdOeG5IX0xyaXBiWS1TOURTMTBFRGVFSUgzZko0NzNVX3gwXzVseTVhTTJRbEZpZzQwM19Sa0g3aEctampoVHlDdg?oc=5",
+      "source_id": "cea_updates",
+      "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+      "source_type": "official_html",
+      "reliability": "Tier 1 (Official Authority)",
+      "reliability_score": 5,
+      "published_at": "2026-12-17 13:30 IST",
+      "published_ts": 1797494400.0,
+      "raw_snippet": "",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 20.8,
+      "tags": [],
+      "summary_bullets": [
+        "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): Transmission Lines.",
+        "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+        "Click 'Read original source' below for full data, quotes, and official document details."
+      ],
+      "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-17 13:30 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+      "key_figures": [],
+      "why_it_matters": "Direct regulatory or policy action involving Indian power-sector governance. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [],
+      "summarized_by": "extractive"
+    }
+  ],
+  "sections": {
+    "power_energy": [
+      {
+        "article_id": "d5e4dbbad27583232fb2",
+        "title": "CERC Order: Petition under Sections 14 and 15 of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other related matt",
+        "url": "https://cercind.gov.in/2026/Orders/566-TL-2026-I.pdf",
+        "source_id": "cerc_recent_orders",
+        "source_name": "CERC – Recent Orders & Regulations",
+        "source_type": "official",
+        "reliability": "Tier 1 (Official Regulator)",
+        "reliability_score": 5,
+        "published_at": "2026-12-16 09:00 IST",
+        "published_ts": 1797391800.0,
+        "raw_snippet": "Official CERC order listing — 641 | 566/TL/2026 | Petition under Sections 14 and 15 of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other related matters) Regulations, 2024 with respect to Transmission License to Fatehgarh-II Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited). Fatehgarh II Transmission Limited | 16.12.2026 |",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": true,
+        "priority_score": 49.0,
+        "tags": [
+          "CERC"
+        ],
+        "summary_bullets": [
+          "Official CERC order listing — 641 | 566/TL/2026 | Petition under Sections 14 and 15 of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other related matters) Regulations, 2024 with respect to Transmission License to Fatehgarh-II Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited).",
+          "Fatehgarh II Transmission Limited | 16.12.2026 |"
+        ],
+        "background_context": "Published by CERC – Recent Orders & Regulations (Tier 1 (Official Regulator)) on 2026-12-16 09:00 IST. Official CERC order listing — 641 | 566/TL/2026 | Petition under Sections 14 and 15 of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other related matters) Regulations, 2024 with respect to Transmission License to Fatehgarh-II Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited). Fatehgarh II Transmission Limited | 16.12.2026 |",
+        "key_figures": [],
+        "why_it_matters": "Direct regulatory or policy action involving CERC. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+        "fact_status": "Confirmed official fact",
+        "relevant_mechanisms": [
+          "CERC"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "afa7670f33c2c638aa72",
+        "title": "CERC Order: Petition for approval under Section 62 read with Regulation 79(1)(d) of Electricity Act, 2003 and under Regulation 15(1)(a) and Regulation 23 of the Central Electricity Regulatory Commission (Conduct of Busin",
+        "url": "https://cercind.gov.in/2026/Orders/562-TT-2025.pdf",
+        "source_id": "cerc_recent_orders",
+        "source_name": "CERC – Recent Orders & Regulations",
+        "source_type": "official",
+        "reliability": "Tier 1 (Official Regulator)",
+        "reliability_score": 5,
+        "published_at": "2029-03-31 09:00 IST",
+        "published_ts": 1869622200.0,
+        "raw_snippet": "Official CERC order listing — 619 | 562/TT/2025 | Petition for approval under Section 62 read with Regulation 79(1)(d) of Electricity Act, 2003 and under Regulation 15(1)(a) and Regulation 23 of the Central Electricity Regulatory Commission (Conduct of Business) Regulations, 2023 and the Central Electricity Regulatory Commission (Terms and Conditions of Tariff) Regulations, 2024 for the determination of the transmission tariff from the proposed COD to 31.3.2029 for 2 Nos. 220",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": true,
+        "priority_score": 46.5,
+        "tags": [
+          "CERC"
+        ],
+        "summary_bullets": [
+          "Official CERC order listing — 619 | 562/TT/2025 | Petition for approval under Section 62 read with Regulation 79(1)(d) of Electricity Act, 2003 and under Regulation 15(1)(a) and Regulation 23 of the Central Electricity Regulatory Commission (Conduct of Business) Regulations, 2023 and the Central Electricity Regulatory Commission (Terms and Conditions of Tariff) Regulations, 2024 for the determination of the transmission tariff from the proposed COD to 31.3.2029 for 2 Nos."
+        ],
+        "background_context": "Published by CERC – Recent Orders & Regulations (Tier 1 (Official Regulator)) on 2029-03-31 09:00 IST. Only a brief public excerpt was available from the feed; refer to the original source for full tables and annexures.",
+        "key_figures": [],
+        "why_it_matters": "Direct regulatory or policy action involving CERC. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+        "fact_status": "Confirmed official fact",
+        "relevant_mechanisms": [
+          "CERC"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "7cb7f77d219432b7b80f",
+        "title": "CERC Order: Petition Under Section 62 and 79 (1) (a) of the Electricity Act, 2003 read with Chapter-V of the CERC (Conduct of Business) Regulations, 1999 and Chapter-3, Regulation-9 of the CERC (Terms and Conditions of T",
+        "url": "https://cercind.gov.in/2026/orders/409-GT-2020.pdf",
+        "source_id": "cerc_recent_orders",
+        "source_name": "CERC – Recent Orders & Regulations",
+        "source_type": "official",
+        "reliability": "Tier 1 (Official Regulator)",
+        "reliability_score": 5,
+        "published_at": "2026-12-21 00:50 IST",
+        "published_ts": 1797794429.594587,
+        "raw_snippet": "Official CERC order listing — 621 | 409/GT/2020 | Petition Under Section 62 and 79 (1) (a) of the Electricity Act, 2003 read with Chapter-V of the CERC (Conduct of Business) Regulations, 1999 and Chapter-3, Regulation-9 of the CERC (Terms and Conditions of Tariff) Regulations, 2019 for approval of tariff of Bongaigaon Thermal Power Station (3 x 250 MW) for the period from 1.4.2019 to 31.3.2024. NTPC Limited | 14.12.2026 | 14.12.2026 | Generation",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": true,
+        "priority_score": 46.1,
+        "tags": [
+          "CERC"
+        ],
+        "summary_bullets": [
+          "Official CERC order listing — 621 | 409/GT/2020 | Petition Under Section 62 and 79 (1) (a) of the Electricity Act, 2003 read with Chapter-V of the CERC (Conduct of Business) Regulations, 1999 and Chapter-3, Regulation-9 of the CERC (Terms and Conditions of Tariff) Regulations, 2019 for approval of tariff of Bongaigaon Thermal Power Station (3 x 250 MW) for the period from 1.4.2019 to 31.3.2024.",
+          "NTPC Limited | 14.12.2026 | 14.12.2026 | Generation"
+        ],
+        "background_context": "Published by CERC – Recent Orders & Regulations (Tier 1 (Official Regulator)) on 2026-12-21 00:50 IST. Official CERC order listing — 621 | 409/GT/2020 | Petition Under Section 62 and 79 (1) (a) of the Electricity Act, 2003 read with Chapter-V of the CERC (Conduct of Business) Regulations, 1999 and Chapter-3, Regulation-9 of the CERC (Terms and Conditions of Tariff) Regulations, 2019 for approval of tariff of Bongaigaon Thermal Power Station (3 x 250 MW) for the period from 1.4.2019 to 31.3.2024. NTPC Limited | 14.12.2026 | 14.12.2026 | Generation",
+        "key_figures": [
+          "250 MW"
+        ],
+        "why_it_matters": "Direct regulatory or policy action involving CERC (key figures noted: 250 MW). Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+        "fact_status": "Confirmed official fact",
+        "relevant_mechanisms": [
+          "CERC"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "9ca5d1f84a1d994f4174",
+        "title": "CERC Order: Petition under Regulation 13 read with Regulation 7 and 8 of the Central Electricity Regulatory Commission (Deviation Settlement Mechanism and Related Matters) Regulations, 2014, and Regulations 7(10) and 7(1",
+        "url": "https://cercind.gov.in/2026/Orders/180-MP-2019.pdf",
+        "source_id": "cerc_recent_orders",
+        "source_name": "CERC – Recent Orders & Regulations",
+        "source_type": "official",
+        "reliability": "Tier 1 (Official Regulator)",
+        "reliability_score": 5,
+        "published_at": "2026-12-21 00:50 IST",
+        "published_ts": 1797794429.594587,
+        "raw_snippet": "Official CERC order listing — 634 | 180/MP/2019 | Petition under Regulation 13 read with Regulation 7 and 8 of the Central Electricity Regulatory Commission (Deviation Settlement Mechanism and Related Matters) Regulations, 2014, and Regulations 7(10) and 7(11a) of the Central Electricity Regulatory Commission (Deviation Settlement Mechanism and Related Matters) (Fourth Amendment) Regulations, 2018, as inserted vide Amendment dated 20.11.2018, and read with Regulations 111 and",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": true,
+        "priority_score": 43.5,
+        "tags": [
+          "CERC"
+        ],
+        "summary_bullets": [
+          "Official CERC order listing — 634 | 180/MP/2019 | Petition under Regulation 13 read with Regulation 7 and 8 of the Central Electricity Regulatory Commission (Deviation Settlement Mechanism and Related Matters) Regulations, 2014, and Regulations 7(10) and 7(11a) of the Central Electricity Regulatory Commission (Deviation Settlement Mechanism and Related Matters) (Fourth Amendment) Regulations, 2018, as inserted vide Amendment dated 20.11.2018, and read with Regulations 111 and"
+        ],
+        "background_context": "Published by CERC – Recent Orders & Regulations (Tier 1 (Official Regulator)) on 2026-12-21 00:50 IST. Only a brief public excerpt was available from the feed; refer to the original source for full tables and annexures.",
+        "key_figures": [],
+        "why_it_matters": "Direct regulatory or policy action involving CERC. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+        "fact_status": "Confirmed official fact",
+        "relevant_mechanisms": [
+          "CERC"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "e4df96e82f5c5cbe7ab1",
+        "title": "CEA APPLICATION",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qbmhncm9mZzJSQS1GaWE0Yzd3cXl1UGVTancxQ21uOTFvU1hsaW10MS1CV0xwMm5Wd2ttSTVCY0x1TGVMOXVoMzE2clBvb2gzd3ZqNjhB?oc=5",
+        "source_id": "cea_updates",
+        "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+        "source_type": "official_html",
+        "reliability": "Tier 1 (Official Authority)",
+        "reliability_score": 5,
+        "published_at": "2026-12-16 13:30 IST",
+        "published_ts": 1797408000.0,
+        "raw_snippet": "CEA APPLICATION - Grid Management Central Electricity Authority",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": true,
+        "priority_score": 38.0,
+        "tags": [
+          "CEA"
+        ],
+        "summary_bullets": [
+          "CEA APPLICATION - Grid Management Central Electricity Authority"
+        ],
+        "background_context": "Published by Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-16 13:30 IST. Only a brief public excerpt was available from the feed; refer to the original source for full tables and annexures.",
+        "key_figures": [],
+        "why_it_matters": "Direct regulatory or policy action involving CEA. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "CEA"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "845c547b49ea4f707de3",
+        "title": "CEA APPLICATION - Renewable Project Monitoring",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6SDVtQjB1M2tuU0I4bHNUeVFYQ3pnYXA4NFhDR3hobWtpT3BXUzJGM2hLTkdaRFlTYmhEZkRRczZfTkNDVm5ScFc5SzNER0ZIdndwVm5B?oc=5",
+        "source_id": "cea_updates",
+        "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+        "source_type": "official_html",
+        "reliability": "Tier 1 (Official Authority)",
+        "reliability_score": 5,
+        "published_at": "2026-12-18 13:30 IST",
+        "published_ts": 1797580800.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": true,
+        "priority_score": 30.3,
+        "tags": [
+          "CEA"
+        ],
+        "summary_bullets": [
+          "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): CEA APPLICATION - Renewable Project Monitoring.",
+          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+          "Click 'Read original source' below for full data, quotes, and official document details."
+        ],
+        "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-18 13:30 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "key_figures": [],
+        "why_it_matters": "Direct regulatory or policy action involving CEA. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "CEA"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "caf20d4971f34a953989",
+        "title": "CEA APPLICATION - Power Data Management & Load Forecasting",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MTDRmUlI5d2doX1MyQzREaFBtTlJlV0Y2eDZBTXZ1RjZSaDFvc2tGSDRTWU9WOFJhcmV6Y0JEVXBKSC1yUk8xMXZEelp1VWM4V0N5VGJ3?oc=5",
+        "source_id": "cea_updates",
+        "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+        "source_type": "official_html",
+        "reliability": "Tier 1 (Official Authority)",
+        "reliability_score": 5,
+        "published_at": "2026-12-16 13:30 IST",
+        "published_ts": 1797408000.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": true,
+        "priority_score": 29.3,
+        "tags": [
+          "CEA"
+        ],
+        "summary_bullets": [
+          "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): CEA APPLICATION - Power Data Management & Load Forecasting.",
+          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+          "Click 'Read original source' below for full data, quotes, and official document details."
+        ],
+        "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-16 13:30 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "key_figures": [],
+        "why_it_matters": "Direct regulatory or policy action involving CEA. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "CEA"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "e44dedc66dde36ec138b",
+        "title": "Draft Regulation / Discussion Paper",
+        "url": "https://cercind.gov.in/Draft_reg.html",
+        "source_id": "cerc_draft_regulations",
+        "source_name": "CERC – Draft Regulations & Consultations",
+        "source_type": "official",
+        "reliability": "Tier 1 (Official Regulator)",
+        "reliability_score": 5,
+        "published_at": "2026-12-21 00:50 IST",
+        "published_ts": 1797794429.594587,
+        "raw_snippet": "Official CERC consultation/draft document — Draft Regulation / Discussion Paper",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": true,
+        "priority_score": 27.8,
+        "tags": [
+          "CERC"
+        ],
+        "summary_bullets": [
+          "Official CERC consultation/draft document — Draft Regulation / Discussion Paper"
+        ],
+        "background_context": "Published by CERC – Draft Regulations & Consultations (Tier 1 (Official Regulator)) on 2026-12-21 00:50 IST. Only a brief public excerpt was available from the feed; refer to the original source for full tables and annexures.",
+        "key_figures": [],
+        "why_it_matters": "Direct regulatory or policy action involving CERC. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+        "fact_status": "Confirmed official fact",
+        "relevant_mechanisms": [
+          "CERC"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "4cee954b3c1f90c4b541",
+        "title": "CERC Draft: Consolidated Regulation",
+        "url": "https://cercind.gov.in/updated_consolidated_reg.html",
+        "source_id": "cerc_draft_regulations",
+        "source_name": "CERC – Draft Regulations & Consultations",
+        "source_type": "official",
+        "reliability": "Tier 1 (Official Regulator)",
+        "reliability_score": 5,
+        "published_at": "2026-12-21 00:50 IST",
+        "published_ts": 1797794429.594587,
+        "raw_snippet": "Official CERC consultation/draft document — Consolidated Regulation",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": true,
+        "priority_score": 27.8,
+        "tags": [
+          "CERC"
+        ],
+        "summary_bullets": [
+          "Official CERC consultation/draft document — Consolidated Regulation"
+        ],
+        "background_context": "Published by CERC – Draft Regulations & Consultations (Tier 1 (Official Regulator)) on 2026-12-21 00:50 IST. Only a brief public excerpt was available from the feed; refer to the original source for full tables and annexures.",
+        "key_figures": [],
+        "why_it_matters": "Direct regulatory or policy action involving CERC. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+        "fact_status": "Confirmed official fact",
+        "relevant_mechanisms": [
+          "CERC"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "dacd3a4a8636614a7ed8",
+        "title": "CEA APPLICATION - Financial & Commercial Appraisal",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YelNUbFY1RG5qMFJISzZOc0ZMQVVrQ3VCQzFzZ2M1MTlTczNoZGctblRwcVhPcWZHNFFnTVh5WTdpd2k1M1J3bUxWVVMzdHNsMVBBSnBn?oc=5",
+        "source_id": "cea_updates",
+        "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+        "source_type": "official_html",
+        "reliability": "Tier 1 (Official Authority)",
+        "reliability_score": 5,
+        "published_at": "2026-12-17 13:30 IST",
+        "published_ts": 1797494400.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": true,
+        "priority_score": 26.3,
+        "tags": [
+          "CEA"
+        ],
+        "summary_bullets": [
+          "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): CEA APPLICATION - Financial & Commercial Appraisal.",
+          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+          "Click 'Read original source' below for full data, quotes, and official document details."
+        ],
+        "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-17 13:30 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "key_figures": [],
+        "why_it_matters": "Direct regulatory or policy action involving CEA. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "CEA"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "d1f1a63bebe346066bda",
+        "title": "CEA APPLICATION - Human Resource Development",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82Z2RWeWN2S1gtcDlxSXBDa0h5STVGaHl1WS1DZzRnLWFlZ21yd3FtYnJyZDRNOGI4QTJ5ZE1wdEkzRVdPTXVxVVJQcHJ1cnhuQmQ5M2J3?oc=5",
+        "source_id": "cea_updates",
+        "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+        "source_type": "official_html",
+        "reliability": "Tier 1 (Official Authority)",
+        "reliability_score": 5,
+        "published_at": "2026-12-17 13:30 IST",
+        "published_ts": 1797494400.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": true,
+        "priority_score": 26.3,
+        "tags": [
+          "CEA"
+        ],
+        "summary_bullets": [
+          "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): CEA APPLICATION - Human Resource Development.",
+          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+          "Click 'Read original source' below for full data, quotes, and official document details."
+        ],
+        "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-17 13:30 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "key_figures": [],
+        "why_it_matters": "Direct regulatory or policy action involving CEA. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "CEA"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "950df82121d6c8abc08f",
+        "title": "CEA APPLICATION - Power System Planning & Appraisal-I",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfcFhFQ0R1cGR3Mm5US25VRW1QcFg4djZCNW9ZdGZBNDRvWjJpYThPeGgwekljVTV0ZUNwWWdmWnJSOWFTbm5ZUXltQ3RyVnc2c3Joc2dR?oc=5",
+        "source_id": "cea_updates",
+        "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+        "source_type": "official_html",
+        "reliability": "Tier 1 (Official Authority)",
+        "reliability_score": 5,
+        "published_at": "2026-12-16 13:30 IST",
+        "published_ts": 1797408000.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": true,
+        "priority_score": 26.3,
+        "tags": [
+          "CEA"
+        ],
+        "summary_bullets": [
+          "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): CEA APPLICATION - Power System Planning & Appraisal-I.",
+          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+          "Click 'Read original source' below for full data, quotes, and official document details."
+        ],
+        "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-16 13:30 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "key_figures": [],
+        "why_it_matters": "Direct regulatory or policy action involving CEA. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "CEA"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "8c8a4977b5572226c7b8",
+        "title": "CEA APPLICATION - Integrated Resource Planning-I",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00VEE1NnNzcUxVcjY5RXJ5NFVnU3lUcTF4T2JtMzQ5Y2JmeUwzVTJvSjAtZ3VWQnRkd29FeTFpcUF4THMtQmVrS2N0TzdRYUdaMVVYeC13?oc=5",
+        "source_id": "cea_updates",
+        "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+        "source_type": "official_html",
+        "reliability": "Tier 1 (Official Authority)",
+        "reliability_score": 5,
+        "published_at": "2026-12-16 13:30 IST",
+        "published_ts": 1797408000.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": true,
+        "priority_score": 26.3,
+        "tags": [
+          "CEA"
+        ],
+        "summary_bullets": [
+          "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): CEA APPLICATION - Integrated Resource Planning-I.",
+          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+          "Click 'Read original source' below for full data, quotes, and official document details."
+        ],
+        "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-16 13:30 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "key_figures": [],
+        "why_it_matters": "Direct regulatory or policy action involving CEA. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "CEA"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "d5b70857147fe6a1ff4d",
+        "title": "CEA APPLICATION - Hydro Project Planning & Investigation",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VS2QxdlpYTWpKR0dDTnNMc09LZXJUUUdORlRCLUtVV1IzMHNjNTBlMGxRLWtaSEVQMllCYTJDYlZZOGpuXy1WaFlERGYxVnVTc0hVWV93?oc=5",
+        "source_id": "cea_updates",
+        "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+        "source_type": "official_html",
+        "reliability": "Tier 1 (Official Authority)",
+        "reliability_score": 5,
+        "published_at": "2026-12-16 13:30 IST",
+        "published_ts": 1797408000.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": true,
+        "priority_score": 26.3,
+        "tags": [
+          "CEA"
+        ],
+        "summary_bullets": [
+          "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): CEA APPLICATION - Hydro Project Planning & Investigation.",
+          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+          "Click 'Read original source' below for full data, quotes, and official document details."
+        ],
+        "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-16 13:30 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "key_figures": [],
+        "why_it_matters": "Direct regulatory or policy action involving CEA. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "CEA"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "5258b9ae7f80979c0b4f",
+        "title": "CEA APPLICATION - Power System Engineering & Technology Development",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OaXN2R181XzRnRElZZ1hTQUk0RmJDYXdCQWVzMWhpWldCbF9xbDJVT3oyX2dFSEZWcjFlTVYteGdHWnVkNlk3WnZqNkYzSW9BRG1kb1Bn?oc=5",
+        "source_id": "cea_updates",
+        "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+        "source_type": "official_html",
+        "reliability": "Tier 1 (Official Authority)",
+        "reliability_score": 5,
+        "published_at": "2026-12-15 13:30 IST",
+        "published_ts": 1797321600.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": true,
+        "priority_score": 26.3,
+        "tags": [
+          "CEA"
+        ],
+        "summary_bullets": [
+          "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): CEA APPLICATION - Power System Engineering & Technology Development.",
+          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+          "Click 'Read original source' below for full data, quotes, and official document details."
+        ],
+        "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-15 13:30 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "key_figures": [],
+        "why_it_matters": "Direct regulatory or policy action involving CEA. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "CEA"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "0026703d8bcb7dcad86c",
+        "title": "Contact Us - Central Electricity Authority",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvbzQ5d3pPN1VUTXh3eC1rc212OWxub3RwSWtycDhWaTVZVDV5cklEWHIzVk1XUHlnMWVPa2tUNlV0WnVKRjVCZDdLTEVvZw?oc=5",
+        "source_id": "cea_updates",
+        "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+        "source_type": "official_html",
+        "reliability": "Tier 1 (Official Authority)",
+        "reliability_score": 5,
+        "published_at": "2026-12-18 13:30 IST",
+        "published_ts": 1797580800.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": true,
+        "priority_score": 26.0,
+        "tags": [],
+        "summary_bullets": [
+          "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): Contact Us - Central Electricity Authority.",
+          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+          "Click 'Read original source' below for full data, quotes, and official document details."
+        ],
+        "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-18 13:30 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "key_figures": [],
+        "why_it_matters": "Direct regulatory or policy action involving Indian power-sector governance. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "abe3705fe87271948341",
+        "title": "Transmission Lines",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYlMycVE0TlFuVkExMEpra21FcTRQS2FHNUMwVFlaNW9ha2t1M0JjZmM2S1NtbGNwYllzNWI2LTk5dVFSZGlUaW5qdGtMWW5OYVZrUlN4UmlNNmtHYXd2dWl3ekRDUTh2aUJUb2p3SlYzczZ4N1RZbVZ6cThSZDRQVDBFY1VnNDdOeG5IX0xyaXBiWS1TOURTMTBFRGVFSUgzZko0NzNVX3gwXzVseTVhTTJRbEZpZzQwM19Sa0g3aEctampoVHlDdg?oc=5",
+        "source_id": "cea_updates",
+        "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+        "source_type": "official_html",
+        "reliability": "Tier 1 (Official Authority)",
+        "reliability_score": 5,
+        "published_at": "2026-12-17 13:30 IST",
+        "published_ts": 1797494400.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": true,
+        "priority_score": 20.8,
+        "tags": [],
+        "summary_bullets": [
+          "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): Transmission Lines.",
+          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+          "Click 'Read original source' below for full data, quotes, and official document details."
+        ],
+        "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-17 13:30 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "key_figures": [],
+        "why_it_matters": "Direct regulatory or policy action involving Indian power-sector governance. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "472ac3f582b706f93a6d",
+        "title": "MNRE Revises Minimum Efficiency Requirements for ALMM List-I Solar Modules from April 2027",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMnkxd2doSU1NbExPRnhiYkZEMjllakNyd2FPcHpwUk5rRUp6RjZKTTBTNlUwTmw1aVRzYVh0S0gyQ0JibXpzUXBiaXdCNlY2M0lYRTlGNGI2SnMwRl9aam5PVm85QkF3T0ZGMkVDVHZBU2N4Ri1iSTAwcmRfV1dSMzFnREVKYTVCbzMxNWt0ZGNXTmh3UE53Z3VLVVFaSjZBTGFLTHNMZFNnd3hVT3RUNGRQMElfZjNqa1VESWxPSjVJM3VZ?oc=5",
+        "source_id": "google_news_grid_india_mop",
+        "source_name": "Elekore Energy (via GRID-INDIA / MoP / MNRE / RLDC Watch)",
+        "source_type": "official_aggregator",
+        "reliability": "Tier 1 (Official/Curated)",
+        "reliability_score": 5,
+        "published_at": "2026-12-19 15:45 IST",
+        "published_ts": 1797675304.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 27.1,
+        "tags": [
+          "MNRE",
+          "ALMM"
+        ],
+        "summary_bullets": [
+          "Headline report (Elekore Energy (via GRID-INDIA / MoP / MNRE / RLDC Watch)): MNRE Revises Minimum Efficiency Requirements for ALMM List-I Solar Modules from April 2027.",
+          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+          "Click 'Read original source' below for full data, quotes, and official document details."
+        ],
+        "background_context": "Indexed from Elekore Energy (via GRID-INDIA / MoP / MNRE / RLDC Watch) (Tier 1 (Official/Curated)) on 2026-12-19 15:45 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "key_figures": [],
+        "why_it_matters": "Fuel availability, clean-energy capacity additions, and transition economics directly shape India's generation mix and marginal cost of power (MNRE, ALMM).",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "MNRE",
+          "ALMM"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "de1134749d6e21423586",
+        "title": "SECI Tenders 1,200 MW Solar With 4,800 MWh BESS in Ladakh",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVGk5NUg1NFBvN3BSdzF1djBhSFM5Wld2TmJuQWRQY25rMTVWTGFINnZkUXMyU3VINXhoSjBtbTlsR3htX3BnS1Ita2taTkpuQkxLNU5vQklmcnpNQ3RiZXFrZm9KNG01M2M3N0tJejk3dmZOUWdXOVdIOW9JdU5zb0xabUoyQQ?oc=5",
+        "source_id": "google_news_bess_grid",
+        "source_name": "TechnoSports Media Group (via India Grid Security, BESS & Transmission)",
+        "source_type": "specialist_aggregator",
+        "reliability": "Tier 2 (Specialist)",
+        "reliability_score": 4,
+        "published_at": "2026-12-20 15:38 IST",
+        "published_ts": 1797761333.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 26.4,
+        "tags": [
+          "BESS"
+        ],
+        "summary_bullets": [
+          "Headline report (TechnoSports Media Group (via India Grid Security, BESS & Transmission)): SECI Tenders 1,200 MW Solar With 4,800 MWh BESS in Ladakh.",
+          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+          "Click 'Read original source' below for full data, quotes, and official document details."
+        ],
+        "background_context": "Indexed from TechnoSports Media Group (via India Grid Security, BESS & Transmission) (Tier 2 (Specialist)) on 2026-12-20 15:38 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "key_figures": [
+          "rs 1,200",
+          "4,800 MWh"
+        ],
+        "why_it_matters": "Storage and grid flexibility address India's widening midday solar surplus and sharp evening peak ramp (BESS) — figures cited: rs 1,200, 4,800 MWh. Timely commissioning lowers curtailment risk and eases reliance on costly peak gas/thermal imports.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "BESS"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "471de57cc80d4b18c6c4",
+        "title": "Chhattisgarh Mandates 20% BESS for New Solar, Wind Projects",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSTZkWVhYdWw3bUhOdXZOd1JOTTZ6OWNxcWhzUUt5cmR1R2ZBVlJwcGVBdVFIMUppT295dm5vOVktdmh5WUx5VFdiSWs4QU9VbW1UVFBTb0dyTmpUVl9mOTJnTmF1bmcxTzVLLXREY1BZUk5QckxieXY1YUtFMTR3SWlLaTZtc1RlVjZrNzl2V1JiY2M?oc=5",
+        "source_id": "google_news_bess_grid",
+        "source_name": "TechnoSports Media Group (via India Grid Security, BESS & Transmission)",
+        "source_type": "specialist_aggregator",
+        "reliability": "Tier 2 (Specialist)",
+        "reliability_score": 4,
+        "published_at": "2026-12-20 15:40 IST",
+        "published_ts": 1797761400.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 22.4,
+        "tags": [
+          "BESS"
+        ],
+        "summary_bullets": [
+          "Headline report (TechnoSports Media Group (via India Grid Security, BESS & Transmission)): Chhattisgarh Mandates 20% BESS for New Solar, Wind Projects.",
+          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+          "Click 'Read original source' below for full data, quotes, and official document details."
+        ],
+        "background_context": "Indexed from TechnoSports Media Group (via India Grid Security, BESS & Transmission) (Tier 2 (Specialist)) on 2026-12-20 15:40 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "key_figures": [],
+        "why_it_matters": "Storage and grid flexibility address India's widening midday solar surplus and sharp evening peak ramp (BESS). Timely commissioning lowers curtailment risk and eases reliance on costly peak gas/thermal imports.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "BESS"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "6b9f30a8ad76508e09a7",
+        "title": "Rajasthan renewable energy body urges govt to resume accepting applications under rooftop solar scheme",
+        "url": "https://energy.economictimes.indiatimes.com/news/renewable/rajasthan-renewable-energy-body-urges-govt-to-resume-accepting-applications-under-rooftop-solar-scheme/136901116",
+        "source_id": "et_energyworld_renewable",
+        "source_name": "ET Energyworld – Renewable",
+        "source_type": "specialist",
+        "reliability": "Tier 2 (Indian Specialist)",
+        "reliability_score": 4,
+        "published_at": "2026-12-20 22:31 IST",
+        "published_ts": 1797786072.0,
+        "raw_snippet": "Rajasthan association urged the Centre to resume PM Surya Ghar applications and raise its subsidy budget overall.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 21.2,
+        "tags": [],
+        "summary_bullets": [
+          "Rajasthan association urged the Centre to resume PM Surya Ghar applications and raise its subsidy budget overall."
+        ],
+        "background_context": "Published by ET Energyworld – Renewable (Tier 2 (Indian Specialist)) on 2026-12-20 22:31 IST. Only a brief public excerpt was available from the feed; refer to the original source for full tables and annexures.",
+        "key_figures": [],
+        "why_it_matters": "Fuel availability, clean-energy capacity additions, and transition economics directly shape India's generation mix and marginal cost of power.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      }
+    ],
+    "business_economy": [
+      {
+        "article_id": "6008ea6aa4b82340a9bb",
+        "title": "Nagreeka Capital & Infrastructure Ltd (NCIL.BO) | Stock Price & Latest News",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NMFVzLXJXenhDQ1NYUTZnZHpsdklMWkFEemFSLTlBdTFMQU9JRDF3a2o3amtWWkREcXJTX3dkbUc0dkNUNXFUTHBFX0lweFVuQW9vd0l2c3l1RHEtdUJnXzNtYW9pSXQzSkVDQVJiVQ?oc=5",
+        "source_id": "google_news_reuters_ap_geopolitics",
+        "source_name": "Reuters / AP – India & Energy Geopolitics",
+        "source_type": "international_aggregator",
+        "reliability": "Tier 1 (Wire Services)",
+        "reliability_score": 5,
+        "published_at": "2026-12-20 06:21 IST",
+        "published_ts": 1797727905.0,
+        "raw_snippet": "",
+        "default_category": "international_relations",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 12.72,
+        "tags": [],
+        "summary_bullets": [
+          "Headline report (Reuters / AP – India & Energy Geopolitics): Nagreeka Capital & Infrastructure Ltd (NCIL.BO) | Stock Price & Latest News.",
+          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+          "Click 'Read original source' below for full data, quotes, and official document details."
+        ],
+        "background_context": "Indexed from Reuters / AP – India & Energy Geopolitics (Tier 1 (Wire Services)) on 2026-12-20 06:21 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "key_figures": [],
+        "why_it_matters": "Macroeconomic, industrial, or PSU capital-allocation signal relevant to India's electricity demand trajectory, industrial load growth, and utility financing costs.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "5894b28277f3fb59f4ea",
+        "title": "Falling energy prices, reversal in global rate hikes could limit further RBI rate hikes: ICICI Bank",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNY3FfNWdjQVo2ekljNWd2TEcxNkt1MUNzZHJ2MHhjemdVX0xvRXRiUUg4eVhNdDBqWlZmRzR0MmNCNUJpTkVXbFhwTXdRM25qNUdabHpXc2VJdUtJRjVrOXBhZmUxQVMyX3ZKNExOeDF3R0tBc2dURXF0TU1ycnc1OHc0RFhkSkIyN2Zhc2E1SmZvbk9SY244Zmc0eWlUUnRhN21meUsxdnUwRmR1aUhzSnhST09WRF9wUG90ajE4UV9rR2lXeEhrSjFGdi05cmJvYWVjbUZ0d0ZYWFZ5NldMaG9tOWZnNEtPajNQN0Zmb0duR3BRd1A0T9IB_gFBVV95cUxQeC04cnhfTm9wam1wWHdIa1JoOUhPTmY1RUNKbWMxdFV5ZWtxLVpWZk5zaUZRU2o1QndLeHpGSjVGY2NHNDlQbnkwa18zcnRtNmIwQ3NkTnJSSEdkdHVkQzExWjZsSl9feThFS0hOOFBDRzI4MUNHV21neVVaV2xaUm5DblZuMXJlRjVSOGJ6Slh1TlB6UmdQeF8xNlNwWE1nQ0hvOExFdGlvbDBwVXpzQjVVekRGdWtkYUdYcG5WRjZ4RlQ5YzJOOE9iU0lqR3MyVWxuQkdXYzF3a0pMWHZpckgzYlFlckV0enpucVJhdFhrcDdtZ3BMOGFvZVlrdw?oc=5",
+        "source_id": "google_news_grid_india_mop",
+        "source_name": "ET EnergyWorld (via GRID-INDIA / MoP / MNRE / RLDC Watch)",
+        "source_type": "official_aggregator",
+        "reliability": "Tier 1 (Official/Curated)",
+        "reliability_score": 5,
+        "published_at": "2026-12-20 12:49 IST",
+        "published_ts": 1797751161.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 11.52,
+        "tags": [],
+        "summary_bullets": [
+          "Headline report (ET EnergyWorld (via GRID-INDIA / MoP / MNRE / RLDC Watch)): Falling energy prices, reversal in global rate hikes could limit further RBI rate hikes: ICICI Bank.",
+          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+          "Click 'Read original source' below for full data, quotes, and official document details."
+        ],
+        "background_context": "Indexed from ET EnergyWorld (via GRID-INDIA / MoP / MNRE / RLDC Watch) (Tier 1 (Official/Curated)) on 2026-12-20 12:49 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "key_figures": [],
+        "why_it_matters": "Macroeconomic, industrial, or PSU capital-allocation signal relevant to India's electricity demand trajectory, industrial load growth, and utility financing costs.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "d013c048663edcbcd30f",
+        "title": "WisdomTree India Earnings Fund (EPI.A) | Stock Price & Latest News",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmVXQyZW9DTDVtVHlWR2NrUWpOWW5HVEhBWmZZQXRxYTN2NzZTaWFfY1NfeVZnS3VEYXVXcmROTlpOQjVVaF83eDhocmY2dklnbXk3YTJJU3RCallVOFU1blNPVVZ4Y1ZwelIw?oc=5",
+        "source_id": "google_news_reuters_ap_geopolitics",
+        "source_name": "Reuters / AP – India & Energy Geopolitics",
+        "source_type": "international_aggregator",
+        "reliability": "Tier 1 (Wire Services)",
+        "reliability_score": 5,
+        "published_at": "2026-12-20 04:57 IST",
+        "published_ts": 1797722836.0,
+        "raw_snippet": "",
+        "default_category": "international_relations",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 11.52,
+        "tags": [],
+        "summary_bullets": [
+          "Headline report (Reuters / AP – India & Energy Geopolitics): WisdomTree India Earnings Fund (EPI.A) | Stock Price & Latest News.",
+          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+          "Click 'Read original source' below for full data, quotes, and official document details."
+        ],
+        "background_context": "Indexed from Reuters / AP – India & Energy Geopolitics (Tier 1 (Wire Services)) on 2026-12-20 04:57 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "key_figures": [],
+        "why_it_matters": "Macroeconomic, industrial, or PSU capital-allocation signal relevant to India's electricity demand trajectory, industrial load growth, and utility financing costs.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "6a1ab9b7ed91eefd32b4",
+        "title": "State Bank of India (SBIq.SG) | Stock Price & Latest News",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUmRuLWZuWUp6QzgycmlfaFp0UTF2aFdwRGZTM3UwN1JrTGhZV2NTMnR3cnVQRjZxSllkVEhIVkFramRnNHUwUlJFclY0R1hSXzVqaVg2YXVBRGRFemJOT3pGM3B0dUpHb2sxejNzRjc4b2pTcmxPY05STFpDM3A4MXBsQjJWZ2FRYWc?oc=5",
+        "source_id": "google_news_reuters_ap_geopolitics",
+        "source_name": "Reuters / AP – India & Energy Geopolitics",
+        "source_type": "international_aggregator",
+        "reliability": "Tier 1 (Wire Services)",
+        "reliability_score": 5,
+        "published_at": "2026-12-20 14:17 IST",
+        "published_ts": 1797756439.0,
+        "raw_snippet": "",
+        "default_category": "international_relations",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 9.52,
+        "tags": [],
+        "summary_bullets": [
+          "Headline report (Reuters / AP – India & Energy Geopolitics): State Bank of India (SBIq.SG) | Stock Price & Latest News.",
+          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+          "Click 'Read original source' below for full data, quotes, and official document details."
+        ],
+        "background_context": "Indexed from Reuters / AP – India & Energy Geopolitics (Tier 1 (Wire Services)) on 2026-12-20 14:17 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "key_figures": [],
+        "why_it_matters": "Macroeconomic, industrial, or PSU capital-allocation signal relevant to India's electricity demand trajectory, industrial load growth, and utility financing costs.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "18a119ea2f8bad9370ff",
+        "title": "India Strengthens Digital Infrastructure With Launch of Major Government Owned Data Centre in Haryana",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQREpwMTN5TnQwZER4MUh0WTFkQm92eHhjT0lJdElQZEpvMTUzbmRTQTgtY21oUEtwU3JENGEzSjl4OTd6cjNjeDdoM1FrOTVZR0R0T05tdWRpOGUwQWF6RGNwWjg4TFFsekFCY1h0bzhKTVhIWFNlaWlRZno2ZHlPaVdHc1VkVjl5djQ1aWJZU2RBYm9nako5aWVleWpvbW5KX3p0UnJoMlhRcG02UkR5VWNGd013dm5iZkdFQzZqSzhOdnBJRGp6LQ?oc=5",
+        "source_id": "google_news_bess_grid",
+        "source_name": "Bold News (via India Grid Security, BESS & Transmission)",
+        "source_type": "specialist_aggregator",
+        "reliability": "Tier 2 (Specialist)",
+        "reliability_score": 4,
+        "published_at": "2026-12-20 10:52 IST",
+        "published_ts": 1797744147.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 9.52,
+        "tags": [],
+        "summary_bullets": [
+          "Headline report (Bold News (via India Grid Security, BESS & Transmission)): India Strengthens Digital Infrastructure With Launch of Major Government Owned Data Centre in Haryana.",
+          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+          "Click 'Read original source' below for full data, quotes, and official document details."
+        ],
+        "background_context": "Indexed from Bold News (via India Grid Security, BESS & Transmission) (Tier 2 (Specialist)) on 2026-12-20 10:52 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "key_figures": [],
+        "why_it_matters": "Macroeconomic, industrial, or PSU capital-allocation signal relevant to India's electricity demand trajectory, industrial load growth, and utility financing costs.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      }
+    ],
+    "international_relations": [
+      {
+        "article_id": "f50f3c9893c160ad510f",
+        "title": "China taps more copper concentrate from Russia even as total imports fall",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZVZ6czBITzFtLXVNbmRZQUdTYjhQOU80eXpVdXlQQ0RpVzQxTGp1a1VLMEFtdUF2OWdhZGtDeW84bnByYmJfNXhPRllRcVowTUhIeGd4Zm51elJ2X1JSV2R4ekNWNHBIS3ItMDRSQ0c4SE1TRDdsWk9JVTJOSFRQSHNWZXJHWWZxZmRFTzJVdDdGMUF2dk9wcl9DMTFXZXhqMzk5dDNIUUs1a3ZhWkJMWFJReE42dkZTLU5Wdmt3?oc=5",
+        "source_id": "google_news_reuters_ap_geopolitics",
+        "source_name": "Reuters / AP – India & Energy Geopolitics",
+        "source_type": "international_aggregator",
+        "reliability": "Tier 1 (Wire Services)",
+        "reliability_score": 5,
+        "published_at": "2026-12-20 16:07 IST",
+        "published_ts": 1797763070.0,
+        "raw_snippet": "",
+        "default_category": "international_relations",
+        "category": "international_relations",
+        "is_regulatory_order": false,
+        "priority_score": 12.68,
+        "tags": [],
+        "summary_bullets": [
+          "Headline report (Reuters / AP – India & Energy Geopolitics): China taps more copper concentrate from Russia even as total imports fall.",
+          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+          "Click 'Read original source' below for full data, quotes, and official document details."
+        ],
+        "background_context": "Indexed from Reuters / AP – India & Energy Geopolitics (Tier 1 (Wire Services)) on 2026-12-20 16:07 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "key_figures": [],
+        "why_it_matters": "Geopolitical or international trade development with potential knock-on effects on India's energy security, LNG/coal shipping, or cross-border power partnerships.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "aa2a1b782d1909552a12",
+        "title": "Iran's oil exports to continue via alternative routes despite sanctions, says Pezeshkian",
+        "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQVnR0ZG85QmtoT3JEWlFTVmlwV2lyYTEtQS15Q09zMG16TlA0NVBQcVdJN2VON0hrbVVaQUczTXVyNUNGeDZBd0xSb2lCTUlaM0ZtOEhaekJrQUFkdEh1b3FVRTZMUVRKb1l4c21od0xpd1V3Zmc5QWhSLXd0NUR1ZXRpa0QtX043RWpLY1BQdEkwMmpjdk5mRzV1S2RSV3dzaWZxNVNWTXJkNjZmRXdmUzF5S0NDZ0x2aW9iWUQtbmNGQ0R0WGpjM3kxeGdDUndjYm9OcVNtd2hoQ1JTS2MzV2hjSXREcGtKeXNUOG43NVA2Q2JJanFmZDZLMzQ2aklQZ1E2RXpHTldrRTlRWl9kblBkcklrMWh6aGhFYndzdEV2LS1PaG400gHzAUFVX3lxTE9KT3htdHh1b2I4UHhrS3hfcG5EeTNLYTRSUEZnODFzNUF5elFWMklYRWNkZzRqSlpJRE9qSXlBclJCa3pwVlVfMnJqOFNBVzVuNVhtXzNXLUcxRlZET0tyT3lEZlVxcTBkOGNZci00LTUtT1Y4QlJRTE4wV1N1YlhmZGgyLXNxWVNmUHVSZDhQeF9wQ0dxY1FycGFObTFwUzNXUXRjQS00LXJzb1poMlhnQjQtS0pMS2lvUUhsMHFwWWtzRmxRV0lSWmdxQnBYOTVCbEtjS1VndktYQ3BUVWlOLXRGWGpZSXhmdDBZeDloT1Y5SQ?oc=5",
+        "source_id": "google_news_grid_india_mop",
+        "source_name": "ET EnergyWorld (via GRID-INDIA / MoP / MNRE / RLDC Watch)",
+        "source_type": "official_aggregator",
+        "reliability": "Tier 1 (Official/Curated)",
+        "reliability_score": 5,
+        "published_at": "2026-12-20 17:29 IST",
+        "published_ts": 1797767979.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "international_relations",
+        "is_regulatory_order": false,
+        "priority_score": 11.28,
+        "tags": [],
+        "summary_bullets": [
+          "Headline report (ET EnergyWorld (via GRID-INDIA / MoP / MNRE / RLDC Watch)): Iran's oil exports to continue via alternative routes despite sanctions, says Pezeshkian.",
+          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+          "Click 'Read original source' below for full data, quotes, and official document details."
+        ],
+        "background_context": "Indexed from ET EnergyWorld (via GRID-INDIA / MoP / MNRE / RLDC Watch) (Tier 1 (Official/Curated)) on 2026-12-20 17:29 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "key_figures": [],
+        "why_it_matters": "Geopolitical or international trade development with potential knock-on effects on India's energy security, LNG/coal shipping, or cross-border power partnerships.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "3022d2d3fcc6b0e817b6",
+        "title": "Violence turn supporters of ousted Bangladeshi leader",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBelpCeEhyQzc2Vm05RXFMMEZzc1lZaVBnSWx4dkVmU2dSLU9hUkVzaHJfdWw0dmlpRE5aSmd4ZDAzd2h0N0RCTWVmYmNReVJhWEhVcW5JeWdtVmJKR3dEUTZrLXFFdjQ?oc=5",
+        "source_id": "google_news_reuters_ap_geopolitics",
+        "source_name": "Reuters / AP – India & Energy Geopolitics",
+        "source_type": "international_aggregator",
+        "reliability": "Tier 1 (Wire Services)",
+        "reliability_score": 5,
+        "published_at": "2026-12-20 20:42 IST",
+        "published_ts": 1797779574.0,
+        "raw_snippet": "",
+        "default_category": "international_relations",
+        "category": "international_relations",
+        "is_regulatory_order": false,
+        "priority_score": 9.98,
+        "tags": [],
+        "summary_bullets": [
+          "Headline report (Reuters / AP – India & Energy Geopolitics): Violence turn supporters of ousted Bangladeshi leader.",
+          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+          "Click 'Read original source' below for full data, quotes, and official document details."
+        ],
+        "background_context": "Indexed from Reuters / AP – India & Energy Geopolitics (Tier 1 (Wire Services)) on 2026-12-20 20:42 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "key_figures": [],
+        "why_it_matters": "Geopolitical or international trade development with potential knock-on effects on India's energy security, LNG/coal shipping, or cross-border power partnerships.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "e46111c2c258821d78da",
+        "title": "Scores hurt and 7 killed as Bangladesh security forces clash with supporters of ex-leader Hasina",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzl1ODhIVTh1cE9aMW5QbmxseWpKM3pMZE4tcU9rUVhHWnkxbDh2ZkhsaWVrcG1semJyQWNpRmo3MF9MOGEtLWR2dFVNN2NXaGF5dURqLUd3SjRDb0htdUV2Sk5FTDJyZnEtX2UzSGhLQnA5RWUyeXQ3S0xPa2ktWTFMVmFJUUJrVHVodEkzQmswd3J0NUNLNEZnQQ?oc=5",
+        "source_id": "google_news_reuters_ap_geopolitics",
+        "source_name": "AP News (via Reuters / AP – India & Energy Geopolitics)",
+        "source_type": "international_aggregator",
+        "reliability": "Tier 1 (Wire Services)",
+        "reliability_score": 5,
+        "published_at": "2026-12-20 09:43 IST",
+        "published_ts": 1797739980.0,
+        "raw_snippet": "",
+        "default_category": "international_relations",
+        "category": "international_relations",
+        "is_regulatory_order": false,
+        "priority_score": 9.98,
+        "tags": [],
+        "summary_bullets": [
+          "Headline report (AP News (via Reuters / AP – India & Energy Geopolitics)): Scores hurt and 7 killed as Bangladesh security forces clash with supporters of ex-leader Hasina.",
+          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
+          "Click 'Read original source' below for full data, quotes, and official document details."
+        ],
+        "background_context": "Indexed from AP News (via Reuters / AP – India & Energy Geopolitics) (Tier 1 (Wire Services)) on 2026-12-20 09:43 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "key_figures": [],
+        "why_it_matters": "Geopolitical or international trade development with potential knock-on effects on India's energy security, LNG/coal shipping, or cross-border power partnerships.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      }
+    ]
+  },
+  "what_to_watch": [
+    {
+      "title": "CERC Order: Petition under Sections 14 and 15 of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other related matt",
+      "source": "CERC – Recent Orders & Regulations",
+      "category": "power_energy",
+      "reason": "Regulatory order / consultation to monitor for compliance deadlines & grid impact.",
+      "url": "https://cercind.gov.in/2026/Orders/566-TL-2026-I.pdf"
+    },
+    {
+      "title": "CERC Order: Petition for approval under Section 62 read with Regulation 79(1)(d) of Electricity Act, 2003 and under Regulation 15(1)(a) and Regulation 23 of the Central Electricity Regulatory Commission (Conduct of Busin",
+      "source": "CERC – Recent Orders & Regulations",
+      "category": "power_energy",
+      "reason": "Regulatory order / consultation to monitor for compliance deadlines & grid impact.",
+      "url": "https://cercind.gov.in/2026/Orders/562-TT-2025.pdf"
+    },
+    {
+      "title": "CERC Order: Petition Under Section 62 and 79 (1) (a) of the Electricity Act, 2003 read with Chapter-V of the CERC (Conduct of Business) Regulations, 1999 and Chapter-3, Regulation-9 of the CERC (Terms and Conditions of T",
+      "source": "CERC – Recent Orders & Regulations",
+      "category": "power_energy",
+      "reason": "Regulatory order / consultation to monitor for compliance deadlines & grid impact.",
+      "url": "https://cercind.gov.in/2026/orders/409-GT-2020.pdf"
+    },
+    {
+      "title": "CERC Order: Petition under Regulation 13 read with Regulation 7 and 8 of the Central Electricity Regulatory Commission (Deviation Settlement Mechanism and Related Matters) Regulations, 2014, and Regulations 7(10) and 7(1",
+      "source": "CERC – Recent Orders & Regulations",
+      "category": "power_energy",
+      "reason": "Regulatory order / consultation to monitor for compliance deadlines & grid impact.",
+      "url": "https://cercind.gov.in/2026/Orders/180-MP-2019.pdf"
+    },
+    {
+      "title": "CEA APPLICATION",
+      "source": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+      "category": "power_energy",
+      "reason": "Regulatory order / consultation to monitor for compliance deadlines & grid impact.",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qbmhncm9mZzJSQS1GaWE0Yzd3cXl1UGVTancxQ21uOTFvU1hsaW10MS1CV0xwMm5Wd2ttSTVCY0x1TGVMOXVoMzE2clBvb2gzd3ZqNjhB?oc=5"
+    },
+    {
+      "title": "CEA APPLICATION - Renewable Project Monitoring",
+      "source": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+      "category": "power_energy",
+      "reason": "Regulatory order / consultation to monitor for compliance deadlines & grid impact.",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6SDVtQjB1M2tuU0I4bHNUeVFYQ3pnYXA4NFhDR3hobWtpT3BXUzJGM2hLTkdaRFlTYmhEZkRRczZfTkNDVm5ScFc5SzNER0ZIdndwVm5B?oc=5"
+    },
+    {
+      "title": "CEA APPLICATION - Power Data Management & Load Forecasting",
+      "source": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+      "category": "power_energy",
+      "reason": "Regulatory order / consultation to monitor for compliance deadlines & grid impact.",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MTDRmUlI5d2doX1MyQzREaFBtTlJlV0Y2eDZBTXZ1RjZSaDFvc2tGSDRTWU9WOFJhcmV6Y0JEVXBKSC1yUk8xMXZEelp1VWM4V0N5VGJ3?oc=5"
+    },
+    {
+      "title": "Draft Regulation / Discussion Paper",
+      "source": "CERC – Draft Regulations & Consultations",
+      "category": "power_energy",
+      "reason": "Regulatory order / consultation to monitor for compliance deadlines & grid impact.",
+      "url": "https://cercind.gov.in/Draft_reg.html"
+    },
+    {
+      "title": "CERC Draft: Consolidated Regulation",
+      "source": "CERC – Draft Regulations & Consultations",
+      "category": "power_energy",
+      "reason": "Regulatory order / consultation to monitor for compliance deadlines & grid impact.",
+      "url": "https://cercind.gov.in/updated_consolidated_reg.html"
+    },
+    {
+      "title": "CEA APPLICATION - Financial & Commercial Appraisal",
+      "source": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
+      "category": "power_energy",
+      "reason": "Regulatory order / consultation to monitor for compliance deadlines & grid impact.",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YelNUbFY1RG5qMFJISzZOc0ZMQVVrQ3VCQzFzZ2M1MTlTczNoZGctblRwcVhPcWZHNFFnTVh5WTdpd2k1M1J3bUxWVVMzdHNsMVBBSnBn?oc=5"
+    }
+  ],
+  "source_statuses": [
+    {
+      "source_id": "pib_power",
+      "source_name": "PIB India – Power & MNRE",
+      "reliability": "Tier 1 (Official)",
+      "status": "ok",
+      "fetched_entries": 100,
+      "kept_entries": 35,
+      "used_fallback": true,
+      "error": "Fallback used (HTTP 403)"
+    },
+    {
+      "source_id": "cerc_recent_orders",
+      "source_name": "CERC – Recent Orders & Regulations",
+      "reliability": "Tier 1 (Official Regulator)",
+      "status": "ok",
+      "fetched_entries": 30,
+      "kept_entries": 16,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "source_id": "cerc_draft_regulations",
+      "source_name": "CERC – Draft Regulations & Consultations",
+      "reliability": "Tier 1 (Official Regulator)",
+      "status": "ok",
+      "fetched_entries": 25,
+      "kept_entries": 3,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "source_id": "cea_updates",
+      "source_name": "CEA – Official Updates & Guidelines",
+      "reliability": "Tier 1 (Official Authority)",
+      "status": "ok",
+      "fetched_entries": 16,
+      "kept_entries": 15,
+      "used_fallback": true,
+      "error": "Fallback used (HTTPSConnectionPool(host='www.cea.nic.in', port=443): Max retries exceeded with url: /?lang=en (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] cer)"
+    },
+    {
+      "source_id": "google_news_grid_india_mop",
+      "source_name": "GRID-INDIA / MoP / MNRE / RLDC Watch",
+      "reliability": "Tier 1 (Official/Curated)",
+      "status": "ok",
+      "fetched_entries": 100,
+      "kept_entries": 35,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "source_id": "google_news_power_markets",
+      "source_name": "Indian Power Markets Watch (GNA / DSM / SCED / IEX)",
+      "reliability": "Tier 2 (Specialist)",
+      "status": "ok",
+      "fetched_entries": 6,
+      "kept_entries": 6,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "source_id": "google_news_bess_grid",
+      "source_name": "India Grid Security, BESS & Transmission",
+      "reliability": "Tier 2 (Specialist)",
+      "status": "ok",
+      "fetched_entries": 38,
+      "kept_entries": 12,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "source_id": "et_energyworld_power",
+      "source_name": "ET Energyworld – Power",
+      "reliability": "Tier 2 (Indian Specialist)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 0,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "source_id": "mercom_india",
+      "source_name": "Mercom India",
+      "reliability": "Tier 2 (Specialist)",
+      "status": "ok",
+      "fetched_entries": 10,
+      "kept_entries": 0,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "source_id": "pv_magazine_india",
+      "source_name": "PV Magazine India",
+      "reliability": "Tier 2 (Specialist)",
+      "status": "ok",
+      "fetched_entries": 10,
+      "kept_entries": 0,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "source_id": "et_energyworld_renewable",
+      "source_name": "ET Energyworld – Renewable",
+      "reliability": "Tier 2 (Indian Specialist)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 2,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "source_id": "et_energyworld_oil_gas",
+      "source_name": "ET Energyworld – Oil & Gas",
+      "reliability": "Tier 2 (Indian Specialist)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 3,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "source_id": "et_energyworld_coal",
+      "source_name": "ET Energyworld – Coal",
+      "reliability": "Tier 2 (Indian Specialist)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 1,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "source_id": "iea_news",
+      "source_name": "IEA (International Energy Agency)",
+      "reliability": "Tier 1 (Multilateral)",
+      "status": "ok",
+      "fetched_entries": 54,
+      "kept_entries": 28,
+      "used_fallback": true,
+      "error": "Fallback used (HTTP 403)"
+    },
+    {
+      "source_id": "irena_world_bank_energy",
+      "source_name": "IRENA & World Bank – Energy Transition",
+      "reliability": "Tier 1 (Multilateral)",
+      "status": "ok",
+      "fetched_entries": 0,
+      "kept_entries": 0,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "source_id": "google_news_indian_dailies_power",
+      "source_name": "Indian Express / BS / FE – Power & Energy",
+      "reliability": "Tier 1 (Financial & National Dailies)",
+      "status": "ok",
+      "fetched_entries": 100,
+      "kept_entries": 4,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "source_id": "the_hindu_business",
+      "source_name": "The Hindu – Business & Economy",
+      "reliability": "Tier 1 (National Daily)",
+      "status": "ok",
+      "fetched_entries": 60,
+      "kept_entries": 6,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "source_id": "livemint_economy",
+      "source_name": "Mint – Economy & Energy",
+      "reliability": "Tier 2 (Financial Daily)",
+      "status": "ok",
+      "fetched_entries": 35,
+      "kept_entries": 5,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "source_id": "the_hindu_international",
+      "source_name": "The Hindu – International",
+      "reliability": "Tier 1 (National Daily)",
+      "status": "ok",
+      "fetched_entries": 60,
+      "kept_entries": 36,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "source_id": "bbc_world",
+      "source_name": "BBC News – World",
+      "reliability": "Tier 1 (International)",
+      "status": "ok",
+      "fetched_entries": 22,
+      "kept_entries": 17,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "source_id": "cnbc_energy",
+      "source_name": "CNBC – Energy & Global Markets",
+      "reliability": "Tier 2 (International)",
+      "status": "ok",
+      "fetched_entries": 30,
+      "kept_entries": 2,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "source_id": "google_news_reuters_ap_geopolitics",
+      "source_name": "Reuters / AP – India & Energy Geopolitics",
+      "reliability": "Tier 1 (Wire Services)",
+      "status": "ok",
+      "fetched_entries": 100,
+      "kept_entries": 35,
+      "used_fallback": false,
+      "error": null
+    },
+    {
+      "source_id": "google_news_global_power_specialist",
+      "source_name": "Global Power & Transition (S&P / Bloomberg / FT public)",
+      "reliability": "Tier 2 (Global Specialist)",
+      "status": "ok",
+      "fetched_entries": 100,
+      "kept_entries": 35,
+      "used_fallback": false,
+      "error": null
+    }
+  ]
+}
