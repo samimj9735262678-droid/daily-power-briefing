@@ -1,0 +1,96 @@
+{
+  "last_successful_run": "2026-12-20 23:17 IST",
+  "ai_meta": {
+    "mode": "extractive_fallback",
+    "model": null,
+    "requests_made_this_run": 0,
+    "daily_requests_total": 0,
+    "daily_requests_limit": 20,
+    "articles_ai_summarized": 0,
+    "articles_extractive": 7,
+    "circuit_breaker_triggered": false,
+    "notice": "No GEMINI_API_KEY configured; used zero-cost extractive summaries."
+  },
+  "email_result": {
+    "sent": false,
+    "skipped": true,
+    "reason": "Skipped by flag."
+  },
+  "source_statuses": [
+    {
+      "source_id": "pib_power",
+      "source_name": "PIB India – Power & MNRE",
+      "reliability": "Tier 1 (Official)",
+      "status": "ok",
+      "fetched_entries": 1,
+      "kept_entries": 1,
+      "error": null
+    },
+    {
+      "source_id": "google_news_cerc_cea_grid",
+      "source_name": "Regulatory & Grid Watch (CERC / CEA / GRID-INDIA / MoP)",
+      "reliability": "Tier 1 (Official/Curated)",
+      "status": "ok",
+      "fetched_entries": 1,
+      "kept_entries": 1,
+      "error": null
+    },
+    {
+      "source_id": "mercom_india",
+      "source_name": "Mercom India",
+      "reliability": "Tier 2 (Specialist)",
+      "status": "ok",
+      "fetched_entries": 1,
+      "kept_entries": 1,
+      "error": null
+    },
+    {
+      "source_id": "et_energyworld",
+      "source_name": "ET Energyworld",
+      "reliability": "Tier 2 (Indian Business)",
+      "status": "ok",
+      "fetched_entries": 1,
+      "kept_entries": 1,
+      "error": null
+    },
+    {
+      "source_id": "iea_news",
+      "source_name": "IEA (International Energy Agency)",
+      "reliability": "Tier 1 (Multilateral)",
+      "status": "ok",
+      "fetched_entries": 1,
+      "kept_entries": 1,
+      "error": null
+    },
+    {
+      "source_id": "the_hindu_business",
+      "source_name": "The Hindu – Business & Economy",
+      "reliability": "Tier 1 (National Daily)",
+      "status": "ok",
+      "fetched_entries": 1,
+      "kept_entries": 1,
+      "error": null
+    },
+    {
+      "source_id": "the_hindu_international",
+      "source_name": "The Hindu – International",
+      "reliability": "Tier 1 (National Daily)",
+      "status": "ok",
+      "fetched_entries": 1,
+      "kept_entries": 1,
+      "error": null
+    }
+  ],
+  "counts": {
+    "total_curated": 7,
+    "power_sector": 4,
+    "regulatory_orders": 1,
+    "energy_sector": 2,
+    "business_economy": 1,
+    "international_relations": 0,
+    "total_fetched": 7,
+    "duplicates_removed": 0,
+    "sources_ok": 7,
+    "sources_total": 7
+  }
+}

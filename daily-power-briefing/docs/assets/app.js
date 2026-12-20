@@ -1,0 +1,194 @@
+(function () {
+  let currentReport = null;
+  let currentFilter = "all";
+  let searchQuery = "";
+
+  const contentEl = document.getElementById("report-content");
+  const metaEl = document.getElementById("brief-meta");
+  const statusPill = document.getElementById("run-status");
+  const archiveList = document.getElementById("archive-list");
+  const sourceList = document.getElementById("source-list");
+  const quotaBox = document.getElementById("ai-quota-box");
+  const searchInput = document.getElementById("search-input");
+
+  function esc(str) {
+    return String(str || "")
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function matchesQuery(article) {
+    if (!searchQuery) return true;
+    const blob = [
+      article.title,
+      article.source_name,
+      (article.summary_bullets || []).join(" "),
+      article.why_it_matters,
+      article.erldc_implications,
+      (article.relevant_mechanisms || []).join(" "),
+    ]
+      .join(" ")
+      .toLowerCase();
+    return blob.includes(searchQuery);
+  }
+
+  function renderArticle(a) {
+    const confirmed = String(a.fact_status || "").includes("Confirmed");
+    const bullets = (a.summary_bullets || []).map((b) => `<li>${esc(b)}</li>`).join("");
+    const mechs = (a.relevant_mechanisms || [])
+      .map((m) => `<span class="badge mech">${esc(m)}</span>`)
+      .join(" ");
+    return `
+      <article class="card">
+        <div class="article-meta">
+          ${a.is_regulatory_order ? '<span class="badge reg">REGULATORY ORDER</span>' : ""}
+          <span class="badge ${confirmed ? "confirmed" : ""}">${esc(a.fact_status || "Reported")}</span>
+          <span>${esc(a.source_name)} · ${esc(a.reliability)} · ${esc(a.published_at)}</span>
+        </div>
+        <h4><a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a></h4>
+        <ul>${bullets}</ul>
+        <p style="margin:6px 0;font-size:13.5px;"><strong>Why it matters:</strong> ${esc(a.why_it_matters)}</p>
+        ${a.erldc_implications ? `<div class="erldc-box"><strong>ERLDC / GRID-INDIA:</strong> ${esc(a.erldc_implications)}</div>` : ""}
+        <div style="margin:8px 0;">${mechs}</div>
+        <a class="source-link" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">Read original source →</a>
+      </article>`;
+  }
+
+  function renderReport() {
+    if (!currentReport) return;
+    const r = currentReport;
+    const c = r.counts || {};
+    metaEl.innerHTML = `
+      <span><strong>Date:</strong> ${esc(r.date)}</span>
+      <span><strong>Reading Time:</strong> ~${esc(r.reading_time_minutes)} min</span>
+      <span><strong>Stories:</strong> ${esc(c.total_curated)}</span>
+      <span><strong>Reg Orders:</strong> ${esc(c.regulatory_orders)}</span>
+      <span><strong>Duplicates Removed:</strong> ${esc(c.duplicates_removed)}</span>
+      <span><a href="reports/${esc(r.date)}.html" target="_blank" rel="noopener" style="color:#1d4ed8;font-weight:600;">Printable HTML →</a></span>`;
+
+    let html = "";
+
+    if (currentFilter === "all" || currentFilter === "executive") {
+      const exec = (r.executive_brief || []).filter(matchesQuery);
+      html += `<h2 class="section-heading">A. Executive Brief (${exec.length})</h2>`;
+      if (!exec.length) {
+        html += `<div class="card muted">No executive items match the current filter.</div>`;
+      } else {
+        html += `<div class="card"><ol style="margin:0;padding-left:20px;">${exec
+          .map(
+            (a) =>
+              `<li style="margin-bottom:8px;"><a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer" style="color:#0f172a;font-weight:600;text-decoration:none;">${esc(a.title)}</a> <span class="muted" style="font-size:12px;">(${esc(a.source_name)})</span><div style="font-size:13px;color:#334155;">${esc(a.why_it_matters)}</div></li>`
+          )
+          .join("")}</ol></div>`;
+      }
+    }
+
+    const sectionSpecs = [
+      ["power_sector", "B. Power Sector (50% Priority)", "power"],
+      ["energy_sector", "C. Energy Sector (25% Priority)", "energy"],
+      ["business_economy", "D. Business & Economy (15% Priority)", "biz"],
+      ["international_relations", "E. International Relations (10% Priority)", "ir"],
+    ];
+
+    for (const [key, title, cls] of sectionSpecs) {
+      if (currentFilter !== "all" && currentFilter !== key) continue;
+      const items = ((r.sections && r.sections[key]) || []).filter(matchesQuery);
+      html += `<h2 class="section-heading ${cls}">${esc(title)} (${items.length})</h2>`;
+      html += items.length ? items.map(renderArticle).join("") : `<div class="card muted">No matching items in this section.</div>`;
+    }
+
+    if (currentFilter === "all" || currentFilter === "regulatory") {
+      const regs = (r.regulatory_orders || []).filter(matchesQuery);
+      html += `<h2 class="section-heading reg">CERC / CEA / MoP Orders &amp; Consultations (${regs.length})</h2>`;
+      html += regs.length ? regs.map(renderArticle).join("") : `<div class="card muted">No matching regulatory orders today.</div>`;
+    }
+
+    if (currentFilter === "all" || currentFilter === "watch") {
+      const watches = r.what_to_watch || [];
+      html += `<h2 class="section-heading energy">F. What to Watch (${watches.length})</h2>`;
+      html += `<div class="card"><ul style="margin:0;padding-left:18px;">${
+        watches.length
+          ? watches
+              .map(
+                (w) =>
+                  `<li style="margin-bottom:7px;"><a href="${esc(w.url)}" target="_blank" rel="noopener noreferrer" style="color:#0f172a;font-weight:600;text-decoration:none;">${esc(w.title)}</a> <span class="muted" style="font-size:12px;">— ${esc(w.source)}</span><div style="font-size:12.5px;color:#475569;">${esc(w.reason)}</div></li>`
+              )
+              .join("")
+          : '<li class="muted">No explicit upcoming milestones detected.</li>'
+      }</ul></div>`;
+    }
+
+    contentEl.innerHTML = html;
+
+    const ai = r.ai_meta || {};
+    quotaBox.innerHTML = `
+      <div><strong>AI Mode:</strong> ${esc(ai.mode === "gemini_free_tier" ? "Gemini Free Tier (" + ai.model + ")" : "Extractive Fallback")}</div>
+      <div><strong>Daily API Reqs:</strong> ${esc(ai.daily_requests_total || 0)} / ${esc(ai.daily_requests_limit || 20)} (₹0 cap)</div>
+      <div class="muted" style="margin-top:4px;">${esc(ai.notice || "")}</div>`;
+
+    const statuses = r.source_statuses || [];
+    sourceList.innerHTML = statuses
+      .map(
+        (s) =>
+          `<li><span>${esc(s.source_name)}</span><span class="status-dot ${esc(s.status)}">${esc(s.status.toUpperCase())} (${esc(s.kept_entries)})</span></li>`
+      )
+      .join("");
+  }
+
+  async function loadReport(path) {
+    try {
+      const res = await fetch(path + "?t=" + Date.now());
+      if (!res.ok) throw new Error("Report not found");
+      currentReport = await res.json();
+      statusPill.textContent = "Last run: " + currentReport.generated_at_ist;
+      renderReport();
+    } catch (err) {
+      contentEl.innerHTML = `<div class="card empty">No briefing published yet. Run the GitHub Actions workflow to generate your first report.</div>`;
+      statusPill.textContent = "Awaiting first run";
+    }
+  }
+
+  async function loadArchive() {
+    try {
+      const res = await fetch("reports/index.json?t=" + Date.now());
+      if (!res.ok) throw new Error("No archive");
+      const data = await res.json();
+      const reports = data.reports || [];
+      if (!reports.length) {
+        archiveList.innerHTML = `<li class="muted">No archived reports yet.</li>`;
+        return;
+      }
+      archiveList.innerHTML = reports
+        .slice(0, 30)
+        .map(
+          (r) =>
+            `<li><button data-path="${esc(r.json_path)}">${esc(r.date)}</button><span class="muted">${esc(r.total_curated)} items · ${esc(r.reading_time_minutes)}m</span></li>`
+        )
+        .join("");
+      archiveList.querySelectorAll("button").forEach((btn) => {
+        btn.addEventListener("click", () => loadReport(btn.dataset.path));
+      });
+    } catch {
+      archiveList.innerHTML = `<li class="muted">Archive unavailable.</li>`;
+    }
+  }
+
+  document.querySelectorAll(".chip").forEach((chip) => {
+    chip.addEventListener("click", () => {
+      document.querySelectorAll(".chip").forEach((c) => c.classList.remove("active"));
+      chip.classList.add("active");
+      currentFilter = chip.dataset.filter;
+      renderReport();
+    });
+  });
+
+  searchInput.addEventListener("input", (e) => {
+    searchQuery = e.target.value.trim().toLowerCase();
+    renderReport();
+  });
+
+  loadArchive();
+  loadReport("reports/latest.json");
+})();
