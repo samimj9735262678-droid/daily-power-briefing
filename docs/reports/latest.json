@@ -1,0 +1,607 @@
+{
+  "date": "2026-12-20",
+  "generated_at_ist": "2026-12-20 23:17 IST",
+  "reading_time_minutes": 4,
+  "counts": {
+    "total_curated": 7,
+    "power_sector": 4,
+    "regulatory_orders": 1,
+    "energy_sector": 2,
+    "business_economy": 1,
+    "international_relations": 0,
+    "total_fetched": 7,
+    "duplicates_removed": 0,
+    "sources_ok": 7,
+    "sources_total": 7
+  },
+  "ai_meta": {
+    "mode": "extractive_fallback",
+    "model": null,
+    "requests_made_this_run": 0,
+    "daily_requests_total": 0,
+    "daily_requests_limit": 20,
+    "articles_ai_summarized": 0,
+    "articles_extractive": 7,
+    "circuit_breaker_triggered": false,
+    "notice": "No GEMINI_API_KEY configured; used zero-cost extractive summaries."
+  },
+  "executive_brief": [
+    {
+      "article_id": "201bb3d8be5a9a7f56dc",
+      "title": "CERC issues draft amendment to Deviation Settlement Mechanism (DSM) regulations for FY27",
+      "url": "https://cercind.gov.in/sample-dsm-draft-amendment-2026",
+      "source_id": "google_news_cerc_cea_grid",
+      "source_name": "Regulatory & Grid Watch (CERC / CEA / GRID-INDIA / MoP)",
+      "source_type": "official",
+      "reliability": "Tier 1 (Official/Curated)",
+      "reliability_score": 5,
+      "published_at": "2026-12-20 23:17 IST",
+      "published_ts": 1797785230.074263,
+      "raw_snippet": "The Central Electricity Regulatory Commission (CERC) released a draft consultation paper proposing revised frequency-linked DSM pricing bands to strengthen grid security during peak renewable ramping hours. Stakeholders, including NLDC, RLDCs, SLDCs and generators, are invited to submit comments before the consultation deadline.",
+      "default_category": "power_sector",
+      "category": "power_sector",
+      "is_regulatory_order": true,
+      "priority_score": 60.7,
+      "tags": [
+        "CERC",
+        "NLDC",
+        "DSM"
+      ],
+      "summary_bullets": [
+        "The Central Electricity Regulatory Commission (CERC) released a draft consultation paper proposing revised frequency-linked DSM pricing bands to strengthen grid security during peak renewable ramping hours.",
+        "Stakeholders, including NLDC, RLDCs, SLDCs and generators, are invited to submit comments before the consultation deadline."
+      ],
+      "why_it_matters": "Official regulatory or policy development touching CERC, NLDC, DSM. Requires review of the primary notification for compliance timelines and implementation criteria.",
+      "erldc_implications": "Assess potential impacts on scheduling, dispatch procedures, open-access approvals, deviation settlement accounting, and regional grid security coordination across ERLDC/GRID-INDIA interfaces.",
+      "fact_status": "Confirmed official fact",
+      "relevant_mechanisms": [
+        "CERC",
+        "NLDC",
+        "DSM"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "9eb01549056c3cb3e585",
+      "title": "GRID-INDIA reports record evening solar-ramp management across Eastern and Northern grids",
+      "url": "https://grid-india.in/sample-evening-ramp-report-2026",
+      "source_id": "pib_power",
+      "source_name": "PIB India – Power & MNRE",
+      "source_type": "official",
+      "reliability": "Tier 1 (Official)",
+      "reliability_score": 5,
+      "published_at": "2026-12-20 23:17 IST",
+      "published_ts": 1797781630.074263,
+      "raw_snippet": "NLDC and regional load despatch centres including ERLDC coordinated SCED optimization, ancillary services and hydro reserves to absorb sharp evening ramps while maintaining system frequency near 50.00 Hz.",
+      "default_category": "power_sector",
+      "category": "power_sector",
+      "is_regulatory_order": false,
+      "priority_score": 48.2,
+      "tags": [
+        "GRID-INDIA",
+        "NLDC",
+        "ERLDC",
+        "SCED"
+      ],
+      "summary_bullets": [
+        "NLDC and regional load despatch centres including ERLDC coordinated SCED optimization, ancillary services and hydro reserves to absorb sharp evening ramps while maintaining system frequency near 50.00 Hz."
+      ],
+      "why_it_matters": "Relevant to Indian electricity market operations and planning (GRID-INDIA, NLDC, ERLDC, SCED). Verify quantitative details in the original report.",
+      "erldc_implications": "Monitor for operational spillovers affecting demand-supply balance, corridor loading, market clearing prices (DAM/RTM), or renewable integration margins.",
+      "fact_status": "Confirmed official fact",
+      "relevant_mechanisms": [
+        "GRID-INDIA",
+        "NLDC",
+        "ERLDC",
+        "SCED",
+        "Ancillary Services"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "367b8c1e36550b40ebf7",
+      "title": "IEX Real-Time Market (RTM) volume climbs 19% YoY amid winter demand recovery",
+      "url": "https://energy.economictimes.indiatimes.com/sample-iex-rtm-2026",
+      "source_id": "et_energyworld",
+      "source_name": "ET Energyworld",
+      "source_type": "specialist",
+      "reliability": "Tier 2 (Indian Business)",
+      "reliability_score": 4,
+      "published_at": "2026-12-20 23:17 IST",
+      "published_ts": 1797774430.074263,
+      "raw_snippet": "Increased participation through NOAR and TGNA open-access windows pushed RTM clearing volumes higher, while Day-Ahead Market (DAM) prices softened during solar midday hours.",
+      "default_category": "power_sector",
+      "category": "power_sector",
+      "is_regulatory_order": false,
+      "priority_score": 43.8,
+      "tags": [
+        "TGNA",
+        "NOAR",
+        "DAM",
+        "RTM"
+      ],
+      "summary_bullets": [
+        "Increased participation through NOAR and TGNA open-access windows pushed RTM clearing volumes higher, while Day-Ahead Market (DAM) prices softened during solar midday hours."
+      ],
+      "why_it_matters": "Relevant to Indian electricity market operations and planning (TGNA, NOAR, DAM, RTM). Verify quantitative details in the original report.",
+      "erldc_implications": "Monitor for operational spillovers affecting demand-supply balance, corridor loading, market clearing prices (DAM/RTM), or renewable integration margins.",
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "TGNA",
+        "NOAR",
+        "DAM",
+        "RTM",
+        "IEX"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "81c9b3cf44f612f2ac3c",
+      "title": "PSU power capex drives India's Q3 infrastructure investment momentum",
+      "url": "https://www.thehindu.com/business/sample-psu-capex-2026",
+      "source_id": "the_hindu_business",
+      "source_name": "The Hindu – Business & Economy",
+      "source_type": "indian_media",
+      "reliability": "Tier 1 (National Daily)",
+      "reliability_score": 5,
+      "published_at": "2026-12-20 23:17 IST",
+      "published_ts": 1797767230.074263,
+      "raw_snippet": "Capital expenditure by state-owned power generation and transmission utilities accelerated in Q3, supporting domestic manufacturing demand and GDP growth outlook.",
+      "default_category": "business_economy",
+      "category": "business_economy",
+      "is_regulatory_order": false,
+      "priority_score": 28.0,
+      "tags": [],
+      "summary_bullets": [
+        "Capital expenditure by state-owned power generation and transmission utilities accelerated in Q3, supporting domestic manufacturing demand and GDP growth outlook."
+      ],
+      "why_it_matters": "Macroeconomic, industrial, or corporate capital-allocation signal relevant to electricity demand growth and utility financial health.",
+      "erldc_implications": "Track for implications on industrial load growth, PSU capex, and DISCOM liquidity.",
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "049169f6cfb1cbb5f613",
+      "title": "India adds 4.2 GWh standalone BESS tenders under VGF scheme with grid-forming requirements",
+      "url": "https://mercomindia.com/sample-bess-vgf-tenders-2026",
+      "source_id": "mercom_india",
+      "source_name": "Mercom India",
+      "source_type": "specialist",
+      "reliability": "Tier 2 (Specialist)",
+      "reliability_score": 4,
+      "published_at": "2026-12-20 23:17 IST",
+      "published_ts": 1797778030.074263,
+      "raw_snippet": "New battery energy storage system tenders specify two-hour peak shifting and ancillary support to ease transmission congestion and strengthen DISCOM peak-hour adequacy.",
+      "default_category": "power_sector",
+      "category": "power_sector",
+      "is_regulatory_order": false,
+      "priority_score": 22.3,
+      "tags": [
+        "BESS",
+        "Energy Storage",
+        "DISCOM"
+      ],
+      "summary_bullets": [
+        "New battery energy storage system tenders specify two-hour peak shifting and ancillary support to ease transmission congestion and strengthen DISCOM peak-hour adequacy."
+      ],
+      "why_it_matters": "Relevant to Indian electricity market operations and planning (BESS, Energy Storage, DISCOM). Verify quantitative details in the original report.",
+      "erldc_implications": "Monitor for operational spillovers affecting demand-supply balance, corridor loading, market clearing prices (DAM/RTM), or renewable integration margins.",
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "BESS",
+        "Energy Storage",
+        "DISCOM"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "7702d50e03f32f549b78",
+      "title": "IEA highlights surging global green hydrogen electrolyser costs alongside solar surplus",
+      "url": "https://iea.org/sample-hydrogen-solar-2026",
+      "source_id": "iea_news",
+      "source_name": "IEA (International Energy Agency)",
+      "source_type": "official",
+      "reliability": "Tier 1 (Multilateral)",
+      "reliability_score": 5,
+      "published_at": "2026-12-20 23:17 IST",
+      "published_ts": 1797770830.074263,
+      "raw_snippet": "The International Energy Agency noted that record solar PV additions are lowering daytime wholesale tariffs, even as financing costs temper near-term green hydrogen project FIDs.",
+      "default_category": "energy_sector",
+      "category": "energy_sector",
+      "is_regulatory_order": false,
+      "priority_score": 21.7,
+      "tags": [
+        "Green Hydrogen"
+      ],
+      "summary_bullets": [
+        "The International Energy Agency noted that record solar PV additions are lowering daytime wholesale tariffs, even as financing costs temper near-term green hydrogen project FIDs."
+      ],
+      "why_it_matters": "Shapes India's energy mix, fuel availability, or transition economics with downstream effects on generation adequacy and power tariffs.",
+      "erldc_implications": "Indirect medium-term impact on thermal/gas fuel cost, RE capacity additions, and storage deployment.",
+      "fact_status": "Confirmed official fact",
+      "relevant_mechanisms": [
+        "Green Hydrogen"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "04375711e1119114fa84",
+      "title": "India-EU energy dialogue advances cross-border grid standards and LNG supply resilience",
+      "url": "https://www.thehindu.com/news/international/sample-india-eu-energy-2026",
+      "source_id": "the_hindu_international",
+      "source_name": "The Hindu – International",
+      "source_type": "indian_media",
+      "reliability": "Tier 1 (National Daily)",
+      "reliability_score": 5,
+      "published_at": "2026-12-20 23:17 IST",
+      "published_ts": 1797763630.074263,
+      "raw_snippet": "Senior officials discussed renewable technology cooperation, CBAM implications for Indian exporters, and energy security coordination amid volatile global LNG shipping routes.",
+      "default_category": "international_relations",
+      "category": "energy_sector",
+      "is_regulatory_order": false,
+      "priority_score": 19.5,
+      "tags": [],
+      "summary_bullets": [
+        "Senior officials discussed renewable technology cooperation, CBAM implications for Indian exporters, and energy security coordination amid volatile global LNG shipping routes."
+      ],
+      "why_it_matters": "Shapes India's energy mix, fuel availability, or transition economics with downstream effects on generation adequacy and power tariffs.",
+      "erldc_implications": "Indirect medium-term impact on thermal/gas fuel cost, RE capacity additions, and storage deployment.",
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [],
+      "summarized_by": "extractive"
+    }
+  ],
+  "regulatory_orders": [
+    {
+      "article_id": "201bb3d8be5a9a7f56dc",
+      "title": "CERC issues draft amendment to Deviation Settlement Mechanism (DSM) regulations for FY27",
+      "url": "https://cercind.gov.in/sample-dsm-draft-amendment-2026",
+      "source_id": "google_news_cerc_cea_grid",
+      "source_name": "Regulatory & Grid Watch (CERC / CEA / GRID-INDIA / MoP)",
+      "source_type": "official",
+      "reliability": "Tier 1 (Official/Curated)",
+      "reliability_score": 5,
+      "published_at": "2026-12-20 23:17 IST",
+      "published_ts": 1797785230.074263,
+      "raw_snippet": "The Central Electricity Regulatory Commission (CERC) released a draft consultation paper proposing revised frequency-linked DSM pricing bands to strengthen grid security during peak renewable ramping hours. Stakeholders, including NLDC, RLDCs, SLDCs and generators, are invited to submit comments before the consultation deadline.",
+      "default_category": "power_sector",
+      "category": "power_sector",
+      "is_regulatory_order": true,
+      "priority_score": 60.7,
+      "tags": [
+        "CERC",
+        "NLDC",
+        "DSM"
+      ],
+      "summary_bullets": [
+        "The Central Electricity Regulatory Commission (CERC) released a draft consultation paper proposing revised frequency-linked DSM pricing bands to strengthen grid security during peak renewable ramping hours.",
+        "Stakeholders, including NLDC, RLDCs, SLDCs and generators, are invited to submit comments before the consultation deadline."
+      ],
+      "why_it_matters": "Official regulatory or policy development touching CERC, NLDC, DSM. Requires review of the primary notification for compliance timelines and implementation criteria.",
+      "erldc_implications": "Assess potential impacts on scheduling, dispatch procedures, open-access approvals, deviation settlement accounting, and regional grid security coordination across ERLDC/GRID-INDIA interfaces.",
+      "fact_status": "Confirmed official fact",
+      "relevant_mechanisms": [
+        "CERC",
+        "NLDC",
+        "DSM"
+      ],
+      "summarized_by": "extractive"
+    }
+  ],
+  "sections": {
+    "power_sector": [
+      {
+        "article_id": "201bb3d8be5a9a7f56dc",
+        "title": "CERC issues draft amendment to Deviation Settlement Mechanism (DSM) regulations for FY27",
+        "url": "https://cercind.gov.in/sample-dsm-draft-amendment-2026",
+        "source_id": "google_news_cerc_cea_grid",
+        "source_name": "Regulatory & Grid Watch (CERC / CEA / GRID-INDIA / MoP)",
+        "source_type": "official",
+        "reliability": "Tier 1 (Official/Curated)",
+        "reliability_score": 5,
+        "published_at": "2026-12-20 23:17 IST",
+        "published_ts": 1797785230.074263,
+        "raw_snippet": "The Central Electricity Regulatory Commission (CERC) released a draft consultation paper proposing revised frequency-linked DSM pricing bands to strengthen grid security during peak renewable ramping hours. Stakeholders, including NLDC, RLDCs, SLDCs and generators, are invited to submit comments before the consultation deadline.",
+        "default_category": "power_sector",
+        "category": "power_sector",
+        "is_regulatory_order": true,
+        "priority_score": 60.7,
+        "tags": [
+          "CERC",
+          "NLDC",
+          "DSM"
+        ],
+        "summary_bullets": [
+          "The Central Electricity Regulatory Commission (CERC) released a draft consultation paper proposing revised frequency-linked DSM pricing bands to strengthen grid security during peak renewable ramping hours.",
+          "Stakeholders, including NLDC, RLDCs, SLDCs and generators, are invited to submit comments before the consultation deadline."
+        ],
+        "why_it_matters": "Official regulatory or policy development touching CERC, NLDC, DSM. Requires review of the primary notification for compliance timelines and implementation criteria.",
+        "erldc_implications": "Assess potential impacts on scheduling, dispatch procedures, open-access approvals, deviation settlement accounting, and regional grid security coordination across ERLDC/GRID-INDIA interfaces.",
+        "fact_status": "Confirmed official fact",
+        "relevant_mechanisms": [
+          "CERC",
+          "NLDC",
+          "DSM"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "9eb01549056c3cb3e585",
+        "title": "GRID-INDIA reports record evening solar-ramp management across Eastern and Northern grids",
+        "url": "https://grid-india.in/sample-evening-ramp-report-2026",
+        "source_id": "pib_power",
+        "source_name": "PIB India – Power & MNRE",
+        "source_type": "official",
+        "reliability": "Tier 1 (Official)",
+        "reliability_score": 5,
+        "published_at": "2026-12-20 23:17 IST",
+        "published_ts": 1797781630.074263,
+        "raw_snippet": "NLDC and regional load despatch centres including ERLDC coordinated SCED optimization, ancillary services and hydro reserves to absorb sharp evening ramps while maintaining system frequency near 50.00 Hz.",
+        "default_category": "power_sector",
+        "category": "power_sector",
+        "is_regulatory_order": false,
+        "priority_score": 48.2,
+        "tags": [
+          "GRID-INDIA",
+          "NLDC",
+          "ERLDC",
+          "SCED"
+        ],
+        "summary_bullets": [
+          "NLDC and regional load despatch centres including ERLDC coordinated SCED optimization, ancillary services and hydro reserves to absorb sharp evening ramps while maintaining system frequency near 50.00 Hz."
+        ],
+        "why_it_matters": "Relevant to Indian electricity market operations and planning (GRID-INDIA, NLDC, ERLDC, SCED). Verify quantitative details in the original report.",
+        "erldc_implications": "Monitor for operational spillovers affecting demand-supply balance, corridor loading, market clearing prices (DAM/RTM), or renewable integration margins.",
+        "fact_status": "Confirmed official fact",
+        "relevant_mechanisms": [
+          "GRID-INDIA",
+          "NLDC",
+          "ERLDC",
+          "SCED",
+          "Ancillary Services"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "367b8c1e36550b40ebf7",
+        "title": "IEX Real-Time Market (RTM) volume climbs 19% YoY amid winter demand recovery",
+        "url": "https://energy.economictimes.indiatimes.com/sample-iex-rtm-2026",
+        "source_id": "et_energyworld",
+        "source_name": "ET Energyworld",
+        "source_type": "specialist",
+        "reliability": "Tier 2 (Indian Business)",
+        "reliability_score": 4,
+        "published_at": "2026-12-20 23:17 IST",
+        "published_ts": 1797774430.074263,
+        "raw_snippet": "Increased participation through NOAR and TGNA open-access windows pushed RTM clearing volumes higher, while Day-Ahead Market (DAM) prices softened during solar midday hours.",
+        "default_category": "power_sector",
+        "category": "power_sector",
+        "is_regulatory_order": false,
+        "priority_score": 43.8,
+        "tags": [
+          "TGNA",
+          "NOAR",
+          "DAM",
+          "RTM"
+        ],
+        "summary_bullets": [
+          "Increased participation through NOAR and TGNA open-access windows pushed RTM clearing volumes higher, while Day-Ahead Market (DAM) prices softened during solar midday hours."
+        ],
+        "why_it_matters": "Relevant to Indian electricity market operations and planning (TGNA, NOAR, DAM, RTM). Verify quantitative details in the original report.",
+        "erldc_implications": "Monitor for operational spillovers affecting demand-supply balance, corridor loading, market clearing prices (DAM/RTM), or renewable integration margins.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "TGNA",
+          "NOAR",
+          "DAM",
+          "RTM",
+          "IEX"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "049169f6cfb1cbb5f613",
+        "title": "India adds 4.2 GWh standalone BESS tenders under VGF scheme with grid-forming requirements",
+        "url": "https://mercomindia.com/sample-bess-vgf-tenders-2026",
+        "source_id": "mercom_india",
+        "source_name": "Mercom India",
+        "source_type": "specialist",
+        "reliability": "Tier 2 (Specialist)",
+        "reliability_score": 4,
+        "published_at": "2026-12-20 23:17 IST",
+        "published_ts": 1797778030.074263,
+        "raw_snippet": "New battery energy storage system tenders specify two-hour peak shifting and ancillary support to ease transmission congestion and strengthen DISCOM peak-hour adequacy.",
+        "default_category": "power_sector",
+        "category": "power_sector",
+        "is_regulatory_order": false,
+        "priority_score": 22.3,
+        "tags": [
+          "BESS",
+          "Energy Storage",
+          "DISCOM"
+        ],
+        "summary_bullets": [
+          "New battery energy storage system tenders specify two-hour peak shifting and ancillary support to ease transmission congestion and strengthen DISCOM peak-hour adequacy."
+        ],
+        "why_it_matters": "Relevant to Indian electricity market operations and planning (BESS, Energy Storage, DISCOM). Verify quantitative details in the original report.",
+        "erldc_implications": "Monitor for operational spillovers affecting demand-supply balance, corridor loading, market clearing prices (DAM/RTM), or renewable integration margins.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "BESS",
+          "Energy Storage",
+          "DISCOM"
+        ],
+        "summarized_by": "extractive"
+      }
+    ],
+    "energy_sector": [
+      {
+        "article_id": "7702d50e03f32f549b78",
+        "title": "IEA highlights surging global green hydrogen electrolyser costs alongside solar surplus",
+        "url": "https://iea.org/sample-hydrogen-solar-2026",
+        "source_id": "iea_news",
+        "source_name": "IEA (International Energy Agency)",
+        "source_type": "official",
+        "reliability": "Tier 1 (Multilateral)",
+        "reliability_score": 5,
+        "published_at": "2026-12-20 23:17 IST",
+        "published_ts": 1797770830.074263,
+        "raw_snippet": "The International Energy Agency noted that record solar PV additions are lowering daytime wholesale tariffs, even as financing costs temper near-term green hydrogen project FIDs.",
+        "default_category": "energy_sector",
+        "category": "energy_sector",
+        "is_regulatory_order": false,
+        "priority_score": 21.7,
+        "tags": [
+          "Green Hydrogen"
+        ],
+        "summary_bullets": [
+          "The International Energy Agency noted that record solar PV additions are lowering daytime wholesale tariffs, even as financing costs temper near-term green hydrogen project FIDs."
+        ],
+        "why_it_matters": "Shapes India's energy mix, fuel availability, or transition economics with downstream effects on generation adequacy and power tariffs.",
+        "erldc_implications": "Indirect medium-term impact on thermal/gas fuel cost, RE capacity additions, and storage deployment.",
+        "fact_status": "Confirmed official fact",
+        "relevant_mechanisms": [
+          "Green Hydrogen"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "04375711e1119114fa84",
+        "title": "India-EU energy dialogue advances cross-border grid standards and LNG supply resilience",
+        "url": "https://www.thehindu.com/news/international/sample-india-eu-energy-2026",
+        "source_id": "the_hindu_international",
+        "source_name": "The Hindu – International",
+        "source_type": "indian_media",
+        "reliability": "Tier 1 (National Daily)",
+        "reliability_score": 5,
+        "published_at": "2026-12-20 23:17 IST",
+        "published_ts": 1797763630.074263,
+        "raw_snippet": "Senior officials discussed renewable technology cooperation, CBAM implications for Indian exporters, and energy security coordination amid volatile global LNG shipping routes.",
+        "default_category": "international_relations",
+        "category": "energy_sector",
+        "is_regulatory_order": false,
+        "priority_score": 19.5,
+        "tags": [],
+        "summary_bullets": [
+          "Senior officials discussed renewable technology cooperation, CBAM implications for Indian exporters, and energy security coordination amid volatile global LNG shipping routes."
+        ],
+        "why_it_matters": "Shapes India's energy mix, fuel availability, or transition economics with downstream effects on generation adequacy and power tariffs.",
+        "erldc_implications": "Indirect medium-term impact on thermal/gas fuel cost, RE capacity additions, and storage deployment.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      }
+    ],
+    "business_economy": [
+      {
+        "article_id": "81c9b3cf44f612f2ac3c",
+        "title": "PSU power capex drives India's Q3 infrastructure investment momentum",
+        "url": "https://www.thehindu.com/business/sample-psu-capex-2026",
+        "source_id": "the_hindu_business",
+        "source_name": "The Hindu – Business & Economy",
+        "source_type": "indian_media",
+        "reliability": "Tier 1 (National Daily)",
+        "reliability_score": 5,
+        "published_at": "2026-12-20 23:17 IST",
+        "published_ts": 1797767230.074263,
+        "raw_snippet": "Capital expenditure by state-owned power generation and transmission utilities accelerated in Q3, supporting domestic manufacturing demand and GDP growth outlook.",
+        "default_category": "business_economy",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 28.0,
+        "tags": [],
+        "summary_bullets": [
+          "Capital expenditure by state-owned power generation and transmission utilities accelerated in Q3, supporting domestic manufacturing demand and GDP growth outlook."
+        ],
+        "why_it_matters": "Macroeconomic, industrial, or corporate capital-allocation signal relevant to electricity demand growth and utility financial health.",
+        "erldc_implications": "Track for implications on industrial load growth, PSU capex, and DISCOM liquidity.",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      }
+    ],
+    "international_relations": []
+  },
+  "what_to_watch": [
+    {
+      "title": "CERC issues draft amendment to Deviation Settlement Mechanism (DSM) regulations for FY27",
+      "source": "Regulatory & Grid Watch (CERC / CEA / GRID-INDIA / MoP)",
+      "category": "power_sector",
+      "reason": "Regulatory order / consultation to monitor for compliance deadlines & grid impact.",
+      "url": "https://cercind.gov.in/sample-dsm-draft-amendment-2026"
+    },
+    {
+      "title": "India adds 4.2 GWh standalone BESS tenders under VGF scheme with grid-forming requirements",
+      "source": "Mercom India",
+      "category": "power_sector",
+      "reason": "Upcoming milestone, consultation, or market-moving trigger noted in reporting.",
+      "url": "https://mercomindia.com/sample-bess-vgf-tenders-2026"
+    }
+  ],
+  "source_statuses": [
+    {
+      "source_id": "pib_power",
+      "source_name": "PIB India – Power & MNRE",
+      "reliability": "Tier 1 (Official)",
+      "status": "ok",
+      "fetched_entries": 1,
+      "kept_entries": 1,
+      "error": null
+    },
+    {
+      "source_id": "google_news_cerc_cea_grid",
+      "source_name": "Regulatory & Grid Watch (CERC / CEA / GRID-INDIA / MoP)",
+      "reliability": "Tier 1 (Official/Curated)",
+      "status": "ok",
+      "fetched_entries": 1,
+      "kept_entries": 1,
+      "error": null
+    },
+    {
+      "source_id": "mercom_india",
+      "source_name": "Mercom India",
+      "reliability": "Tier 2 (Specialist)",
+      "status": "ok",
+      "fetched_entries": 1,
+      "kept_entries": 1,
+      "error": null
+    },
+    {
+      "source_id": "et_energyworld",
+      "source_name": "ET Energyworld",
+      "reliability": "Tier 2 (Indian Business)",
+      "status": "ok",
+      "fetched_entries": 1,
+      "kept_entries": 1,
+      "error": null
+    },
+    {
+      "source_id": "iea_news",
+      "source_name": "IEA (International Energy Agency)",
+      "reliability": "Tier 1 (Multilateral)",
+      "status": "ok",
+      "fetched_entries": 1,
+      "kept_entries": 1,
+      "error": null
+    },
+    {
+      "source_id": "the_hindu_business",
+      "source_name": "The Hindu – Business & Economy",
+      "reliability": "Tier 1 (National Daily)",
+      "status": "ok",
+      "fetched_entries": 1,
+      "kept_entries": 1,
+      "error": null
+    },
+    {
+      "source_id": "the_hindu_international",
+      "source_name": "The Hindu – International",
+      "reliability": "Tier 1 (National Daily)",
+      "status": "ok",
+      "fetched_entries": 1,
+      "kept_entries": 1,
+      "error": null
+    }
+  ]
+}

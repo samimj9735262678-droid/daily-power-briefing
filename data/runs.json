@@ -1,0 +1,23 @@
+{
+  "last_successful_run": "2026-12-20 23:17 IST",
+  "email_sent_dates": [],
+  "runs": [
+    {
+      "date": "2026-12-20",
+      "timestamp_ist": "2026-12-20 23:17 IST",
+      "status": "success",
+      "sample_mode": true,
+      "dry_run": true,
+      "total_fetched": 7,
+      "total_curated": 7,
+      "duplicates_removed": 0,
+      "sources_ok": 7,
+      "sources_total": 7,
+      "ai_mode": "extractive_fallback",
+      "ai_requests_this_run": 0,
+      "ai_notice": "No GEMINI_API_KEY configured; used zero-cost extractive summaries.",
+      "email_sent": false,
+      "email_note": "Skipped by flag."
+    }
+  ]
+}
