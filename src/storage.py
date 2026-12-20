@@ -47,6 +47,7 @@ class StateStore:
         self.seen_path = self.data_dir / "seen_articles.json"
         self.runs_path = self.data_dir / "runs.json"
         self.quota_path = self.data_dir / "quota_usage.json"
+        self.summary_cache_path = self.data_dir / "summary_cache.json"
         self.archive_index_path = self.reports_dir / "index.json"
         self.max_seen_articles = max_seen_articles
         self.max_archive_days = max_archive_days
@@ -150,3 +151,17 @@ class StateStore:
         reports = reports[: self.max_archive_days]
         save_json(self.archive_index_path, {"reports": reports, "updated_at": now_ist().isoformat()})
         return reports
+
+    def load_summary_cache(self) -> dict[str, dict[str, Any]]:
+        payload = load_json(self.summary_cache_path, {"cache": {}})
+        return dict(payload.get("cache", {}))
+
+    def save_summary_cache(self, cache: dict[str, dict[str, Any]], max_entries: int = 1500) -> None:
+        if len(cache) > max_entries:
+            ordered = sorted(
+                cache.items(),
+                key=lambda kv: kv[1].get("cached_date", ""),
+                reverse=True,
+            )[:max_entries]
+            cache = dict(ordered)
+        save_json(self.summary_cache_path, {"cache": cache})

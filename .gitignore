@@ -1,0 +1,25 @@
+# Python bytecode & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Secrets & OAuth credentials — NEVER commit
+.env
+.env.*
+client_secret*.json
+credentials*.json
+token*.json
+*.pem
+*.key
+
+# OS / IDE / temp files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.tmp
+*.log

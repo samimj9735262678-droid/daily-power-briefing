@@ -106,7 +106,10 @@
     }
 
     if (currentFilter === "all" || currentFilter === "watch") {
-      const watches = r.what_to_watch || [];
+      const watches = (r.what_to_watch || []).filter((w) => {
+        if (!searchQuery) return true;
+        return `${w.title} ${w.source} ${w.reason}`.toLowerCase().includes(searchQuery);
+      });
       html += `<h2 class="section-heading energy">F. What to Watch (${watches.length})</h2>`;
       html += `<div class="card"><ul style="margin:0;padding-left:18px;">${
         watches.length
@@ -116,25 +119,68 @@
                   `<li style="margin-bottom:7px;"><a href="${esc(w.url)}" target="_blank" rel="noopener noreferrer" style="color:#0f172a;font-weight:600;text-decoration:none;">${esc(w.title)}</a> <span class="muted" style="font-size:12px;">— ${esc(w.source)}</span><div style="font-size:12.5px;color:#475569;">${esc(w.reason)}</div></li>`
               )
               .join("")
-          : '<li class="muted">No explicit upcoming milestones detected.</li>'
+          : '<li class="muted">No matching upcoming milestones detected.</li>'
       }</ul></div>`;
     }
 
     contentEl.innerHTML = html;
 
+    const shareBar = document.getElementById("share-bar");
+    if (shareBar) {
+      const total = Math.max(c.total_curated || 0, 1);
+      const segments = [
+        ["Power", c.power_sector || 0, "#0f766e"],
+        ["Energy", c.energy_sector || 0, "#b45309"],
+        ["Business", c.business_economy || 0, "#1d4ed8"],
+        ["IR", c.international_relations || 0, "#6d28d9"],
+      ];
+      shareBar.innerHTML = `
+        <div class="share-track">${segments
+          .map(
+            ([label, count, color]) =>
+              count > 0
+                ? `<span class="share-seg" style="width:${((count / total) * 100).toFixed(1)}%;background:${color};" title="${esc(label)}: ${esc(count)} stories (${Math.round((count / total) * 100)}%)"></span>`
+                : ""
+          )
+          .join("")}</div>
+        <div class="share-legend">${segments
+          .map(
+            ([label, count, color]) =>
+              `<span><i style="background:${color};"></i>${esc(label)} ${esc(count)} (${Math.round((count / total) * 100)}%)</span>`
+          )
+          .join("")}</div>`;
+    }
+
     const ai = r.ai_meta || {};
     quotaBox.innerHTML = `
       <div><strong>AI Mode:</strong> ${esc(ai.mode === "gemini_free_tier" ? "Gemini Free Tier (" + ai.model + ")" : "Extractive Fallback")}</div>
       <div><strong>Daily API Reqs:</strong> ${esc(ai.daily_requests_total || 0)} / ${esc(ai.daily_requests_limit || 20)} (₹0 cap)</div>
+      ${ai.articles_cached ? `<div><strong>Cache Hits:</strong> ${esc(ai.articles_cached)}</div>` : ""}
       <div class="muted" style="margin-top:4px;">${esc(ai.notice || "")}</div>`;
 
     const statuses = r.source_statuses || [];
     sourceList.innerHTML = statuses
       .map(
         (s) =>
-          `<li><span>${esc(s.source_name)}</span><span class="status-dot ${esc(s.status)}">${esc(s.status.toUpperCase())} (${esc(s.kept_entries)})</span></li>`
+          `<li><span>${esc(s.source_name)}${s.used_fallback ? ' <small class="muted">(fallback)</small>' : ""}</span><span class="status-dot ${esc(s.status)}">${esc(s.status.toUpperCase())} (${esc(s.kept_entries)})</span></li>`
       )
       .join("");
+  }
+
+  async function loadStatus() {
+    const emailBox = document.getElementById("email-status-box");
+    if (!emailBox) return;
+    try {
+      const res = await fetch("status.json?t=" + Date.now());
+      if (!res.ok) throw new Error("No status");
+      const st = await res.json();
+      const em = st.email_result || {};
+      const label = em.sent ? "Delivered" : em.skipped ? "Skipped" : "Pending / Failed";
+      const note = em.reason || (em.message_id ? "Message ID: " + em.message_id : "");
+      emailBox.innerHTML = `<div><strong>Gmail Delivery:</strong> ${esc(label)}</div><div class="muted" style="margin-top:3px;">${esc(note)}</div>`;
+    } catch {
+      emailBox.innerHTML = `<div><strong>Gmail Delivery:</strong> Unavailable</div>`;
+    }
   }
 
   async function loadReport(path) {
@@ -189,6 +235,7 @@
     renderReport();
   });
 
+  loadStatus();
   loadArchive();
   loadReport("reports/latest.json");
 })();

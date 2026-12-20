@@ -239,7 +239,10 @@ def render_html_report(report: dict[str, Any], dashboard_url: str = "", is_email
         &nbsp;|&nbsp; Sources Healthy: <strong>{counts['sources_ok']}/{counts['sources_total']}</strong>
         &nbsp;|&nbsp; Duplicates Filtered: <strong>{counts['duplicates_removed']}</strong>
       </div>
-      <div style="margin-top:8px;font-size:12px;color:#93c5fd;">{_esc(ai_badge_text)}</div>
+      <div style="margin-top:4px;font-size:12px;color:#cbd5e1;">
+        Mix: Power <strong>{counts['power_sector']}</strong> ({counts['regulatory_orders']} Reg Orders) · Energy <strong>{counts['energy_sector']}</strong> · Business <strong>{counts['business_economy']}</strong> · IR <strong>{counts['international_relations']}</strong>
+      </div>
+      <div style="margin-top:6px;font-size:12px;color:#93c5fd;">{_esc(ai_badge_text)}</div>
       {archive_link_html}
     </header>
 

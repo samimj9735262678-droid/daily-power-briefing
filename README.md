@@ -1,6 +1,8 @@
 # Daily Power & Energy Intelligence Briefing System
 
-A zero-cost, cloud-hosted daily news intelligence platform engineered for **Indian power-sector & grid-operations professionals (ERLDC / GRID-INDIA focus)**, delivering a curated HTML briefing every day at **08:30 AM IST (`03:00 UTC`)** — even when your laptop is switched off.
+A zero-cost, cloud-hosted daily news intelligence platform engineered for **Indian power-sector & grid-operations professionals (ERLDC / GRID-INDIA focus)**, delivering a curated HTML briefing every day at **08:30 AM IST** (triggered at `02:50 UTC` / `08:20 IST` to absorb GitHub Actions queue jitter) — even when your laptop is switched off.
+
+- **Live Dashboard:** https://samimj9735262678-droid.github.io/daily-power-briefing/
 
 ## Key Features
 
@@ -9,12 +11,12 @@ A zero-cost, cloud-hosted daily news intelligence platform engineered for **Indi
   - **Energy Sector (25%)**: Solar, wind, green hydrogen, nuclear, oil, gas, coal, IEA, IRENA, energy security & transition.
   - **Business & Economy (15%)**: Indian & global macroeconomy, infrastructure, manufacturing, PSU developments & investments.
   - **International Relations (10%)**: Geopolitics, India-US, India-China, India-EU, neighbourhood & energy security diplomacy.
-- **Dedicated Regulatory Section:** Automatically surfaces CERC / CEA / MoP orders, notifications, regulations & consultations.
+- **Dedicated Regulatory Section & Resilient Sources:** Public CERC/CEA HTML monitors + ET Energyworld power/renewable/oil/coal feeds + PIB/IEA/Indian Express/Business Standard/Financial Express Google News fallbacks when direct feeds return HTTP 403.
 - **Strict ₹0/Month API Spend Cap:**
-  - Explicit free-tier model allowlist (`gemini-2.5-flash`, `gemini-2.5-flash-lite`) — never calls a paid model.
-  - Batched requests + daily safety cap (`max_requests_per_day: 20`) + automatic circuit breaker on `429`/`403`/`404`.
+  - Verified December 2026 free-tier allowlist (`gemini-3.5-flash-lite` default, `gemini-helium`, `gemini-4-hydrogen`, `gemini-3.8-flash`) — explicitly blocks paid and deprecated (`gemini-2.5-flash`/`pro`) models.
+  - Summary caching (`data/summary_cache.json`), batched requests, daily safety cap (`max_requests_per_day: 20`), and automatic circuit breaker on HTTP `400`/`402`/`403`/`404`/`429`.
   - Deterministic **extractive NLP fallback** so reports and emails always succeed even when Gemini free quota is exhausted or unset.
-- **Responsive Web Dashboard + Historical Archive:** Hosted free on **GitHub Pages** with live search, category filters, source reliability badges, reading-time estimate, and run-health status.
+- **Responsive Web Dashboard + Historical Archive:** Hosted free on **GitHub Pages** with live search (including What to Watch), category coverage share bar, archive browsing, source reliability & fallback status, reading-time estimate, and Gmail delivery status.
 - **Gmail Automation (OAuth 2.0, `gmail.send` scope only):** Mobile-friendly HTML email with duplicate-send protection and retry backoff.
 
 ## Quick Start

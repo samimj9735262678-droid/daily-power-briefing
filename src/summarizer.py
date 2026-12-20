@@ -1,9 +1,10 @@
-"""Gemini Free-Tier-Only summarizer with hard quota guard, circuit breaker, and extractive fallback.
+"""Gemini Free-Tier-Only summarizer with summary caching, hard quota guard, circuit breaker, and extractive fallback.
 
 Strict Zero-Cost API Policy:
 - Only calls models explicitly listed in settings['gemini']['allowed_free_models'].
 - Never activates billing or falls back to a paid model.
-- Stops Gemini calls immediately on HTTP 429/403/404 or daily request limit breach.
+- Caches AI summaries per (url_hash, model) to eliminate redundant API requests.
+- Stops Gemini calls immediately on HTTP 400/402/403/404/429 or daily request limit breach.
 - Gracefully falls back to deterministic extractive summarization so briefing delivery never breaks.
 """
 
@@ -26,8 +27,11 @@ SIGNAL_TERMS = {
     "bess", "hydro", "thermal", "transmission", "hvdc", "mw", "gw", "tariff",
     "order", "regulation", "consultation", "deadline", "security", "frequency",
     "renewable", "solar", "wind", "hydrogen", "nuclear", "lng", "coal", "oil",
-    "rbi", "gdp", "capex", "india", "china", "eu", "us", "opec",
+    "rbi", "gdp", "capex", "india", "china", "eu", "us", "opec", "discom",
 }
+
+# Models where custom temperature sampling parameter is ignored or discouraged
+_NO_TEMP_MODELS = {"gemini-helium"}
 
 
 def _estimate_tokens(text: str) -> int:
@@ -50,19 +54,25 @@ def extractive_summarize_article(art: Article) -> None:
             low = s.lower()
             hits = sum(1 for term in SIGNAL_TERMS if term in low)
             scored.append((hits, len(s), s))
-        scored.sort(key=lambda x: (x[0], -abs(x[1] - 130)), reverse=True)
-        bullets = [x[2] for x in scored[:3]]
+        scored.sort(key=lambda x: (x[0], -abs(x[1] - 135)), reverse=True)
+        bullets = [x[2] for x in scored[:4]]
     else:
-        bullets = [art.title]
+        bullets = [
+            f"Headline report ({art.source_name}): {art.title}.",
+            "Full article text is not reproduced here to respect publisher terms; open the original source link for figures and dates.",
+        ]
 
     if len(bullets) == 1 and art.raw_snippet and bullets[0] != art.raw_snippet:
-        bullets.append(art.raw_snippet[:240])
+        bullets.append(art.raw_snippet[:280])
 
     art.summary_bullets = bullets[:4]
 
     mechs = ", ".join(art.relevant_mechanisms[:4])
+    low_title = art.title.lower()
     if art.source_type == "official":
         art.fact_status = "Confirmed official fact"
+    elif any(k in low_title for k in ("opinion", "explained", "analysis", "editorial", "column", "view:")):
+        art.fact_status = "Analysis / opinion"
     elif art.reliability_score >= 4:
         art.fact_status = "Reported development"
     else:
@@ -71,40 +81,57 @@ def extractive_summarize_article(art: Article) -> None:
     if art.category == "power_sector":
         if art.is_regulatory_order:
             art.why_it_matters = (
-                f"Official regulatory or policy development touching {mechs or 'Indian power-sector frameworks'}. "
-                "Requires review of the primary notification for compliance timelines and implementation criteria."
+                f"Official regulatory or policy action touching {mechs or 'Indian power-sector frameworks'}. "
+                "Review the primary notification for effective dates, compliance criteria, and comment deadlines."
             )
             art.erldc_implications = (
-                "Assess potential impacts on scheduling, dispatch procedures, open-access approvals, "
-                "deviation settlement accounting, and regional grid security coordination across ERLDC/GRID-INDIA interfaces."
+                "Assess impacts on scheduling, dispatch procedures, open-access/NOAR approvals, "
+                "DSM accounting, and regional grid security coordination across ERLDC/GRID-INDIA interfaces."
+            )
+        elif any(k in low_title for k in ("bess", "storage", "pumped hydro", "ramp")):
+            art.why_it_matters = (
+                f"Storage and flexibility directly address midday solar surplus and evening peak ramping"
+                f"{f' ({mechs})' if mechs else ''}."
+            )
+            art.erldc_implications = (
+                "Track commissioning timelines and round-trip/grid-forming specs affecting peak adequacy, "
+                "ancillary reserves, and congestion management."
+            )
+        elif any(k in low_title for k in ("iex", "pxil", "hpx", "rtm", "dam", "tariff", "exchange")):
+            art.why_it_matters = (
+                f"Market clearing and tariff signals reflect supply-demand tightness and generator bidding behaviour"
+                f"{f' ({mechs})' if mechs else ''}."
+            )
+            art.erldc_implications = (
+                "Monitor DAM/RTM clearing prices, corridor congestion, and TGNA/open-access scheduling trends."
             )
         else:
             art.why_it_matters = (
-                f"Relevant to Indian electricity market operations and planning"
+                f"Relevant to Indian electricity grid operations and market planning"
                 f"{f' ({mechs})' if mechs else ''}. Verify quantitative details in the original report."
             )
             art.erldc_implications = (
-                "Monitor for operational spillovers affecting demand-supply balance, corridor loading, "
-                "market clearing prices (DAM/RTM), or renewable integration margins."
+                "Monitor for operational spillovers affecting demand-supply balance, transmission loading, "
+                "or renewable integration margins."
             )
     elif art.category == "energy_sector":
         art.why_it_matters = (
-            "Shapes India's energy mix, fuel availability, or transition economics with downstream "
-            "effects on generation adequacy and power tariffs."
+            f"Affects India's fuel availability, generation mix, or energy transition costs"
+            f"{f' ({mechs})' if mechs else ''}."
         )
         art.erldc_implications = "Indirect medium-term impact on thermal/gas fuel cost, RE capacity additions, and storage deployment."
     elif art.category == "business_economy":
         art.why_it_matters = (
             "Macroeconomic, industrial, or corporate capital-allocation signal relevant to electricity "
-            "demand growth and utility financial health."
+            "demand growth and utility balance sheets."
         )
         art.erldc_implications = "Track for implications on industrial load growth, PSU capex, and DISCOM liquidity."
     else:
         art.why_it_matters = (
             "Geopolitical or trade development with potential ramifications for India's energy security, "
-            "commodity prices, or cross-border infrastructure partnerships."
+            "commodity shipping, or cross-border power partnerships."
         )
-        art.erldc_implications = "Watch for supply-chain, LNG/coal price, or cross-border electricity cooperation impacts."
+        art.erldc_implications = "Watch for LNG/coal import cost, supply-chain, or cross-border electricity cooperation impacts."
 
     art.summarized_by = "extractive"
 
@@ -141,7 +168,7 @@ def _build_batch_prompt(batch: list[Article]) -> str:
                 "source": art.source_name,
                 "published_at": art.published_at,
                 "category": art.category,
-                "snippet": art.raw_snippet[:750],
+                "snippet": art.raw_snippet[:800],
                 "detected_mechanisms": art.relevant_mechanisms,
             }
         )
@@ -163,6 +190,21 @@ def _build_batch_prompt(batch: list[Article]) -> str:
     )
 
 
+def _apply_summary_payload(art: Article, item: dict[str, Any], model_label: str) -> None:
+    bullets = item.get("summary_bullets")
+    if isinstance(bullets, list) and bullets:
+        art.summary_bullets = [str(b).strip() for b in bullets[:5] if str(b).strip()]
+    if item.get("why_it_matters"):
+        art.why_it_matters = str(item["why_it_matters"]).strip()
+    if item.get("erldc_implications"):
+        art.erldc_implications = str(item["erldc_implications"]).strip()
+    if item.get("fact_status"):
+        art.fact_status = str(item["fact_status"]).strip()
+    if isinstance(item.get("relevant_mechanisms"), list):
+        art.relevant_mechanisms = [str(m).strip() for m in item["relevant_mechanisms"][:6] if str(m).strip()]
+    art.summarized_by = model_label
+
+
 def summarize_articles(
     curated: dict[str, list[Article]],
     settings: dict[str, Any],
@@ -170,7 +212,12 @@ def summarize_articles(
 ) -> dict[str, Any]:
     """Summarize curated articles using Gemini Free Tier when safely available, else extractive fallback."""
     gemini_cfg = settings.get("gemini", {})
-    allowed_models = list(gemini_cfg.get("allowed_free_models", ["gemini-2.5-flash", "gemini-2.5-flash-lite"]))
+    allowed_models = list(
+        gemini_cfg.get(
+            "allowed_free_models",
+            ["gemini-3.5-flash-lite", "gemini-helium", "gemini-4-hydrogen", "gemini-3.8-flash"],
+        )
+    )
     requested_model = (os.getenv("GEMINI_MODEL") or gemini_cfg.get("default_model") or allowed_models[0]).strip()
     api_key = (os.getenv("GEMINI_API_KEY") or "").strip()
     max_rpd = int(gemini_cfg.get("max_requests_per_day", 20))
@@ -193,6 +240,7 @@ def summarize_articles(
         "daily_requests_total": quota_now["requests"],
         "daily_requests_limit": max_rpd,
         "articles_ai_summarized": 0,
+        "articles_cached": 0,
         "articles_extractive": len(all_articles),
         "circuit_breaker_triggered": False,
         "notice": "",
@@ -208,16 +256,9 @@ def summarize_articles(
 
     if requested_model not in allowed_models:
         report_meta["notice"] = (
-            f"Model '{requested_model}' is NOT in the verified free-tier allowlist {allowed_models}. "
+            f"Model '{requested_model}' is NOT in the verified free-tier allowlist {allowed_models} "
+            "(note: gemini-2.5-flash/pro were deprecated Dec 1, 2026). "
             "Blocked automatically to protect ₹0 spend cap; used extractive summaries."
-        )
-        report_meta["circuit_breaker_triggered"] = True
-        return report_meta
-
-    if quota_now["requests"] >= max_rpd:
-        report_meta["notice"] = (
-            f"Daily free-tier safety cap reached ({quota_now['requests']}/{max_rpd} requests). "
-            "Stopped Gemini calls automatically; used extractive summaries."
         )
         report_meta["circuit_breaker_triggered"] = True
         return report_meta
@@ -230,14 +271,47 @@ def summarize_articles(
         + curated.get("international_relations", [])
     )
 
-    batches = [ordered_articles[i : i + batch_size] for i in range(0, len(ordered_articles), batch_size)]
+    summary_cache = store.load_summary_cache()
+    cached_hits = 0
+    to_summarize: list[Article] = []
+    for art in ordered_articles:
+        cache_key = f"{requested_model}:{art.article_id}"
+        cached = summary_cache.get(cache_key)
+        if isinstance(cached, dict) and cached.get("summary_bullets"):
+            _apply_summary_payload(art, cached, f"gemini:{requested_model} (cached)")
+            cached_hits += 1
+        else:
+            to_summarize.append(art)
+
+    if not to_summarize:
+        report_meta["mode"] = "gemini_free_tier" if cached_hits > 0 else "extractive_fallback"
+        report_meta["model"] = requested_model if cached_hits > 0 else None
+        report_meta["articles_ai_summarized"] = cached_hits
+        report_meta["articles_cached"] = cached_hits
+        report_meta["articles_extractive"] = max(0, len(all_articles) - cached_hits)
+        report_meta["notice"] = f"All {cached_hits} articles served from summary cache (0 new API calls; ₹0)."
+        return report_meta
+
+    if quota_now["requests"] >= max_rpd:
+        report_meta["articles_ai_summarized"] = cached_hits
+        report_meta["articles_cached"] = cached_hits
+        report_meta["articles_extractive"] = max(0, len(all_articles) - cached_hits)
+        report_meta["notice"] = (
+            f"Daily free-tier safety cap reached ({quota_now['requests']}/{max_rpd} requests). "
+            "Stopped Gemini calls automatically; used extractive summaries for remaining items."
+        )
+        report_meta["circuit_breaker_triggered"] = True
+        return report_meta
+
+    batches = [to_summarize[i : i + batch_size] for i in range(0, len(to_summarize), batch_size)]
     endpoint = f"{base_url}/{requested_model}:generateContent"
     headers = {"Content-Type": "application/json", "x-goog-api-key": api_key}
 
-    ai_count = 0
+    ai_new_count = 0
     reqs_this_run = 0
     last_req_ts = 0.0
     stopped_reason = None
+    cache_dirty = False
 
     for batch in batches:
         current_quota = store.get_today_quota(today)
@@ -251,18 +325,21 @@ def summarize_articles(
             time.sleep(wait)
 
         prompt = _build_batch_prompt(batch)
+        gen_cfg: dict[str, Any] = {
+            "maxOutputTokens": int(gemini_cfg.get("max_output_tokens", 4096)),
+            "responseMimeType": "application/json",
+        }
+        if requested_model not in _NO_TEMP_MODELS:
+            gen_cfg["temperature"] = float(gemini_cfg.get("temperature", 0.15))
+
         payload = {
             "contents": [{"parts": [{"text": prompt}]}],
-            "generationConfig": {
-                "temperature": float(gemini_cfg.get("temperature", 0.15)),
-                "maxOutputTokens": int(gemini_cfg.get("max_output_tokens", 3072)),
-                "responseMimeType": "application/json",
-            },
+            "generationConfig": gen_cfg,
         }
 
         last_req_ts = time.time()
         try:
-            resp = requests.post(endpoint, headers=headers, json=payload, timeout=45)
+            resp = requests.post(endpoint, headers=headers, json=payload, timeout=55)
         except requests.RequestException as exc:
             store.add_quota_usage(today, requests_delta=1, errors_delta=1)
             reqs_this_run += 1
@@ -273,10 +350,10 @@ def summarize_articles(
         reqs_this_run += 1
         in_tok = _estimate_tokens(prompt)
 
-        if resp.status_code in (403, 404, 429):
+        if resp.status_code in (400, 402, 403, 404, 429):
             store.add_quota_usage(today, requests_delta=1, input_tokens_delta=in_tok, errors_delta=1)
             stopped_reason = (
-                f"Gemini returned HTTP {resp.status_code} (quota exhausted, key restriction, or model unavailable). "
+                f"Gemini returned HTTP {resp.status_code} (quota exhausted, key/billing restriction, or model unavailable). "
                 "Circuit breaker triggered — never falling back to a paid model. Using extractive summaries for remaining items."
             )
             report_meta["circuit_breaker_triggered"] = True
@@ -307,29 +384,32 @@ def summarize_articles(
             if not isinstance(idx, int) or idx < 0 or idx >= len(batch):
                 continue
             art = batch[idx]
-            bullets = item.get("summary_bullets")
-            if isinstance(bullets, list) and bullets:
-                art.summary_bullets = [str(b).strip() for b in bullets[:5] if str(b).strip()]
-            if item.get("why_it_matters"):
-                art.why_it_matters = str(item["why_it_matters"]).strip()
-            if item.get("erldc_implications"):
-                art.erldc_implications = str(item["erldc_implications"]).strip()
-            if item.get("fact_status"):
-                art.fact_status = str(item["fact_status"]).strip()
-            if isinstance(item.get("relevant_mechanisms"), list):
-                art.relevant_mechanisms = [str(m).strip() for m in item["relevant_mechanisms"][:6] if str(m).strip()]
-            art.summarized_by = f"gemini:{requested_model}"
-            ai_count += 1
+            _apply_summary_payload(art, item, f"gemini:{requested_model}")
+            summary_cache[f"{requested_model}:{art.article_id}"] = {
+                "summary_bullets": art.summary_bullets,
+                "why_it_matters": art.why_it_matters,
+                "erldc_implications": art.erldc_implications,
+                "fact_status": art.fact_status,
+                "relevant_mechanisms": art.relevant_mechanisms,
+                "cached_date": today,
+            }
+            cache_dirty = True
+            ai_new_count += 1
 
+    if cache_dirty:
+        store.save_summary_cache(summary_cache)
+
+    total_ai = cached_hits + ai_new_count
     final_quota = store.get_today_quota(today)
-    report_meta["model"] = requested_model if ai_count > 0 else None
-    report_meta["mode"] = "gemini_free_tier" if ai_count > 0 else "extractive_fallback"
+    report_meta["model"] = requested_model if total_ai > 0 else None
+    report_meta["mode"] = "gemini_free_tier" if total_ai > 0 else "extractive_fallback"
     report_meta["requests_made_this_run"] = reqs_this_run
     report_meta["daily_requests_total"] = final_quota["requests"]
-    report_meta["articles_ai_summarized"] = ai_count
-    report_meta["articles_extractive"] = max(0, len(all_articles) - ai_count)
+    report_meta["articles_ai_summarized"] = total_ai
+    report_meta["articles_cached"] = cached_hits
+    report_meta["articles_extractive"] = max(0, len(all_articles) - total_ai)
     report_meta["notice"] = stopped_reason or (
-        f"Summarized {ai_count}/{len(all_articles)} articles using free-tier {requested_model} "
-        f"({final_quota['requests']}/{max_rpd} daily requests used; ₹0 cost)."
+        f"Summarized {total_ai}/{len(all_articles)} articles using free-tier {requested_model} "
+        f"({cached_hits} cached, {final_quota['requests']}/{max_rpd} daily requests used; ₹0 cost)."
     )
     return report_meta

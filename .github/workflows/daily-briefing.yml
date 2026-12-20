@@ -2,8 +2,9 @@ name: Daily Power & Energy Intelligence Briefing
 
 on:
   schedule:
-    # 08:30 AM IST (Asia/Kolkata) = 03:00 UTC every day
-    - cron: '0 3 * * *'
+    # Target delivery: 08:30 AM IST (03:00 UTC).
+    # Trigger at 02:50 UTC (08:20 IST) to absorb GitHub Actions top-of-hour queue jitter.
+    - cron: '50 2 * * *'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -18,6 +19,11 @@ on:
         type: boolean
       sample_mode:
         description: 'Use built-in sample data instead of live RSS feeds'
+        required: false
+        default: false
+        type: boolean
+      force_email:
+        description: 'Override duplicate email guard for today'
         required: false
         default: false
         type: boolean
@@ -48,11 +54,14 @@ jobs:
       - name: Install minimal dependencies
         run: pip install -r requirements.txt
 
+      - name: Run unit tests (safety guardrails)
+        run: python -m unittest discover -s tests -v
+
       - name: Run briefing pipeline
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ secrets.GEMINI_MODEL }}
-          DASHBOARD_URL: ${{ secrets.DASHBOARD_URL }}
+          DASHBOARD_URL: ${{ secrets.DASHBOARD_URL || format('https://{0}.github.io/{1}/', github.repository_owner, github.event.repository.name) }}
           GMAIL_CLIENT_ID: ${{ secrets.GMAIL_CLIENT_ID }}
           GMAIL_CLIENT_SECRET: ${{ secrets.GMAIL_CLIENT_SECRET }}
           GMAIL_REFRESH_TOKEN: ${{ secrets.GMAIL_REFRESH_TOKEN }}
@@ -62,6 +71,7 @@ jobs:
           if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
           if [ "${{ inputs.skip_email }}" = "true" ]; then ARGS="$ARGS --skip-email"; fi
           if [ "${{ inputs.sample_mode }}" = "true" ]; then ARGS="$ARGS --sample-mode"; fi
+          if [ "${{ inputs.force_email }}" = "true" ]; then ARGS="$ARGS --force-email"; fi
           python -m src.main $ARGS
 
       - name: Commit updated archive and state
@@ -74,6 +84,7 @@ jobs:
             echo "No state or report changes to commit."
           else
             git commit -m "chore: daily briefing $(TZ=Asia/Kolkata date +%Y-%m-%d)"
+            git pull --rebase origin main || true
             git push
           fi
 

@@ -23,6 +23,7 @@
         <input type="search" id="search-input" placeholder="Search headlines, CERC, GNA, DSM, BESS, solar, LNG…" />
       </div>
       <div class="meta-bar" id="brief-meta"></div>
+      <div class="share-bar-wrap" id="share-bar" aria-label="Category coverage breakdown"></div>
       <nav class="cat-nav" id="cat-nav" aria-label="Category filter">
         <button class="chip active" data-filter="all">All Sections</button>
         <button class="chip" data-filter="executive">Executive Brief</button>
@@ -49,8 +50,9 @@
         </div>
 
         <div class="panel">
-          <h3>Source Health &amp; Cost Guard</h3>
+          <h3>Source Health, Email &amp; Cost Guard</h3>
           <div id="ai-quota-box" class="quota-box">Loading…</div>
+          <div id="email-status-box" class="quota-box">Checking email status…</div>
           <ul class="source-list" id="source-list">
             <li class="muted">Loading sources…</li>
           </ul>
@@ -60,7 +62,7 @@
   </main>
 
   <footer class="footer">
-    Hosted free on GitHub Pages · Automated via GitHub Actions (08:30 IST / 03:00 UTC) · Strict ₹0/month Gemini API Spend Cap
+    Hosted free on GitHub Pages · Automated via GitHub Actions (08:30 AM IST target / 02:50 UTC trigger) · Strict ₹0/month Gemini API Spend Cap
   </footer>
 
   <script src="assets/app.js"></script>
