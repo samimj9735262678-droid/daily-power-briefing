@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-21 00:50 IST",
+  "last_successful_run": "2026-12-21 01:05 IST",
   "ai_meta": {
     "mode": "extractive_fallback",
     "model": null,
@@ -8,7 +8,7 @@
     "daily_requests_limit": 20,
     "articles_ai_summarized": 0,
     "articles_cached": 0,
-    "articles_extractive": 30,
+    "articles_extractive": 21,
     "circuit_breaker_triggered": false,
     "notice": "No GEMINI_API_KEY configured; used enhanced zero-cost extractive summaries.",
     "excerpts_enriched": 0
@@ -175,7 +175,7 @@
       "reliability": "Tier 1 (Financial & National Dailies)",
       "status": "ok",
       "fetched_entries": 100,
-      "kept_entries": 4,
+      "kept_entries": 3,
       "used_fallback": false,
       "error": null
     },
@@ -251,13 +251,13 @@
     }
   ],
   "counts": {
-    "total_curated": 30,
-    "power_energy": 21,
-    "regulatory_orders": 17,
-    "business_economy": 5,
-    "international_relations": 4,
-    "total_fetched": 296,
-    "duplicates_removed": 119,
+    "total_curated": 21,
+    "power_energy": 16,
+    "regulatory_orders": 4,
+    "business_economy": 4,
+    "international_relations": 1,
+    "total_fetched": 295,
+    "duplicates_removed": 266,
     "sources_ok": 23,
     "sources_total": 23
   }

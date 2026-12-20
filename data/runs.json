@@ -1,7 +1,24 @@
 {
-  "last_successful_run": "2026-12-21 00:50 IST",
+  "last_successful_run": "2026-12-21 01:05 IST",
   "email_sent_dates": [],
   "runs": [
+    {
+      "date": "2026-12-21",
+      "timestamp_ist": "2026-12-21 01:05 IST",
+      "status": "success",
+      "sample_mode": false,
+      "dry_run": false,
+      "total_fetched": 295,
+      "total_curated": 21,
+      "duplicates_removed": 266,
+      "sources_ok": 23,
+      "sources_total": 23,
+      "ai_mode": "extractive_fallback",
+      "ai_requests_this_run": 0,
+      "ai_notice": "No GEMINI_API_KEY configured; used enhanced zero-cost extractive summaries.",
+      "email_sent": false,
+      "email_note": "Skipped by flag."
+    },
     {
       "date": "2026-12-21",
       "timestamp_ist": "2026-12-21 00:50 IST",
