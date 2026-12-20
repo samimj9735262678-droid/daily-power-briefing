@@ -8,53 +8,66 @@
   "request_timeout_seconds": 15,
   "max_retries": 3,
   "retry_backoff_seconds": 2,
-  "user_agent": "DailyPowerEnergyBriefing/1.0 (+https://github.com/daily-power-briefing; educational/personal intelligence briefing)",
+  "user_agent": "DailyPowerEnergyBriefing/1.0 (+https://github.com/samimj9735262678-droid/daily-power-briefing; personal intelligence briefing)",
+  "excerpt_fetching": {
+    "enabled": true,
+    "max_articles_to_fetch": 32,
+    "timeout_seconds": 8,
+    "max_chars": 2400,
+    "respect_robots_txt": true,
+    "skip_paywall_domains": [
+      "ft.com",
+      "bloomberg.com",
+      "spglobal.com",
+      "wsj.com",
+      "economist.com",
+      "barrons.com",
+      "business-standard.com"
+    ]
+  },
   "reading_time": {
-    "target_min_minutes": 30,
-    "target_max_minutes": 45,
+    "target_min_minutes": 20,
+    "target_max_minutes": 35,
     "hard_max_minutes": 60,
-    "words_per_minute": 200
+    "max_printable_pages": 10,
+    "words_per_minute": 190
   },
   "category_weights": {
-    "power_sector": {
-      "label": "Power Sector",
-      "weight_percent": 50,
-      "max_items": 14,
-      "target_minutes": "15–25 min"
-    },
-    "energy_sector": {
-      "label": "Energy Sector",
-      "weight_percent": 25,
-      "max_items": 8,
-      "target_minutes": "5–10 min"
+    "power_energy": {
+      "label": "Power & Energy Sector",
+      "weight_percent": 70,
+      "max_items": 21,
+      "target_minutes": "15–24 min"
     },
     "business_economy": {
       "label": "Business & Economy",
-      "weight_percent": 15,
-      "max_items": 6,
-      "target_minutes": "5–8 min"
+      "weight_percent": 18,
+      "max_items": 5,
+      "target_minutes": "4–6 min"
     },
     "international_relations": {
       "label": "International Relations",
-      "weight_percent": 10,
-      "max_items": 5,
-      "target_minutes": "5–8 min"
+      "weight_percent": 12,
+      "max_items": 4,
+      "target_minutes": "3–5 min"
     }
   },
   "gemini": {
     "enabled": true,
     "free_tier_only": true,
     "base_url": "https://generativelanguage.googleapis.com/v1beta/models",
-    "default_model": "gemini-2.5-flash",
+    "default_model": "gemini-3.5-flash-lite",
     "allowed_free_models": [
-      "gemini-2.5-flash",
-      "gemini-2.5-flash-lite"
+      "gemini-3.5-flash-lite",
+      "gemini-helium",
+      "gemini-4-hydrogen",
+      "gemini-3.8-flash"
     ],
     "max_requests_per_day": 20,
-    "max_batch_size": 5,
-    "min_seconds_between_requests": 6,
-    "max_output_tokens": 3072,
-    "temperature": 0.15,
+    "max_batch_size": 3,
+    "min_seconds_between_requests": 5,
+    "max_output_tokens": 8192,
+    "temperature": 0.2,
     "fallback_on_quota_exhausted": true,
     "monthly_spend_cap_inr": 0
   },
@@ -62,6 +75,7 @@
     "enabled": true,
     "send_only_on_success": true,
     "prevent_duplicates": true,
-    "subject_prefix": "⚡ Daily Power & Energy Briefing"
+    "max_html_bytes": 92000,
+    "subject_prefix": "Daily Power & Energy Briefing"
   }
 }

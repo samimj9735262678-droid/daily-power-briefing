@@ -26,7 +26,31 @@ TRACKING_PARAMS = {
 STOPWORDS = {
     "the", "a", "an", "in", "on", "at", "of", "to", "for", "with", "and", "or",
     "is", "are", "was", "were", "by", "from", "as", "its", "it", "over", "into",
-    "after", "amid", "says", "report", "news", "india", "indian",
+    "after", "amid", "says", "said", "report", "news", "india", "indian", "new",
+    "fresh", "latest", "hits", "hit", "launches", "launch", "attack", "strike",
+}
+
+# Light verb/synonym canonicalization for duplicate wire-service headlines
+CANON_TOKENS = {
+    "attacks": "strike",
+    "attack": "strike",
+    "strikes": "strike",
+    "strike": "strike",
+    "hits": "strike",
+    "hit": "strike",
+    "launches": "strike",
+    "unveils": "announce",
+    "announces": "announce",
+    "issues": "issue",
+    "releases": "issue",
+    "approves": "approve",
+    "clears": "approve",
+    "raises": "increase",
+    "hikes": "increase",
+    "boosts": "increase",
+    "cuts": "reduce",
+    "slashes": "reduce",
+    "extends": "extend",
 }
 
 
@@ -51,7 +75,13 @@ def url_hash(url: str) -> str:
 
 def normalize_title(title: str) -> str:
     cleaned = re.sub(r"[^a-z0-9\s]", " ", title.lower())
-    tokens = [t for t in cleaned.split() if t and t not in STOPWORDS]
+    tokens = []
+    for t in cleaned.split():
+        if not t:
+            continue
+        t = CANON_TOKENS.get(t, t)
+        if t not in STOPWORDS:
+            tokens.append(t)
     return " ".join(tokens)
 
 
@@ -62,23 +92,25 @@ def title_similarity(a: str, b: str) -> float:
     if na == nb:
         return 1.0
     sa, sb = set(na.split()), set(nb.split())
-    jaccard = len(sa & sb) / max(len(sa | sb), 1)
+    overlap = len(sa & sb)
+    jaccard = overlap / max(len(sa | sb), 1)
+    # Containment score catches paraphrased wire headlines with same core entities
+    containment = (overlap / min(len(sa), len(sb))) if min(len(sa), len(sb)) >= 3 else 0.0
     seq = SequenceMatcher(None, na, nb).ratio()
-    return max(jaccard, seq)
+    return max(jaccard, seq, containment * 0.92)
 
 
 def deduplicate_articles(
     articles: list[Article],
     seen_store: dict[str, dict[str, Any]],
-    similarity_threshold: float = 0.78,
+    similarity_threshold: float = 0.68,
     ignore_seen: bool = False,
 ) -> tuple[list[Article], int]:
     """Remove previously seen URLs and intra-run syndicated duplicates.
 
-    Higher reliability score wins when two sources carry the same story.
+    Higher reliability score and richer snippets win when two sources carry the same story.
     Returns (unique_articles, duplicates_removed_count).
     """
-    # Prefer higher reliability and richer snippets first
     sorted_articles = sorted(
         articles,
         key=lambda a: (a.reliability_score, len(a.raw_snippet), a.published_ts),

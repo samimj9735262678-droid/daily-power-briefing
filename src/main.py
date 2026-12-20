@@ -10,7 +10,7 @@ from pathlib import Path
 from typing import Any
 
 from .classifier import classify_and_score, select_curated_briefing
-from .collector import Article, collect_from_sources
+from .collector import Article, collect_from_sources, enrich_articles_with_public_excerpts
 from .deduper import deduplicate_articles, record_seen_articles
 from .mailer import send_daily_email
 from .renderer import build_report_json, render_html_report, render_plain_text_email
@@ -29,19 +29,20 @@ def _load_sample_articles(ref_dt: datetime) -> tuple[list[Article], list[dict[st
             article_id="sample-1",
             title="CERC issues draft amendment to Deviation Settlement Mechanism (DSM) regulations for FY27",
             url="https://cercind.gov.in/sample-dsm-draft-amendment-2026",
-            source_id="google_news_cerc_cea_grid",
-            source_name="Regulatory & Grid Watch (CERC / CEA / GRID-INDIA / MoP)",
+            source_id="cerc_draft_regulations",
+            source_name="CERC – Draft Regulations & Consultations",
             source_type="official",
-            reliability="Tier 1 (Official/Curated)",
+            reliability="Tier 1 (Official Regulator)",
             reliability_score=5,
             published_at=pub,
             published_ts=ts - 3600,
             raw_snippet=(
                 "The Central Electricity Regulatory Commission (CERC) released a draft consultation paper proposing "
                 "revised frequency-linked DSM pricing bands to strengthen grid security during peak renewable ramping hours. "
-                "Stakeholders, including NLDC, RLDCs, SLDCs and generators, are invited to submit comments before the consultation deadline."
+                "Under the draft, tightened deviation caps of 5% to 10% are proposed for wind and solar pooling stations above 100 MW. "
+                "Stakeholders, including NLDC, RLDCs, SLDCs, and generators, are invited to submit written comments before the public hearing deadline."
             ),
-            default_category="power_sector",
+            default_category="power_energy",
         ),
         Article(
             article_id="sample-2",
@@ -55,10 +56,11 @@ def _load_sample_articles(ref_dt: datetime) -> tuple[list[Article], list[dict[st
             published_at=pub,
             published_ts=ts - 7200,
             raw_snippet=(
-                "NLDC and regional load despatch centres including ERLDC coordinated SCED optimization, ancillary services "
-                "and hydro reserves to absorb sharp evening ramps while maintaining system frequency near 50.00 Hz."
+                "NLDC and regional load despatch centres including ERLDC coordinated SCED optimization, ancillary services (SRAS/TRAS), "
+                "and hydro reserves to absorb sharp evening ramps exceeding 42 GW while maintaining grid frequency close to 50.00 Hz. "
+                "Peak demand met reached 252 GW across the national grid with zero unscheduled load shedding in Eastern Region corridors."
             ),
-            default_category="power_sector",
+            default_category="power_energy",
         ),
         Article(
             article_id="sample-3",
@@ -72,27 +74,29 @@ def _load_sample_articles(ref_dt: datetime) -> tuple[list[Article], list[dict[st
             published_at=pub,
             published_ts=ts - 10800,
             raw_snippet=(
-                "New battery energy storage system tenders specify two-hour peak shifting and ancillary support "
-                "to ease transmission congestion and strengthen DISCOM peak-hour adequacy."
+                "New battery energy storage system tenders backed by ₹3,760 crore viability gap funding specify two-hour peak shifting "
+                "and ancillary support to ease transmission congestion and strengthen DISCOM peak-hour adequacy. "
+                "Bidders must deliver round-trip efficiency above 85% and grid-forming inverter compliance for frequency stability."
             ),
-            default_category="power_sector",
+            default_category="power_energy",
         ),
         Article(
             article_id="sample-4",
             title="IEX Real-Time Market (RTM) volume climbs 19% YoY amid winter demand recovery",
             url="https://energy.economictimes.indiatimes.com/sample-iex-rtm-2026",
-            source_id="et_energyworld",
-            source_name="ET Energyworld",
+            source_id="et_energyworld_power",
+            source_name="ET Energyworld – Power",
             source_type="specialist",
-            reliability="Tier 2 (Indian Business)",
+            reliability="Tier 2 (Indian Specialist)",
             reliability_score=4,
             published_at=pub,
             published_ts=ts - 14400,
             raw_snippet=(
-                "Increased participation through NOAR and TGNA open-access windows pushed RTM clearing volumes higher, "
-                "while Day-Ahead Market (DAM) prices softened during solar midday hours."
+                "Increased participation through NOAR and TGNA open-access windows pushed RTM clearing volumes higher by 19% year-on-year, "
+                "while Day-Ahead Market (DAM) prices softened during solar midday hours near ₹2.80 per unit. "
+                "Evening peak clearing rates stayed elevated between ₹7.50 and ₹10.00 per kWh due to thermal constraints."
             ),
-            default_category="power_sector",
+            default_category="power_energy",
         ),
         Article(
             article_id="sample-5",
@@ -106,10 +110,11 @@ def _load_sample_articles(ref_dt: datetime) -> tuple[list[Article], list[dict[st
             published_at=pub,
             published_ts=ts - 18000,
             raw_snippet=(
-                "The International Energy Agency noted that record solar PV additions are lowering daytime wholesale tariffs, "
-                "even as financing costs temper near-term green hydrogen project FIDs."
+                "The International Energy Agency noted that record solar PV additions exceeding 500 GW globally are lowering daytime wholesale tariffs, "
+                "even as financing costs and equipment lead times temper near-term green hydrogen project final investment decisions. "
+                "India remains among the top markets targeting competitive domestic electrolyser manufacturing under SIGHT incentives."
             ),
-            default_category="energy_sector",
+            default_category="power_energy",
         ),
         Article(
             article_id="sample-6",
@@ -123,8 +128,8 @@ def _load_sample_articles(ref_dt: datetime) -> tuple[list[Article], list[dict[st
             published_at=pub,
             published_ts=ts - 21600,
             raw_snippet=(
-                "Capital expenditure by state-owned power generation and transmission utilities accelerated in Q3, "
-                "supporting domestic manufacturing demand and GDP growth outlook."
+                "Capital expenditure by state-owned generation and transmission utilities rose 14% in Q3 to ₹68,000 crore, "
+                "supporting domestic transformer and switchgear manufacturing demand and India's FY27 GDP growth outlook."
             ),
             default_category="business_economy",
         ),
@@ -140,20 +145,20 @@ def _load_sample_articles(ref_dt: datetime) -> tuple[list[Article], list[dict[st
             published_at=pub,
             published_ts=ts - 25200,
             raw_snippet=(
-                "Senior officials discussed renewable technology cooperation, CBAM implications for Indian exporters, "
-                "and energy security coordination amid volatile global LNG shipping routes."
+                "Senior officials discussed renewable technology cooperation, CBAM implications for Indian steel and aluminium exporters, "
+                "and energy security coordination amid volatile global LNG shipping routes through the Red Sea and Strait of Hormuz."
             ),
             default_category="international_relations",
         ),
     ]
     statuses = [
-        {"source_id": "pib_power", "source_name": "PIB India – Power & MNRE", "reliability": "Tier 1 (Official)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "error": None},
-        {"source_id": "google_news_cerc_cea_grid", "source_name": "Regulatory & Grid Watch (CERC / CEA / GRID-INDIA / MoP)", "reliability": "Tier 1 (Official/Curated)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "error": None},
-        {"source_id": "mercom_india", "source_name": "Mercom India", "reliability": "Tier 2 (Specialist)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "error": None},
-        {"source_id": "et_energyworld", "source_name": "ET Energyworld", "reliability": "Tier 2 (Indian Business)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "error": None},
-        {"source_id": "iea_news", "source_name": "IEA (International Energy Agency)", "reliability": "Tier 1 (Multilateral)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "error": None},
-        {"source_id": "the_hindu_business", "source_name": "The Hindu – Business & Economy", "reliability": "Tier 1 (National Daily)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "error": None},
-        {"source_id": "the_hindu_international", "source_name": "The Hindu – International", "reliability": "Tier 1 (National Daily)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "error": None},
+        {"source_id": "pib_power", "source_name": "PIB India – Power & MNRE", "reliability": "Tier 1 (Official)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "used_fallback": False, "error": None},
+        {"source_id": "cerc_draft_regulations", "source_name": "CERC – Draft Regulations & Consultations", "reliability": "Tier 1 (Official Regulator)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "used_fallback": False, "error": None},
+        {"source_id": "mercom_india", "source_name": "Mercom India", "reliability": "Tier 2 (Specialist)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "used_fallback": False, "error": None},
+        {"source_id": "et_energyworld_power", "source_name": "ET Energyworld – Power", "reliability": "Tier 2 (Indian Specialist)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "used_fallback": False, "error": None},
+        {"source_id": "iea_news", "source_name": "IEA (International Energy Agency)", "reliability": "Tier 1 (Multilateral)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "used_fallback": False, "error": None},
+        {"source_id": "the_hindu_business", "source_name": "The Hindu – Business & Economy", "reliability": "Tier 1 (National Daily)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "used_fallback": False, "error": None},
+        {"source_id": "the_hindu_international", "source_name": "The Hindu – International", "reliability": "Tier 1 (National Daily)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "used_fallback": False, "error": None},
     ]
     return articles, statuses
 
@@ -195,10 +200,14 @@ def run_pipeline(
     classified = classify_and_score(unique_articles, settings)
     curated = select_curated_briefing(classified, settings)
 
-    # Summarize (Gemini Free Tier when available & safe, else extractive fallback)
-    ai_meta = summarize_articles(curated, settings, store)
+    # Fetch rich factual excerpts from public, robots.txt-permitted, non-paywalled pages
+    excerpts_enriched = 0 if sample_mode else enrich_articles_with_public_excerpts(curated, settings)
 
-    # Build report JSON & HTML
+    # Summarize (Gemini Free Tier when available & safe, else enhanced descriptive extractive fallback)
+    ai_meta = summarize_articles(curated, settings, store)
+    ai_meta["excerpts_enriched"] = excerpts_enriched
+
+    # Build report JSON & HTML (full ~10-page dossier + Gmail anti-clipping email HTML)
     report = build_report_json(
         date_str=date_str,
         generated_at_ist=generated_at,
@@ -210,8 +219,9 @@ def run_pipeline(
         settings=settings,
     )
 
+    max_email_bytes = int(settings.get("email", {}).get("max_html_bytes", 92000))
     html_report = render_html_report(report, dashboard_url=dashboard_url, is_email=False)
-    email_html = render_html_report(report, dashboard_url=dashboard_url, is_email=True)
+    email_html = render_html_report(report, dashboard_url=dashboard_url, is_email=True, max_email_bytes=max_email_bytes)
     email_text = render_plain_text_email(report, dashboard_url=dashboard_url)
 
     # Save report artifacts
@@ -231,8 +241,9 @@ def run_pipeline(
         "date": date_str,
         "generated_at_ist": generated_at,
         "reading_time_minutes": report["reading_time_minutes"],
+        "estimated_pages": report.get("estimated_pages", 1),
         "total_curated": report["counts"]["total_curated"],
-        "power_sector": report["counts"]["power_sector"],
+        "power_energy": report["counts"]["power_energy"],
         "regulatory_orders": report["counts"]["regulatory_orders"],
         "sources_ok": report["counts"]["sources_ok"],
         "sources_total": report["counts"]["sources_total"],
@@ -258,10 +269,10 @@ def run_pipeline(
                 "reason": f"Duplicate guard: email already sent for {date_str}.",
             }
         else:
-            subject_prefix = settings.get("email", {}).get("subject_prefix", "⚡ Daily Power & Energy Briefing")
+            subject_prefix = settings.get("email", {}).get("subject_prefix", "Daily Power & Energy Briefing")
             subject = (
                 f"{subject_prefix} — {date_str} "
-                f"({report['counts']['power_sector']} Power, {report['counts']['regulatory_orders']} Reg Orders)"
+                f"({report['counts']['power_energy']} Power & Energy, {report['counts']['regulatory_orders']} Reg Orders)"
             )
             email_result = send_daily_email(
                 subject=subject,

@@ -1,25 +1,27 @@
 # Daily Power & Energy Intelligence Briefing System
 
-A zero-cost, cloud-hosted daily news intelligence platform engineered for **Indian power-sector & grid-operations professionals (ERLDC / GRID-INDIA focus)**, delivering a curated HTML briefing every day at **08:30 AM IST (`03:00 UTC`)** — even when your laptop is switched off.
+A zero-cost, cloud-hosted daily news intelligence platform engineered for **Indian power-sector & grid-operations professionals (ERLDC / GRID-INDIA focus)**, delivering a comprehensive **~8–10 printable page dossier** every day at **08:30 AM IST** (triggered at `02:50 UTC` / `08:20 IST` to absorb queue jitter) — **plus on-demand triggering from your mobile phone**.
+
+- **Live Dashboard:** https://samimj9735262678-droid.github.io/daily-power-briefing/
+- **One-Tap Mobile Trigger:** Open the dashboard and tap **▶ Run Now (Mobile)** (or see [SETUP.md](SETUP.md) for iOS Shortcuts / Android HTTP Shortcuts).
 
 ## Key Features
 
-- **Weighted Coverage (50 / 25 / 15 / 10):**
-  - **Power Sector (50%)**: NLDC, RLDCs, SLDCs, ERLDC, GRID-INDIA, CERC, CEA, MoP, GNA/TGNA, NOAR, DSM, SCED, SCUC, DAM/RTM, ancillary services, IEX/PXIL/HPX, BESS, hydro, thermal, transmission & cross-border electricity trade.
-  - **Energy Sector (25%)**: Solar, wind, green hydrogen, nuclear, oil, gas, coal, IEA, IRENA, energy security & transition.
-  - **Business & Economy (15%)**: Indian & global macroeconomy, infrastructure, manufacturing, PSU developments & investments.
-  - **International Relations (10%)**: Geopolitics, India-US, India-China, India-EU, neighbourhood & energy security diplomacy.
-- **Dedicated Regulatory Section:** Automatically surfaces CERC / CEA / MoP orders, notifications, regulations & consultations.
-- **Strict ₹0/Month API Spend Cap:**
-  - Explicit free-tier model allowlist (`gemini-2.5-flash`, `gemini-2.5-flash-lite`) — never calls a paid model.
-  - Batched requests + daily safety cap (`max_requests_per_day: 20`) + automatic circuit breaker on `429`/`403`/`404`.
-  - Deterministic **extractive NLP fallback** so reports and emails always succeed even when Gemini free quota is exhausted or unset.
-- **Responsive Web Dashboard + Historical Archive:** Hosted free on **GitHub Pages** with live search, category filters, source reliability badges, reading-time estimate, and run-health status.
-- **Gmail Automation (OAuth 2.0, `gmail.send` scope only):** Mobile-friendly HTML email with duplicate-send protection and retry backoff.
+- **Unified 70 / 18 / 12 Coverage Split (~30 descriptive stories, max ~10 printable A4 pages):**
+  - **Power & Energy Sector (70%)**: NLDC, RLDCs, SLDCs, ERLDC, GRID-INDIA, CERC, CEA, MoP, MNRE, GNA/TGNA, NOAR, DSM, SCED, SCUC, DAM/RTM, ancillary services, IEX/PXIL/HPX, BESS, hydro, thermal, transmission, cross-border trade, solar, wind, green hydrogen, nuclear, oil, gas, coal, IEA & IRENA.
+  - **Business & Economy (18%)**: Indian & global macroeconomy, RBI, infrastructure, manufacturing, PSU capex & investments.
+  - **International Relations (12%)**: Geopolitics, India-US / India-China / India-EU, neighbourhood & energy security diplomacy.
+- **Descriptive Briefs (Works With OR Without Gemini API):**
+  - Fetches factual lead paragraphs & meta descriptions from public, `robots.txt`-permitted, non-paywalled articles (never bypassing paywalls/subscriptions).
+  - **With Gemini Free Tier (`gemini-3.5-flash-lite` default):** Writes rich context, 5–7 descriptive bullets, key figures, and clear why-it-matters takeaways.
+  - **Without API / Quota Exhausted (`₹0` fallback):** Enhanced extractive summarizer pulls real sentences, auto-extracts numbers (`MW/GW/GWh/₹/crore/%/dates`), context, and sector-specific takeaways.
+- **Dedicated Regulatory Section & Resilient Sources:** Public CERC/CEA HTML monitors + ET Energyworld power/renewable/oil/coal feeds + respectful Google News `site:` fallbacks for sources returning HTTP 403.
+- **Gmail Automation (OAuth 2.0, `gmail.send` scope only):** Mobile-friendly HTML email with automatic **92 KB anti-clipping protection** linking straight to the full 10-page printable edition, duplicate guard, and retry backoff.
+- **Strict ₹0/Month API Spend Cap:** Verified December 2026 free-tier allowlist (`gemini-3.5-flash-lite`, `gemini-helium`, `gemini-4-hydrogen`, `gemini-3.8-flash`), summary caching (`data/summary_cache.json`), daily cap (`max_requests_per_day: 20`), and circuit breaker on HTTP `400`/`402`/`403`/`404`/`429`.
 
 ## Quick Start
 
-1. Read [SETUP.md](SETUP.md) for zero-cost cloud deployment, Google AI Studio free-tier verification, Gmail OAuth setup, and GitHub Secrets configuration.
+1. Follow [SETUP.md](SETUP.md) for mobile shortcut setup, Gmail OAuth 2.0 secrets, and optional Google AI Studio free-tier API key setup.
 2. Run locally (offline smoke test):
    ```bash
    python3 -m venv .venv && source .venv/bin/activate
