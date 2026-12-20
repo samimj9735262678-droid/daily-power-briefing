@@ -1,73 +1,63 @@
-# Zero-Cost Cloud Deployment & Setup Guide
+# Zero-Cost Cloud Deployment, Mobile Trigger & Gmail Setup Guide
 
-Follow these steps once (~15 minutes) to run the system completely unattended at **08:30 AM IST every day** for **₹0/month**.
+Follow these steps once (~10–15 minutes) to run your **~10-page daily briefing** completely unattended at **08:30 AM IST every day** (plus on-demand from your phone) for **₹0/month**.
 
-## 0. Verified Architecture, Free-Tier Limits & Billing Checklist (December 2026)
+## 0. Verified Free-Tier Architecture & Limits (December 2026)
 
 | Component | Free Tier Allowance | Credit Card Required? | Monthly Cost |
 | :--- | :--- | :--- | :--- |
 | **GitHub Actions (Public repo)** | Unlimited standard 2-core Linux runner minutes | No | **₹0** |
-| **GitHub Actions (Private repo)** | $12/mo free compute (~2,000 Linux min/mo; ~60 min used) | No | **₹0** |
 | **GitHub Pages (Public repo)** | Static dashboard & archive (1 GB site, 100 GB/mo bandwidth) | No | **₹0** |
-| **Cloudflare Pages (alt. for private repo)** | Unlimited static bandwidth, 500 builds/mo | No | **₹0** |
-| **Google AI Studio Gemini API (Free Tier)** | `gemini-3.5-flash-lite` (default), `gemini-helium`, `gemini-4-hydrogen`, `gemini-3.8-flash` (project-scoped RPM/RPD) | No | **₹0** |
-| **Gmail API (OAuth 2.0, personal `@gmail.com`)** | 500 recipients/day (this app sends 1 email/day) | No | **₹0** |
+| **Google AI Studio Gemini API (Free Tier)** | `gemini-3.5-flash-lite` (default), `gemini-helium`, `gemini-4-hydrogen`, `gemini-3.8-flash` | No | **₹0** |
+| **Gmail API (OAuth 2.0, personal `@gmail.com`)** | 500 recipients/day (1 email/day used) | No | **₹0** |
 
-> **Critical December 2026 Gemini API Model Notice:**
-> - `gemini-2.5-flash` and `gemini-2.5-pro` were **deprecated on December 1, 2026** and closed to new projects (requests route automatically to newer models). This repo blocks them in the free-tier allowlist and defaults to **`gemini-3.5-flash-lite`**.
-> - **Jio Google AI Pro Bundle:** Promotional / partner-bundled consumer plans grant Gemini app & storage perks and **do not guarantee free developer API credits in Google AI Studio**. Keep your AI Studio project strictly on the **Free Tier** with **NO Google Cloud Billing linked**.
-> - **Data note:** Free-tier Gemini API requests may be used by Google to improve products — acceptable for public news headlines/snippets. Never send private/confidential grid logs.
+> **Important Notes:**
+> - **Coverage mix:** **70% Power & Energy Sector** (merged — grid ops, CERC/CEA/MoP/MNRE, GNA/DSM/SCED/SCUC/DAM/RTM, BESS, hydro, thermal, solar, wind, hydrogen, nuclear, oil, gas, coal), **18% Business & Economy**, **12% International Relations**. Up to **~10 printable A4 pages** (30 rich stories).
+> - **If Gemini API stops working:** The pipeline automatically enriches public, `robots.txt`-permitted, non-paywalled articles with real lead paragraphs & metadata, then runs the **enhanced extractive summarizer** (extracting 4–6 real factual sentences, key figures like MW/GW/₹/%, context, and mechanism-specific ERLDC implications) at **₹0**.
+> - **Deprecated Gemini 2.5:** `gemini-2.5-flash` & `gemini-2.5-pro` were deprecated Dec 1, 2026. Keep `GEMINI_MODEL` on `gemini-3.5-flash-lite` (or leave unset to use default).
 
-## 1. Repository & GitHub Pages (Already Active)
+## 1. Automatic Schedule + Triggering from Your Mobile Phone
 
-- Repository: `samimj9735262678-droid/daily-power-briefing` (**Public**)
-- Dashboard URL: `https://samimj9735262678-droid.github.io/daily-power-briefing/`
-- Workflow schedule: `cron: '50 2 * * *'` (triggers at 08:20 AM IST to absorb GitHub Actions top-of-hour queue jitter for **08:30 AM IST** delivery).
-- Pages source: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+- **Automatic daily run:** `cron: '50 2 * * *'` (triggers at **08:20 AM IST** to absorb GitHub Actions top-of-hour queue jitter for **08:30 AM IST** delivery).
+- **Option A — Dashboard "▶ Run Now (Mobile)" Button (Easiest, 2 taps):**
+  1. Open https://samimj9735262678-droid.github.io/daily-power-briefing/ on your phone and tap **▶ Run Now (Mobile)**.
+  2. Sign in to GitHub (or open in the free **GitHub Mobile** app → Actions → *Daily Power & Energy Intelligence Briefing* → **Run workflow**).
+  3. Set `force_email = true` if an email already went out today and you want another one immediately.
+- **Option B — One-Tap Home Screen Shortcut (iOS Shortcuts / Android HTTP Shortcuts):**
+  1. Create a **Fine-grained Personal Access Token** at GitHub → Settings → Developer settings → Fine-grained tokens:
+     - Repository access: **Only `daily-power-briefing`**
+     - Permissions: **Actions → Read and write**
+  2. Configure a POST request:
+     - URL: `https://api.github.com/repos/samimj9735262678-droid/daily-power-briefing/actions/workflows/daily-briefing.yml/dispatches`
+     - Headers:
+       - `Authorization: Bearer YOUR_FINE_GRAINED_TOKEN`
+       - `Accept: application/vnd.github+json`
+       - `Content-Type: application/json`
+     - Body: `{"ref":"main","inputs":{"force_email":"true"}}`
+  3. Pin the shortcut to your phone's home screen for a true **1-tap briefing trigger**.
 
-## 2. Configure Google AI Studio Free Tier (Optional — Strict ₹0 Policy)
+## 2. Configure Gmail OAuth 2.0 (Secure, Free, Zero Hardcoded Passwords)
 
-1. Open [Google AI Studio](https://aistudio.google.com/) and create an API key in a **new project with NO billing linked**.
-2. Check [AI Studio Rate Limits](https://aistudio.google.com/docs/rate-limits) and confirm your project shows **Free Tier** (do **not** click "Set up billing" or add prepaid credits).
-3. Confirm **`gemini-3.5-flash-lite`** (recommended default) or `gemini-helium` / `gemini-4-hydrogen` / `gemini-3.8-flash` is available on your project's Free Tier.
-4. Even if you leave `GEMINI_API_KEY` empty or exhaust quota (`HTTP 429`), the circuit breaker stops Gemini calls immediately and delivers the full briefing using zero-cost **extractive summaries**.
-
-## 3. Configure Gmail OAuth 2.0 (Free, No Password Hardcoded)
+Because Gmail OAuth requires approving access from your own Google Account, complete this 5-minute setup once on your computer (never paste secrets in chat):
 
 1. Go to [Google Cloud Console](https://console.cloud.google.com/) (**do NOT enable Billing**).
-2. Create a project (e.g. `power-briefing-mailer`) and enable the **Gmail API**.
+2. Create a project (e.g. `power-briefing-mailer`) and enable **Gmail API**.
 3. Open **Google Auth platform / OAuth consent screen**:
-   - Choose **External**, fill App Name & your Gmail.
+   - Choose **External**, enter app name & your Gmail.
    - Add least-privilege scope: `https://www.googleapis.com/auth/gmail.send` (send-only).
-   - **Critical:** Switch Publishing Status from **Testing** to **In Production** *before* creating the refresh token so it does **not** expire after 7 days.
-4. Open **Credentials → Create Credentials → OAuth client ID → Desktop app** and download the JSON file outside the repo.
-5. Run locally once:
+   - **Critical:** Switch Publishing Status from **Testing** to **In Production** *before* running step 5 so your refresh token does **not** expire after 7 days.
+4. Open **Credentials → Create Credentials → OAuth client ID → Desktop app** and download `client_secret.json` outside this repo.
+5. Run locally:
    ```bash
    python scripts/setup_gmail_oauth.py /path/to/client_secret.json
    ```
-   Copy the printed `GMAIL_CLIENT_ID`, `GMAIL_CLIENT_SECRET`, and `GMAIL_REFRESH_TOKEN`.
+6. Add the printed secrets to **GitHub → Settings → Secrets and variables → Actions** (or using GitHub CLI):
+   ```bash
+   gh secret set GMAIL_CLIENT_ID -R samimj9735262678-droid/daily-power-briefing
+   gh secret set GMAIL_CLIENT_SECRET -R samimj9735262678-droid/daily-power-briefing
+   gh secret set GMAIL_REFRESH_TOKEN -R samimj9735262678-droid/daily-power-briefing
+   gh secret set GMAIL_RECIPIENT_EMAIL -R samimj9735262678-droid/daily-power-briefing
+   ```
+   *(Optional)* Also add `GEMINI_API_KEY` from an unbilled [Google AI Studio](https://aistudio.google.com/) project for even richer AI narrative summaries.
 
-## 4. Add GitHub Actions Secrets
-
-Go to **Repository → Settings → Secrets and variables → Actions → New repository secret**:
-
-| Secret Name | Value | Required? |
-| :--- | :--- | :--- |
-| `GEMINI_API_KEY` | Your Free-Tier Google AI Studio API key | Optional (extractive fallback works without it) |
-| `GEMINI_MODEL` | `gemini-3.5-flash-lite` (default) | Optional |
-| `DASHBOARD_URL` | Auto-derived as `https://OWNER.github.io/REPO/` if unset | Optional |
-| `GMAIL_CLIENT_ID` | From step 3 | Required for Gmail delivery |
-| `GMAIL_CLIENT_SECRET` | From step 3 | Required for Gmail delivery |
-| `GMAIL_REFRESH_TOKEN` | From step 3 | Required for Gmail delivery |
-| `GMAIL_RECIPIENT_EMAIL` | Your Gmail address | Required for Gmail delivery |
-
-## 5. Verify Cloud Execution
-
-1. Merge the PR into `main` (GitHub Actions `schedule` crons run only from the default branch).
-2. Open **Actions → Daily Power & Energy Intelligence Briefing → Run workflow**.
-3. Run once with `dry_run=false`, `skip_email=false`, `sample_mode=false`.
-4. Confirm:
-   - All unit tests pass.
-   - Sources show healthy counts (including `fallback` indicator for feeds blocked from cloud IPs).
-   - Dashboard updates at `https://samimj9735262678-droid.github.io/daily-power-briefing/`.
-   - Briefing email arrives in your Gmail (and re-running the same day skips sending a duplicate).
+> **Gmail anti-clipping protection:** Gmail clips emails larger than **102 KB**. When a detailed 10-page dossier exceeds ~92 KB, the mailer automatically sends a crisp condensed mobile edition with a direct button to open the full 10-page printable HTML report.

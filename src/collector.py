@@ -13,6 +13,7 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from typing import Any
 from urllib.parse import urljoin, urlparse
+from urllib.robotparser import RobotFileParser
 
 import requests
 from bs4 import BeautifulSoup
@@ -55,6 +56,8 @@ class Article:
     tags: list[str] = field(default_factory=list)
     # Populated by summarizer:
     summary_bullets: list[str] = field(default_factory=list)
+    background_context: str = ""
+    key_figures: list[str] = field(default_factory=list)
     why_it_matters: str = ""
     erldc_implications: str = ""
     fact_status: str = "Reported claim"
@@ -479,8 +482,8 @@ def collect_from_sources(
             snippet = clean_html_text(raw_desc)
             if not _is_meaningful_snippet(title, snippet):
                 snippet = ""
-            if len(snippet) > 950:
-                snippet = snippet[:947].rsplit(" ", 1)[0] + "..."
+            if len(snippet) > 2400:
+                snippet = snippet[:2397].rsplit(" ", 1)[0] + "..."
 
             effective_type = "official" if src_type in ("official", "official_html") and not status["used_fallback"] else src_type
             article_id = _stable_article_id(sid, link)
@@ -497,7 +500,7 @@ def collect_from_sources(
                     published_at=pub_dt.strftime("%Y-%m-%d %H:%M IST"),
                     published_ts=pub_dt.timestamp(),
                     raw_snippet=snippet,
-                    default_category=src.get("default_category", "energy_sector"),
+                    default_category=src.get("default_category", "power_energy"),
                 )
             )
             kept += 1
@@ -506,3 +509,134 @@ def collect_from_sources(
         source_statuses.append(status)
 
     return collected, source_statuses
+
+
+_BOILERPLATE_SKIP = (
+    "subscribe", "sign in", "log in", "already a subscriber", "cookie", "copyright",
+    "all rights reserved", "follow us on", "download our app", "read more:", "also read",
+    "click here", "advertisement", "newsletter", "terms of use", "privacy policy",
+)
+
+
+def extract_public_excerpt_from_html(content: bytes, max_chars: int = 2400) -> str:
+    """Extract factual lead paragraphs & meta description from a public HTML page."""
+    soup = BeautifulSoup(content, "html.parser")
+    parts: list[str] = []
+
+    for meta_attr, meta_val in (("property", "og:description"), ("name", "description")):
+        tag = soup.find("meta", attrs={meta_attr: meta_val})
+        if tag and tag.get("content"):
+            desc = re.sub(r"\s+", " ", html.unescape(str(tag["content"]))).strip()
+            if len(desc) >= 60 and not any(b in desc.lower() for b in _BOILERPLATE_SKIP):
+                parts.append(desc)
+                break
+
+    # Remove nav/footer/script/style noise when possible
+    container = soup.find("article") or soup.find("main") or soup
+    seen_low: set[str] = {p.lower()[:80] for p in parts}
+    total_len = sum(len(p) for p in parts)
+
+    for p in container.find_all("p"):
+        txt = re.sub(r"\s+", " ", p.get_text(" ", strip=True)).strip()
+        if len(txt) < 55:
+            continue
+        low = txt.lower()
+        if any(b in low for b in _BOILERPLATE_SKIP):
+            continue
+        sig = low[:80]
+        if sig in seen_low:
+            continue
+        seen_low.add(sig)
+        parts.append(txt)
+        total_len += len(txt)
+        if total_len >= max_chars or len(parts) >= 8:
+            break
+
+    joined = " ".join(parts).strip()
+    if len(joined) > max_chars:
+        joined = joined[: max_chars - 3].rsplit(" ", 1)[0] + "..."
+    return joined
+
+
+def _can_fetch_robots(url: str, user_agent: str, cache: dict[str, RobotFileParser | None], timeout: int) -> bool:
+    parsed = urlparse(url)
+    origin = f"{parsed.scheme}://{parsed.netloc}"
+    if origin not in cache:
+        robots_url = f"{origin}/robots.txt"
+        rp = RobotFileParser()
+        try:
+            resp = requests.get(robots_url, headers={"User-Agent": user_agent}, timeout=min(timeout, 5))
+            if resp.status_code == 200:
+                rp.parse(resp.text.splitlines())
+                cache[origin] = rp
+            elif resp.status_code in (401, 403):
+                cache[origin] = None  # Treat blocked robots.txt conservatively as disallowed
+            else:
+                rp.parse([])
+                cache[origin] = rp
+        except requests.RequestException:
+            rp.parse([])
+            cache[origin] = rp
+    rp_entry = cache[origin]
+    if rp_entry is None:
+        return False
+    return rp_entry.can_fetch(user_agent, url)
+
+
+def enrich_articles_with_public_excerpts(
+    curated: dict[str, list[Article]],
+    settings: dict[str, Any],
+) -> int:
+    """Enrich curated articles with factual excerpts from public, non-paywalled pages.
+
+    Respects robots.txt, skips known paywall domains and Google News redirect wrappers,
+    and never bypasses logins/subscriptions/CAPTCHAs. Returns number of enriched articles.
+    """
+    cfg = settings.get("excerpt_fetching", {})
+    if not cfg.get("enabled", True):
+        return 0
+
+    max_fetch = int(cfg.get("max_articles_to_fetch", 32))
+    timeout = int(cfg.get("timeout_seconds", 8))
+    max_chars = int(cfg.get("max_chars", 2400))
+    respect_robots = bool(cfg.get("respect_robots_txt", True))
+    skip_domains = {d.lower().removeprefix("www.") for d in cfg.get("skip_paywall_domains", [])}
+    skip_domains.update({"news.google.com", "consent.google.com"})
+
+    ua = settings.get("user_agent", "DailyPowerEnergyBriefing/1.0 (+personal-briefing)")
+    headers = {"User-Agent": ua, "Accept": "text/html,application/xhtml+xml;q=0.9,*/*;q=0.8"}
+    robots_cache: dict[str, RobotFileParser | None] = {}
+
+    enriched = 0
+    attempted = 0
+    for items in curated.values():
+        for art in items:
+            if attempted >= max_fetch:
+                return enriched
+            # Only fetch when current RSS snippet is short/sparse
+            if len(art.raw_snippet) >= 700:
+                continue
+            parsed = urlparse(art.url)
+            domain = parsed.netloc.lower().removeprefix("www.")
+            if any(domain == sd or domain.endswith("." + sd) for sd in skip_domains):
+                continue
+            if art.url.lower().endswith(".pdf"):
+                continue
+            if respect_robots and not _can_fetch_robots(art.url, ua, robots_cache, timeout):
+                continue
+
+            attempted += 1
+            try:
+                resp = requests.get(art.url, headers=headers, timeout=timeout, allow_redirects=True)
+                if resp.status_code != 200:
+                    continue
+                ctype = (resp.headers.get("Content-Type") or "").lower()
+                if "text/html" not in ctype:
+                    continue
+                excerpt = extract_public_excerpt_from_html(resp.content, max_chars=max_chars)
+                if len(excerpt) > len(art.raw_snippet) + 80:
+                    art.raw_snippet = excerpt
+                    enriched += 1
+            except requests.RequestException:
+                continue
+    return enriched

@@ -8,7 +8,7 @@
       "reliability_score": 5,
       "url": "https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "fallback_url": "https://news.google.com/rss/search?q=site:pib.gov.in+(power+OR+electricity+OR+MNRE+OR+renewable+OR+grid+OR+hydro+OR+thermal+OR+coal+OR+transmission)+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
-      "default_category": "power_sector",
+      "default_category": "power_energy",
       "lookback_days_override": 5,
       "enabled": true,
       "notes": "Official PIB press releases with Google News site: fallback when cloud runner IPs receive HTTP 403"
@@ -22,7 +22,7 @@
       "reliability_score": 5,
       "url": "https://cercind.gov.in/recent_orders.html",
       "fallback_url": "https://news.google.com/rss/search?q=(site:cercind.gov.in+OR+%22CERC%22+(order+OR+regulation+OR+draft+OR+amendment+OR+DSM+OR+GNA+OR+IEGC+OR+tariff+OR+petition))+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
-      "default_category": "power_sector",
+      "default_category": "power_energy",
       "lookback_days_override": 7,
       "enabled": true,
       "notes": "Public CERC orders listing with Google News fallback"
@@ -36,7 +36,7 @@
       "reliability_score": 5,
       "url": "https://cercind.gov.in/Draft_reg.html",
       "fallback_url": "https://news.google.com/rss/search?q=%22CERC%22+(%22draft%22+OR+%22consultation%22+OR+%22public+hearing%22+OR+%22comments+invited%22)+electricity+when:14d&hl=en-IN&gl=IN&ceid=IN:en",
-      "default_category": "power_sector",
+      "default_category": "power_energy",
       "lookback_days_override": 14,
       "enabled": true,
       "notes": "Public CERC draft regulations and consultation papers"
@@ -50,7 +50,7 @@
       "reliability_score": 5,
       "url": "https://www.cea.nic.in/?lang=en",
       "fallback_url": "https://news.google.com/rss/search?q=(site:cea.nic.in+OR+%22Central+Electricity+Authority%22+OR+%22CEA%22+(guideline+OR+SOP+OR+report+OR+transmission+OR+capacity+OR+draft))+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
-      "default_category": "power_sector",
+      "default_category": "power_energy",
       "lookback_days_override": 7,
       "enabled": true,
       "notes": "Central Electricity Authority latest notifications, manuals, and guidelines"
@@ -62,7 +62,7 @@
       "reliability": "Tier 1 (Official/Curated)",
       "reliability_score": 5,
       "url": "https://news.google.com/rss/search?q=(%22GRID-INDIA%22+OR+%22NLDC%22+OR+%22ERLDC%22+OR+%22RLDC%22+OR+%22SLDC%22+OR+%22Ministry+of+Power%22+OR+%22MNRE%22+OR+site:grid-india.in+OR+site:powermin.gov.in+OR+site:mnre.gov.in)+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
-      "default_category": "power_sector",
+      "default_category": "power_energy",
       "lookback_days_override": 3,
       "enabled": true,
       "notes": "Tracks official notifications, circulars, grid reports, and press coverage mentioning Indian grid operators"
@@ -74,7 +74,7 @@
       "reliability": "Tier 2 (Specialist)",
       "reliability_score": 4,
       "url": "https://news.google.com/rss/search?q=(%22GNA%22+OR+%22TGNA%22+OR+%22NOAR%22+OR+%22SCED%22+OR+%22SCUC%22+OR+%22DSM%22+OR+%22RTM%22+OR+%22ancillary+services%22+OR+%22IEX%22+OR+%22PXIL%22+OR+%22HPX%22)+(electricity+OR+power+OR+grid)+India+when:3d&hl=en-IN&gl=IN&ceid=IN:en",
-      "default_category": "power_sector",
+      "default_category": "power_energy",
       "lookback_days_override": 3,
       "enabled": true,
       "notes": "Tracks operational, scheduling, open access, DSM, SCED/SCUC, and power-exchange developments"
@@ -86,7 +86,7 @@
       "reliability": "Tier 2 (Specialist)",
       "reliability_score": 4,
       "url": "https://news.google.com/rss/search?q=(BESS+OR+%22battery+energy+storage%22+OR+%22pumped+hydro%22+OR+%22HVDC%22+OR+%22transmission+corridor%22+OR+%22grid+security%22+OR+%22cross-border+electricity%22+OR+POWERGRID)+India+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
-      "default_category": "power_sector",
+      "default_category": "power_energy",
       "enabled": true,
       "notes": "Tracks storage, hydro, thermal flexibility, transmission corridors, and cross-border electricity trade"
     },
@@ -97,7 +97,7 @@
       "reliability": "Tier 2 (Indian Specialist)",
       "reliability_score": 4,
       "url": "https://energy.economictimes.indiatimes.com/rss/power",
-      "default_category": "power_sector",
+      "default_category": "power_energy",
       "enabled": true,
       "notes": "Dedicated Indian electricity generation, transmission, DISCOM, and regulatory feed"
     },
@@ -108,7 +108,7 @@
       "reliability": "Tier 2 (Specialist)",
       "reliability_score": 4,
       "url": "https://www.mercomindia.com/feed",
-      "default_category": "power_sector",
+      "default_category": "power_energy",
       "lookback_days_override": 2,
       "enabled": true,
       "notes": "Indian solar, wind, BESS, tenders, CERC orders, and power policy"
@@ -120,7 +120,7 @@
       "reliability": "Tier 2 (Specialist)",
       "reliability_score": 4,
       "url": "https://www.pv-magazine-india.com/feed/",
-      "default_category": "energy_sector",
+      "default_category": "power_energy",
       "lookback_days_override": 2,
       "enabled": true,
       "notes": "Solar, energy storage, green hydrogen, and renewable grid integration news"
@@ -132,7 +132,7 @@
       "reliability": "Tier 2 (Indian Specialist)",
       "reliability_score": 4,
       "url": "https://energy.economictimes.indiatimes.com/rss/renewable",
-      "default_category": "energy_sector",
+      "default_category": "power_energy",
       "enabled": true,
       "notes": "Solar, wind, hybrid, green hydrogen, and renewable capacity additions"
     },
@@ -143,7 +143,7 @@
       "reliability": "Tier 2 (Indian Specialist)",
       "reliability_score": 4,
       "url": "https://energy.economictimes.indiatimes.com/rss/oil-and-gas",
-      "default_category": "energy_sector",
+      "default_category": "power_energy",
       "enabled": true,
       "notes": "Oil, gas, LNG, refining, and fuel security updates"
     },
@@ -154,7 +154,7 @@
       "reliability": "Tier 2 (Indian Specialist)",
       "reliability_score": 4,
       "url": "https://energy.economictimes.indiatimes.com/rss/coal",
-      "default_category": "energy_sector",
+      "default_category": "power_energy",
       "enabled": true,
       "notes": "Coal production, thermal linkages, imports, and Coal India updates"
     },
@@ -166,7 +166,7 @@
       "reliability_score": 5,
       "url": "https://www.iea.org/rss/news.xml",
       "fallback_url": "https://news.google.com/rss/search?q=(site:iea.org+OR+%22International+Energy+Agency%22)+(electricity+OR+power+OR+renewable+OR+energy+OR+hydrogen+OR+LNG)+when:7d&hl=en&gl=US&ceid=US:en",
-      "default_category": "energy_sector",
+      "default_category": "power_energy",
       "lookback_days_override": 7,
       "enabled": true,
       "notes": "Global energy security, electricity market reports, and transition policy with fallback"
@@ -178,7 +178,7 @@
       "reliability": "Tier 1 (Multilateral)",
       "reliability_score": 5,
       "url": "https://news.google.com/rss/search?q=((site:irena.org+OR+%22IRENA%22)+OR+(%22World+Bank%22+India))+(renewable+OR+energy+OR+power+OR+electricity+OR+grid+OR+storage)+when:7d&hl=en-IN&gl=IN&ceid=IN:en",
-      "default_category": "energy_sector",
+      "default_category": "power_energy",
       "lookback_days_override": 7,
       "enabled": true,
       "notes": "Multilateral financing, grid modernization, and India energy transition programmes"
@@ -190,7 +190,7 @@
       "reliability": "Tier 1 (Financial & National Dailies)",
       "reliability_score": 4,
       "url": "https://news.google.com/rss/search?q=(site:indianexpress.com+OR+site:business-standard.com+OR+site:financialexpress.com)+(power+OR+electricity+OR+grid+OR+CERC+OR+BESS+OR+solar+OR+thermal+OR+DISCOM+OR+NTPC+OR+PGCIL+OR+green+hydrogen)+when:2d&hl=en-IN&gl=IN&ceid=IN:en",
-      "default_category": "power_sector",
+      "default_category": "power_energy",
       "enabled": true,
       "notes": "Public index covering Indian Express, Business Standard, and Financial Express when direct RSS returns HTTP 403"
     },
@@ -245,7 +245,7 @@
       "reliability": "Tier 2 (International)",
       "reliability_score": 4,
       "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19836768",
-      "default_category": "energy_sector",
+      "default_category": "power_energy",
       "enabled": true,
       "notes": "Global oil, gas, renewables, LNG, and energy market pricing"
     },
@@ -267,7 +267,7 @@
       "reliability": "Tier 2 (Global Specialist)",
       "reliability_score": 4,
       "url": "https://news.google.com/rss/search?q=(electricity+OR+grid+OR+%22power+market%22+OR+%22battery+storage%22+OR+renewable+OR+%22green+hydrogen%22)+(site:spglobal.com+OR+site:bloomberg.com+OR+site:ft.com)+when:3d&hl=en&gl=US&ceid=US:en",
-      "default_category": "power_sector",
+      "default_category": "power_energy",
       "lookback_days_override": 3,
       "enabled": true,
       "notes": "Tightened headline/metadata-only indexing respecting paywalls; excludes non-energy news"

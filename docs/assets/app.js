@@ -19,11 +19,26 @@
       .replace(/"/g, "&quot;");
   }
 
+  function getUnifiedSections(r) {
+    const s = r.sections || {};
+    // Backward compatibility with legacy reports that split power_sector + energy_sector
+    const pe = s.power_energy
+      ? s.power_energy
+      : [].concat(s.power_sector || [], s.energy_sector || []);
+    return {
+      power_energy: pe,
+      business_economy: s.business_economy || [],
+      international_relations: s.international_relations || [],
+    };
+  }
+
   function matchesQuery(article) {
     if (!searchQuery) return true;
     const blob = [
       article.title,
       article.source_name,
+      article.background_context,
+      (article.key_figures || []).join(" "),
       (article.summary_bullets || []).join(" "),
       article.why_it_matters,
       article.erldc_implications,
@@ -40,6 +55,9 @@
     const mechs = (a.relevant_mechanisms || [])
       .map((m) => `<span class="badge mech">${esc(m)}</span>`)
       .join(" ");
+    const figures = (a.key_figures || [])
+      .map((f) => `<span class="badge fig">${esc(f)}</span>`)
+      .join(" ");
     return `
       <article class="card">
         <div class="article-meta">
@@ -48,6 +66,8 @@
           <span>${esc(a.source_name)} · ${esc(a.reliability)} · ${esc(a.published_at)}</span>
         </div>
         <h4><a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">${esc(a.title)}</a></h4>
+        ${a.background_context ? `<p class="context-p"><strong>Context:</strong> ${esc(a.background_context)}</p>` : ""}
+        ${figures ? `<div class="figures-row"><strong>Key Figures:</strong> ${figures}</div>` : ""}
         <ul>${bullets}</ul>
         <p style="margin:6px 0;font-size:13.5px;"><strong>Why it matters:</strong> ${esc(a.why_it_matters)}</p>
         ${a.erldc_implications ? `<div class="erldc-box"><strong>ERLDC / GRID-INDIA:</strong> ${esc(a.erldc_implications)}</div>` : ""}
@@ -60,13 +80,19 @@
     if (!currentReport) return;
     const r = currentReport;
     const c = r.counts || {};
+    const unified = getUnifiedSections(r);
+    const peCount = c.power_energy != null ? c.power_energy : unified.power_energy.length;
+    const bizCount = c.business_economy != null ? c.business_economy : unified.business_economy.length;
+    const irCount = c.international_relations != null ? c.international_relations : unified.international_relations.length;
+    const pagesText = r.estimated_pages ? `~${r.estimated_pages}/${r.max_printable_pages || 10} pages` : "";
+
     metaEl.innerHTML = `
       <span><strong>Date:</strong> ${esc(r.date)}</span>
-      <span><strong>Reading Time:</strong> ~${esc(r.reading_time_minutes)} min</span>
+      <span><strong>Reading Time:</strong> ~${esc(r.reading_time_minutes)} min ${pagesText ? `(${esc(pagesText)})` : ""}</span>
       <span><strong>Stories:</strong> ${esc(c.total_curated)}</span>
       <span><strong>Reg Orders:</strong> ${esc(c.regulatory_orders)}</span>
       <span><strong>Duplicates Removed:</strong> ${esc(c.duplicates_removed)}</span>
-      <span><a href="reports/${esc(r.date)}.html" target="_blank" rel="noopener" style="color:#1d4ed8;font-weight:600;">Printable HTML →</a></span>`;
+      <span><a href="reports/${esc(r.date)}.html" target="_blank" rel="noopener" style="color:#1d4ed8;font-weight:600;">Printable 10-Page HTML →</a></span>`;
 
     let html = "";
 
@@ -86,22 +112,21 @@
     }
 
     const sectionSpecs = [
-      ["power_sector", "B. Power Sector (50% Priority)", "power"],
-      ["energy_sector", "C. Energy Sector (25% Priority)", "energy"],
-      ["business_economy", "D. Business & Economy (15% Priority)", "biz"],
-      ["international_relations", "E. International Relations (10% Priority)", "ir"],
+      ["power_energy", "B. Power & Energy Sector (70% Priority)", "power"],
+      ["business_economy", "C. Business & Economy (18% Priority)", "biz"],
+      ["international_relations", "D. International Relations (12% Priority)", "ir"],
     ];
 
     for (const [key, title, cls] of sectionSpecs) {
       if (currentFilter !== "all" && currentFilter !== key) continue;
-      const items = ((r.sections && r.sections[key]) || []).filter(matchesQuery);
+      const items = (unified[key] || []).filter(matchesQuery);
       html += `<h2 class="section-heading ${cls}">${esc(title)} (${items.length})</h2>`;
       html += items.length ? items.map(renderArticle).join("") : `<div class="card muted">No matching items in this section.</div>`;
     }
 
     if (currentFilter === "all" || currentFilter === "regulatory") {
       const regs = (r.regulatory_orders || []).filter(matchesQuery);
-      html += `<h2 class="section-heading reg">CERC / CEA / MoP Orders &amp; Consultations (${regs.length})</h2>`;
+      html += `<h2 class="section-heading reg">CERC / CEA / MoP / MNRE Orders &amp; Consultations (${regs.length})</h2>`;
       html += regs.length ? regs.map(renderArticle).join("") : `<div class="card muted">No matching regulatory orders today.</div>`;
     }
 
@@ -110,7 +135,7 @@
         if (!searchQuery) return true;
         return `${w.title} ${w.source} ${w.reason}`.toLowerCase().includes(searchQuery);
       });
-      html += `<h2 class="section-heading energy">F. What to Watch (${watches.length})</h2>`;
+      html += `<h2 class="section-heading energy">E. What to Watch (${watches.length})</h2>`;
       html += `<div class="card"><ul style="margin:0;padding-left:18px;">${
         watches.length
           ? watches
@@ -127,12 +152,11 @@
 
     const shareBar = document.getElementById("share-bar");
     if (shareBar) {
-      const total = Math.max(c.total_curated || 0, 1);
+      const total = Math.max(peCount + bizCount + irCount, 1);
       const segments = [
-        ["Power", c.power_sector || 0, "#0f766e"],
-        ["Energy", c.energy_sector || 0, "#b45309"],
-        ["Business", c.business_economy || 0, "#1d4ed8"],
-        ["IR", c.international_relations || 0, "#6d28d9"],
+        ["Power & Energy", peCount, "#0f766e"],
+        ["Business", bizCount, "#1d4ed8"],
+        ["IR", irCount, "#6d28d9"],
       ];
       shareBar.innerHTML = `
         <div class="share-track">${segments
@@ -153,8 +177,9 @@
 
     const ai = r.ai_meta || {};
     quotaBox.innerHTML = `
-      <div><strong>AI Mode:</strong> ${esc(ai.mode === "gemini_free_tier" ? "Gemini Free Tier (" + ai.model + ")" : "Extractive Fallback")}</div>
+      <div><strong>AI Mode:</strong> ${esc(ai.mode === "gemini_free_tier" ? "Gemini Free Tier (" + ai.model + ")" : "Enhanced Extractive Fallback")}</div>
       <div><strong>Daily API Reqs:</strong> ${esc(ai.daily_requests_total || 0)} / ${esc(ai.daily_requests_limit || 20)} (₹0 cap)</div>
+      ${ai.excerpts_enriched ? `<div><strong>Public Excerpts Enriched:</strong> ${esc(ai.excerpts_enriched)}</div>` : ""}
       ${ai.articles_cached ? `<div><strong>Cache Hits:</strong> ${esc(ai.articles_cached)}</div>` : ""}
       <div class="muted" style="margin-top:4px;">${esc(ai.notice || "")}</div>`;
 
@@ -191,7 +216,7 @@
       statusPill.textContent = "Last run: " + currentReport.generated_at_ist;
       renderReport();
     } catch (err) {
-      contentEl.innerHTML = `<div class="card empty">No briefing published yet. Run the GitHub Actions workflow to generate your first report.</div>`;
+      contentEl.innerHTML = `<div class="card empty">No briefing published yet. Tap "Run Now (Mobile)" above to generate your first report.</div>`;
       statusPill.textContent = "Awaiting first run";
     }
   }
@@ -210,7 +235,7 @@
         .slice(0, 30)
         .map(
           (r) =>
-            `<li><button data-path="${esc(r.json_path)}">${esc(r.date)}</button><span class="muted">${esc(r.total_curated)} items · ${esc(r.reading_time_minutes)}m</span></li>`
+            `<li><button data-path="${esc(r.json_path)}">${esc(r.date)}</button><span class="muted">${esc(r.total_curated)} items · ${esc(r.estimated_pages ? r.estimated_pages + "p" : r.reading_time_minutes + "m")}</span></li>`
         )
         .join("");
       archiveList.querySelectorAll("button").forEach((btn) => {
