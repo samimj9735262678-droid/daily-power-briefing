@@ -41,7 +41,6 @@
       (article.key_figures || []).join(" "),
       (article.summary_bullets || []).join(" "),
       article.why_it_matters,
-      article.erldc_implications,
       (article.relevant_mechanisms || []).join(" "),
     ]
       .join(" ")
@@ -70,7 +69,6 @@
         ${figures ? `<div class="figures-row"><strong>Key Figures:</strong> ${figures}</div>` : ""}
         <ul>${bullets}</ul>
         <p style="margin:6px 0;font-size:13.5px;"><strong>Why it matters:</strong> ${esc(a.why_it_matters)}</p>
-        ${a.erldc_implications ? `<div class="erldc-box"><strong>ERLDC / GRID-INDIA:</strong> ${esc(a.erldc_implications)}</div>` : ""}
         <div style="margin:8px 0;">${mechs}</div>
         <a class="source-link" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">Read original source →</a>
       </article>`;

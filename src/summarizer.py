@@ -141,19 +141,11 @@ def extractive_summarize_article(art: Article) -> None:
                 f"{f' (key figures noted: {figs})' if figs else ''}. "
                 "Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines."
             )
-            art.erldc_implications = (
-                "Assess procedural impacts on scheduling, dispatch optimization, GNA/TGNA/NOAR open-access processing, "
-                "deviation settlement (DSM) accounting, ancillary service deployment, and regional grid security coordination across ERLDC/GRID-INDIA interfaces."
-            )
         elif any(k in low_title for k in ("bess", "battery", "storage", "pumped hydro", "ramp")):
             art.why_it_matters = (
                 f"Storage and grid flexibility address India's widening midday solar surplus and sharp evening peak ramp"
                 f"{f' ({mechs})' if mechs else ''}{f' — figures cited: {figs}' if figs else ''}. "
                 "Timely commissioning lowers curtailment risk and eases reliance on costly peak gas/thermal imports."
-            )
-            art.erldc_implications = (
-                "Track commissioning timelines, round-trip efficiency, duration specs, and grid-forming mandates affecting peak adequacy, "
-                "SRAS/TRAS ancillary reserves, and inter-regional transmission congestion management."
             )
         elif any(k in low_title for k in ("iex", "pxil", "hpx", "rtm", "dam", "exchange", "open access", "noar", "tgna")):
             art.why_it_matters = (
@@ -161,18 +153,10 @@ def extractive_summarize_article(art: Article) -> None:
                 f"{f' ({mechs})' if mechs else ''}{f' — figures cited: {figs}' if figs else ''}. "
                 "Changes in clearing volume or price bands influence DISCOM procurement strategies and generator scheduling."
             )
-            art.erldc_implications = (
-                "Monitor Real-Time Market (RTM) and Day-Ahead Market (DAM) clearing prices, ATC/TTC corridor margins, "
-                "and open-access scheduling volumes coordinated through NOAR."
-            )
         elif any(k in low_title for k in ("coal", "lng", "oil", "gas", "nuclear", "hydrogen", "solar", "wind")):
             art.why_it_matters = (
                 f"Fuel availability, clean-energy capacity additions, and transition economics directly shape India's generation mix and marginal cost of power"
                 f"{f' ({mechs})' if mechs else ''}{f' — figures cited: {figs}' if figs else ''}."
-            )
-            art.erldc_implications = (
-                "Evaluate medium-term effects on thermal/gas fuel cost, variable renewable generation forecasting error, "
-                "reserve adequacy, and seasonal energy-balance planning."
             )
         else:
             art.why_it_matters = (
@@ -180,22 +164,16 @@ def extractive_summarize_article(art: Article) -> None:
                 f"{f' ({mechs})' if mechs else ''}{f' — figures cited: {figs}' if figs else ''}. "
                 "Verify exact contract terms, MW/GW figures, and timelines in the linked primary source."
             )
-            art.erldc_implications = (
-                "Monitor for operational spillovers impacting demand-supply balance, transmission corridor loading, "
-                "outage coordination, or renewable integration margins."
-            )
     elif art.category == "business_economy":
         art.why_it_matters = (
             f"Macroeconomic, industrial, or PSU capital-allocation signal{f' ({figs})' if figs else ''} "
             "relevant to India's electricity demand trajectory, industrial load growth, and utility financing costs."
         )
-        art.erldc_implications = "Indirect operational relevance: track for impacts on industrial peak load growth, PSU capex, and DISCOM liquidity."
     else:
         art.why_it_matters = (
             f"Geopolitical or international trade development{f' ({mechs or figs})' if (mechs or figs) else ''} "
             "with potential knock-on effects on India's energy security, LNG/coal shipping, or cross-border power partnerships."
         )
-        art.erldc_implications = "Watch for energy-import cost volatility, supply-chain disruptions (solar/BESS minerals), or cross-border electricity trade developments."
 
     art.summarized_by = "extractive"
 
@@ -238,7 +216,7 @@ def _build_batch_prompt(batch: list[Article]) -> str:
         )
     return (
         "You are a senior Indian power-sector and energy intelligence analyst writing a comprehensive, "
-        "easy-to-understand morning dossier (~8–10 printable pages total) for a grid operations engineer at ERLDC / GRID-INDIA.\n"
+        "easy-to-understand morning dossier (~8–10 printable pages total) for an Indian power and energy professional.\n"
         "Strict rules:\n"
         "1. Rely ONLY on the provided headline and excerpt. Never fabricate numbers, dates, order numbers, quotes, or URLs. If an excerpt is sparse, clearly state what is reported and what needs verification in the original source.\n"
         "2. Write clearly and descriptively in plain professional English so a busy reader fully understands WHAT happened, WHO is involved, KEY NUMBERS/DATES, and WHY it matters without having to click every link.\n"
@@ -249,7 +227,6 @@ def _build_batch_prompt(batch: list[Article]) -> str:
         "   - summary_bullets (list of 5-7 descriptive factual bullets; each bullet 18-35 words where source allows)\n"
         "   - key_figures (list of up to 6 concrete numbers/MW/GW/INR/%/dates mentioned in the excerpt, or empty list)\n"
         "   - why_it_matters (2-3 clear sentences explaining strategic, financial, or policy significance)\n"
-        "   - erldc_implications (2-3 sentences specifically addressing Indian grid ops, ERLDC/GRID-INDIA/NLDC/SLDC, scheduling, DSM/SCED/SCUC/GNA/RTM/DAM/BESS, or 'No direct operational impact; monitor macro/geopolitical context.')\n"
         "   - fact_status (one of: 'Confirmed official fact', 'Reported development', 'Reported claim', 'Analysis / opinion')\n"
         "   - relevant_mechanisms (list of up to 6 short tags like CERC, GNA, DSM, SCED, DAM, RTM, BESS, etc.)\n\n"
         f"Articles JSON:\n{json.dumps(items_payload, ensure_ascii=False)}"
@@ -266,8 +243,6 @@ def _apply_summary_payload(art: Article, item: dict[str, Any], model_label: str)
         art.key_figures = [str(f).strip() for f in item["key_figures"][:6] if str(f).strip()]
     if item.get("why_it_matters"):
         art.why_it_matters = str(item["why_it_matters"]).strip()
-    if item.get("erldc_implications"):
-        art.erldc_implications = str(item["erldc_implications"]).strip()
     if item.get("fact_status"):
         art.fact_status = str(item["fact_status"]).strip()
     if isinstance(item.get("relevant_mechanisms"), list):
@@ -460,7 +435,6 @@ def summarize_articles(
                 "summary_bullets": art.summary_bullets,
                 "key_figures": art.key_figures,
                 "why_it_matters": art.why_it_matters,
-                "erldc_implications": art.erldc_implications,
                 "fact_status": art.fact_status,
                 "relevant_mechanisms": art.relevant_mechanisms,
                 "cached_date": today,

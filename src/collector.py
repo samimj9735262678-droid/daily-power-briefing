@@ -59,7 +59,6 @@ class Article:
     background_context: str = ""
     key_figures: list[str] = field(default_factory=list)
     why_it_matters: str = ""
-    erldc_implications: str = ""
     fact_status: str = "Reported claim"
     relevant_mechanisms: list[str] = field(default_factory=list)
     summarized_by: str = "extractive"

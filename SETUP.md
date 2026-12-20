@@ -13,7 +13,7 @@ Follow these steps once (~10–15 minutes) to run your **~10-page daily briefing
 
 > **Important Notes:**
 > - **Coverage mix:** **70% Power & Energy Sector** (merged — grid ops, CERC/CEA/MoP/MNRE, GNA/DSM/SCED/SCUC/DAM/RTM, BESS, hydro, thermal, solar, wind, hydrogen, nuclear, oil, gas, coal), **18% Business & Economy**, **12% International Relations**. Up to **~10 printable A4 pages** (30 rich stories).
-> - **If Gemini API stops working:** The pipeline automatically enriches public, `robots.txt`-permitted, non-paywalled articles with real lead paragraphs & metadata, then runs the **enhanced extractive summarizer** (extracting 4–6 real factual sentences, key figures like MW/GW/₹/%, context, and mechanism-specific ERLDC implications) at **₹0**.
+> - **If Gemini API stops working:** The pipeline automatically enriches public, `robots.txt`-permitted, non-paywalled articles with real lead paragraphs & metadata, then runs the **enhanced extractive summarizer** (extracting 4–6 real factual sentences, key figures like MW/GW/₹/%, context, and sector-specific why-it-matters takeaways) at **₹0**.
 > - **Deprecated Gemini 2.5:** `gemini-2.5-flash` & `gemini-2.5-pro` were deprecated Dec 1, 2026. Keep `GEMINI_MODEL` on `gemini-3.5-flash-lite` (or leave unset to use default).
 
 ## 1. Automatic Schedule + Triggering from Your Mobile Phone

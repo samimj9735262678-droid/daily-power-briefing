@@ -285,7 +285,6 @@ class TestDailyPowerBriefing(unittest.TestCase):
                                                 "summary_bullets": ["Cached bullet 1", "Cached bullet 2"],
                                                 "key_figures": ["5%"],
                                                 "why_it_matters": "Important DSM update.",
-                                                "erldc_implications": "Monitor scheduling.",
                                                 "fact_status": "Reported development",
                                                 "relevant_mechanisms": ["DSM"],
                                             }

@@ -13,8 +13,8 @@ A zero-cost, cloud-hosted daily news intelligence platform engineered for **Indi
   - **International Relations (12%)**: Geopolitics, India-US / India-China / India-EU, neighbourhood & energy security diplomacy.
 - **Descriptive Briefs (Works With OR Without Gemini API):**
   - Fetches factual lead paragraphs & meta descriptions from public, `robots.txt`-permitted, non-paywalled articles (never bypassing paywalls/subscriptions).
-  - **With Gemini Free Tier (`gemini-3.5-flash-lite` default):** Writes rich context, 5–7 descriptive bullets, key figures, why-it-matters, and ERLDC/GRID-INDIA implications.
-  - **Without API / Quota Exhausted (`₹0` fallback):** Enhanced extractive summarizer pulls real sentences, auto-extracts numbers (`MW/GW/GWh/₹/crore/%/dates`), context, and mechanism-specific operational takeaways.
+  - **With Gemini Free Tier (`gemini-3.5-flash-lite` default):** Writes rich context, 5–7 descriptive bullets, key figures, and clear why-it-matters takeaways.
+  - **Without API / Quota Exhausted (`₹0` fallback):** Enhanced extractive summarizer pulls real sentences, auto-extracts numbers (`MW/GW/GWh/₹/crore/%/dates`), context, and sector-specific takeaways.
 - **Dedicated Regulatory Section & Resilient Sources:** Public CERC/CEA HTML monitors + ET Energyworld power/renewable/oil/coal feeds + respectful Google News `site:` fallbacks for sources returning HTTP 403.
 - **Gmail Automation (OAuth 2.0, `gmail.send` scope only):** Mobile-friendly HTML email with automatic **92 KB anti-clipping protection** linking straight to the full 10-page printable edition, duplicate guard, and retry backoff.
 - **Strict ₹0/Month API Spend Cap:** Verified December 2026 free-tier allowlist (`gemini-3.5-flash-lite`, `gemini-helium`, `gemini-4-hydrogen`, `gemini-3.8-flash`), summary caching (`data/summary_cache.json`), daily cap (`max_requests_per_day: 20`), and circuit breaker on HTTP `400`/`402`/`403`/`404`/`429`.

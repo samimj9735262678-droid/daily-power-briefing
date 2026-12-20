@@ -22,7 +22,6 @@ def _article_word_count(a: Article) -> int:
             " ".join(a.summary_bullets),
             " ".join(a.key_figures),
             a.why_it_matters,
-            a.erldc_implications,
         ]
     )
     return len(blob.split())
@@ -168,13 +167,6 @@ def _render_article_card_html(art: dict[str, Any], is_email: bool = False, compa
         if art.get("is_regulatory_order")
         else ""
     )
-    erldc_block = ""
-    if art.get("erldc_implications"):
-        erldc_block = (
-            "<div style='background:#f8fafc;border-left:3px solid #0f766e;padding:9px 11px;margin:9px 0;font-size:13px;line-height:1.5;color:#0f172a;'>"
-            "<strong>ERLDC / GRID-INDIA Implications:</strong> "
-            f"{_esc(art['erldc_implications'])}</div>"
-        )
 
     padding = "14px 16px" if is_email else "18px 20px"
     return f"""
@@ -191,7 +183,6 @@ def _render_article_card_html(art: dict[str, Any], is_email: bool = False, compa
   {figs_html}
   <ul style="margin:0 0 9px 0;padding-left:18px;font-size:14px;color:#1e293b;">{bullets_html}</ul>
   <p style="margin:7px 0;font-size:13.5px;line-height:1.55;color:#334155;"><strong>Why it matters:</strong> {_esc(art.get('why_it_matters'))}</p>
-  {erldc_block}
   <div style="margin-top:8px;">{tags_html}</div>
   <div style="margin-top:8px;font-size:12.5px;">
     <a href="{_esc(art.get('url'))}" target="_blank" rel="noopener noreferrer" style="color:#1d4ed8;font-weight:600;text-decoration:none;">Read original source →</a>
