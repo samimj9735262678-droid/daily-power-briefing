@@ -1,0 +1,87 @@
+name: Daily Power & Energy Intelligence Briefing
+
+on:
+  schedule:
+    # 08:30 AM IST (Asia/Kolkata) = 03:00 UTC every day
+    - cron: '0 3 * * *'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry run (do not update seen_articles or send email)'
+        required: false
+        default: false
+        type: boolean
+      skip_email:
+        description: 'Generate report without sending email'
+        required: false
+        default: false
+        type: boolean
+      sample_mode:
+        description: 'Use built-in sample data instead of live RSS feeds'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily-power-briefing
+  cancel-in-progress: false
+
+jobs:
+  briefing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install minimal dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run briefing pipeline
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL }}
+          DASHBOARD_URL: ${{ secrets.DASHBOARD_URL }}
+          GMAIL_CLIENT_ID: ${{ secrets.GMAIL_CLIENT_ID }}
+          GMAIL_CLIENT_SECRET: ${{ secrets.GMAIL_CLIENT_SECRET }}
+          GMAIL_REFRESH_TOKEN: ${{ secrets.GMAIL_REFRESH_TOKEN }}
+          GMAIL_RECIPIENT_EMAIL: ${{ secrets.GMAIL_RECIPIENT_EMAIL }}
+        run: |
+          ARGS=""
+          if [ "${{ inputs.dry_run }}" = "true" ]; then ARGS="$ARGS --dry-run"; fi
+          if [ "${{ inputs.skip_email }}" = "true" ]; then ARGS="$ARGS --skip-email"; fi
+          if [ "${{ inputs.sample_mode }}" = "true" ]; then ARGS="$ARGS --sample-mode"; fi
+          python -m src.main $ARGS
+
+      - name: Commit updated archive and state
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ docs/reports/ docs/status.json
+          if git diff --cached --quiet; then
+            echo "No state or report changes to commit."
+          else
+            git commit -m "chore: daily briefing $(TZ=Asia/Kolkata date +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
