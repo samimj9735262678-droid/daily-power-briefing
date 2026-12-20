@@ -2,17 +2,17 @@
   "reports": [
     {
       "date": "2026-12-20",
-      "generated_at_ist": "2026-12-20 23:17 IST",
-      "reading_time_minutes": 4,
-      "total_curated": 7,
-      "power_sector": 4,
-      "regulatory_orders": 1,
-      "sources_ok": 7,
-      "sources_total": 7,
+      "generated_at_ist": "2026-12-20 23:58 IST",
+      "reading_time_minutes": 8,
+      "total_curated": 21,
+      "power_sector": 5,
+      "regulatory_orders": 0,
+      "sources_ok": 15,
+      "sources_total": 20,
       "ai_mode": "extractive_fallback",
       "json_path": "reports/2026-12-20.json",
       "html_path": "reports/2026-12-20.html"
     }
   ],
-  "updated_at": "2026-12-20T23:17:10.078484+05:30"
+  "updated_at": "2026-12-20T23:58:20.607339+05:30"
 }

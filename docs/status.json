@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-20 23:17 IST",
+  "last_successful_run": "2026-12-20 23:58 IST",
   "ai_meta": {
     "mode": "extractive_fallback",
     "model": null,
@@ -7,7 +7,7 @@
     "daily_requests_total": 0,
     "daily_requests_limit": 20,
     "articles_ai_summarized": 0,
-    "articles_extractive": 7,
+    "articles_extractive": 21,
     "circuit_breaker_triggered": false,
     "notice": "No GEMINI_API_KEY configured; used zero-cost extractive summaries."
   },
@@ -21,17 +21,35 @@
       "source_id": "pib_power",
       "source_name": "PIB India – Power & MNRE",
       "reliability": "Tier 1 (Official)",
-      "status": "ok",
-      "fetched_entries": 1,
-      "kept_entries": 1,
-      "error": null
+      "status": "failed",
+      "fetched_entries": 0,
+      "kept_entries": 0,
+      "error": "HTTP 403"
     },
     {
       "source_id": "google_news_cerc_cea_grid",
       "source_name": "Regulatory & Grid Watch (CERC / CEA / GRID-INDIA / MoP)",
       "reliability": "Tier 1 (Official/Curated)",
       "status": "ok",
-      "fetched_entries": 1,
+      "fetched_entries": 100,
+      "kept_entries": 2,
+      "error": null
+    },
+    {
+      "source_id": "google_news_power_markets",
+      "source_name": "Indian Power Markets Watch (GNA / DSM / SCED / IEX)",
+      "reliability": "Tier 2 (Specialist)",
+      "status": "ok",
+      "fetched_entries": 100,
+      "kept_entries": 0,
+      "error": null
+    },
+    {
+      "source_id": "google_news_bess_grid",
+      "source_name": "India Grid Security, BESS & Transmission",
+      "reliability": "Tier 2 (Specialist)",
+      "status": "ok",
+      "fetched_entries": 100,
       "kept_entries": 1,
       "error": null
     },
@@ -40,8 +58,17 @@
       "source_name": "Mercom India",
       "reliability": "Tier 2 (Specialist)",
       "status": "ok",
-      "fetched_entries": 1,
-      "kept_entries": 1,
+      "fetched_entries": 10,
+      "kept_entries": 0,
+      "error": null
+    },
+    {
+      "source_id": "pv_magazine_india",
+      "source_name": "PV Magazine India",
+      "reliability": "Tier 2 (Specialist)",
+      "status": "ok",
+      "fetched_entries": 10,
+      "kept_entries": 0,
       "error": null
     },
     {
@@ -49,17 +76,35 @@
       "source_name": "ET Energyworld",
       "reliability": "Tier 2 (Indian Business)",
       "status": "ok",
-      "fetched_entries": 1,
-      "kept_entries": 1,
+      "fetched_entries": 10,
+      "kept_entries": 2,
       "error": null
     },
     {
       "source_id": "iea_news",
       "source_name": "IEA (International Energy Agency)",
       "reliability": "Tier 1 (Multilateral)",
+      "status": "failed",
+      "fetched_entries": 0,
+      "kept_entries": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "source_id": "irena_news",
+      "source_name": "IRENA",
+      "reliability": "Tier 1 (Multilateral)",
       "status": "ok",
-      "fetched_entries": 1,
-      "kept_entries": 1,
+      "fetched_entries": 23,
+      "kept_entries": 0,
+      "error": null
+    },
+    {
+      "source_id": "world_bank_energy",
+      "source_name": "World Bank – Energy & Infrastructure",
+      "reliability": "Tier 1 (Multilateral)",
+      "status": "ok",
+      "fetched_entries": 100,
+      "kept_entries": 0,
       "error": null
     },
     {
@@ -67,30 +112,102 @@
       "source_name": "The Hindu – Business & Economy",
       "reliability": "Tier 1 (National Daily)",
       "status": "ok",
-      "fetched_entries": 1,
-      "kept_entries": 1,
+      "fetched_entries": 60,
+      "kept_entries": 7,
       "error": null
+    },
+    {
+      "source_id": "indian_express_business",
+      "source_name": "The Indian Express – Business",
+      "reliability": "Tier 1 (National Daily)",
+      "status": "failed",
+      "fetched_entries": 0,
+      "kept_entries": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "source_id": "business_standard",
+      "source_name": "Business Standard – Economy & Companies",
+      "reliability": "Tier 1 (Financial Daily)",
+      "status": "failed",
+      "fetched_entries": 0,
+      "kept_entries": 0,
+      "error": "HTTP 403"
+    },
+    {
+      "source_id": "livemint_economy",
+      "source_name": "Mint – Economy & Energy",
+      "reliability": "Tier 2 (Financial Daily)",
+      "status": "ok",
+      "fetched_entries": 35,
+      "kept_entries": 5,
+      "error": null
+    },
+    {
+      "source_id": "financial_express",
+      "source_name": "Financial Express – Economy",
+      "reliability": "Tier 2 (Financial Daily)",
+      "status": "failed",
+      "fetched_entries": 0,
+      "kept_entries": 0,
+      "error": "HTTP 403"
     },
     {
       "source_id": "the_hindu_international",
       "source_name": "The Hindu – International",
       "reliability": "Tier 1 (National Daily)",
       "status": "ok",
-      "fetched_entries": 1,
-      "kept_entries": 1,
+      "fetched_entries": 60,
+      "kept_entries": 37,
+      "error": null
+    },
+    {
+      "source_id": "bbc_world",
+      "source_name": "BBC News – World",
+      "reliability": "Tier 1 (International)",
+      "status": "ok",
+      "fetched_entries": 22,
+      "kept_entries": 17,
+      "error": null
+    },
+    {
+      "source_id": "cnbc_energy",
+      "source_name": "CNBC – Energy & Global Markets",
+      "reliability": "Tier 2 (International)",
+      "status": "ok",
+      "fetched_entries": 30,
+      "kept_entries": 2,
+      "error": null
+    },
+    {
+      "source_id": "google_news_reuters_ap_geopolitics",
+      "source_name": "Reuters / AP – India & Energy Geopolitics",
+      "reliability": "Tier 1 (Wire Services)",
+      "status": "ok",
+      "fetched_entries": 100,
+      "kept_entries": 0,
+      "error": null
+    },
+    {
+      "source_id": "google_news_sp_global_power",
+      "source_name": "Global Power & Energy Watch (S&P Global / FT / Bloomberg public)",
+      "reliability": "Tier 2 (Global Specialist)",
+      "status": "ok",
+      "fetched_entries": 100,
+      "kept_entries": 2,
       "error": null
     }
   ],
   "counts": {
-    "total_curated": 7,
-    "power_sector": 4,
-    "regulatory_orders": 1,
-    "energy_sector": 2,
-    "business_economy": 1,
-    "international_relations": 0,
-    "total_fetched": 7,
+    "total_curated": 21,
+    "power_sector": 5,
+    "regulatory_orders": 0,
+    "energy_sector": 5,
+    "business_economy": 6,
+    "international_relations": 5,
+    "total_fetched": 75,
     "duplicates_removed": 0,
-    "sources_ok": 7,
-    "sources_total": 7
+    "sources_ok": 15,
+    "sources_total": 20
   }
 }

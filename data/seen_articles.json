@@ -1,3 +1,454 @@
 {
-  "seen": {}
+  "seen": {
+    "f77e9e96fa2fb453fe40": {
+      "title": "Syria, Nepal push for independent UN probe of Israeli fire that killed four peacekeepers",
+      "url": "https://thehindu.com/news/international/syria-nepal-push-for-independent-un-probe-of-israeli-fire-that-killed-four-peacekeepers/article71835827.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "2cb439848ef9cbc92c3e": {
+      "title": "Air India files complaint against individuals, vendors for engineering component theft",
+      "url": "https://thehindu.com/business/air-india-files-complaint-against-individuals-vendors-for-engineering-component-theft/article71835575.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-20"
+    },
+    "377f6f75eeb14221f56b": {
+      "title": "Tel Aviv protest: Israeli PM Eisenkot condemns violence to ‘advance political agenda’; 43 police officers injured",
+      "url": "https://thehindu.com/news/international/israel-pm-eisenkot-condemns-tel-aviv-protest-that-turned-violent-injured/article71838320.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "98bc6844cb827df29048": {
+      "title": "UN Security Council agrees to a senior official as caretaker after failing to pick a new leader",
+      "url": "https://thehindu.com/news/international/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader/article71834583.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "fe30694790550d4084ea": {
+      "title": "Two killed in vehicle explosion near Iran's Tehran; probe on",
+      "url": "https://thehindu.com/news/international/two-killed-in-vehicle-explosion-near-irans-tehran-probe-on/article71838151.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "2e3eaa7a2cd171c7fc3f": {
+      "title": "Bank union opposes Bill to raise limit of FDI in PSU banks, threatens strike",
+      "url": "https://thehindu.com/business/Economy/bank-union-opposes-bill-to-raise-limit-of-fdi-in-psu-banks-threatens-strike/article71835513.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-20"
+    },
+    "13a35400938a8c5d8f06": {
+      "title": "U.K. PM says briefings against King over Lords must ‘stop immediately’",
+      "url": "https://thehindu.com/news/international/uk-pm-says-briefings-against-king-over-lords-must-stop-immediately/article71837843.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "e75620d0c454ad7ca1ac": {
+      "title": "Mark Carney | The search for a liberal ‘third way’",
+      "url": "https://thehindu.com/news/international/mark-carney-the-search-for-a-liberal-third-way/article71836102.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "731cb4742c4eaab155a7": {
+      "title": "Jordan executes nine people convicted in church attack",
+      "url": "https://thehindu.com/news/international/jordan-executes-nine-people-convicted-in-church-attack/article71837992.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "b28485cdde8efdd022ef": {
+      "title": "7 killed, over 80 injured in fresh clashes in Bangladesh amid Hasina’s planned return",
+      "url": "https://thehindu.com/news/international/fresh-clashes-in-bangladesh-leave-several-dead-injured-amid-hasina-planned-return/article71835170.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "3f129d34d26fad880523": {
+      "title": "Twenty-nine police injured as protests against new Israeli Government turns violent",
+      "url": "https://thehindu.com/news/international/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office/article71836361.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "55a3ca7bfa87a28544e5": {
+      "title": "SpaceX aims again for double catch on Starship rocket launch",
+      "url": "https://thehindu.com/sci-tech/science/spacex-aims-again-for-double-catch-on-starship-rocket-launch/article71837404.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "8ddfbd422ecbc68ffe47": {
+      "title": "Battery Smart files draft papers for ₹1,650-crore IPO",
+      "url": "https://thehindu.com/business/battery-smart-files-draft-papers-for-1650-crore-ipo/article71836135.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-20"
+    },
+    "06500d3b48205de3800a": {
+      "title": "A divided Security Council leaves the UN turning to an interim leader",
+      "url": "https://thehindu.com/news/international/a-divided-security-council-leaves-the-un-turning-to-an-interim-leader/article71837780.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "da8928f2509fe9190f05": {
+      "title": "U.S. Senate passes chip export restrictions in wake of Nvidia scandal",
+      "url": "https://thehindu.com/news/international/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal/article71839013.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "5e57f9e63aedc6cd5c8d": {
+      "title": "Ukraine launches fresh attack on Crimea bridge: Russia",
+      "url": "https://thehindu.com/news/international/ukraine-launches-fresh-attack-on-crimea-bridge-russia/article71837611.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "4be98726f9f9999c6b0c": {
+      "title": "Saudi coalition reports Houthi attack on Jeddah LPG firm",
+      "url": "https://thehindu.com/news/international/saudi-coalition-reports-houthi-attack-on-jeddah-lpg-firm/article71838216.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "543b3a42b744835d2213": {
+      "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
+      "url": "https://thehindu.com/news/international/melania-trump-accuses-republican-lawmaker-of-baseless-lies-about-epstein-files/article71836337.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "2e952a85e1083c10583a": {
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "url": "https://bbc.co.uk/news/articles/c933g3k08dd7o?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-20"
+    },
+    "a61985e32825be92b569": {
+      "title": "Israeli forces kill 11 in Gaza, winter cold-related death toll increases",
+      "url": "https://thehindu.com/news/international/israeli-forces-kill-11-in-gaza-winter-cold-related-death-toll-increases/article71837458.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "cd16eacbbe46e2949f62": {
+      "title": "UN extends peacekeeping mission in Congo for year",
+      "url": "https://thehindu.com/news/international/un-extends-peacekeeping-mission-in-congo-for-year/article71836065.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "e6b6266730168dc8b708": {
+      "title": "Romanian President blames Russia for drone attacks against 3 ships in Black Sea",
+      "url": "https://thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "fcbb229112fa0f9c8551": {
+      "title": "U.S. widens vetting for citizenship; seeks phone records of relatives",
+      "url": "https://thehindu.com/news/international/us-widens-vetting-for-citizenship-seeks-phone-records-of-relatives/article71836061.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "128e0f797d23dffc5a03": {
+      "title": "Heavy police presence squeeze France pre-Christmas protests",
+      "url": "https://thehindu.com/news/international/heavy-police-presence-squeeze-france-pre-christmas-protests/article71837394.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "640272adabe7f7d375cf": {
+      "title": "ONGC’s overseas arm sets up energy business unit in U.S.",
+      "url": "https://thehindu.com/business/ongcs-overseas-arm-sets-up-energy-business-unit-in-us/article71836098.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-20"
+    },
+    "267a24f05a938cbece55": {
+      "title": "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
+      "url": "https://thehindu.com/news/national/bsf-rejects-pakistans-claim-of-killing-civilian-says-intruder-was-armed-with-weapon-drugs/article71836363.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "47b13aa2df2b7d9bac9c": {
+      "title": "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire",
+      "url": "https://thehindu.com/news/international/hamas-accuses-eisenkot-of-blatant-disregard-for-gaza-ceasefire/article71835314.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "8d025f7dd0509b147cc5": {
+      "title": "Hasina accuses Bangladesh government of ‘massacre’, warns of retaliation",
+      "url": "https://thehindu.com/news/international/hasina-accuses-bangladesh-government-of-massacre-warns-of-retaliation/article71837912.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "f02092b1f0ec26f27596": {
+      "title": "Doral Declaration | No consensus",
+      "url": "https://thehindu.com/news/international/doral-declaration-no-consensus/article71836113.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "125b2ef3e678b621fc3e": {
+      "title": "Vance faces difficult reception at Turning Point as he tries to rally crowd after midterm defeats",
+      "url": "https://thehindu.com/news/international/vance-faces-difficult-reception-at-turning-point-as-he-tries-to-rally-crowd-after-midterm-defeats/article71837511.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "425dd2f954ed85d397c5": {
+      "title": "How significant is the India-Canada CEPA | Explained",
+      "url": "https://thehindu.com/business/Economy/how-significant-is-the-india-canada-cepa-explained/article71831615.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-20"
+    },
+    "7ed90fb04e041681fbd2": {
+      "title": "What is the ‘mother of all deals’ with the European Union? | Explained",
+      "url": "https://thehindu.com/business/Industry/what-is-the-mother-of-all-deals-with-the-european-union-explained/article71831649.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-20"
+    },
+    "55c04ed62045f6fb7afd": {
+      "title": "Cuban President vows ‘hell on Earth’ if attacked, after Trump comments",
+      "url": "https://thehindu.com/news/international/cuban-president-vows-hell-on-earth-if-attacked-after-trump-comments/article71837338.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "2eb0b9cdccaff98aed5a": {
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "url": "https://bbc.co.uk/news/articles/c8r4g4v691xgo?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-20"
+    },
+    "c9e89f2808a53c1f4b80": {
+      "title": "Bangladesh clashes: 8 dead, over 100 injured; Hasina alleges ‘massacre’",
+      "url": "https://thehindu.com/news/international/bangladesh-clashes-sheikh-hasina-death-toll/article71838953.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "f50d30216c19cc769c6d": {
+      "title": "Sri Lanka army official arrested in connection with 2019 Easter Sunday bombings",
+      "url": "https://thehindu.com/news/international/sri-lanka-army-official-arrested-in-connection-with-2019-easter-sunday-bombings/article71837727.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "d74c132a895df0edb1fc": {
+      "title": "Death toll in migrant shipwreck off Italy rises to 19, including nine children",
+      "url": "https://thehindu.com/news/international/death-toll-in-migrant-shipwreck-off-italy-rises-to-19-including-nine-children/article71835559.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "6bf1a502c6bf553e3610": {
+      "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+      "url": "https://bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-20"
+    },
+    "cfb454a87ca06234de82": {
+      "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+      "url": "https://bbc.co.uk/news/videos/cqkgg2n19l4ro?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-20"
+    },
+    "b891857b698b4b181ffb": {
+      "title": "MEA summons Pakistan diplomat over infiltration incident along frontier in Punjab sector",
+      "url": "https://thehindu.com/news/national/ministry-of-external-affairs-india-summons-pakistan-diplomat-cross-border-infiltration-ferozepur-border-security/article71837751.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "9a84e80112eaca84cad7": {
+      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+      "url": "https://bbc.co.uk/news/videos/c6x292zylee7o?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-20"
+    },
+    "c5c6acfa1a90f768c1a5": {
+      "title": "Ukraine hits Crimea bridge to Russia with fresh strike",
+      "url": "https://thehindu.com/news/international/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike/article71831963.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "d94e9e10a3ffd8fcc817": {
+      "title": "Three people survive strike on drug boat in Pacific, U.S. military says",
+      "url": "https://thehindu.com/news/international/three-people-survive-strike-on-drug-boat-in-pacific-us-military-says/article71836360.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "e2e24964a7d30099ea7c": {
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "url": "https://bbc.co.uk/news/articles/cwgklldrp8lko?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-20"
+    },
+    "34a67a96a0f344cb13dd": {
+      "title": "A new rule bans sexual relations between U.S. senators and staff",
+      "url": "https://thehindu.com/news/international/a-new-rule-bans-sexual-relations-between-us-senators-and-staff/article71837864.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "43ce70c34b5808d4ead2": {
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "url": "https://bbc.co.uk/news/articles/cqp8686d0k52o?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-20"
+    },
+    "825ea54bc31f17f1ece3": {
+      "title": "Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+      "url": "https://bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-20"
+    },
+    "46e4577e32c74b011212": {
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "url": "https://bbc.co.uk/news/articles/ckddd77d0769o?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-20"
+    },
+    "a8837a921b8e7a0176ef": {
+      "title": "India hands over BRICS chairship to China",
+      "url": "https://thehindu.com/news/international/india-hands-over-brics-chairship-to-china/article71838048.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "911cafe0b27726f53ca0": {
+      "title": "Jordan executes three men over deadly church shooting",
+      "url": "https://bbc.co.uk/news/articles/cw144zz42exeo?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-20"
+    },
+    "8294ab60f9d12d0ade7a": {
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+      "url": "https://bbc.co.uk/news/articles/c6wy4y2m19vdo?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-20"
+    },
+    "3af5a70a513e5799a9db": {
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "url": "https://bbc.co.uk/news/articles/cjy5x549lenro?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-20"
+    },
+    "0861b3fe4d8544181fbe": {
+      "title": "Defence bill fails to advance despite a six-decade streak of passage in Congress",
+      "url": "https://thehindu.com/news/international/defence-bill-fails-to-advance-despite-a-six-decade-streak-of-passage-in-congress/article71838950.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "6ba9d38f5b3083f1001e": {
+      "title": "Maldives says it has documents showing historic claim to Chagos Islands",
+      "url": "https://bbc.co.uk/news/articles/cjvggrk1g2vgo?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-20"
+    },
+    "2b3c31f981e722b9da09": {
+      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "url": "https://bbc.co.uk/news/articles/crgj3p62pw05o?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-20"
+    },
+    "e1dd50b06bdff41c5096": {
+      "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+      "url": "https://bbc.co.uk/news/articles/cxnvvyqjeldzo?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-20"
+    },
+    "03c18542bf765bfc8e8f": {
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "url": "https://bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-20"
+    },
+    "762a231af3e9c20e9dd5": {
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "url": "https://bbc.co.uk/news/articles/cqy7r713k6m4o?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-20"
+    },
+    "98b6ba2db23fc81bae6e": {
+      "title": "At major Beirut rally, Hezbollah chief says protest movement has ‘no limits’",
+      "url": "https://thehindu.com/news/international/gunfire-beirut-hezbollah-rally-casualties-lebanon-updates/article71838634.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "562bbd7671471414c2db": {
+      "title": "BSF battalions moved to Pakistan border from Odisha",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcV9DU29rcEsxYzBOcnYweTJUN212VXFqWmV5OGVuMmNvbDkteVd3ZEtXV0d6OHFQRVJ3V2RMdTVfVEdpeHhoS2JJRmZuajh5djRTLTJVNG1IazhrdUR2ZmFtLXVDVVM3ZjRkNkU4cGx4S2FyU1dvajk5LVoxSG9EV1EwdzdpOFo3bjhfS2RfSUlfZXY2LUN1cWY1QdIBoAFBVV95cUxPZl9kVEU2cVA1R0lwSEs1eFRsQ0Y2Q0FmSHR4T2MwRTJKNUsyMm5ScTRaNG9IUVZBZkdIMGl0cUlFdFdYazE4NnR2MHZFakI1TGUteW9KdHZabDhvVUxqV1hZTzIzUlc2cUNPanVoMnh2VzF5YWFKWVBxT1pUREpTNlZCd3Y2UkZLNTE4MGhuVlVJeXlwME42MkFJd095RW5u",
+      "source_id": "google_news_cerc_cea_grid",
+      "first_seen": "2026-12-20"
+    },
+    "a5b7b3d38cf44fad28ba": {
+      "title": "Energy Efficiency Services Limited (EESL) ...",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZGlJdUliMV9rZG5hUm54bnhSbmtLRzFPQ092LU8xdGR3QUJrQUt2WjdBRTllUXNXUm9nSjlLM2todzJSOWNKT01COUdFY2I1aHRLdEFlRGhHcTRpLU10bWJiWWtyUXRuT1lMOWl4ZFoyeXgwajdBclhDcHVYRjhvZUVLNTNGWW5pQzdhT1FBTWFSSGNLLVNrNmc0cF9URG1KM1FfenF1b2F5Ym4zaThBdi1QTmhKbUdLeVHSAb8BQVVfeXFMTUR4ZHVJZUFNX3Z0ZXQybmxMeDRhNzVCUXExV0tOUGNhV1VlWHJIS1UtSnZtX2NUb2lndF9vQWU1clRWZHhqaEdQV0UzM2NwdUFsZTVDWktiTWZMLXRSeEQzYjk5R0xqOTZWcWxPM2lOVE1JelExY2tDY3hQWHFfNDBKUmRWQ0xlQl93TWZGVjVkcl9ZZXN2TUVSR1liS3dGM2xhaHJ6TEZiaHFFdTdCZ0FGTXc1azRVNkhjNnZHZ2c",
+      "source_id": "google_news_cerc_cea_grid",
+      "first_seen": "2026-12-20"
+    },
+    "6ad62806ee2f5f8c5c66": {
+      "title": "Sudan army drone strike on displacement camp kills 13: Rights group",
+      "url": "https://thehindu.com/news/international/sudan-army-drone-strike-on-displacement-camp-kills-13-rights-group/article71837698.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-20"
+    },
+    "eabb057a17122525fad2": {
+      "title": "Garuda Aerospace eyes larger pie from defence drones",
+      "url": "https://thehindu.com/business/garuda-aerospace-eyes-larger-pie-from-defence-drones/article71835043.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-20"
+    },
+    "c199bd44cda5fdad345b": {
+      "title": "US witnesses first net migration loss in over 70 years: What are the possible economic consequences?",
+      "url": "https://livemint.com/economy/us-witnesses-first-net-migration-loss-in-over-70-years-what-are-the-possible-economic-consequences-11797788738222.html",
+      "source_id": "livemint_economy",
+      "first_seen": "2026-12-20"
+    },
+    "e43175f2c2df63f87569": {
+      "title": "Budget 2027: Mohandas Pai says 75% of Indian jobs pay below ₹25,000; urges FM to focus on employment",
+      "url": "https://livemint.com/economy/budget-2027-mohandas-pai-says-75-of-indian-jobs-pay-below-rs-25-000-urges-fm-to-focus-on-employment-11797770232894.html",
+      "source_id": "livemint_economy",
+      "first_seen": "2026-12-20"
+    },
+    "0c81c0e93d1616f35479": {
+      "title": "India's trade deals with major economies could boost exports by $162 bn: CII",
+      "url": "https://livemint.com/economy/india-may-get-162-bn-annual-export-boost-from-us-eu-uk-and-canada-deals-cii-11797760904461.html",
+      "source_id": "livemint_economy",
+      "first_seen": "2026-12-20"
+    },
+    "a1a4079296482c6eca5b": {
+      "title": "Army divers join India coal mine rescue, scant hope of survivors a week on",
+      "url": "https://energy.economictimes.indiatimes.com/news/coal/army-divers-join-india-coal-mine-rescue-scant-hope-of-survivors-a-week-on/136889734",
+      "source_id": "et_energyworld",
+      "first_seen": "2026-12-20"
+    },
+    "0a42d9f55dd8e7be0052": {
+      "title": "India extends deadline for 18 deepwater oil and gas blocks to December 24",
+      "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/govt-extends-deepwater-oil-block-bidding-deadline-for-ninth-time/136892296",
+      "source_id": "et_energyworld",
+      "first_seen": "2026-12-20"
+    },
+    "c5122e9f9972340066a4": {
+      "title": "Apples, soya oil and animal feed: India offers tariff cuts on US farm products it already imports. What does it mean?",
+      "url": "https://livemint.com/economy/apples-soya-oil-and-animal-feed-india-offers-tariff-cuts-on-us-farm-products-it-already-imports-what-does-it-mean-11797693505828.html",
+      "source_id": "livemint_economy",
+      "first_seen": "2026-12-20"
+    },
+    "0e488db7f761f331f22c": {
+      "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
+      "url": "https://cnbc.com/2026/12/20/middle-east-oil-pipelines-will-reduce-dependence-on-hormuz-in-2027.html",
+      "source_id": "cnbc_energy",
+      "first_seen": "2026-12-20"
+    },
+    "3e431897b6e0764f4bff": {
+      "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+      "url": "https://cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+      "source_id": "cnbc_energy",
+      "first_seen": "2026-12-20"
+    },
+    "206eca4ddc5be11a9278": {
+      "title": "₹1 daytime solar vs ₹10 night power: Why battery storage is India’s next critical-mineral choke point",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNY19GUFBMWDN6ZWdEcVRCa0RiWm5yNGEwWkF4MTdlbWNNcndVcmY2TVktaFFDLVdsYjJjZUx0T3pHUUZyazZuT0JXNWZ4Q284Z2l4SVJZQlctRjdCbUpibHotM1pZU1R3SThQTDVvQm9qT3VuTkcxQWpzc3BXTldpbDZLN3Mzb2xsNnpYaWJYU05vNVJwaEdWU05tVEdzMUwzYzFVdkZncmxJcFYtTVZhWi1Fd1Q2Mktjc0tSUlNfbFhQcXA1a2dIY04zYmF6ejE5LUFJVEdUWEZOb2ZjUk5PLTdxT1RvVXhNdzFBMGRHcXRiQdIB9wFBVV95cUxQU1o2eVRHMnRfVzhRVWFTYXZiV0RiYlZmM0VHZVZDRVVFek9ka25ZenpfTW9mNHlKdG0wYm5KdHdMNDgyQmE3Nl9Oems1R1pZRUE4UFB5dEJJQ2ZFejZrWl94ajcxU0NhM3dQcFoxUWxoWE5nMFFaZFVRTlNmcTFvVm9sOWxLcm0tQUxTbnN5aWktOGllVGNWOU1OeEJzc19GMXB4ajB5eDI4ZFZjSi1YaEdmTk9DcUs1cUJXLVlZZVQxNGpkdV8wblBKcV80TGVPUk9ZeDFlQmxIMzRHM29NX0h2NmI0R2p0M3lCdm1qdzBQb3g4Yi1N",
+      "source_id": "google_news_bess_grid",
+      "first_seen": "2026-12-20"
+    },
+    "3329c0bd7c463616fc22": {
+      "title": "Parliament’s winter session, Sensex rejig, IPO rush: What’s in focus next week",
+      "url": "https://livemint.com/economy/parliament-winter-session-sensex-rejig-ipo-rush-11797707970772.html",
+      "source_id": "livemint_economy",
+      "first_seen": "2026-12-20"
+    },
+    "2d7bdeddb34f09604142": {
+      "title": "‘Dune’ China Premiere Scrapped Amid Reported Dalai Lama Row",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZlE4Tl9MS252ZV9FamZkR04xaS1xdXBaNzktblJNZ3BBRXV4S1dzQlV4Q0EwQXVFdm9zTHVGTS1kUE51ZXh5NW85NzVyUC1TTTk2cnVWT2xaeml0d2ljSXFkcU8xdDBKWnZ6RTFqOUpIZ3Q2SVhBNVdiZEE4QnlJaXJpem9HdDEyTG1vYmo3VjZzOE5ZRlpYQmhzVVlNcVRlYUdJckFiT05RbXpFQ1E",
+      "source_id": "google_news_sp_global_power",
+      "first_seen": "2026-12-20"
+    },
+    "31336843bc20598ac11d": {
+      "title": "There are two affordability crises",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY3dLWHFmNnhMNERNZEdZNzFQakY0clB6c2RwVE12cFl3MkdUZDZQVFB6cUFhVFJhcXFPb0o5WUtEclJKRDNhSVc5ZGx2dHlEUURJTkdLZk5SSmpFcUtiQnNLSC04ckJyNUhIMWVNLTlwdnVzRWVTakVMMEVxQWlOT3VwWjU",
+      "source_id": "google_news_sp_global_power",
+      "first_seen": "2026-12-20"
+    }
+  }
 }
