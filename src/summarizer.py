@@ -1,4 +1,4 @@
-"""Gemini Free-Tier-Only summarizer with rich descriptive writing, summary caching, quota guard, and strong extractive fallback.
+"""Gemini Free-Tier-Only summarizer with complete factual reporting, summary caching, quota guard, and strong extractive fallback.
 
 Strict Zero-Cost API Policy:
 - Only calls models explicitly listed in settings['gemini']['allowed_free_models'].
@@ -66,13 +66,12 @@ def _extract_key_figures(text: str) -> list[str]:
 
 
 def extractive_summarize_article(art: Article) -> None:
-    """Enhanced zero-cost descriptive summarizer preserving factual sentences, figures, and context."""
+    """Zero-cost descriptive extractive summarizer preserving factual sentences, figures, and context."""
     combined = f"{art.title}. {art.raw_snippet}".strip()
     art.key_figures = _extract_key_figures(combined)
 
     sentences = _split_sentences(art.raw_snippet)
     if sentences:
-        # Preserve lead sentence for narrative clarity, then pick highest-signal distinct sentences
         selected: list[str] = []
         seen_sig: set[str] = set()
 
@@ -85,95 +84,47 @@ def extractive_summarize_article(art: Article) -> None:
             low = s.lower()
             hits = sum(1 for term in SIGNAL_TERMS if term in low)
             num_bonus = 2 if re.search(r"\d", s) else 0
-            # Slight preference for earlier paragraphs for coherence
             recency_bonus = max(0.0, 1.5 - idx * 0.15)
             scored.append((hits + num_bonus + recency_bonus, idx, s))
 
         scored.sort(key=lambda x: x[0], reverse=True)
-        for _, idx, s in sorted(scored[:5], key=lambda x: x[1]):
+        for _, idx, s in sorted(scored[:6], key=lambda x: x[1]):
             sig = s.lower()[:60]
             if sig not in seen_sig:
                 seen_sig.add(sig)
                 selected.append(s)
 
         art.summary_bullets = selected[:6]
-        # Build a readable background paragraph from remaining context sentences
         if len(sentences) >= 2:
             art.background_context = (
                 f"Published by {art.source_name} ({art.reliability}) on {art.published_at}. "
                 + " ".join(selected[:3])
             )
-            if len(art.background_context) > 650:
-                art.background_context = art.background_context[:647].rsplit(" ", 1)[0] + "..."
+            if len(art.background_context) > 700:
+                art.background_context = art.background_context[:697].rsplit(" ", 1)[0] + "..."
         else:
             art.background_context = (
                 f"Published by {art.source_name} ({art.reliability}) on {art.published_at}. "
-                f"Only a brief public excerpt was available from the feed; refer to the original source for full tables and annexures."
+                "Full details are available in the linked original report."
             )
     else:
         art.summary_bullets = [
-            f"Headline report ({art.source_name}): {art.title}.",
-            "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
-            "Click 'Read original source' below for full data, quotes, and official document details.",
+            f"Reported by {art.source_name} on {art.published_at}: {art.title}.",
+            "This feed provides headline metadata only; open the original source link for complete figures and statements.",
         ]
         art.background_context = (
-            f"Indexed from {art.source_name} ({art.reliability}) on {art.published_at}. "
-            "No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites)."
+            f"Indexed from {art.source_name} ({art.reliability}) on {art.published_at}."
         )
 
-    mechs = ", ".join(art.relevant_mechanisms[:5])
-    figs = ", ".join(art.key_figures[:4])
-    low_title = combined.lower()
-
+    low_title = art.title.lower()
     if art.source_type == "official":
         art.fact_status = "Confirmed official fact"
-    elif any(k in art.title.lower() for k in ("opinion", "explained", "analysis", "editorial", "column", "view:")):
+    elif any(k in low_title for k in ("opinion", "explained", "analysis", "editorial", "column", "view:")):
         art.fact_status = "Analysis / opinion"
     elif art.reliability_score >= 4:
         art.fact_status = "Reported development"
     else:
         art.fact_status = "Reported claim"
-
-    if art.category in ("power_energy", "power_sector", "energy_sector"):
-        if art.is_regulatory_order:
-            art.why_it_matters = (
-                f"Direct regulatory or policy action involving {mechs or 'Indian power-sector governance'}"
-                f"{f' (key figures noted: {figs})' if figs else ''}. "
-                "Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines."
-            )
-        elif any(k in low_title for k in ("bess", "battery", "storage", "pumped hydro", "ramp")):
-            art.why_it_matters = (
-                f"Storage and grid flexibility address India's widening midday solar surplus and sharp evening peak ramp"
-                f"{f' ({mechs})' if mechs else ''}{f' — figures cited: {figs}' if figs else ''}. "
-                "Timely commissioning lowers curtailment risk and eases reliance on costly peak gas/thermal imports."
-            )
-        elif any(k in low_title for k in ("iex", "pxil", "hpx", "rtm", "dam", "exchange", "open access", "noar", "tgna")):
-            art.why_it_matters = (
-                f"Power-exchange and open-access signals reveal short-term demand-supply tightness and bidding behaviour"
-                f"{f' ({mechs})' if mechs else ''}{f' — figures cited: {figs}' if figs else ''}. "
-                "Changes in clearing volume or price bands influence DISCOM procurement strategies and generator scheduling."
-            )
-        elif any(k in low_title for k in ("coal", "lng", "oil", "gas", "nuclear", "hydrogen", "solar", "wind")):
-            art.why_it_matters = (
-                f"Fuel availability, clean-energy capacity additions, and transition economics directly shape India's generation mix and marginal cost of power"
-                f"{f' ({mechs})' if mechs else ''}{f' — figures cited: {figs}' if figs else ''}."
-            )
-        else:
-            art.why_it_matters = (
-                f"Power & energy development affecting grid reliability, capacity expansion, or market economics"
-                f"{f' ({mechs})' if mechs else ''}{f' — figures cited: {figs}' if figs else ''}. "
-                "Verify exact contract terms, MW/GW figures, and timelines in the linked primary source."
-            )
-    elif art.category == "business_economy":
-        art.why_it_matters = (
-            f"Macroeconomic, industrial, or PSU capital-allocation signal{f' ({figs})' if figs else ''} "
-            "relevant to India's electricity demand trajectory, industrial load growth, and utility financing costs."
-        )
-    else:
-        art.why_it_matters = (
-            f"Geopolitical or international trade development{f' ({mechs or figs})' if (mechs or figs) else ''} "
-            "with potential knock-on effects on India's energy security, LNG/coal shipping, or cross-border power partnerships."
-        )
 
     art.summarized_by = "extractive"
 
@@ -210,23 +161,23 @@ def _build_batch_prompt(batch: list[Article]) -> str:
                 "source": art.source_name,
                 "published_at": art.published_at,
                 "category": art.category,
-                "excerpt": art.raw_snippet[:2000],
+                "excerpt": art.raw_snippet[:2200],
                 "detected_mechanisms": art.relevant_mechanisms,
             }
         )
     return (
-        "You are a senior Indian power-sector and energy intelligence analyst writing a comprehensive, "
-        "easy-to-understand morning dossier (~8–10 printable pages total) for an Indian power and energy professional.\n"
+        "You are a senior power and energy news editor preparing a concise, complete, easy-to-read morning dossier "
+        "(strictly max 10 printable pages total) for an Indian power and energy reader.\n"
         "Strict rules:\n"
-        "1. Rely ONLY on the provided headline and excerpt. Never fabricate numbers, dates, order numbers, quotes, or URLs. If an excerpt is sparse, clearly state what is reported and what needs verification in the original source.\n"
-        "2. Write clearly and descriptively in plain professional English so a busy reader fully understands WHAT happened, WHO is involved, KEY NUMBERS/DATES, and WHY it matters without having to click every link.\n"
-        "3. Distinguish confirmed official facts, reported claims, and editorial opinions.\n"
-        "4. Return STRICTLY a JSON array (no markdown outside JSON) with one object per input item using these keys:\n"
+        "1. Rely ONLY on the provided headline and excerpt. Never fabricate numbers, dates, order numbers, quotes, or URLs. If an excerpt is short, clearly state what is reported without padding.\n"
+        "2. Focus on complete factual clarity: WHAT happened, WHO is involved, WHERE/WHEN, and all KEY NUMBERS/DATES.\n"
+        "3. Do NOT include any 'Why it matters' section or filler commentary.\n"
+        "4. Distinguish confirmed official facts, reported developments, reported claims, and analysis/opinion.\n"
+        "5. Return STRICTLY a JSON array (no markdown outside JSON) with one object per input item using these keys:\n"
         "   - index (int)\n"
-        "   - background_context (2-4 informative sentences setting context: who/what/where/when and background)\n"
-        "   - summary_bullets (list of 5-7 descriptive factual bullets; each bullet 18-35 words where source allows)\n"
+        "   - background_context (2-4 clear factual sentences summarizing the story and background)\n"
+        "   - summary_bullets (list of 4-7 complete, factual bullets covering every important detail)\n"
         "   - key_figures (list of up to 6 concrete numbers/MW/GW/INR/%/dates mentioned in the excerpt, or empty list)\n"
-        "   - why_it_matters (2-3 clear sentences explaining strategic, financial, or policy significance)\n"
         "   - fact_status (one of: 'Confirmed official fact', 'Reported development', 'Reported claim', 'Analysis / opinion')\n"
         "   - relevant_mechanisms (list of up to 6 short tags like CERC, GNA, DSM, SCED, DAM, RTM, BESS, etc.)\n\n"
         f"Articles JSON:\n{json.dumps(items_payload, ensure_ascii=False)}"
@@ -241,8 +192,6 @@ def _apply_summary_payload(art: Article, item: dict[str, Any], model_label: str)
         art.background_context = str(item["background_context"]).strip()
     if isinstance(item.get("key_figures"), list):
         art.key_figures = [str(f).strip() for f in item["key_figures"][:6] if str(f).strip()]
-    if item.get("why_it_matters"):
-        art.why_it_matters = str(item["why_it_matters"]).strip()
     if item.get("fact_status"):
         art.fact_status = str(item["fact_status"]).strip()
     if isinstance(item.get("relevant_mechanisms"), list):
@@ -291,23 +240,22 @@ def summarize_articles(
     }
 
     if not gemini_cfg.get("enabled", True):
-        report_meta["notice"] = "Gemini disabled in config; used enhanced zero-cost extractive summaries."
+        report_meta["notice"] = "Gemini disabled in config; used zero-cost extractive summaries."
         return report_meta
 
     if not api_key:
-        report_meta["notice"] = "No GEMINI_API_KEY configured; used enhanced zero-cost extractive summaries."
+        report_meta["notice"] = "No GEMINI_API_KEY configured; used zero-cost extractive summaries."
         return report_meta
 
     if requested_model not in allowed_models:
         report_meta["notice"] = (
             f"Model '{requested_model}' is NOT in the verified free-tier allowlist {allowed_models} "
             "(note: gemini-2.5-flash/pro were deprecated Dec 1, 2026). "
-            "Blocked automatically to protect ₹0 spend cap; used enhanced extractive summaries."
+            "Blocked automatically to protect ₹0 spend cap; used extractive summaries."
         )
         report_meta["circuit_breaker_triggered"] = True
         return report_meta
 
-    # Prioritize Power & Energy first (70% bucket)
     ordered_articles = (
         curated.get("power_energy", [])
         + curated.get("power_sector", [])
@@ -320,7 +268,7 @@ def summarize_articles(
     cached_hits = 0
     to_summarize: list[Article] = []
     for art in ordered_articles:
-        cache_key = f"v2:{requested_model}:{art.article_id}"
+        cache_key = f"v3:{requested_model}:{art.article_id}"
         cached = summary_cache.get(cache_key)
         if isinstance(cached, dict) and cached.get("summary_bullets"):
             _apply_summary_payload(art, cached, f"gemini:{requested_model} (cached)")
@@ -343,7 +291,7 @@ def summarize_articles(
         report_meta["articles_extractive"] = max(0, len(all_articles) - cached_hits)
         report_meta["notice"] = (
             f"Daily free-tier safety cap reached ({quota_now['requests']}/{max_rpd} requests). "
-            "Stopped Gemini calls automatically; used enhanced extractive summaries for remaining items."
+            "Stopped Gemini calls automatically; used extractive summaries for remaining items."
         )
         report_meta["circuit_breaker_triggered"] = True
         return report_meta
@@ -388,7 +336,7 @@ def summarize_articles(
         except requests.RequestException as exc:
             store.add_quota_usage(today, requests_delta=1, errors_delta=1)
             reqs_this_run += 1
-            stopped_reason = f"Network error calling Gemini API ({str(exc)[:100]}); switched to enhanced extractive fallback."
+            stopped_reason = f"Network error calling Gemini API ({str(exc)[:100]}); switched to extractive fallback."
             report_meta["circuit_breaker_triggered"] = True
             break
 
@@ -399,7 +347,7 @@ def summarize_articles(
             store.add_quota_usage(today, requests_delta=1, input_tokens_delta=in_tok, errors_delta=1)
             stopped_reason = (
                 f"Gemini returned HTTP {resp.status_code} (quota exhausted, key/billing restriction, or model unavailable). "
-                "Circuit breaker triggered — never falling back to a paid model. Using enhanced extractive summaries for remaining items."
+                "Circuit breaker triggered — never falling back to a paid model. Using extractive summaries for remaining items."
             )
             report_meta["circuit_breaker_triggered"] = True
             break
@@ -430,11 +378,10 @@ def summarize_articles(
                 continue
             art = batch[idx]
             _apply_summary_payload(art, item, f"gemini:{requested_model}")
-            summary_cache[f"v2:{requested_model}:{art.article_id}"] = {
+            summary_cache[f"v3:{requested_model}:{art.article_id}"] = {
                 "background_context": art.background_context,
                 "summary_bullets": art.summary_bullets,
                 "key_figures": art.key_figures,
-                "why_it_matters": art.why_it_matters,
                 "fact_status": art.fact_status,
                 "relevant_mechanisms": art.relevant_mechanisms,
                 "cached_date": today,

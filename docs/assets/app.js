@@ -21,7 +21,6 @@
 
   function getUnifiedSections(r) {
     const s = r.sections || {};
-    // Backward compatibility with legacy reports that split power_sector + energy_sector
     const pe = s.power_energy
       ? s.power_energy
       : [].concat(s.power_sector || [], s.energy_sector || []);
@@ -40,7 +39,6 @@
       article.background_context,
       (article.key_figures || []).join(" "),
       (article.summary_bullets || []).join(" "),
-      article.why_it_matters,
       (article.relevant_mechanisms || []).join(" "),
     ]
       .join(" ")
@@ -60,7 +58,7 @@
     return `
       <article class="card">
         <div class="article-meta">
-          ${a.is_regulatory_order ? '<span class="badge reg">REGULATORY ORDER</span>' : ""}
+          ${a.is_regulatory_order ? '<span class="badge reg">POLICY / ORDER</span>' : ""}
           <span class="badge ${confirmed ? "confirmed" : ""}">${esc(a.fact_status || "Reported")}</span>
           <span>${esc(a.source_name)} · ${esc(a.reliability)} · ${esc(a.published_at)}</span>
         </div>
@@ -68,7 +66,6 @@
         ${a.background_context ? `<p class="context-p"><strong>Context:</strong> ${esc(a.background_context)}</p>` : ""}
         ${figures ? `<div class="figures-row"><strong>Key Figures:</strong> ${figures}</div>` : ""}
         <ul>${bullets}</ul>
-        <p style="margin:6px 0;font-size:13.5px;"><strong>Why it matters:</strong> ${esc(a.why_it_matters)}</p>
         <div style="margin:8px 0;">${mechs}</div>
         <a class="source-link" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer">Read original source →</a>
       </article>`;
@@ -85,25 +82,24 @@
     const pagesText = r.estimated_pages ? `~${r.estimated_pages}/${r.max_printable_pages || 10} pages` : "";
 
     metaEl.innerHTML = `
-      <span><strong>Date:</strong> ${esc(r.date)}</span>
+      <span><strong>Date:</strong> ${esc(r.date)} (D / D-1 Only)</span>
       <span><strong>Reading Time:</strong> ~${esc(r.reading_time_minutes)} min ${pagesText ? `(${esc(pagesText)})` : ""}</span>
       <span><strong>Stories:</strong> ${esc(c.total_curated)}</span>
-      <span><strong>Reg Orders:</strong> ${esc(c.regulatory_orders)}</span>
       <span><strong>Duplicates Removed:</strong> ${esc(c.duplicates_removed)}</span>
-      <span><a href="reports/${esc(r.date)}.html" target="_blank" rel="noopener" style="color:#1d4ed8;font-weight:600;">Printable 10-Page HTML →</a></span>`;
+      <span><a href="reports/${esc(r.date)}.html" target="_blank" rel="noopener" style="color:#1d4ed8;font-weight:600;">Printable Edition (≤10p) →</a></span>`;
 
     let html = "";
 
     if (currentFilter === "all" || currentFilter === "executive") {
       const exec = (r.executive_brief || []).filter(matchesQuery);
-      html += `<h2 class="section-heading">A. Executive Brief (${exec.length})</h2>`;
+      html += `<h2 class="section-heading">A. Top Headlines — D / D-1 (${exec.length})</h2>`;
       if (!exec.length) {
-        html += `<div class="card muted">No executive items match the current filter.</div>`;
+        html += `<div class="card muted">No headlines match the current filter.</div>`;
       } else {
         html += `<div class="card"><ol style="margin:0;padding-left:20px;">${exec
           .map(
             (a) =>
-              `<li style="margin-bottom:8px;"><a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer" style="color:#0f172a;font-weight:600;text-decoration:none;">${esc(a.title)}</a> <span class="muted" style="font-size:12px;">(${esc(a.source_name)})</span><div style="font-size:13px;color:#334155;">${esc(a.why_it_matters)}</div></li>`
+              `<li style="margin-bottom:8px;"><a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer" style="color:#0f172a;font-weight:600;text-decoration:none;">${esc(a.title)}</a> <span class="muted" style="font-size:12px;">(${esc(a.source_name)} · ${esc(a.published_at || "")})</span></li>`
           )
           .join("")}</ol></div>`;
       }
@@ -119,13 +115,13 @@
       if (currentFilter !== "all" && currentFilter !== key) continue;
       const items = (unified[key] || []).filter(matchesQuery);
       html += `<h2 class="section-heading ${cls}">${esc(title)} (${items.length})</h2>`;
-      html += items.length ? items.map(renderArticle).join("") : `<div class="card muted">No matching items in this section.</div>`;
+      html += items.length ? items.map(renderArticle).join("") : `<div class="card muted">No matching items in D / D-1 window.</div>`;
     }
 
     if (currentFilter === "all" || currentFilter === "regulatory") {
       const regs = (r.regulatory_orders || []).filter(matchesQuery);
-      html += `<h2 class="section-heading reg">CERC / CEA / MoP / MNRE Orders &amp; Consultations (${regs.length})</h2>`;
-      html += regs.length ? regs.map(renderArticle).join("") : `<div class="card muted">No matching regulatory orders today.</div>`;
+      html += `<h2 class="section-heading reg">Key Policy &amp; Regulatory News (${regs.length})</h2>`;
+      html += regs.length ? regs.map(renderArticle).join("") : `<div class="card muted">No matching policy/regulatory items in D / D-1 window.</div>`;
     }
 
     if (currentFilter === "all" || currentFilter === "watch") {
@@ -133,7 +129,7 @@
         if (!searchQuery) return true;
         return `${w.title} ${w.source} ${w.reason}`.toLowerCase().includes(searchQuery);
       });
-      html += `<h2 class="section-heading energy">E. What to Watch (${watches.length})</h2>`;
+      html += `<h2 class="section-heading energy">E. Upcoming Milestones &amp; Deadlines (${watches.length})</h2>`;
       html += `<div class="card"><ul style="margin:0;padding-left:18px;">${
         watches.length
           ? watches
@@ -142,7 +138,7 @@
                   `<li style="margin-bottom:7px;"><a href="${esc(w.url)}" target="_blank" rel="noopener noreferrer" style="color:#0f172a;font-weight:600;text-decoration:none;">${esc(w.title)}</a> <span class="muted" style="font-size:12px;">— ${esc(w.source)}</span><div style="font-size:12.5px;color:#475569;">${esc(w.reason)}</div></li>`
               )
               .join("")
-          : '<li class="muted">No matching upcoming milestones detected.</li>'
+          : '<li class="muted">No explicit upcoming milestones detected.</li>'
       }</ul></div>`;
     }
 
@@ -175,35 +171,18 @@
 
     const ai = r.ai_meta || {};
     quotaBox.innerHTML = `
-      <div><strong>AI Mode:</strong> ${esc(ai.mode === "gemini_free_tier" ? "Gemini Free Tier (" + ai.model + ")" : "Enhanced Extractive Fallback")}</div>
-      <div><strong>Daily API Reqs:</strong> ${esc(ai.daily_requests_total || 0)} / ${esc(ai.daily_requests_limit || 20)} (₹0 cap)</div>
-      ${ai.excerpts_enriched ? `<div><strong>Public Excerpts Enriched:</strong> ${esc(ai.excerpts_enriched)}</div>` : ""}
-      ${ai.articles_cached ? `<div><strong>Cache Hits:</strong> ${esc(ai.articles_cached)}</div>` : ""}
+      <div><strong>Summary Mode:</strong> ${esc(ai.mode === "gemini_free_tier" ? "Gemini Free Tier (" + ai.model + ")" : "Open-Source Extractive (₹0)")}</div>
+      <div><strong>Window:</strong> D / D-1 Only (IST)</div>
+      ${ai.daily_requests_total ? `<div><strong>Daily API Reqs:</strong> ${esc(ai.daily_requests_total)} / ${esc(ai.daily_requests_limit || 20)}</div>` : ""}
       <div class="muted" style="margin-top:4px;">${esc(ai.notice || "")}</div>`;
 
     const statuses = r.source_statuses || [];
     sourceList.innerHTML = statuses
       .map(
         (s) =>
-          `<li><span>${esc(s.source_name)}${s.used_fallback ? ' <small class="muted">(fallback)</small>' : ""}</span><span class="status-dot ${esc(s.status)}">${esc(s.status.toUpperCase())} (${esc(s.kept_entries)})</span></li>`
+          `<li><span>${esc(s.source_name)}${s.dropped_old ? ` <small class="muted">(-${esc(s.dropped_old)} old)</small>` : ""}</span><span class="status-dot ${esc(s.status)}">${esc(s.status.toUpperCase())} (${esc(s.kept_entries)})</span></li>`
       )
       .join("");
-  }
-
-  async function loadStatus() {
-    const emailBox = document.getElementById("email-status-box");
-    if (!emailBox) return;
-    try {
-      const res = await fetch("status.json?t=" + Date.now());
-      if (!res.ok) throw new Error("No status");
-      const st = await res.json();
-      const em = st.email_result || {};
-      const label = em.sent ? "Delivered" : em.skipped ? "Skipped" : "Pending / Failed";
-      const note = em.reason || (em.message_id ? "Message ID: " + em.message_id : "");
-      emailBox.innerHTML = `<div><strong>Gmail Delivery:</strong> ${esc(label)}</div><div class="muted" style="margin-top:3px;">${esc(note)}</div>`;
-    } catch {
-      emailBox.innerHTML = `<div><strong>Gmail Delivery:</strong> Unavailable</div>`;
-    }
   }
 
   async function loadReport(path) {
@@ -258,7 +237,6 @@
     renderReport();
   });
 
-  loadStatus();
   loadArchive();
   loadReport("reports/latest.json");
 })();

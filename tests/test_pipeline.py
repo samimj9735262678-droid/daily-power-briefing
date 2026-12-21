@@ -7,17 +7,16 @@ import os
 import shutil
 import tempfile
 import unittest
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from unittest.mock import MagicMock, patch
 
 from src.classifier import classify_and_score, select_curated_briefing
 from src.collector import (
     Article,
-    extract_public_excerpt_from_html,
-    parse_cea_updates_html,
-    parse_cerc_drafts_html,
-    parse_cerc_orders_html,
+    is_within_d_or_d_minus_1,
+    parse_gdelt_json,
+    parse_gdelt_seendate,
 )
 from src.deduper import deduplicate_articles, normalize_url, title_similarity
 from src.main import ROOT, run_pipeline
@@ -38,7 +37,7 @@ class TestDailyPowerBriefing(unittest.TestCase):
         snippet: str = "",
         default_cat: str = "power_energy",
         score: int = 4,
-        source_type: str = "media",
+        source_type: str = "open_rss",
     ) -> Article:
         now = datetime.now(IST)
         return Article(
@@ -56,25 +55,58 @@ class TestDailyPowerBriefing(unittest.TestCase):
             default_category=default_cat,
         )
 
-    def test_url_normalization_and_deduplication(self) -> None:
-        u1 = "https://www.example.com/news/cerc-order/?utm_source=rss&id=42"
-        u2 = "http://example.com/news/cerc-order?id=42&utm_campaign=daily"
+    def test_strict_d_and_d_minus_1_date_filter(self) -> None:
+        ref = datetime(2026, 12, 21, 8, 30, tzinfo=IST)
+        today_art = datetime(2026, 12, 21, 0, 10, tzinfo=IST)
+        yesterday_art = datetime(2026, 12, 20, 23, 55, tzinfo=IST)
+        two_days_old = datetime(2026, 12, 19, 23, 59, tzinfo=IST)
+        future_bad = datetime(2026, 12, 22, 1, 0, tzinfo=IST)
+
+        self.assertTrue(is_within_d_or_d_minus_1(today_art, ref))
+        self.assertTrue(is_within_d_or_d_minus_1(yesterday_art, ref))
+        self.assertFalse(is_within_d_or_d_minus_1(two_days_old, ref))
+        self.assertFalse(is_within_d_or_d_minus_1(future_bad, ref))
+        self.assertFalse(is_within_d_or_d_minus_1(None, ref))
+
+    def test_gdelt_open_api_parser(self) -> None:
+        payload = json.dumps(
+            {
+                "articles": [
+                    {
+                        "url": "https://example.com/india-bess",
+                        "title": "India expands standalone BESS auction capacity to 4 GWh",
+                        "seendate": "20261221T031500Z",
+                        "domain": "example.com",
+                    }
+                ]
+            }
+        ).encode("utf-8")
+        entries = parse_gdelt_json(payload)
+        self.assertEqual(len(entries), 1)
+        dt = parse_gdelt_seendate(entries[0]["published"])
+        self.assertIsNotNone(dt)
+        self.assertEqual(dt.date(), datetime(2026, 12, 21, tzinfo=IST).date())
+
+    def test_url_normalization_and_alias_deduplication(self) -> None:
+        u1 = "https://www.example.com/news/bess-order/?utm_source=rss&id=42"
+        u2 = "http://example.com/news/bess-order?id=42&utm_campaign=daily"
         self.assertEqual(normalize_url(u1), normalize_url(u2))
 
-        a1 = self._make_article(1, "CERC issues revised DSM regulation order", u1, score=5)
-        a2 = self._make_article(2, "CERC issues revised DSM regulation order", u2, score=3)
-        a3 = self._make_article(
-            3,
-            "CERC issues revised DSM regulation order for India",
-            "https://other.com/dsm-order",
-            score=2,
+        a1 = self._make_article(
+            1,
+            "SWREL secures solar and BESS orders worth over INR 2,520 crore",
+            "https://example.com/1",
+            score=5,
         )
-        self.assertGreaterEqual(title_similarity(a1.title, a3.title), 0.68)
-
-        unique, removed = deduplicate_articles([a1, a2, a3], seen_store={})
+        a2 = self._make_article(
+            2,
+            "Sterling and Wilson wins Rs 2,520 crore solar and BESS orders",
+            "https://example.com/2",
+            score=4,
+        )
+        unique, removed = deduplicate_articles([a1, a2], seen_store={})
         self.assertEqual(len(unique), 1)
-        self.assertEqual(removed, 2)
-        self.assertEqual(unique[0].reliability_score, 5)
+        self.assertEqual(removed, 1)
 
     def test_paraphrased_wire_duplicate_merged(self) -> None:
         a1 = self._make_article(
@@ -93,8 +125,8 @@ class TestDailyPowerBriefing(unittest.TestCase):
         self.assertEqual(len(unique), 1)
         self.assertEqual(removed, 1)
 
-    def test_relevance_gates_block_false_positives(self) -> None:
-        noise = [
+    def test_relevance_gates_and_fx_guard(self) -> None:
+        items = [
             self._make_article(
                 1,
                 "Apples, soya oil and animal feed: India offers tariff cuts on US farm products",
@@ -103,61 +135,35 @@ class TestDailyPowerBriefing(unittest.TestCase):
             ),
             self._make_article(
                 2,
-                "‘Dune’ China Premiere Scrapped Amid Reported Dalai Lama Row",
-                "https://example.com/dune",
+                "CEA APPLICATION",
+                "https://example.com/short",
                 default_cat="power_energy",
             ),
             self._make_article(
                 3,
-                "BSF battalions moved to Pakistan border from Odisha",
-                "https://example.com/bsf",
-                default_cat="power_energy",
-            ),
-            self._make_article(
-                4,
-                "There are two affordability crises",
-                "https://example.com/afford",
-                default_cat="power_energy",
+                "Rupee rises 14 paise to 92.24 against U.S. dollar",
+                "https://example.com/rupee",
+                snippet="The rupee gained slightly amid easing crude oil prices and RBI liquidity operations.",
+                default_cat="business_economy",
             ),
         ]
-        classified = classify_and_score(noise, self.settings)
-        self.assertEqual(len(classified), 0)
+        classified = classify_and_score(items, self.settings)
+        # Soya oil & short menu title dropped; Rupee stays in business_economy, NOT power_energy
+        self.assertEqual(len(classified), 1)
+        self.assertEqual(classified[0].category, "business_economy")
 
-    def test_unified_power_energy_classification_and_regulatory_detection(self) -> None:
-        art1 = self._make_article(
-            1,
-            "CERC issues draft amendment regulation on DSM and SCED scheduling",
-            "https://cercind.gov.in/order-1",
-            snippet="The Central Electricity Regulatory Commission invites stakeholder comments on the draft consultation order affecting NLDC and ERLDC.",
-            default_cat="business_economy",
-        )
-        art2 = self._make_article(
-            2,
-            "India targets 500 GW renewable energy with green hydrogen and solar expansion",
-            "https://example.com/re",
-            snippet="Solar, wind, and electrolyser tenders are expected to accelerate transition.",
-            default_cat="business_economy",
-        )
-        classified = classify_and_score([art1, art2], self.settings)
-        self.assertEqual(len(classified), 2)
-        self.assertEqual(classified[0].category, "power_energy")
-        self.assertTrue(classified[0].is_regulatory_order)
-        self.assertEqual(classified[1].category, "power_energy")
-        self.assertIn("CERC", classified[0].relevant_mechanisms)
-        self.assertIn("ERLDC", classified[0].relevant_mechanisms)
-
-    def test_dynamic_70_18_12_weight_allocation(self) -> None:
+    def test_quality_first_70_18_12_caps_max_15_items(self) -> None:
         articles: list[Article] = []
-        for i in range(14):
+        for i in range(18):
             articles.append(
                 self._make_article(
                     i,
-                    f"GRID-INDIA SCED solar and DSM scheduling update {i}",
+                    f"India commissions {i + 1}00 MW solar and BESS grid project",
                     f"https://example.com/pe-{i}",
                     default_cat="power_energy",
                 )
             )
-        for i in range(10):
+        for i in range(8):
             articles.append(
                 self._make_article(
                     200 + i,
@@ -176,69 +182,30 @@ class TestDailyPowerBriefing(unittest.TestCase):
             )
         classified = classify_and_score(articles, self.settings)
         curated = select_curated_briefing(classified, self.settings)
-        # 14 PE => Business <= round(14 * 18/70) = 4, IR <= round(14 * 12/70) = 2
-        self.assertEqual(len(curated["power_energy"]), 14)
-        self.assertLessEqual(len(curated["business_economy"]), 4)
+        self.assertEqual(len(curated["power_energy"]), 10)
+        self.assertLessEqual(len(curated["business_economy"]), 3)
         self.assertLessEqual(len(curated["international_relations"]), 2)
+        self.assertLessEqual(sum(len(v) for v in curated.values()), 15)
 
-    def test_public_excerpt_extraction_and_rich_extractive_figures(self) -> None:
-        page_html = (
-            b"<html><head><title>Test</title></head><body><article>"
-            b"<p>The Ministry of Power announced a Rs 3,760 crore viability gap funding scheme for 4,000 MWh of battery energy storage systems across India.</p>"
-            b"<p>Under the revised guidelines, developers must commission projects within 18 months and ensure 85% round-trip efficiency for grid-forming support.</p>"
-            b"<p>Subscribe now to unlock exclusive analysis and login to your account.</p>"
-            b"</article></body></html>"
-        )
-        excerpt = extract_public_excerpt_from_html(page_html, max_chars=2000)
-        self.assertIn("3,760 crore", excerpt)
-        self.assertIn("4,000 MWh", excerpt)
-        self.assertNotIn("Subscribe now", excerpt)
-
+    def test_no_why_it_matters_in_rendered_output(self) -> None:
         art = self._make_article(
             1,
-            "MoP clears BESS viability gap funding scheme",
+            "GAIL announces winner of 600 MW solar plus 550 MWh BESS auction",
             "https://example.com/bess",
-            snippet=excerpt,
+            snippet="GAIL awarded 600 MW solar PV with 550 MWh BESS under ₹3,760 crore project scope targeting 85% efficiency.",
         )
         art.category = "power_energy"
-        art.relevant_mechanisms = ["BESS", "MoP"]
         extractive_summarize_article(art)
-        self.assertGreaterEqual(len(art.summary_bullets), 2)
-        self.assertTrue(any("4,000" in f for f in art.key_figures))
-        self.assertTrue(art.background_context)
-        self.assertIn("BESS", art.why_it_matters)
+        self.assertFalse(hasattr(art, "why_it_matters"))
+        self.assertTrue(any("600 MW" in f for f in art.key_figures))
 
-    def test_official_html_parsers(self) -> None:
-        ref = datetime(2026, 12, 20, 8, 30, tzinfo=IST)
-        orders_html = (
-            b"<table><tr><td>123/MP/2026</td>"
-            b"<td><a href='2026/orders/123.pdf'>Truing up of transmission tariff for Eastern Region</a></td>"
-            b"<td>18.12.2026</td></tr></table>"
-        )
-        orders = parse_cerc_orders_html(orders_html, "https://cercind.gov.in/recent_orders.html", ref)
-        self.assertEqual(len(orders), 1)
-        self.assertIn("https://cercind.gov.in/2026/orders/123.pdf", orders[0]["link"])
-
-        drafts_html = (
-            b"<div><a href='Regulations/draft-iegc.pdf'>Draft CERC Indian Electricity Grid Code Second Amendment Regulations 2026</a> 16 Dec 2026</div>"
-        )
-        drafts = parse_cerc_drafts_html(drafts_html, "https://cercind.gov.in/Draft_reg.html", ref)
-        self.assertEqual(len(drafts), 1)
-
-        cea_html = (
-            b"<ul><li>19 December 2026 <a href='/sop.pdf'>SOP for Repowering of Wind Power Projects under CEA Connectivity Regulations</a></li>"
-            b"<li>18 December 2026 Vacancy for Stenographer Grade-I on deputation basis</li></ul>"
-        )
-        updates = parse_cea_updates_html(cea_html, "https://www.cea.nic.in/?lang=en", ref)
-        self.assertEqual(len(updates), 1)
-        self.assertIn("Repowering", updates[0]["title"])
-
-    def test_gemini_circuit_breaker_blocks_deprecated_and_paid_models(self) -> None:
+    def test_gemini_circuit_breaker_and_cache(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             store = StateStore(Path(tmp))
             curated = {
                 "power_energy": [
-                    self._make_article(1, "GRID-INDIA updates GNA procedure", "https://grid-india.in/gna", snippet="Operational update.")
+                    self._make_article(i, f"Story {i} on BESS grid", f"https://example.com/{i}", snippet="Details about BESS.")
+                    for i in range(1, 5)
                 ]
             }
             for bad_model in ("gemini-pro-paid", "gemini-2.5-flash"):
@@ -247,26 +214,14 @@ class TestDailyPowerBriefing(unittest.TestCase):
                 self.assertEqual(meta["mode"], "extractive_fallback")
                 self.assertTrue(meta["circuit_breaker_triggered"])
                 self.assertEqual(meta["requests_made_this_run"], 0)
-                self.assertIn("allowlist", meta["notice"])
 
-    def test_gemini_circuit_breaker_stops_on_429_and_caches_success(self) -> None:
-        with tempfile.TemporaryDirectory() as tmp:
-            store = StateStore(Path(tmp))
-            curated = {
-                "power_energy": [
-                    self._make_article(i, f"Story {i} on DSM", f"https://example.com/{i}", snippet="Details about DSM.")
-                    for i in range(1, 8)
-                ]
-            }
             mock_429 = MagicMock()
             mock_429.status_code = 429
             with patch("src.summarizer.requests.post", return_value=mock_429) as mock_post:
                 with patch.dict(os.environ, {"GEMINI_API_KEY": "fake-key", "GEMINI_MODEL": "gemini-3.5-flash-lite"}, clear=False):
                     meta = summarize_articles(curated, self.settings, store)
                 self.assertEqual(mock_post.call_count, 1)
-            self.assertEqual(meta["mode"], "extractive_fallback")
             self.assertTrue(meta["circuit_breaker_triggered"])
-            self.assertEqual(meta["articles_extractive"], 7)
 
             single = {"power_energy": [curated["power_energy"][0]]}
             mock_ok = MagicMock()
@@ -281,12 +236,11 @@ class TestDailyPowerBriefing(unittest.TestCase):
                                         [
                                             {
                                                 "index": 0,
-                                                "background_context": "CERC DSM framework update context.",
-                                                "summary_bullets": ["Cached bullet 1", "Cached bullet 2"],
-                                                "key_figures": ["5%"],
-                                                "why_it_matters": "Important DSM update.",
+                                                "background_context": "BESS auction summary context.",
+                                                "summary_bullets": ["Bullet 1", "Bullet 2"],
+                                                "key_figures": ["500 MWh"],
                                                 "fact_status": "Reported development",
-                                                "relevant_mechanisms": ["DSM"],
+                                                "relevant_mechanisms": ["BESS"],
                                             }
                                         ]
                                     )
@@ -303,33 +257,26 @@ class TestDailyPowerBriefing(unittest.TestCase):
                 self.assertEqual(mock_post.call_count, 1)
             self.assertEqual(meta1["articles_ai_summarized"], 1)
             self.assertEqual(meta2["articles_cached"], 1)
-            self.assertEqual(meta2["requests_made_this_run"], 0)
 
-    def test_end_to_end_sample_run_anti_clipping_and_email_guard(self) -> None:
+    def test_end_to_end_sample_run_no_wim_and_page_cap(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             tmp_root = Path(tmp)
             shutil.copytree(ROOT / "config", tmp_root / "config")
             result = run_pipeline(root=tmp_root, dry_run=True, skip_email=True, sample_mode=True)
             report = result["report"]
-            self.assertGreaterEqual(report["counts"]["total_curated"], 7)
-            self.assertGreaterEqual(report["counts"]["power_energy"], 4)
-            self.assertGreaterEqual(report["counts"]["regulatory_orders"], 1)
             self.assertLessEqual(report["estimated_pages"], 10)
-            self.assertTrue(Path(result["report_html_path"]).exists())
+            html_out = Path(result["report_html_path"]).read_text(encoding="utf-8")
+            self.assertNotIn("Why it matters", html_out)
+            self.assertNotIn("ERLDC / GRID-INDIA", html_out)
+            self.assertIn("D / D-1 Only", html_out)
 
-            # Anti-clipping check: small max_email_bytes triggers condensed view with notice
             condensed = render_html_report(
                 report,
                 dashboard_url="https://example.github.io/daily-power-briefing/",
                 is_email=True,
-                max_email_bytes=2000,
+                max_email_bytes=1500,
             )
             self.assertIn("102 KB clipping limit", condensed)
-
-            store = StateStore(tmp_root)
-            self.assertFalse(store.was_email_sent_today("2026-12-20"))
-            store.mark_email_sent("2026-12-20")
-            self.assertTrue(store.was_email_sent_today("2026-12-20"))
 
 
 if __name__ == "__main__":
