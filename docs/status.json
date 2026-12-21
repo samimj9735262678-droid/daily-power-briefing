@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-21 01:05 IST",
+  "last_successful_run": "2026-12-21 15:16 IST",
   "ai_meta": {
     "mode": "extractive_fallback",
     "model": null,
@@ -8,15 +8,15 @@
     "daily_requests_limit": 20,
     "articles_ai_summarized": 0,
     "articles_cached": 0,
-    "articles_extractive": 21,
+    "articles_extractive": 30,
     "circuit_breaker_triggered": false,
     "notice": "No GEMINI_API_KEY configured; used enhanced zero-cost extractive summaries.",
-    "excerpts_enriched": 0
+    "excerpts_enriched": 13
   },
   "email_result": {
     "sent": false,
     "skipped": true,
-    "reason": "Skipped by flag."
+    "reason": "Missing one or more Gmail OAuth secrets (GMAIL_CLIENT_ID, GMAIL_CLIENT_SECRET, GMAIL_REFRESH_TOKEN, GMAIL_RECIPIENT_EMAIL)."
   },
   "source_statuses": [
     {
@@ -35,7 +35,7 @@
       "reliability": "Tier 1 (Official Regulator)",
       "status": "ok",
       "fetched_entries": 30,
-      "kept_entries": 16,
+      "kept_entries": 17,
       "used_fallback": false,
       "error": null
     },
@@ -54,8 +54,8 @@
       "source_name": "CEA – Official Updates & Guidelines",
       "reliability": "Tier 1 (Official Authority)",
       "status": "ok",
-      "fetched_entries": 16,
-      "kept_entries": 15,
+      "fetched_entries": 18,
+      "kept_entries": 17,
       "used_fallback": true,
       "error": "Fallback used (HTTPSConnectionPool(host='www.cea.nic.in', port=443): Max retries exceeded with url: /?lang=en (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] cer)"
     },
@@ -84,8 +84,8 @@
       "source_name": "India Grid Security, BESS & Transmission",
       "reliability": "Tier 2 (Specialist)",
       "status": "ok",
-      "fetched_entries": 38,
-      "kept_entries": 12,
+      "fetched_entries": 40,
+      "kept_entries": 30,
       "used_fallback": false,
       "error": null
     },
@@ -95,7 +95,7 @@
       "reliability": "Tier 2 (Indian Specialist)",
       "status": "ok",
       "fetched_entries": 20,
-      "kept_entries": 0,
+      "kept_entries": 4,
       "used_fallback": false,
       "error": null
     },
@@ -105,7 +105,7 @@
       "reliability": "Tier 2 (Specialist)",
       "status": "ok",
       "fetched_entries": 10,
-      "kept_entries": 0,
+      "kept_entries": 9,
       "used_fallback": false,
       "error": null
     },
@@ -115,7 +115,7 @@
       "reliability": "Tier 2 (Specialist)",
       "status": "ok",
       "fetched_entries": 10,
-      "kept_entries": 0,
+      "kept_entries": 5,
       "used_fallback": false,
       "error": null
     },
@@ -125,7 +125,7 @@
       "reliability": "Tier 2 (Indian Specialist)",
       "status": "ok",
       "fetched_entries": 20,
-      "kept_entries": 2,
+      "kept_entries": 3,
       "used_fallback": false,
       "error": null
     },
@@ -135,7 +135,7 @@
       "reliability": "Tier 2 (Indian Specialist)",
       "status": "ok",
       "fetched_entries": 20,
-      "kept_entries": 3,
+      "kept_entries": 5,
       "used_fallback": false,
       "error": null
     },
@@ -154,8 +154,8 @@
       "source_name": "IEA (International Energy Agency)",
       "reliability": "Tier 1 (Multilateral)",
       "status": "ok",
-      "fetched_entries": 54,
-      "kept_entries": 28,
+      "fetched_entries": 57,
+      "kept_entries": 29,
       "used_fallback": true,
       "error": "Fallback used (HTTP 403)"
     },
@@ -175,7 +175,7 @@
       "reliability": "Tier 1 (Financial & National Dailies)",
       "status": "ok",
       "fetched_entries": 100,
-      "kept_entries": 3,
+      "kept_entries": 6,
       "used_fallback": false,
       "error": null
     },
@@ -185,7 +185,7 @@
       "reliability": "Tier 1 (National Daily)",
       "status": "ok",
       "fetched_entries": 60,
-      "kept_entries": 6,
+      "kept_entries": 5,
       "used_fallback": false,
       "error": null
     },
@@ -195,7 +195,7 @@
       "reliability": "Tier 2 (Financial Daily)",
       "status": "ok",
       "fetched_entries": 35,
-      "kept_entries": 5,
+      "kept_entries": 8,
       "used_fallback": false,
       "error": null
     },
@@ -205,7 +205,7 @@
       "reliability": "Tier 1 (National Daily)",
       "status": "ok",
       "fetched_entries": 60,
-      "kept_entries": 36,
+      "kept_entries": 39,
       "used_fallback": false,
       "error": null
     },
@@ -214,8 +214,8 @@
       "source_name": "BBC News – World",
       "reliability": "Tier 1 (International)",
       "status": "ok",
-      "fetched_entries": 22,
-      "kept_entries": 17,
+      "fetched_entries": 25,
+      "kept_entries": 19,
       "used_fallback": false,
       "error": null
     },
@@ -225,7 +225,7 @@
       "reliability": "Tier 2 (International)",
       "status": "ok",
       "fetched_entries": 30,
-      "kept_entries": 2,
+      "kept_entries": 3,
       "used_fallback": false,
       "error": null
     },
@@ -251,13 +251,13 @@
     }
   ],
   "counts": {
-    "total_curated": 21,
-    "power_energy": 16,
-    "regulatory_orders": 4,
-    "business_economy": 4,
-    "international_relations": 1,
-    "total_fetched": 295,
-    "duplicates_removed": 266,
+    "total_curated": 30,
+    "power_energy": 21,
+    "regulatory_orders": 6,
+    "business_economy": 5,
+    "international_relations": 4,
+    "total_fetched": 349,
+    "duplicates_removed": 179,
     "sources_ok": 23,
     "sources_total": 23
   }
