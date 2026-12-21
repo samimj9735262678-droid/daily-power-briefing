@@ -119,54 +119,66 @@ def classify_and_score(articles: list[Article], settings: dict[str, Any]) -> lis
     kept: list[Article] = []
 
     for art in articles:
+        # Drop short/generic/menu titles (e.g. "CEA APPLICATION")
+        if len(art.title.strip().split()) < 4:
+            continue
+
+        title_low = art.title.lower()
         combined = f"{art.title} {art.raw_snippet}".lower()
 
         if _has_exclusion(combined, ENERGY_EXCLUSION_PATTERNS):
             continue
 
+        # Weight headline matches higher than body snippet matches so a passing mention
+        # of "crude oil" in a rupee/Sensex story doesn't misclassify it as Power & Energy.
         raw_scores: dict[str, float] = {k: 0.0 for k in CATEGORY_KEYWORDS}
+        title_scores: dict[str, float] = {k: 0.0 for k in CATEGORY_KEYWORDS}
         for cat, kw_list in CATEGORY_KEYWORDS.items():
             for kw, weight in kw_list:
-                if _keyword_matches(combined, kw):
-                    raw_scores[cat] += weight
+                if _keyword_matches(title_low, kw):
+                    title_scores[cat] += weight * 1.4
+                    raw_scores[cat] += weight * 1.4
+                elif _keyword_matches(combined, kw):
+                    raw_scores[cat] += weight * 0.85
 
         if _has_exclusion(combined, POWER_NEGATIVE_PATTERNS):
             raw_scores["power_energy"] = 0.0
+            title_scores["power_energy"] = 0.0
 
-        # Map legacy default categories cleanly if present
+        # FX/stock headline guard: keep in business_economy unless headline itself is energy-related
+        if re.search(r"\b(rupee|sensex|nifty|stock markets?|gold|ipo|bond yield)\b", title_low) and title_scores["power_energy"] < 4.0:
+            raw_scores["power_energy"] = min(raw_scores["power_energy"], 1.5)
+
         default_cat = art.default_category
         if default_cat in ("power_sector", "energy_sector"):
             default_cat = "power_energy"
 
         prior_scores = dict(raw_scores)
         if default_cat == "power_energy":
-            if raw_scores["power_energy"] > 0 or art.source_type == "official":
-                prior_scores["power_energy"] += 2.2
+            if raw_scores["power_energy"] > 0:
+                prior_scores["power_energy"] += 2.0
         elif default_cat in prior_scores:
             prior_scores[default_cat] += 1.6
 
         best_cat = max(prior_scores.items(), key=lambda kv: kv[1])[0]
         best_raw = raw_scores[best_cat]
 
-        # Mandatory relevance gate
-        if best_cat == "power_energy" and best_raw < 2.5 and art.source_type != "official":
+        # Mandatory relevance gates — prioritize quality & importance over count
+        if best_cat == "power_energy" and best_raw < 3.2:
             alt_cat = max(("business_economy", "international_relations"), key=lambda c: raw_scores[c])
-            if raw_scores[alt_cat] >= 2.5:
+            if raw_scores[alt_cat] >= 3.0:
                 best_cat = alt_cat
                 best_raw = raw_scores[alt_cat]
             else:
                 continue
-        elif best_raw < 1.8 and art.source_type != "official":
+        elif best_raw < 2.8:
             continue
 
         art.category = best_cat
 
         reg_hits = sum(1 for pat in REGULATORY_PATTERNS if re.search(pat, combined))
         has_reg_body = any(_keyword_matches(combined, k) for k in REGULATORY_BODY_TOKENS)
-        art.is_regulatory_order = (
-            best_cat == "power_energy"
-            and (art.source_id in ("cerc_recent_orders", "cerc_draft_regulations", "cea_updates") or (reg_hits >= 2 and has_reg_body))
-        )
+        art.is_regulatory_order = best_cat == "power_energy" and reg_hits >= 2 and has_reg_body
 
         found_mechs: list[str] = []
         for mech in MECHANISM_KEYWORDS:
@@ -176,14 +188,14 @@ def classify_and_score(articles: list[Article], settings: dict[str, Any]) -> lis
         art.tags = list(found_mechs[:4])
 
         cat_weight_bonus = float(weights_cfg.get(best_cat, {}).get("weight_percent", 12)) / 25.0
-        reg_bonus = 7.0 if art.is_regulatory_order else 0.0
-        # Slight extra lift for core Indian grid-ops & market items inside the unified 70% bucket
-        erldc_bonus = 4.5 if any(
+        reg_bonus = 5.0 if art.is_regulatory_order else 0.0
+        snippet_bonus = 1.5 if len(art.raw_snippet) >= 160 else 0.0
+        erldc_bonus = 4.0 if any(
             _keyword_matches(combined, k)
-            for k in ("erldc", "eastern region", "nldc", "grid-india", "dsm", "sced", "scuc", "gna", "tgna", "noar", "iegc", "cerc", "cea", "bess", "rtm", "dam")
+            for k in ("erldc", "nldc", "grid-india", "dsm", "sced", "scuc", "gna", "tgna", "noar", "iegc", "cerc", "cea", "bess", "rtm", "dam", "hvdc", "discom", "ntpc", "powergrid")
         ) else 0.0
         art.priority_score = round(
-            best_raw + (art.reliability_score * 1.4) + cat_weight_bonus + reg_bonus + erldc_bonus,
+            best_raw + (art.reliability_score * 1.4) + cat_weight_bonus + reg_bonus + erldc_bonus + snippet_bonus,
             2,
         )
         kept.append(art)
@@ -195,7 +207,7 @@ def select_curated_briefing(
     articles: list[Article],
     settings: dict[str, Any],
 ) -> dict[str, list[Article]]:
-    """Select top relevant items per category enforcing 70 / 18 / 12 weight allocation."""
+    """Select top important items per category enforcing 70 / 18 / 12 weight allocation (max 15 total)."""
     weights_cfg = settings.get("category_weights", {})
     ordered_cats = ("power_energy", "business_economy", "international_relations")
     buckets: dict[str, list[Article]] = {c: [] for c in ordered_cats}
@@ -204,9 +216,9 @@ def select_curated_briefing(
         buckets.setdefault(cat, []).append(art)
 
     for cat in buckets:
-        buckets[cat].sort(key=lambda a: (a.is_regulatory_order, a.priority_score, a.published_ts), reverse=True)
+        buckets[cat].sort(key=lambda a: (a.priority_score, a.is_regulatory_order, a.published_ts), reverse=True)
 
-    pe_cap = int(weights_cfg.get("power_energy", {}).get("max_items", 21))
+    pe_cap = int(weights_cfg.get("power_energy", {}).get("max_items", 10))
     pe_selected = buckets.get("power_energy", [])[:pe_cap]
     pe_count = len(pe_selected)
 
@@ -215,9 +227,9 @@ def select_curated_briefing(
         ("business_economy", 18.0 / 70.0),
         ("international_relations", 12.0 / 70.0),
     ):
-        cfg_cap = int(weights_cfg.get(cat, {}).get("max_items", 5))
+        cfg_cap = int(weights_cfg.get(cat, {}).get("max_items", 3))
         if pe_count >= 5:
-            dynamic_cap = max(2, min(cfg_cap, round(pe_count * ratio)))
+            dynamic_cap = max(1, min(cfg_cap, round(pe_count * ratio)))
         else:
             dynamic_cap = cfg_cap
         curated[cat] = buckets.get(cat, [])[:dynamic_cap]

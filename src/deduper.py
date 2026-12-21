@@ -51,7 +51,21 @@ CANON_TOKENS = {
     "cuts": "reduce",
     "slashes": "reduce",
     "extends": "extend",
+    "secures": "win",
+    "wins": "win",
+    "bags": "win",
+    "inr": "rs",
+    "rupees": "rs",
+    "pgcil": "powergrid",
+    "cil": "coalindia",
 }
+
+PHRASE_ALIASES = [
+    (re.compile(r"\bsterling\s+and\s+wilson(?:\s+renewable(?:\s+energy)?)?\b"), "swrel"),
+    (re.compile(r"\bpower\s+grid\s+corporation(?:\s+of\s+india)?\b"), "powergrid"),
+    (re.compile(r"\bcoal\s+india(?:\s+limited)?\b"), "coalindia"),
+    (re.compile(r"\bbattery\s+energy\s+storage(?:\s+systems?)?\b"), "bess"),
+]
 
 
 def normalize_url(url: str) -> str:
@@ -74,7 +88,10 @@ def url_hash(url: str) -> str:
 
 
 def normalize_title(title: str) -> str:
-    cleaned = re.sub(r"[^a-z0-9\s]", " ", title.lower())
+    low = title.lower()
+    for pat, repl in PHRASE_ALIASES:
+        low = pat.sub(repl, low)
+    cleaned = re.sub(r"[^a-z0-9\s]", " ", low)
     tokens = []
     for t in cleaned.split():
         if not t:

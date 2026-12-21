@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Daily Power &amp; Energy Intelligence Dashboard</title>
+  <title>Daily Power &amp; Energy Briefing (D / D-1 Only)</title>
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
   <header class="topbar">
     <div class="topbar-inner">
       <div>
-        <div class="eyebrow">ZERO-COST CLOUD INTELLIGENCE · 08:30 AM IST</div>
+        <div class="eyebrow">FREE OPEN-SOURCE NEWS · D / D-1 ONLY · 08:30 AM IST</div>
         <h1>Daily Power &amp; Energy Briefing</h1>
       </div>
       <div class="topbar-actions">
@@ -23,18 +23,18 @@
   <main class="container">
     <section class="controls">
       <div class="search-wrap">
-        <input type="search" id="search-input" placeholder="Search headlines, CERC, GNA, DSM, BESS, solar, hydrogen, LNG…" />
+        <input type="search" id="search-input" placeholder="Search headlines, BESS, solar, hydro, thermal, wind, hydrogen, LNG…" />
       </div>
       <div class="meta-bar" id="brief-meta"></div>
       <div class="share-bar-wrap" id="share-bar" aria-label="Category coverage breakdown"></div>
       <nav class="cat-nav" id="cat-nav" aria-label="Category filter">
         <button class="chip active" data-filter="all">All Sections</button>
-        <button class="chip" data-filter="executive">Executive Brief</button>
+        <button class="chip" data-filter="executive">Top Headlines</button>
         <button class="chip" data-filter="power_energy">Power &amp; Energy (70%)</button>
-        <button class="chip" data-filter="regulatory">CERC/CEA/MoP Orders</button>
+        <button class="chip" data-filter="regulatory">Policy / Orders</button>
         <button class="chip" data-filter="business_economy">Business (18%)</button>
         <button class="chip" data-filter="international_relations">IR (12%)</button>
-        <button class="chip" data-filter="watch">What to Watch</button>
+        <button class="chip" data-filter="watch">Upcoming Milestones</button>
       </nav>
     </section>
 
@@ -52,9 +52,8 @@
         </div>
 
         <div class="panel">
-          <h3>Source Health, Email &amp; Cost Guard</h3>
+          <h3>Open-Source Feed Health &amp; Status</h3>
           <div id="ai-quota-box" class="quota-box">Loading…</div>
-          <div id="email-status-box" class="quota-box">Checking email status…</div>
           <ul class="source-list" id="source-list">
             <li class="muted">Loading sources…</li>
           </ul>
@@ -64,7 +63,7 @@
   </main>
 
   <footer class="footer">
-    Hosted free on GitHub Pages · Automated via GitHub Actions (08:30 AM IST target / 02:50 UTC trigger) · Strict ₹0/month Gemini API Spend Cap
+    Hosted free on GitHub Pages · Open RSS + GDELT API · Strictly D / D-1 (IST) · Max 10 Printable Pages · Auto 08:30 AM IST &amp; On-Request
   </footer>
 
   <script src="assets/app.js"></script>

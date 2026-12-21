@@ -10,7 +10,7 @@ from pathlib import Path
 from typing import Any
 
 from .classifier import classify_and_score, select_curated_briefing
-from .collector import Article, collect_from_sources, enrich_articles_with_public_excerpts
+from .collector import Article, collect_from_sources
 from .deduper import deduplicate_articles, record_seen_articles
 from .mailer import send_daily_email
 from .renderer import build_report_json, render_html_report, render_plain_text_email
@@ -27,56 +27,53 @@ def _load_sample_articles(ref_dt: datetime) -> tuple[list[Article], list[dict[st
     articles = [
         Article(
             article_id="sample-1",
-            title="CERC issues draft amendment to Deviation Settlement Mechanism (DSM) regulations for FY27",
-            url="https://cercind.gov.in/sample-dsm-draft-amendment-2026",
-            source_id="cerc_draft_regulations",
-            source_name="CERC – Draft Regulations & Consultations",
-            source_type="official",
-            reliability="Tier 1 (Official Regulator)",
+            title="India sets phased 60% local content target for HVDC transmission substations",
+            url="https://energy.economictimes.indiatimes.com/sample-hvdc-local-content-2026",
+            source_id="et_energyworld_power",
+            source_name="ET Energyworld – Power",
+            source_type="open_rss",
+            reliability="Tier 1 (Indian Specialist, Free)",
             reliability_score=5,
             published_at=pub,
             published_ts=ts - 3600,
             raw_snippet=(
-                "The Central Electricity Regulatory Commission (CERC) released a draft consultation paper proposing "
-                "revised frequency-linked DSM pricing bands to strengthen grid security during peak renewable ramping hours. "
-                "Under the draft, tightened deviation caps of 5% to 10% are proposed for wind and solar pooling stations above 100 MW. "
-                "Stakeholders, including NLDC, RLDCs, SLDCs, and generators, are invited to submit written comments before the public hearing deadline."
+                "The Power Ministry introduced a phased roadmap raising domestic manufacturing requirements for HVDC converter valves, "
+                "transformers, and control systems to 60% by FY29. Transmission developers including POWERGRID and private bidders "
+                "must comply across upcoming inter-state corridors exceeding ₹40,000 crore."
             ),
             default_category="power_energy",
         ),
         Article(
             article_id="sample-2",
-            title="GRID-INDIA reports record evening solar-ramp management across Eastern and Northern grids",
-            url="https://grid-india.in/sample-evening-ramp-report-2026",
-            source_id="pib_power",
-            source_name="PIB India – Power & MNRE",
-            source_type="official",
-            reliability="Tier 1 (Official)",
+            title="GAIL awards 600 MW solar plus 550 MWh battery energy storage auction",
+            url="https://www.mercomindia.com/sample-gail-solar-bess-2026",
+            source_id="mercom_india",
+            source_name="Mercom India",
+            source_type="open_rss",
+            reliability="Tier 1 (Indian Specialist, Free)",
             reliability_score=5,
             published_at=pub,
             published_ts=ts - 7200,
             raw_snippet=(
-                "NLDC and regional load despatch centres including ERLDC coordinated SCED optimization, ancillary services (SRAS/TRAS), "
-                "and hydro reserves to absorb sharp evening ramps exceeding 42 GW while maintaining grid frequency close to 50.00 Hz. "
-                "Peak demand met reached 252 GW across the national grid with zero unscheduled load shedding in Eastern Region corridors."
+                "GAIL announced winning bids for 600 MW of solar PV paired with 550 MWh standalone battery energy storage systems (BESS) "
+                "for round-the-clock industrial power supply. Projects must achieve commissioning within 24 months with 85% round-trip efficiency."
             ),
             default_category="power_energy",
         ),
         Article(
             article_id="sample-3",
-            title="India adds 4.2 GWh standalone BESS tenders under VGF scheme with grid-forming requirements",
-            url="https://mercomindia.com/sample-bess-vgf-tenders-2026",
-            source_id="mercom_india",
-            source_name="Mercom India",
-            source_type="specialist",
-            reliability="Tier 2 (Specialist)",
-            reliability_score=4,
+            title="India adds 4.2 GWh standalone BESS tenders with grid-forming inverter specs",
+            url="https://www.pv-magazine-india.com/sample-bess-tenders-2026",
+            source_id="pv_magazine_india",
+            source_name="PV Magazine India",
+            source_type="open_rss",
+            reliability="Tier 1 (Indian Specialist, Free)",
+            reliability_score=5,
             published_at=pub,
             published_ts=ts - 10800,
             raw_snippet=(
                 "New battery energy storage system tenders backed by ₹3,760 crore viability gap funding specify two-hour peak shifting "
-                "and ancillary support to ease transmission congestion and strengthen DISCOM peak-hour adequacy. "
-                "Bidders must deliver round-trip efficiency above 85% and grid-forming inverter compliance for frequency stability."
+                "and frequency support to ease evening congestion across western and southern corridors."
             ),
             default_category="power_energy",
         ),
@@ -86,33 +83,31 @@ def _load_sample_articles(ref_dt: datetime) -> tuple[list[Article], list[dict[st
             url="https://energy.economictimes.indiatimes.com/sample-iex-rtm-2026",
             source_id="et_energyworld_power",
             source_name="ET Energyworld – Power",
-            source_type="specialist",
-            reliability="Tier 2 (Indian Specialist)",
-            reliability_score=4,
+            source_type="open_rss",
+            reliability="Tier 1 (Indian Specialist, Free)",
+            reliability_score=5,
             published_at=pub,
             published_ts=ts - 14400,
             raw_snippet=(
                 "Increased participation through NOAR and TGNA open-access windows pushed RTM clearing volumes higher by 19% year-on-year, "
-                "while Day-Ahead Market (DAM) prices softened during solar midday hours near ₹2.80 per unit. "
-                "Evening peak clearing rates stayed elevated between ₹7.50 and ₹10.00 per kWh due to thermal constraints."
+                "while Day-Ahead Market (DAM) prices softened during solar midday hours near ₹2.80 per unit."
             ),
             default_category="power_energy",
         ),
         Article(
             article_id="sample-5",
-            title="IEA highlights surging global green hydrogen electrolyser costs alongside solar surplus",
-            url="https://iea.org/sample-hydrogen-solar-2026",
-            source_id="iea_news",
-            source_name="IEA (International Energy Agency)",
-            source_type="official",
-            reliability="Tier 1 (Multilateral)",
+            title="Global offshore wind and grid storage investments reach record high in 2026",
+            url="https://www.theguardian.com/environment/sample-wind-storage-2026",
+            source_id="guardian_energy",
+            source_name="The Guardian – Energy",
+            source_type="open_rss",
+            reliability="Tier 1 (International, No Paywall)",
             reliability_score=5,
             published_at=pub,
             published_ts=ts - 18000,
             raw_snippet=(
-                "The International Energy Agency noted that record solar PV additions exceeding 500 GW globally are lowering daytime wholesale tariffs, "
-                "even as financing costs and equipment lead times temper near-term green hydrogen project final investment decisions. "
-                "India remains among the top markets targeting competitive domestic electrolyser manufacturing under SIGHT incentives."
+                "Grid-scale battery deployment and offshore wind additions hit new global records in 2026, helping utilities stabilize "
+                "renewable-heavy grids while lowering wholesale peak power prices across Europe and Asia."
             ),
             default_category="power_energy",
         ),
@@ -121,26 +116,26 @@ def _load_sample_articles(ref_dt: datetime) -> tuple[list[Article], list[dict[st
             title="PSU power capex drives India's Q3 infrastructure investment momentum",
             url="https://www.thehindu.com/business/sample-psu-capex-2026",
             source_id="the_hindu_business",
-            source_name="The Hindu – Business & Economy",
-            source_type="indian_media",
-            reliability="Tier 1 (National Daily)",
+            source_name="The Hindu – Business",
+            source_type="open_rss",
+            reliability="Tier 1 (National Daily, Free RSS)",
             reliability_score=5,
             published_at=pub,
             published_ts=ts - 21600,
             raw_snippet=(
-                "Capital expenditure by state-owned generation and transmission utilities rose 14% in Q3 to ₹68,000 crore, "
+                "Capital expenditure by state-owned utilities rose 14% in Q3 to ₹68,000 crore, "
                 "supporting domestic transformer and switchgear manufacturing demand and India's FY27 GDP growth outlook."
             ),
             default_category="business_economy",
         ),
         Article(
             article_id="sample-7",
-            title="India-EU energy dialogue advances cross-border grid standards and LNG supply resilience",
+            title="India-EU trade dialogue advances energy security and LNG shipping resilience",
             url="https://www.thehindu.com/news/international/sample-india-eu-energy-2026",
             source_id="the_hindu_international",
             source_name="The Hindu – International",
-            source_type="indian_media",
-            reliability="Tier 1 (National Daily)",
+            source_type="open_rss",
+            reliability="Tier 1 (National Daily, Free RSS)",
             reliability_score=5,
             published_at=pub,
             published_ts=ts - 25200,
@@ -152,13 +147,12 @@ def _load_sample_articles(ref_dt: datetime) -> tuple[list[Article], list[dict[st
         ),
     ]
     statuses = [
-        {"source_id": "pib_power", "source_name": "PIB India – Power & MNRE", "reliability": "Tier 1 (Official)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "used_fallback": False, "error": None},
-        {"source_id": "cerc_draft_regulations", "source_name": "CERC – Draft Regulations & Consultations", "reliability": "Tier 1 (Official Regulator)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "used_fallback": False, "error": None},
-        {"source_id": "mercom_india", "source_name": "Mercom India", "reliability": "Tier 2 (Specialist)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "used_fallback": False, "error": None},
-        {"source_id": "et_energyworld_power", "source_name": "ET Energyworld – Power", "reliability": "Tier 2 (Indian Specialist)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "used_fallback": False, "error": None},
-        {"source_id": "iea_news", "source_name": "IEA (International Energy Agency)", "reliability": "Tier 1 (Multilateral)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "used_fallback": False, "error": None},
-        {"source_id": "the_hindu_business", "source_name": "The Hindu – Business & Economy", "reliability": "Tier 1 (National Daily)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "used_fallback": False, "error": None},
-        {"source_id": "the_hindu_international", "source_name": "The Hindu – International", "reliability": "Tier 1 (National Daily)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "used_fallback": False, "error": None},
+        {"source_id": "et_energyworld_power", "source_name": "ET Energyworld – Power", "reliability": "Tier 1 (Indian Specialist, Free)", "status": "ok", "fetched_entries": 2, "kept_entries": 2, "dropped_old": 0, "error": None},
+        {"source_id": "mercom_india", "source_name": "Mercom India", "reliability": "Tier 1 (Indian Specialist, Free)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "dropped_old": 0, "error": None},
+        {"source_id": "pv_magazine_india", "source_name": "PV Magazine India", "reliability": "Tier 1 (Indian Specialist, Free)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "dropped_old": 0, "error": None},
+        {"source_id": "guardian_energy", "source_name": "The Guardian – Energy", "reliability": "Tier 1 (International, No Paywall)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "dropped_old": 0, "error": None},
+        {"source_id": "the_hindu_business", "source_name": "The Hindu – Business", "reliability": "Tier 1 (National Daily, Free RSS)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "dropped_old": 0, "error": None},
+        {"source_id": "the_hindu_international", "source_name": "The Hindu – International", "reliability": "Tier 1 (National Daily, Free RSS)", "status": "ok", "fetched_entries": 1, "kept_entries": 1, "dropped_old": 0, "error": None},
     ]
     return articles, statuses
 
@@ -200,14 +194,10 @@ def run_pipeline(
     classified = classify_and_score(unique_articles, settings)
     curated = select_curated_briefing(classified, settings)
 
-    # Fetch rich factual excerpts from public, robots.txt-permitted, non-paywalled pages
-    excerpts_enriched = 0 if sample_mode else enrich_articles_with_public_excerpts(curated, settings)
-
-    # Summarize (Gemini Free Tier when available & safe, else enhanced descriptive extractive fallback)
+    # Summarize (Gemini Free Tier when available & safe, else zero-cost extractive summaries)
     ai_meta = summarize_articles(curated, settings, store)
-    ai_meta["excerpts_enriched"] = excerpts_enriched
 
-    # Build report JSON & HTML (full ~10-page dossier + Gmail anti-clipping email HTML)
+    # Build report JSON & HTML (max 10 printable pages + Gmail anti-clipping email HTML)
     report = build_report_json(
         date_str=date_str,
         generated_at_ist=generated_at,

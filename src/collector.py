@@ -1,10 +1,16 @@
-"""RSS/Atom and public official-portal collector with retries, fallbacks, and paywall hygiene."""
+"""Free, open-source RSS/Atom & GDELT API collector with strict D / D-1 (IST) date gating.
+
+- Zero scraping of CERC/CEA or individual publisher webpages.
+- Zero paywall bypassing — uses only open RSS/Atom feeds and keyless GDELT DOC 2.0 API.
+- Strictly accepts ONLY articles published on today (D) or yesterday (D-1) in IST.
+"""
 
 from __future__ import annotations
 
 import calendar
 import hashlib
 import html
+import json
 import re
 import time
 import xml.etree.ElementTree as ET
@@ -12,8 +18,7 @@ from dataclasses import asdict, dataclass, field
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from typing import Any
-from urllib.parse import urljoin, urlparse
-from urllib.robotparser import RobotFileParser
+from urllib.parse import urlparse
 
 import requests
 from bs4 import BeautifulSoup
@@ -24,16 +29,6 @@ except ImportError:  # pragma: no cover - optional fallback for minimal environm
     feedparser = None
 
 IST = timezone(timedelta(hours=5, minutes=30))
-
-_DATE_PATTERNS = [
-    (re.compile(r"\b(\d{1,2})[./-](\d{1,2})[./-](\d{4})\b"), "dmy"),
-    (re.compile(r"\b(\d{1,2})\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+(\d{4})\b", re.IGNORECASE), "dMy"),
-]
-
-_MONTH_MAP = {
-    "jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6,
-    "jul": 7, "aug": 8, "sep": 9, "oct": 10, "nov": 11, "dec": 12,
-}
 
 
 @dataclass
@@ -58,8 +53,7 @@ class Article:
     summary_bullets: list[str] = field(default_factory=list)
     background_context: str = ""
     key_figures: list[str] = field(default_factory=list)
-    why_it_matters: str = ""
-    fact_status: str = "Reported claim"
+    fact_status: str = "Reported development"
     relevant_mechanisms: list[str] = field(default_factory=list)
     summarized_by: str = "extractive"
 
@@ -82,23 +76,16 @@ def _stable_article_id(source_id: str, url: str) -> str:
     return f"{source_id}:{digest}"
 
 
-def _parse_indian_date_from_text(text: str) -> datetime | None:
-    if not text:
+def parse_gdelt_seendate(raw: str) -> datetime | None:
+    """Parse GDELT seendate like '20261221T083000Z' into IST datetime."""
+    if not raw:
         return None
-    for pat, fmt in _DATE_PATTERNS:
-        m = pat.search(text)
-        if not m:
-            continue
+    s = raw.strip()
+    for fmt in ("%Y%m%dT%H%M%SZ", "%Y%m%d%H%M%S"):
         try:
-            if fmt == "dmy":
-                d, mo, y = int(m.group(1)), int(m.group(2)), int(m.group(3))
-            else:
-                d = int(m.group(1))
-                mo = _MONTH_MAP[m.group(2)[:3].lower()]
-                y = int(m.group(3))
-            if 2020 <= y <= 2035 and 1 <= mo <= 12 and 1 <= d <= 31:
-                return datetime(y, mo, d, 9, 0, tzinfo=IST)
-        except (ValueError, KeyError):
+            dt = datetime.strptime(s, fmt).replace(tzinfo=timezone.utc)
+            return dt.astimezone(IST)
+        except ValueError:
             continue
     return None
 
@@ -112,19 +99,40 @@ def parse_entry_timestamp(entry: Any) -> datetime | None:
                 return datetime.fromtimestamp(ts, tz=timezone.utc).astimezone(IST)
             except (OverflowError, TypeError, ValueError):
                 continue
-    for attr in ("published", "updated"):
+    for attr in ("published", "updated", "dc_date", "date"):
         raw = entry.get(attr)
-        if raw:
-            try:
-                dt = parsedate_to_datetime(raw)
-                if dt.tzinfo is None:
-                    dt = dt.replace(tzinfo=timezone.utc)
-                return dt.astimezone(IST)
-            except (TypeError, ValueError):
-                fallback = _parse_indian_date_from_text(str(raw))
-                if fallback is not None:
-                    return fallback
+        if not raw:
+            continue
+        raw_s = str(raw).strip()
+        try:
+            dt = parsedate_to_datetime(raw_s)
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+            return dt.astimezone(IST)
+        except (TypeError, ValueError):
+            pass
+        # ISO-8601 fallback (used by RDF/DW feeds like 2026-12-21T08:15:00Z)
+        try:
+            iso = raw_s.replace("Z", "+00:00")
+            dt = datetime.fromisoformat(iso)
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+            return dt.astimezone(IST)
+        except ValueError:
+            pass
+        gdelt_dt = parse_gdelt_seendate(raw_s)
+        if gdelt_dt is not None:
+            return gdelt_dt
     return None
+
+
+def is_within_d_or_d_minus_1(pub_dt: datetime | None, ref_dt: datetime) -> bool:
+    """Strictly allow ONLY articles published on today (D) or yesterday (D-1) in IST."""
+    if pub_dt is None:
+        return False
+    ref_date = ref_dt.astimezone(IST).date()
+    pub_date = pub_dt.astimezone(IST).date()
+    return (ref_date - timedelta(days=1)) <= pub_date <= ref_date
 
 
 def _is_valid_http_url(url: str) -> bool:
@@ -149,18 +157,18 @@ def _fetch_with_retry(
             if resp.status_code == 200:
                 return resp.content, None
             last_error = f"HTTP {resp.status_code}"
-            if resp.status_code in (401, 403, 404, 410):
-                # Do not retry hard client/access blocks — respect site terms & robots.txt.
+            if resp.status_code in (401, 403, 404, 410, 429):
+                # Do not hammer rate-limited or restricted endpoints.
                 break
         except requests.RequestException as exc:
-            last_error = str(exc)[:180]
+            last_error = str(exc)[:160]
         if attempt < max_retries:
             time.sleep(backoff * attempt)
     return None, last_error
 
 
 def _parse_feed_fallback(content: bytes) -> list[dict[str, Any]]:
-    """Minimal stdlib RSS/Atom parser used only if feedparser is unavailable."""
+    """Minimal stdlib RSS 2.0 / RSS 1.0 (RDF) / Atom parser used if feedparser is absent."""
     entries: list[dict[str, Any]] = []
     try:
         root = ET.fromstring(content)
@@ -177,6 +185,23 @@ def _parse_feed_fallback(content: bytes) -> list[dict[str, Any]]:
                 "summary": (item.findtext("description") or "").strip(),
                 "published": (item.findtext("pubDate") or "").strip(),
                 "source": {"title": (source_el.text or "").strip()} if source_el is not None else {},
+            }
+        )
+    if entries:
+        return entries
+
+    # RSS 1.0 / RDF (e.g. DW World)
+    rdf_ns = {
+        "r": "http://purl.org/rss/1.0/",
+        "dc": "http://purl.org/dc/elements/1.1/",
+    }
+    for item in root.findall(".//r:item", rdf_ns):
+        entries.append(
+            {
+                "title": (item.findtext("r:title", default="", namespaces=rdf_ns) or "").strip(),
+                "link": (item.findtext("r:link", default="", namespaces=rdf_ns) or "").strip(),
+                "summary": (item.findtext("r:description", default="", namespaces=rdf_ns) or "").strip(),
+                "published": (item.findtext("dc:date", default="", namespaces=rdf_ns) or "").strip(),
             }
         )
     if entries:
@@ -209,113 +234,33 @@ def _parse_feed_fallback(content: bytes) -> list[dict[str, Any]]:
     return entries
 
 
-def parse_cerc_orders_html(content: bytes, base_url: str, ref_dt: datetime) -> list[dict[str, Any]]:
-    """Extract recent public orders from CERC's recent_orders.html table."""
-    soup = BeautifulSoup(content, "html.parser")
+def parse_gdelt_json(content: bytes) -> list[dict[str, Any]]:
+    """Parse keyless GDELT Project DOC 2.0 JSON ArtList response."""
+    try:
+        data = json.loads(content.decode("utf-8", errors="replace"))
+    except (ValueError, UnicodeDecodeError):
+        return []
+    articles = data.get("articles") or []
     entries: list[dict[str, Any]] = []
-    for row in soup.find_all("tr"):
-        cols = [c.get_text(" ", strip=True) for c in row.find_all(["td", "th"])]
-        if len(cols) < 2:
+    for item in articles:
+        if not isinstance(item, dict):
             continue
-        link_el = row.find("a", href=True)
-        if not link_el:
+        title = (item.get("title") or "").strip()
+        url = (item.get("url") or "").strip()
+        domain = (item.get("domain") or "").strip()
+        seendate = (item.get("seendate") or "").strip()
+        if not title or not url:
             continue
-        href = urljoin(base_url, link_el["href"].strip())
-        if not _is_valid_http_url(href):
-            continue
-        row_text = " | ".join(c for c in cols if c)
-        pub_dt = _parse_indian_date_from_text(row_text)
-        title = max((c for c in cols if len(c) >= 18), key=len, default=link_el.get_text(" ", strip=True))
-        title = re.sub(r"\s+", " ", title).strip()
-        if len(title) < 12 or title.lower() in {"subject", "petition no.", "order date"}:
-            continue
-        if not title.upper().startswith("CERC"):
-            title = f"CERC Order: {title}"
         entries.append(
             {
-                "title": title[:220],
-                "link": href,
-                "summary": f"Official CERC order listing — {row_text[:450]}",
-                "published": pub_dt.isoformat() if pub_dt else ref_dt.isoformat(),
-                "_dt_override": pub_dt,
+                "title": title,
+                "link": url,
+                "summary": "",
+                "published": seendate,
+                "source": {"title": domain} if domain else {},
             }
         )
-    return entries[:30]
-
-
-def parse_cerc_drafts_html(content: bytes, base_url: str, ref_dt: datetime) -> list[dict[str, Any]]:
-    """Extract draft regulations and consultations from CERC's Draft_reg.html."""
-    soup = BeautifulSoup(content, "html.parser")
-    entries: list[dict[str, Any]] = []
-    seen_hrefs: set[str] = set()
-    for a in soup.find_all("a", href=True):
-        label = re.sub(r"\s+", " ", a.get_text(" ", strip=True)).strip()
-        if len(label) < 20:
-            continue
-        href = urljoin(base_url, a["href"].strip())
-        if href in seen_hrefs or not _is_valid_http_url(href):
-            continue
-        low = label.lower()
-        if not any(k in low for k in ("draft", "regulation", "amendment", "consultation", "discussion paper", "explanatory", "guideline", "order")):
-            continue
-        parent_text = a.parent.get_text(" ", strip=True) if a.parent else label
-        pub_dt = _parse_indian_date_from_text(parent_text) or _parse_indian_date_from_text(label)
-        seen_hrefs.add(href)
-        title = label if label.upper().startswith("CERC") or label.lower().startswith("draft") else f"CERC Draft: {label}"
-        entries.append(
-            {
-                "title": title[:220],
-                "link": href,
-                "summary": f"Official CERC consultation/draft document — {parent_text[:450]}",
-                "published": pub_dt.isoformat() if pub_dt else ref_dt.isoformat(),
-                "_dt_override": pub_dt,
-            }
-        )
-    return entries[:25]
-
-
-def parse_cea_updates_html(content: bytes, base_url: str, ref_dt: datetime) -> list[dict[str, Any]]:
-    """Extract latest public updates/guidelines from CEA's homepage or what's-new page."""
-    soup = BeautifulSoup(content, "html.parser")
-    entries: list[dict[str, Any]] = []
-    seen_titles: set[str] = set()
-    for el in soup.find_all(["li", "tr", "p"]):
-        text = re.sub(r"\s+", " ", el.get_text(" ", strip=True)).strip()
-        if len(text) < 25 or len(text) > 400:
-            continue
-        pub_dt = _parse_indian_date_from_text(text)
-        if not pub_dt:
-            continue
-        link_el = el.find("a", href=True)
-        href = urljoin(base_url, link_el["href"].strip()) if link_el else base_url
-        if not _is_valid_http_url(href):
-            href = base_url
-        low = text.lower()
-        # Filter out internal HR/vacancy/magazine noise
-        if any(skip in low for skip in ("stenographer", "private secretary", "immovable property", "intranet", "magazine", "deputation basis", "retired officers")):
-            continue
-        key = low[:80]
-        if key in seen_titles:
-            continue
-        seen_titles.add(key)
-        title = text if "cea" in low else f"CEA Update: {text}"
-        entries.append(
-            {
-                "title": title[:220],
-                "link": href,
-                "summary": f"Official Central Electricity Authority update — {text[:450]}",
-                "published": pub_dt.isoformat(),
-                "_dt_override": pub_dt,
-            }
-        )
-    return entries[:25]
-
-
-_HTML_PARSERS = {
-    "cerc_orders": parse_cerc_orders_html,
-    "cerc_drafts": parse_cerc_drafts_html,
-    "cea_updates": parse_cea_updates_html,
-}
+    return entries
 
 
 def _extract_entries_from_xml(content: bytes) -> tuple[list[dict[str, Any]], bool]:
@@ -328,7 +273,7 @@ def _extract_entries_from_xml(content: bytes) -> tuple[list[dict[str, Any]], boo
     return entries, not entries
 
 
-def _clean_google_news_title_and_source(title: str, entry: Any, fallback_source_name: str) -> tuple[str, str]:
+def _clean_source_and_title(title: str, entry: Any, fallback_source_name: str, is_aggregator: bool) -> tuple[str, str]:
     publisher = ""
     src_meta = entry.get("source")
     if isinstance(src_meta, dict):
@@ -336,11 +281,11 @@ def _clean_google_news_title_and_source(title: str, entry: Any, fallback_source_
     elif hasattr(src_meta, "get"):
         publisher = (src_meta.get("title") or "").strip()
 
-    cleaned_title = re.sub(r"\s+-\s+[A-Za-z0-9 .&'()/:_-]{2,55}$", "", title).strip()
+    cleaned_title = re.sub(r"\s+-\s+[A-Za-z0-9 .&'()/:_-]{2,55}$", "", title).strip() if is_aggregator else title
     if not cleaned_title:
         cleaned_title = title
 
-    if publisher and publisher.lower() not in fallback_source_name.lower():
+    if is_aggregator and publisher and publisher.lower() not in fallback_source_name.lower():
         return cleaned_title, f"{publisher} (via {fallback_source_name.split('(')[0].strip()})"
     return cleaned_title, fallback_source_name
 
@@ -352,7 +297,6 @@ def _is_meaningful_snippet(title: str, snippet: str) -> bool:
     ns = re.sub(r"[^a-z0-9]", "", snippet.lower())
     if not ns or ns == nt:
         return False
-    # Google News often sets snippet to "<title> <publisher>"
     if nt and ns.startswith(nt[: min(len(nt), 45)]) and len(ns) < len(nt) + 40:
         return False
     return True
@@ -363,20 +307,14 @@ def collect_from_sources(
     settings: dict[str, Any],
     reference_time: datetime | None = None,
 ) -> tuple[list[Article], list[dict[str, Any]]]:
-    """Fetch RSS/Atom feeds and public official pages within a rolling lookback window."""
+    """Fetch free, open-access RSS/Atom feeds and GDELT API strictly for D / D-1 (IST)."""
     ref = (reference_time or datetime.now(IST)).astimezone(IST)
-    default_lookback_hours = int(settings.get("lookback_hours", 24)) + int(
-        settings.get("grace_overlap_hours", 4)
-    )
-
     timeout = int(settings.get("request_timeout_seconds", 15))
-    max_retries = int(settings.get("max_retries", 3))
+    max_retries = int(settings.get("max_retries", 2))
     backoff = int(settings.get("retry_backoff_seconds", 2))
     headers = {
-        "User-Agent": settings.get(
-            "user_agent", "DailyPowerEnergyBriefing/1.0 (+rss-reader)"
-        ),
-        "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, text/html;q=0.9, */*;q=0.8",
+        "User-Agent": settings.get("user_agent", "DailyPowerEnergyBriefing/2.0 (+open-rss)"),
+        "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, application/json;q=0.9, */*;q=0.8",
     }
 
     collected: list[Article] = []
@@ -387,15 +325,8 @@ def collect_from_sources(
             continue
         sid = src["id"]
         sname = src["name"]
-        primary_url = src["url"]
-        fallback_url = src.get("fallback_url")
-        parser_name = src.get("parser")
-        src_type = src.get("type", "media")
-
-        if src.get("lookback_days_override"):
-            cutoff = ref - timedelta(days=int(src["lookback_days_override"]))
-        else:
-            cutoff = ref - timedelta(hours=default_lookback_hours)
+        url = src["url"]
+        src_type = src.get("type", "open_rss")
 
         status: dict[str, Any] = {
             "source_id": sid,
@@ -404,67 +335,46 @@ def collect_from_sources(
             "status": "ok",
             "fetched_entries": 0,
             "kept_entries": 0,
-            "used_fallback": False,
+            "dropped_old": 0,
             "error": None,
         }
 
-        used_url = primary_url
-        entries: list[dict[str, Any]] = []
-        primary_err: str | None = None
-
-        content, primary_err = _fetch_with_retry(primary_url, headers, timeout, max_retries, backoff)
-        if content is not None and not primary_err:
-            if src_type == "official_html" and parser_name in _HTML_PARSERS:
-                entries = _HTML_PARSERS[parser_name](content, primary_url, ref)
-                if not entries:
-                    primary_err = "Official page parsed 0 items"
-            else:
-                entries, malformed = _extract_entries_from_xml(content)
-                if malformed:
-                    primary_err = "Malformed or empty feed"
-
-        # Graceful zero-bypass fallback to public Google News index when a source returns 403/empty
-        if (primary_err or not entries) and fallback_url:
-            fb_content, fb_err = _fetch_with_retry(fallback_url, headers, timeout, 2, backoff)
-            if fb_content is not None and not fb_err:
-                fb_entries, fb_malformed = _extract_entries_from_xml(fb_content)
-                if fb_entries and not fb_malformed:
-                    entries = fb_entries
-                    used_url = fallback_url
-                    status["used_fallback"] = True
-                    status["status"] = "ok"
-                    status["error"] = f"Fallback used ({primary_err})"
-                else:
-                    status["status"] = "degraded"
-                    status["error"] = f"Primary: {primary_err}; Fallback: empty"
-            else:
-                status["status"] = "failed"
-                status["error"] = f"Primary: {primary_err}; Fallback: {fb_err}"
-                source_statuses.append(status)
-                continue
-        elif primary_err and not entries:
+        content, err = _fetch_with_retry(url, headers, timeout, max_retries, backoff)
+        if err or content is None:
             status["status"] = "failed"
-            status["error"] = primary_err
+            status["error"] = err or "Empty response"
+            source_statuses.append(status)
+            continue
+
+        if src_type == "open_api_gdelt":
+            entries = parse_gdelt_json(content)
+            malformed = False
+        else:
+            entries, malformed = _extract_entries_from_xml(content)
+
+        if malformed or not entries:
+            status["status"] = "degraded" if not malformed else "failed"
+            status["error"] = "Malformed feed" if malformed else "No entries returned"
             source_statuses.append(status)
             continue
 
         status["fetched_entries"] = len(entries)
-        is_google_news = "news.google.com" in used_url
+        is_aggregator = src_type in ("open_aggregator", "open_api_gdelt") or "news.google.com" in url
 
-        # Parse timestamps before slicing so fresh entries are never dropped
+        # Strict D or D-1 (IST) filter — drop undated or older articles!
         parsed_rows: list[tuple[datetime, Any]] = []
+        dropped_old = 0
         for entry in entries:
-            dt_override = entry.get("_dt_override") if isinstance(entry, dict) else None
-            pub_dt = dt_override or parse_entry_timestamp(entry)
-            if pub_dt is None:
-                pub_dt = ref
-            if pub_dt < cutoff:
+            pub_dt = parse_entry_timestamp(entry)
+            if not is_within_d_or_d_minus_1(pub_dt, ref):
+                dropped_old += 1
                 continue
+            assert pub_dt is not None
             parsed_rows.append((pub_dt, entry))
 
-        # Sort newest first and cap per-source contribution to avoid flooding
+        status["dropped_old"] = dropped_old
         parsed_rows.sort(key=lambda pair: pair[0], reverse=True)
-        max_per_source = 35 if is_google_news else 45
+        max_per_source = 25 if is_aggregator else 35
 
         kept = 0
         for pub_dt, entry in parsed_rows[:max_per_source]:
@@ -473,9 +383,7 @@ def collect_from_sources(
             if not title or not _is_valid_http_url(link):
                 continue
 
-            display_source = sname
-            if is_google_news:
-                title, display_source = _clean_google_news_title_and_source(title, entry, sname)
+            title, display_source = _clean_source_and_title(title, entry, sname, is_aggregator)
 
             raw_desc = entry.get("summary") or entry.get("description") or ""
             snippet = clean_html_text(raw_desc)
@@ -484,7 +392,6 @@ def collect_from_sources(
             if len(snippet) > 2400:
                 snippet = snippet[:2397].rsplit(" ", 1)[0] + "..."
 
-            effective_type = "official" if src_type in ("official", "official_html") and not status["used_fallback"] else src_type
             article_id = _stable_article_id(sid, link)
             collected.append(
                 Article(
@@ -493,7 +400,7 @@ def collect_from_sources(
                     url=link,
                     source_id=sid,
                     source_name=display_source,
-                    source_type=effective_type,
+                    source_type=src_type,
                     reliability=src.get("reliability", "Tier 2"),
                     reliability_score=int(src.get("reliability_score", 3)),
                     published_at=pub_dt.strftime("%Y-%m-%d %H:%M IST"),
@@ -508,134 +415,3 @@ def collect_from_sources(
         source_statuses.append(status)
 
     return collected, source_statuses
-
-
-_BOILERPLATE_SKIP = (
-    "subscribe", "sign in", "log in", "already a subscriber", "cookie", "copyright",
-    "all rights reserved", "follow us on", "download our app", "read more:", "also read",
-    "click here", "advertisement", "newsletter", "terms of use", "privacy policy",
-)
-
-
-def extract_public_excerpt_from_html(content: bytes, max_chars: int = 2400) -> str:
-    """Extract factual lead paragraphs & meta description from a public HTML page."""
-    soup = BeautifulSoup(content, "html.parser")
-    parts: list[str] = []
-
-    for meta_attr, meta_val in (("property", "og:description"), ("name", "description")):
-        tag = soup.find("meta", attrs={meta_attr: meta_val})
-        if tag and tag.get("content"):
-            desc = re.sub(r"\s+", " ", html.unescape(str(tag["content"]))).strip()
-            if len(desc) >= 60 and not any(b in desc.lower() for b in _BOILERPLATE_SKIP):
-                parts.append(desc)
-                break
-
-    # Remove nav/footer/script/style noise when possible
-    container = soup.find("article") or soup.find("main") or soup
-    seen_low: set[str] = {p.lower()[:80] for p in parts}
-    total_len = sum(len(p) for p in parts)
-
-    for p in container.find_all("p"):
-        txt = re.sub(r"\s+", " ", p.get_text(" ", strip=True)).strip()
-        if len(txt) < 55:
-            continue
-        low = txt.lower()
-        if any(b in low for b in _BOILERPLATE_SKIP):
-            continue
-        sig = low[:80]
-        if sig in seen_low:
-            continue
-        seen_low.add(sig)
-        parts.append(txt)
-        total_len += len(txt)
-        if total_len >= max_chars or len(parts) >= 8:
-            break
-
-    joined = " ".join(parts).strip()
-    if len(joined) > max_chars:
-        joined = joined[: max_chars - 3].rsplit(" ", 1)[0] + "..."
-    return joined
-
-
-def _can_fetch_robots(url: str, user_agent: str, cache: dict[str, RobotFileParser | None], timeout: int) -> bool:
-    parsed = urlparse(url)
-    origin = f"{parsed.scheme}://{parsed.netloc}"
-    if origin not in cache:
-        robots_url = f"{origin}/robots.txt"
-        rp = RobotFileParser()
-        try:
-            resp = requests.get(robots_url, headers={"User-Agent": user_agent}, timeout=min(timeout, 5))
-            if resp.status_code == 200:
-                rp.parse(resp.text.splitlines())
-                cache[origin] = rp
-            elif resp.status_code in (401, 403):
-                cache[origin] = None  # Treat blocked robots.txt conservatively as disallowed
-            else:
-                rp.parse([])
-                cache[origin] = rp
-        except requests.RequestException:
-            rp.parse([])
-            cache[origin] = rp
-    rp_entry = cache[origin]
-    if rp_entry is None:
-        return False
-    return rp_entry.can_fetch(user_agent, url)
-
-
-def enrich_articles_with_public_excerpts(
-    curated: dict[str, list[Article]],
-    settings: dict[str, Any],
-) -> int:
-    """Enrich curated articles with factual excerpts from public, non-paywalled pages.
-
-    Respects robots.txt, skips known paywall domains and Google News redirect wrappers,
-    and never bypasses logins/subscriptions/CAPTCHAs. Returns number of enriched articles.
-    """
-    cfg = settings.get("excerpt_fetching", {})
-    if not cfg.get("enabled", True):
-        return 0
-
-    max_fetch = int(cfg.get("max_articles_to_fetch", 32))
-    timeout = int(cfg.get("timeout_seconds", 8))
-    max_chars = int(cfg.get("max_chars", 2400))
-    respect_robots = bool(cfg.get("respect_robots_txt", True))
-    skip_domains = {d.lower().removeprefix("www.") for d in cfg.get("skip_paywall_domains", [])}
-    skip_domains.update({"news.google.com", "consent.google.com"})
-
-    ua = settings.get("user_agent", "DailyPowerEnergyBriefing/1.0 (+personal-briefing)")
-    headers = {"User-Agent": ua, "Accept": "text/html,application/xhtml+xml;q=0.9,*/*;q=0.8"}
-    robots_cache: dict[str, RobotFileParser | None] = {}
-
-    enriched = 0
-    attempted = 0
-    for items in curated.values():
-        for art in items:
-            if attempted >= max_fetch:
-                return enriched
-            # Only fetch when current RSS snippet is short/sparse
-            if len(art.raw_snippet) >= 700:
-                continue
-            parsed = urlparse(art.url)
-            domain = parsed.netloc.lower().removeprefix("www.")
-            if any(domain == sd or domain.endswith("." + sd) for sd in skip_domains):
-                continue
-            if art.url.lower().endswith(".pdf"):
-                continue
-            if respect_robots and not _can_fetch_robots(art.url, ua, robots_cache, timeout):
-                continue
-
-            attempted += 1
-            try:
-                resp = requests.get(art.url, headers=headers, timeout=timeout, allow_redirects=True)
-                if resp.status_code != 200:
-                    continue
-                ctype = (resp.headers.get("Content-Type") or "").lower()
-                if "text/html" not in ctype:
-                    continue
-                excerpt = extract_public_excerpt_from_html(resp.content, max_chars=max_chars)
-                if len(excerpt) > len(art.raw_snippet) + 80:
-                    art.raw_snippet = excerpt
-                    enriched += 1
-            except requests.RequestException:
-                continue
-    return enriched

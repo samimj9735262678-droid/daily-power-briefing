@@ -1,55 +1,41 @@
 {
   "timezone": "Asia/Kolkata",
   "schedule_ist": "08:30",
+  "strict_d_and_d_minus_1_only": true,
   "lookback_hours": 24,
-  "grace_overlap_hours": 4,
+  "grace_overlap_hours": 0,
   "max_seen_articles": 5000,
   "max_archive_days": 180,
   "request_timeout_seconds": 15,
-  "max_retries": 3,
+  "max_retries": 2,
   "retry_backoff_seconds": 2,
-  "user_agent": "DailyPowerEnergyBriefing/1.0 (+https://github.com/samimj9735262678-droid/daily-power-briefing; personal intelligence briefing)",
-  "excerpt_fetching": {
-    "enabled": true,
-    "max_articles_to_fetch": 32,
-    "timeout_seconds": 8,
-    "max_chars": 2400,
-    "respect_robots_txt": true,
-    "skip_paywall_domains": [
-      "ft.com",
-      "bloomberg.com",
-      "spglobal.com",
-      "wsj.com",
-      "economist.com",
-      "barrons.com",
-      "business-standard.com"
-    ]
-  },
+  "user_agent": "DailyPowerEnergyBriefing/2.0 (+https://github.com/samimj9735262678-droid/daily-power-briefing; free open-source personal briefing)",
   "reading_time": {
-    "target_min_minutes": 20,
-    "target_max_minutes": 35,
-    "hard_max_minutes": 60,
+    "target_min_minutes": 15,
+    "target_max_minutes": 30,
+    "hard_max_minutes": 45,
     "max_printable_pages": 10,
+    "words_per_page": 420,
     "words_per_minute": 190
   },
   "category_weights": {
     "power_energy": {
       "label": "Power & Energy Sector",
       "weight_percent": 70,
-      "max_items": 21,
-      "target_minutes": "15–24 min"
+      "max_items": 10,
+      "target_minutes": "10–18 min"
     },
     "business_economy": {
       "label": "Business & Economy",
       "weight_percent": 18,
-      "max_items": 5,
-      "target_minutes": "4–6 min"
+      "max_items": 3,
+      "target_minutes": "3–5 min"
     },
     "international_relations": {
       "label": "International Relations",
       "weight_percent": 12,
-      "max_items": 4,
-      "target_minutes": "3–5 min"
+      "max_items": 2,
+      "target_minutes": "2–4 min"
     }
   },
   "gemini": {
