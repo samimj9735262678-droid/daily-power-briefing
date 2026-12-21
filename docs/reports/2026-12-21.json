@@ -1,20 +1,21 @@
 {
   "date": "2026-12-21",
-  "generated_at_ist": "2026-12-21 15:16 IST",
-  "total_words": 6166,
-  "reading_time_minutes": 33,
-  "estimated_pages": 10,
+  "generated_at_ist": "2026-12-21 19:45 IST",
+  "window_policy": "D / D-1 only (IST)",
+  "total_words": 1758,
+  "reading_time_minutes": 10,
+  "estimated_pages": 5,
   "max_printable_pages": 10,
   "counts": {
-    "total_curated": 30,
-    "power_energy": 21,
-    "regulatory_orders": 6,
-    "business_economy": 5,
-    "international_relations": 4,
-    "total_fetched": 349,
-    "duplicates_removed": 179,
-    "sources_ok": 23,
-    "sources_total": 23
+    "total_curated": 15,
+    "power_energy": 10,
+    "regulatory_orders": 0,
+    "business_economy": 3,
+    "international_relations": 2,
+    "total_fetched": 302,
+    "duplicates_removed": 92,
+    "sources_ok": 21,
+    "sources_total": 22
   },
   "ai_meta": {
     "mode": "extractive_fallback",
@@ -24,690 +25,287 @@
     "daily_requests_limit": 20,
     "articles_ai_summarized": 0,
     "articles_cached": 0,
-    "articles_extractive": 30,
+    "articles_extractive": 15,
     "circuit_breaker_triggered": false,
-    "notice": "No GEMINI_API_KEY configured; used enhanced zero-cost extractive summaries.",
-    "excerpts_enriched": 13
+    "notice": "No GEMINI_API_KEY configured; used zero-cost extractive summaries."
   },
   "executive_brief": [
     {
-      "article_id": "a88c4c323f86fe8656e2",
-      "title": "CERC Order: Petition under Sections 14, 15, 79(1)(e) of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other relat",
-      "url": "https://cercind.gov.in/2026/Orders/512-TL-2026-I.pdf",
-      "source_id": "cerc_recent_orders",
-      "source_name": "CERC – Recent Orders & Regulations",
-      "source_type": "official",
-      "reliability": "Tier 1 (Official Regulator)",
+      "article_id": "13e43d50f6e0d83888c7",
+      "title": "Delhi Regulator Approves Seasonal Procurement of Solar Power with BESS",
+      "url": "https://www.mercomindia.com/delhi-regulator-approves-seasonal-procurement-of-solar-power-with-bess",
+      "source_id": "mercom_india",
+      "source_name": "Mercom India",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
       "reliability_score": 5,
-      "published_at": "2026-12-16 09:00 IST",
-      "published_ts": 1797391800.0,
-      "raw_snippet": "Official CERC order listing — 640 | 512/TL/2026 | Petition under Sections 14, 15, 79(1)(e) of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other related matters) Regulations, 2024 with respect to Transmission License to Krishnagiri REZ Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited). Krishnagiri REZ Transmission Limited |",
+      "published_at": "2026-12-21 23:10 IST",
+      "published_ts": 1797874834.0,
+      "raw_snippet": "The Delhi Electricity Regulatory Commission (DERC) has granted in-principle approval to BSES Rajdhani Power (BRPL) and BSES Yamuna Power (BYPL) to procure a cumulative 500 MW of solar power with 2,000 MWh of battery energy storage systems (BESS) under a seasonal renewable energy procurement arrangement with Madhya Pradesh.",
       "default_category": "power_energy",
       "category": "power_energy",
-      "is_regulatory_order": true,
-      "priority_score": 49.0,
-      "tags": [
-        "CERC"
-      ],
-      "summary_bullets": [
-        "Official CERC order listing — 640 | 512/TL/2026 | Petition under Sections 14, 15, 79(1)(e) of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other related matters) Regulations, 2024 with respect to Transmission License to Krishnagiri REZ Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited).",
-        "Krishnagiri REZ Transmission Limited |"
-      ],
-      "background_context": "Published by CERC – Recent Orders & Regulations (Tier 1 (Official Regulator)) on 2026-12-16 09:00 IST. Official CERC order listing — 640 | 512/TL/2026 | Petition under Sections 14, 15, 79(1)(e) of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other related matters) Regulations, 2024 with respect to Transmission License to Krishnagiri REZ Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited). Krishnagiri REZ Transmission Limited |",
-      "key_figures": [],
-      "why_it_matters": "Direct regulatory or policy action involving CERC. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
-      "fact_status": "Confirmed official fact",
-      "relevant_mechanisms": [
-        "CERC"
-      ],
-      "summarized_by": "extractive"
-    },
-    {
-      "article_id": "f823713c115e9da2e9a1",
-      "title": "CERC Order: Approval under Section 62 read with Section 79(1)(d) of the Electricity Act, 2003 and under Regulation 15(1)(a) and Regulation 23 of the Central Electricity Regulatory Commission (Conduct of Business) Regulat",
-      "url": "https://cercind.gov.in/2026/Orders/405-TT-2025.pdf",
-      "source_id": "cerc_recent_orders",
-      "source_name": "CERC – Recent Orders & Regulations",
-      "source_type": "official",
-      "reliability": "Tier 1 (Official Regulator)",
-      "reliability_score": 5,
-      "published_at": "2026-12-20 09:00 IST",
-      "published_ts": 1797737400.0,
-      "raw_snippet": "Official CERC order listing — 646 | 405/TT/2025 | Approval under Section 62 read with Section 79(1)(d) of the Electricity Act, 2003 and under Regulation 15(1)(a) and Regulation 23 of the Central Electricity Regulatory Commission (Conduct of Business) Regulations, 2023 for truing-up of the transmission tariff for the 2019-24 period under the Central Electricity Regulatory Commission (Terms and Conditions of Tariff) Regulations, 2019 and determination of the transmission tariff",
-      "default_category": "power_energy",
-      "category": "power_energy",
-      "is_regulatory_order": true,
-      "priority_score": 46.5,
-      "tags": [
-        "CERC"
-      ],
-      "summary_bullets": [
-        "Official CERC order listing — 646 | 405/TT/2025 | Approval under Section 62 read with Section 79(1)(d) of the Electricity Act, 2003 and under Regulation 15(1)(a) and Regulation 23 of the Central Electricity Regulatory Commission (Conduct of Business) Regulations, 2023 for truing-up of the transmission tariff for the 2019-24 period under the Central Electricity Regulatory Commission (Terms and Conditions of Tariff) Regulations, 2019 and determination of the transmission tariff"
-      ],
-      "background_context": "Published by CERC – Recent Orders & Regulations (Tier 1 (Official Regulator)) on 2026-12-20 09:00 IST. Only a brief public excerpt was available from the feed; refer to the original source for full tables and annexures.",
-      "key_figures": [
-        "2019-24"
-      ],
-      "why_it_matters": "Direct regulatory or policy action involving CERC (key figures noted: 2019-24). Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
-      "fact_status": "Confirmed official fact",
-      "relevant_mechanisms": [
-        "CERC"
-      ],
-      "summarized_by": "extractive"
-    },
-    {
-      "article_id": "dd67e22d8c91db728f55",
-      "title": "CERC Order: Petition under Section 63 of the Electricity Act, 2003 for the adoption of Transmission Charges with respect to the Transmission System being established by Krishnagiri REZ Transmission Limited (a 100% wholly",
-      "url": "https://cercind.gov.in/2026/Orders/513-AT-2026.pdf",
-      "source_id": "cerc_recent_orders",
-      "source_name": "CERC – Recent Orders & Regulations",
-      "source_type": "official",
-      "reliability": "Tier 1 (Official Regulator)",
-      "reliability_score": 5,
-      "published_at": "2026-12-20 09:00 IST",
-      "published_ts": 1797737400.0,
-      "raw_snippet": "Official CERC order listing — 645 | 513/AT/2026 | Petition under Section 63 of the Electricity Act, 2003 for the adoption of Transmission Charges with respect to the Transmission System being established by Krishnagiri REZ Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited). Krishnagiri REZ Transmission Limited | 20.12.2026 | 21.12.2026 | Adoption",
-      "default_category": "power_energy",
-      "category": "power_energy",
-      "is_regulatory_order": true,
-      "priority_score": 43.0,
-      "tags": [
-        "CERC"
-      ],
-      "summary_bullets": [
-        "Official CERC order listing — 645 | 513/AT/2026 | Petition under Section 63 of the Electricity Act, 2003 for the adoption of Transmission Charges with respect to the Transmission System being established by Krishnagiri REZ Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited).",
-        "Krishnagiri REZ Transmission Limited | 20.12.2026 | 21.12.2026 | Adoption"
-      ],
-      "background_context": "Published by CERC – Recent Orders & Regulations (Tier 1 (Official Regulator)) on 2026-12-20 09:00 IST. Official CERC order listing — 645 | 513/AT/2026 | Petition under Section 63 of the Electricity Act, 2003 for the adoption of Transmission Charges with respect to the Transmission System being established by Krishnagiri REZ Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited). Krishnagiri REZ Transmission Limited | 20.12.2026 | 21.12.2026 | Adoption",
-      "key_figures": [],
-      "why_it_matters": "Direct regulatory or policy action involving CERC. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
-      "fact_status": "Confirmed official fact",
-      "relevant_mechanisms": [
-        "CERC"
-      ],
-      "summarized_by": "extractive"
-    },
-    {
-      "article_id": "794b18ef8661a304f061",
-      "title": "CEA APPLICATION",
-      "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxPTlpJOUUzR3pWVVd3UG8zWXVXUmVSd0M3OHdFOG9zQ2x4TDUyanhhRktKTGhEVFd4ZnZLNzlMeUM0TVE5TXhHRTFONThnbnltR0p4cGU1YTVkd19FeXYyRGNqX2l6RVFVQnN5ZXVzb3BIaGo3LWZwNFRfUGh4Z1lYVXVlWVg4MEtaRGljb0gzdnJvRkZadGhjRnFfWWdHQ2FWbXFFczREbVpodEZ3M3VLeFNRSFAxNXdRN0w4b2MxUEJ4djl4ZnJvYmh4cFUtS1E1SnJ1OVM5Vl9Qb3MyQUV5Ty1rcXMzMlBsdERhNEQ3NVlGMjBqc0xaRVNnNF9qUFFlNzVNOXhmd2Nua2MwZ0E5OW04bXJabTRJMl9TMmlXM3YxalFvRVpuOUFJN29LTnVNOE9lcnJrdFRLdXdoUVp5RlNEbGdBVDI1Mk5tS1J0SWZRS1g0R1RkNFVROGZDYkd6Uk1LRVgxc291MzQ0TnpaUlA0cHhEZW51NUYyeHlTQzFnT0t5TEtiMFdjTmpWdFplNFMyRzRqZlBfU2RpVTk1VGVEZk5YU1VaVUFIR2VSZGJ5UmNrelBMZkF1N0FyX0l2XzNDMk1pRUZ0TTZTdzVuT0pCRjVtbjJ0Y21iUWJ2WUl2czNRWTc2cVFsbjF6d19lUEYyMQ?oc=5",
-      "source_id": "cea_updates",
-      "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
-      "source_type": "official_html",
-      "reliability": "Tier 1 (Official Authority)",
-      "reliability_score": 5,
-      "published_at": "2026-12-15 13:30 IST",
-      "published_ts": 1797321600.0,
-      "raw_snippet": "",
-      "default_category": "power_energy",
-      "category": "power_energy",
-      "is_regulatory_order": true,
-      "priority_score": 26.3,
-      "tags": [
-        "CEA"
-      ],
-      "summary_bullets": [
-        "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): CEA APPLICATION.",
-        "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
-        "Click 'Read original source' below for full data, quotes, and official document details."
-      ],
-      "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-15 13:30 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
-      "key_figures": [],
-      "why_it_matters": "Direct regulatory or policy action involving CEA. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
-      "fact_status": "Reported development",
-      "relevant_mechanisms": [
-        "CEA"
-      ],
-      "summarized_by": "extractive"
-    },
-    {
-      "article_id": "41491e0ef6c91007e597",
-      "title": "Progress of Transmission Sector in the Country up to Aug-20",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM2RHMXJJdm9QR3NMeWRrcUpSX3lTUk5HMXZ0cGU1OVVyXzNlRGhQQ2tOOXZDOVpwVHQyX3dobDJZVzh2WFRWS3FjcFcyOVFfZmM2QXhkOU1hX2VRQkN5Mzl2YWRtQ3RPajVnTWhkYVQ4a05NX0s1b1A5ZEFJWmU4S0pKQkdMdHBpX1FWSDh6cFhxLTJKNUYw?oc=5",
-      "source_id": "cea_updates",
-      "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
-      "source_type": "official_html",
-      "reliability": "Tier 1 (Official Authority)",
-      "reliability_score": 5,
-      "published_at": "2026-12-14 23:56 IST",
-      "published_ts": 1797272787.0,
-      "raw_snippet": "",
-      "default_category": "power_energy",
-      "category": "power_energy",
-      "is_regulatory_order": true,
-      "priority_score": 20.8,
-      "tags": [],
-      "summary_bullets": [
-        "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): Progress of Transmission Sector in the Country up to Aug-20.",
-        "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
-        "Click 'Read original source' below for full data, quotes, and official document details."
-      ],
-      "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-14 23:56 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
-      "key_figures": [],
-      "why_it_matters": "Direct regulatory or policy action involving Indian power-sector governance. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
-      "fact_status": "Reported development",
-      "relevant_mechanisms": [],
-      "summarized_by": "extractive"
-    },
-    {
-      "article_id": "8bdc02671c953bdc30ae",
-      "title": "Pernod Ricard India confidentially files draft papers with SEBI for proposed IPO",
-      "url": "https://www.thehindu.com/business/pernod-ricard-india-confidentially-files-draft-papers-with-sebi-for-proposed-ipo/article71840270.ece",
-      "source_id": "the_hindu_business",
-      "source_name": "The Hindu – Business & Economy",
-      "source_type": "indian_media",
-      "reliability": "Tier 1 (National Daily)",
-      "reliability_score": 5,
-      "published_at": "2026-12-21 12:51 IST",
-      "published_ts": 1797837700.0,
-      "raw_snippet": "Pernod Ricard has confidentially filed draft papers with SEBI for the IPO of its Indian business, via an offer for sale by its French parent. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the world of cinema and streaming. Today's Cache Your download of the top 5 technology stories of the day. Data Point Decoding the headlines with facts, figures, and numbers Health Matters Ramya Kannan writes to you on getting to good health, and staying there The Hindu On Books Books of the week, reviews, excerpts, new titles and features.",
-      "default_category": "business_economy",
-      "category": "business_economy",
       "is_regulatory_order": false,
-      "priority_score": 12.72,
-      "tags": [],
-      "summary_bullets": [
-        "Pernod Ricard has confidentially filed draft papers with SEBI for the IPO of its Indian business, via an offer for sale by its French parent.",
-        "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more.",
-        "Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective.",
-        "First Day First Show News and reviews from the world of cinema and streaming.",
-        "Today's Cache Your download of the top 5 technology stories of the day.",
-        "Data Point Decoding the headlines with facts, figures, and numbers Health Matters Ramya Kannan writes to you on getting to good health, and staying there The Hindu On Books Books of the week, reviews, excerpts, new titles and features."
+      "priority_score": 50.45,
+      "tags": [
+        "BESS",
+        "Energy Storage"
       ],
-      "background_context": "Published by The Hindu – Business & Economy (Tier 1 (National Daily)) on 2026-12-21 12:51 IST. Pernod Ricard has confidentially filed draft papers with SEBI for the IPO of its Indian business, via an offer for sale by its French parent. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective.",
-      "key_figures": [],
-      "why_it_matters": "Macroeconomic, industrial, or PSU capital-allocation signal relevant to India's electricity demand trajectory, industrial load growth, and utility financing costs.",
+      "summary_bullets": [
+        "The Delhi Electricity Regulatory Commission (DERC) has granted in-principle approval to BSES Rajdhani Power (BRPL) and BSES Yamuna Power (BYPL) to procure a cumulative 500 MW of solar power with 2,000 MWh of battery energy storage systems (BESS) under a seasonal renewable energy procurement arrangement with Madhya Pradesh."
+      ],
+      "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-21 23:10 IST. Full details are available in the linked original report.",
+      "key_figures": [
+        "500 MW",
+        "2,000 MWh"
+      ],
       "fact_status": "Reported development",
-      "relevant_mechanisms": [],
+      "relevant_mechanisms": [
+        "BESS",
+        "Energy Storage"
+      ],
       "summarized_by": "extractive"
     },
     {
-      "article_id": "26541f3ccdb2abbc1a74",
-      "title": "The customs thicket is next on India's chopping block",
-      "url": "https://www.livemint.com/economy/india-customs-duty-rationalization-union-budget-slabs-manufacturing-11797753690746.html",
-      "source_id": "livemint_economy",
-      "source_name": "Mint – Economy & Energy",
-      "source_type": "indian_media",
-      "reliability": "Tier 2 (Financial Daily)",
+      "article_id": "de73b35ebdb4bdb669e9",
+      "title": "India to step up transmission, energy storage tenders in 2027: S&P Global",
+      "url": "https://energy.economictimes.indiatimes.com/news/power/india-to-step-up-transmission-energy-storage-tenders-in-2027-sp-global/136918698",
+      "source_id": "et_energyworld_power",
+      "source_name": "ET Energyworld – Power",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "reliability_score": 5,
+      "published_at": "2026-12-21 15:58 IST",
+      "published_ts": 1797848899.0,
+      "raw_snippet": "States are expected to translate ₹1.86 lakh crore GEC-III and ₹14,500 crore storage VGF schemes into project pipelines, amid rising grid constraints and renewable energy evacuation challenges.",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 32.39,
+      "tags": [
+        "Energy Storage"
+      ],
+      "summary_bullets": [
+        "States are expected to translate ₹1.86 lakh crore GEC-III and ₹14,500 crore storage VGF schemes into project pipelines, amid rising grid constraints and renewable energy evacuation challenges."
+      ],
+      "background_context": "Published by ET Energyworld – Power (Tier 1 (Indian Specialist, Free)) on 2026-12-21 15:58 IST. Full details are available in the linked original report.",
+      "key_figures": [
+        "₹1.86 lakh",
+        "₹14,500 crore"
+      ],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "Energy Storage"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "2b855a04b6dfb9c907c4",
+      "title": "Germany May Need 50 New Power Plants to Keep the Lights On",
+      "url": "https://oilprice.com/Energy/Energy-General/Germany-May-Need-50-New-Power-Plants-to-Keep-the-Lights-On.html",
+      "source_id": "oilprice_main",
+      "source_name": "OilPrice.com – Global Energy Markets",
+      "source_type": "open_rss",
+      "reliability": "Tier 2 (International Specialist, Free)",
       "reliability_score": 4,
-      "published_at": "2026-12-21 06:01 IST",
-      "published_ts": 1797813060.0,
-      "raw_snippet": "The budget may simplify customs duties by grouping imports into inputs, intermediate goods and finished products, with the lowest rates for inputs and highest for finished goods. The proposal aims to reduce manufacturing costs, encourage domestic value addition and simplify compliance India is looking to cut through its tangle of customs duties by consolidating imports into three broad categories instead of eight slabs, mirroring the goods and services tax (GST) overhaul that pared multiple rates down to three just a year ago. The Union budget may propose the customs duty slab rationalization based on where the goods lie in the manufacturing value chain—inputs, intermediate goods and finished products—three government officials aware of the matter said. While inputs will be taxed the least, intermediate goods will attract higher duties, and finished goods will face the highest rate. This also follows last year's GST reform, when the number of tax slabs were trimmed to three. “The plan aims to lower the cost of imported raw materials and intermediate inputs while retaining relatively higher duties on finished products, where necessary, to encourage domestic manufacturing and value addition,” one of the three officials cited above said on the condition of anonymity. The plan involves reducing the existing eight duty slabs to six initially, building on earlier tariff rationalization in the Union budgets for FY24 and FY26, which reduced the number of basic customs duty rates from 21 to eight, including the zero-duty rate, this official added. To illustrate, a finished refrigerator may attract the highest import duty, its compressor a moderate rate, and its copper coils and insulation the lowest. Such graded taxation aims to lower input costs and fuel local manufacturing rather than relying solely on imports. The proposed changes follow several trade deals India has recently concluded, which involve lowering of import duty barriers. Over the last week, India signed trade treaties with the European Union and Canada, as well as an interim trade deal with the US. All agreements are expected to take effect over the coming year. Also, India formalized trade treaties with the UK and New Zealand earlier this year. While India looks to maximize market access in these countries, lowered import barriers also call for competitive manufacturing and higher domestic value...",
+      "published_at": "2026-12-20 05:30 IST",
+      "published_ts": 1797724800.0,
+      "raw_snippet": "Germany has been the spearhead of the European Union's energy transition with its Energiewende program aiming to cut the country's reliance on hydrocarbons and nuclear in favor of wind and solar. This program has now led to the urgent need to build 50 new power plants—and even if they can be built, it may not be enough. The stark warning comes from the German Federal Network Agency, which said this week that the country's electricity supply is about to fall short of demand within a decade unless a lot of new generation capacity is brought…",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 32.25,
+      "tags": [],
+      "summary_bullets": [
+        "Germany has been the spearhead of the European Union's energy transition with its Energiewende program aiming to cut the country's reliance on hydrocarbons and nuclear in favor of wind and solar.",
+        "This program has now led to the urgent need to build 50 new power plants—and even if they can be built, it may not be enough.",
+        "The stark warning comes from the German Federal Network Agency, which said this week that the country's electricity supply is about to fall short of demand within a decade unless a lot of new generation capacity is brought…"
+      ],
+      "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-20 05:30 IST. Germany has been the spearhead of the European Union's energy transition with its Energiewende program aiming to cut the country's reliance on hydrocarbons and nuclear in favor of wind and solar. This program has now led to the urgent need to build 50 new power plants—and even if they can be built, it may not be enough. The stark warning comes from the German Federal Network Agency, which said this week that the country's electricity supply is about to fall short of demand within a decade unless a lot of new generation capacity is brought…",
+      "key_figures": [],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "d69296c6ff6f4fdffec6",
+      "title": "Oil Prices Rise as Houthis Target Saudi Refineries Again",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Houthis-Target-Saudi-Refineries-Again.html",
+      "source_id": "oilprice_main",
+      "source_name": "OilPrice.com – Global Energy Markets",
+      "source_type": "open_rss",
+      "reliability": "Tier 2 (International Specialist, Free)",
+      "reliability_score": 4,
+      "published_at": "2026-12-21 11:15 IST",
+      "published_ts": 1797831900.0,
+      "raw_snippet": "Crude oil prices started the week with gains today, following reports on Friday of fresh Houthi attacks on Saudi targets including two Saudi oil refineries, two power stations, and a natural gas plant. At the time of writing, Brent crude was trading at $90.57 per barrel, and West Texas Intermediate was changing hands for $81.24 per barrel, after media reported the attacks, citing the Houthis. One of the targets was, once again, the Jazan refinery, which has become a favorite for the Yemeni group, along with the East-West pipeline that Aramco has…",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 32.15,
+      "tags": [],
+      "summary_bullets": [
+        "Crude oil prices started the week with gains today, following reports on Friday of fresh Houthi attacks on Saudi targets including two Saudi oil refineries, two power stations, and a natural gas plant.",
+        "At the time of writing, Brent crude was trading at $90.57 per barrel, and West Texas Intermediate was changing hands for $81.24 per barrel, after media reported the attacks, citing the Houthis.",
+        "One of the targets was, once again, the Jazan refinery, which has become a favorite for the Yemeni group, along with the East-West pipeline that Aramco has…"
+      ],
+      "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-21 11:15 IST. Crude oil prices started the week with gains today, following reports on Friday of fresh Houthi attacks on Saudi targets including two Saudi oil refineries, two power stations, and a natural gas plant. At the time of writing, Brent crude was trading at $90.57 per barrel, and West Texas Intermediate was changing hands for $81.24 per barrel, after media reported the attacks, citing the Houthis. One of the targets was, once again, the Jazan refinery, which has become a favorite for the Yemeni group, along with the East-West pipeline that Aramco has…",
+      "key_figures": [
+        "$90.57",
+        "$81.24"
+      ],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "329ba5be47c84f1fc5e3",
+      "title": "India’s Nuclear Ambition: The Road to 100 GW by 2047",
+      "url": "https://www.thehindu.com/news/national/indias-nuclear-ambition-the-road-to-100-gw-by-2047/article71841386.ece",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu – National",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (National Daily, Free RSS)",
+      "reliability_score": 5,
+      "published_at": "2026-12-21 19:03 IST",
+      "published_ts": 1797860032.0,
+      "raw_snippet": "Coal still supplies more than 70% of India’s electricity, while nuclear power accounts for only roughly 3%. Yet, the conversation around energy has shifted drastically",
+      "default_category": "business_economy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 29.48,
+      "tags": [],
+      "summary_bullets": [
+        "Coal still supplies more than 70% of India’s electricity, while nuclear power accounts for only roughly 3%.",
+        "Yet, the conversation around energy has shifted drastically"
+      ],
+      "background_context": "Published by The Hindu – National (Tier 1 (National Daily, Free RSS)) on 2026-12-21 19:03 IST. Coal still supplies more than 70% of India’s electricity, while nuclear power accounts for only roughly 3%. Yet, the conversation around energy has shifted drastically",
+      "key_figures": [
+        "100 GW"
+      ],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "638979d10768197de245",
+      "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+      "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+      "source_id": "guardian_world",
+      "source_name": "The Guardian – World",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (International, No Paywall)",
+      "reliability_score": 5,
+      "published_at": "2026-12-21 19:19 IST",
+      "published_ts": 1797860958.0,
+      "raw_snippet": "Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea Russia has suspended rail traffic across the Kerch bridge linking mainland Russia to occupied Crimea after Ukraine struck the crossing on Sunday, further isolating the peninsula weeks after Kyiv destroyed a section of the road bridge. Ukraine targeted the bridge with drones and missiles over the weekend , with satellite images appearing to show a cruise missile had struck one of the piers supporting the railway section. The full scale of the damage was not immediately clear. Continue reading...",
+      "default_category": "international_relations",
+      "category": "international_relations",
+      "is_regulatory_order": false,
+      "priority_score": 17.38,
+      "tags": [],
+      "summary_bullets": [
+        "Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea Russia has suspended rail traffic across the Kerch bridge linking mainland Russia to occupied Crimea after Ukraine struck the crossing on Sunday, further isolating the peninsula weeks after Kyiv destroyed a section of the road bridge.",
+        "Ukraine targeted the bridge with drones and missiles over the weekend , with satellite images appearing to show a cruise missile had struck one of the piers supporting the railway section.",
+        "The full scale of the damage was not immediately clear."
+      ],
+      "background_context": "Published by The Guardian – World (Tier 1 (International, No Paywall)) on 2026-12-21 19:19 IST. Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea Russia has suspended rail traffic across the Kerch bridge linking mainland Russia to occupied Crimea after Ukraine struck the crossing on Sunday, further isolating the peninsula weeks after Kyiv destroyed a section of the road bridge. Ukraine targeted the bridge with drones and missiles over the weekend , with satellite images appearing to show a cruise missile had struck one of the piers supporting the railway section. The full scale of the damage was not immediately clear.",
+      "key_figures": [],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "c91eb2b83f91fd8151ea",
+      "title": "SEBI issues caution over unregulated real estate investment platforms",
+      "url": "https://www.thehindu.com/business/sebi-issues-caution-over-unregulated-real-estate-investment-platforms/article71841589.ece",
+      "source_id": "the_hindu_business",
+      "source_name": "The Hindu – Business",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (National Daily, Free RSS)",
+      "reliability_score": 5,
+      "published_at": "2026-12-21 19:28 IST",
+      "published_ts": 1797861490.0,
+      "raw_snippet": "The regulator said certain technology platforms and entities are offering fractional ownerships in real estate properties to the public, which falls outside of SEBI’s Real Estate Investment Trusts (REITs) Regulations, 2014 purview",
       "default_category": "business_economy",
       "category": "business_economy",
       "is_regulatory_order": false,
-      "priority_score": 12.52,
+      "priority_score": 16.08,
       "tags": [],
       "summary_bullets": [
-        "The budget may simplify customs duties by grouping imports into inputs, intermediate goods and finished products, with the lowest rates for inputs and highest for finished goods.",
-        "The proposal aims to reduce manufacturing costs, encourage domestic value addition and simplify compliance India is looking to cut through its tangle of customs duties by consolidating imports into three broad categories instead of eight slabs, mirroring the goods and services tax (GST) overhaul that pared multiple rates down to three just a year ago.",
-        "The Union budget may propose the customs duty slab rationalization based on where the goods lie in the manufacturing value chain—inputs, intermediate goods and finished products—three government officials aware of the matter said.",
-        "The plan involves reducing the existing eight duty slabs to six initially, building on earlier tariff rationalization in the Union budgets for FY24 and FY26, which reduced the number of basic customs duty rates from 21 to eight, including the zero-duty rate, this official added.",
-        "To illustrate, a finished refrigerator may attract the highest import duty, its compressor a moderate rate, and its copper coils and insulation the lowest.",
-        "Over the last week, India signed trade treaties with the European Union and Canada, as well as an interim trade deal with the US."
+        "The regulator said certain technology platforms and entities are offering fractional ownerships in real estate properties to the public, which falls outside of SEBI’s Real Estate Investment Trusts (REITs) Regulations, 2014 purview"
       ],
-      "background_context": "Published by Mint – Economy & Energy (Tier 2 (Financial Daily)) on 2026-12-21 06:01 IST. The budget may simplify customs duties by grouping imports into inputs, intermediate goods and finished products, with the lowest rates for inputs and highest for finished goods. The proposal aims to reduce manufacturing costs, encourage domestic value addition and simplify compliance India is looking to cut through its tangle of customs duties by consolidating imports into three broad categories instead of eight slabs, mirroring the goods and services tax (GST) overhaul that pared multiple rates down to three just a year ago. The Union budget may...",
-      "key_figures": [
-        "FY24",
-        "FY26"
-      ],
-      "why_it_matters": "Macroeconomic, industrial, or PSU capital-allocation signal (FY24, FY26) relevant to India's electricity demand trajectory, industrial load growth, and utility financing costs.",
+      "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2026-12-21 19:28 IST. Full details are available in the linked original report.",
+      "key_figures": [],
       "fact_status": "Reported development",
       "relevant_mechanisms": [],
       "summarized_by": "extractive"
     }
   ],
-  "regulatory_orders": [
-    {
-      "article_id": "a88c4c323f86fe8656e2",
-      "title": "CERC Order: Petition under Sections 14, 15, 79(1)(e) of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other relat",
-      "url": "https://cercind.gov.in/2026/Orders/512-TL-2026-I.pdf",
-      "source_id": "cerc_recent_orders",
-      "source_name": "CERC – Recent Orders & Regulations",
-      "source_type": "official",
-      "reliability": "Tier 1 (Official Regulator)",
-      "reliability_score": 5,
-      "published_at": "2026-12-16 09:00 IST",
-      "published_ts": 1797391800.0,
-      "raw_snippet": "Official CERC order listing — 640 | 512/TL/2026 | Petition under Sections 14, 15, 79(1)(e) of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other related matters) Regulations, 2024 with respect to Transmission License to Krishnagiri REZ Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited). Krishnagiri REZ Transmission Limited |",
-      "default_category": "power_energy",
-      "category": "power_energy",
-      "is_regulatory_order": true,
-      "priority_score": 49.0,
-      "tags": [
-        "CERC"
-      ],
-      "summary_bullets": [
-        "Official CERC order listing — 640 | 512/TL/2026 | Petition under Sections 14, 15, 79(1)(e) of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other related matters) Regulations, 2024 with respect to Transmission License to Krishnagiri REZ Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited).",
-        "Krishnagiri REZ Transmission Limited |"
-      ],
-      "background_context": "Published by CERC – Recent Orders & Regulations (Tier 1 (Official Regulator)) on 2026-12-16 09:00 IST. Official CERC order listing — 640 | 512/TL/2026 | Petition under Sections 14, 15, 79(1)(e) of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other related matters) Regulations, 2024 with respect to Transmission License to Krishnagiri REZ Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited). Krishnagiri REZ Transmission Limited |",
-      "key_figures": [],
-      "why_it_matters": "Direct regulatory or policy action involving CERC. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
-      "fact_status": "Confirmed official fact",
-      "relevant_mechanisms": [
-        "CERC"
-      ],
-      "summarized_by": "extractive"
-    },
-    {
-      "article_id": "f823713c115e9da2e9a1",
-      "title": "CERC Order: Approval under Section 62 read with Section 79(1)(d) of the Electricity Act, 2003 and under Regulation 15(1)(a) and Regulation 23 of the Central Electricity Regulatory Commission (Conduct of Business) Regulat",
-      "url": "https://cercind.gov.in/2026/Orders/405-TT-2025.pdf",
-      "source_id": "cerc_recent_orders",
-      "source_name": "CERC – Recent Orders & Regulations",
-      "source_type": "official",
-      "reliability": "Tier 1 (Official Regulator)",
-      "reliability_score": 5,
-      "published_at": "2026-12-20 09:00 IST",
-      "published_ts": 1797737400.0,
-      "raw_snippet": "Official CERC order listing — 646 | 405/TT/2025 | Approval under Section 62 read with Section 79(1)(d) of the Electricity Act, 2003 and under Regulation 15(1)(a) and Regulation 23 of the Central Electricity Regulatory Commission (Conduct of Business) Regulations, 2023 for truing-up of the transmission tariff for the 2019-24 period under the Central Electricity Regulatory Commission (Terms and Conditions of Tariff) Regulations, 2019 and determination of the transmission tariff",
-      "default_category": "power_energy",
-      "category": "power_energy",
-      "is_regulatory_order": true,
-      "priority_score": 46.5,
-      "tags": [
-        "CERC"
-      ],
-      "summary_bullets": [
-        "Official CERC order listing — 646 | 405/TT/2025 | Approval under Section 62 read with Section 79(1)(d) of the Electricity Act, 2003 and under Regulation 15(1)(a) and Regulation 23 of the Central Electricity Regulatory Commission (Conduct of Business) Regulations, 2023 for truing-up of the transmission tariff for the 2019-24 period under the Central Electricity Regulatory Commission (Terms and Conditions of Tariff) Regulations, 2019 and determination of the transmission tariff"
-      ],
-      "background_context": "Published by CERC – Recent Orders & Regulations (Tier 1 (Official Regulator)) on 2026-12-20 09:00 IST. Only a brief public excerpt was available from the feed; refer to the original source for full tables and annexures.",
-      "key_figures": [
-        "2019-24"
-      ],
-      "why_it_matters": "Direct regulatory or policy action involving CERC (key figures noted: 2019-24). Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
-      "fact_status": "Confirmed official fact",
-      "relevant_mechanisms": [
-        "CERC"
-      ],
-      "summarized_by": "extractive"
-    },
-    {
-      "article_id": "dd67e22d8c91db728f55",
-      "title": "CERC Order: Petition under Section 63 of the Electricity Act, 2003 for the adoption of Transmission Charges with respect to the Transmission System being established by Krishnagiri REZ Transmission Limited (a 100% wholly",
-      "url": "https://cercind.gov.in/2026/Orders/513-AT-2026.pdf",
-      "source_id": "cerc_recent_orders",
-      "source_name": "CERC – Recent Orders & Regulations",
-      "source_type": "official",
-      "reliability": "Tier 1 (Official Regulator)",
-      "reliability_score": 5,
-      "published_at": "2026-12-20 09:00 IST",
-      "published_ts": 1797737400.0,
-      "raw_snippet": "Official CERC order listing — 645 | 513/AT/2026 | Petition under Section 63 of the Electricity Act, 2003 for the adoption of Transmission Charges with respect to the Transmission System being established by Krishnagiri REZ Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited). Krishnagiri REZ Transmission Limited | 20.12.2026 | 21.12.2026 | Adoption",
-      "default_category": "power_energy",
-      "category": "power_energy",
-      "is_regulatory_order": true,
-      "priority_score": 43.0,
-      "tags": [
-        "CERC"
-      ],
-      "summary_bullets": [
-        "Official CERC order listing — 645 | 513/AT/2026 | Petition under Section 63 of the Electricity Act, 2003 for the adoption of Transmission Charges with respect to the Transmission System being established by Krishnagiri REZ Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited).",
-        "Krishnagiri REZ Transmission Limited | 20.12.2026 | 21.12.2026 | Adoption"
-      ],
-      "background_context": "Published by CERC – Recent Orders & Regulations (Tier 1 (Official Regulator)) on 2026-12-20 09:00 IST. Official CERC order listing — 645 | 513/AT/2026 | Petition under Section 63 of the Electricity Act, 2003 for the adoption of Transmission Charges with respect to the Transmission System being established by Krishnagiri REZ Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited). Krishnagiri REZ Transmission Limited | 20.12.2026 | 21.12.2026 | Adoption",
-      "key_figures": [],
-      "why_it_matters": "Direct regulatory or policy action involving CERC. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
-      "fact_status": "Confirmed official fact",
-      "relevant_mechanisms": [
-        "CERC"
-      ],
-      "summarized_by": "extractive"
-    },
-    {
-      "article_id": "794b18ef8661a304f061",
-      "title": "CEA APPLICATION",
-      "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxPTlpJOUUzR3pWVVd3UG8zWXVXUmVSd0M3OHdFOG9zQ2x4TDUyanhhRktKTGhEVFd4ZnZLNzlMeUM0TVE5TXhHRTFONThnbnltR0p4cGU1YTVkd19FeXYyRGNqX2l6RVFVQnN5ZXVzb3BIaGo3LWZwNFRfUGh4Z1lYVXVlWVg4MEtaRGljb0gzdnJvRkZadGhjRnFfWWdHQ2FWbXFFczREbVpodEZ3M3VLeFNRSFAxNXdRN0w4b2MxUEJ4djl4ZnJvYmh4cFUtS1E1SnJ1OVM5Vl9Qb3MyQUV5Ty1rcXMzMlBsdERhNEQ3NVlGMjBqc0xaRVNnNF9qUFFlNzVNOXhmd2Nua2MwZ0E5OW04bXJabTRJMl9TMmlXM3YxalFvRVpuOUFJN29LTnVNOE9lcnJrdFRLdXdoUVp5RlNEbGdBVDI1Mk5tS1J0SWZRS1g0R1RkNFVROGZDYkd6Uk1LRVgxc291MzQ0TnpaUlA0cHhEZW51NUYyeHlTQzFnT0t5TEtiMFdjTmpWdFplNFMyRzRqZlBfU2RpVTk1VGVEZk5YU1VaVUFIR2VSZGJ5UmNrelBMZkF1N0FyX0l2XzNDMk1pRUZ0TTZTdzVuT0pCRjVtbjJ0Y21iUWJ2WUl2czNRWTc2cVFsbjF6d19lUEYyMQ?oc=5",
-      "source_id": "cea_updates",
-      "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
-      "source_type": "official_html",
-      "reliability": "Tier 1 (Official Authority)",
-      "reliability_score": 5,
-      "published_at": "2026-12-15 13:30 IST",
-      "published_ts": 1797321600.0,
-      "raw_snippet": "",
-      "default_category": "power_energy",
-      "category": "power_energy",
-      "is_regulatory_order": true,
-      "priority_score": 26.3,
-      "tags": [
-        "CEA"
-      ],
-      "summary_bullets": [
-        "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): CEA APPLICATION.",
-        "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
-        "Click 'Read original source' below for full data, quotes, and official document details."
-      ],
-      "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-15 13:30 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
-      "key_figures": [],
-      "why_it_matters": "Direct regulatory or policy action involving CEA. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
-      "fact_status": "Reported development",
-      "relevant_mechanisms": [
-        "CEA"
-      ],
-      "summarized_by": "extractive"
-    },
-    {
-      "article_id": "41491e0ef6c91007e597",
-      "title": "Progress of Transmission Sector in the Country up to Aug-20",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM2RHMXJJdm9QR3NMeWRrcUpSX3lTUk5HMXZ0cGU1OVVyXzNlRGhQQ2tOOXZDOVpwVHQyX3dobDJZVzh2WFRWS3FjcFcyOVFfZmM2QXhkOU1hX2VRQkN5Mzl2YWRtQ3RPajVnTWhkYVQ4a05NX0s1b1A5ZEFJWmU4S0pKQkdMdHBpX1FWSDh6cFhxLTJKNUYw?oc=5",
-      "source_id": "cea_updates",
-      "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
-      "source_type": "official_html",
-      "reliability": "Tier 1 (Official Authority)",
-      "reliability_score": 5,
-      "published_at": "2026-12-14 23:56 IST",
-      "published_ts": 1797272787.0,
-      "raw_snippet": "",
-      "default_category": "power_energy",
-      "category": "power_energy",
-      "is_regulatory_order": true,
-      "priority_score": 20.8,
-      "tags": [],
-      "summary_bullets": [
-        "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): Progress of Transmission Sector in the Country up to Aug-20.",
-        "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
-        "Click 'Read original source' below for full data, quotes, and official document details."
-      ],
-      "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-14 23:56 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
-      "key_figures": [],
-      "why_it_matters": "Direct regulatory or policy action involving Indian power-sector governance. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
-      "fact_status": "Reported development",
-      "relevant_mechanisms": [],
-      "summarized_by": "extractive"
-    },
-    {
-      "article_id": "bf496a96a0a9e2f22661",
-      "title": "Executive Summary of Target and Achievement of Transmission Lines (220 kV and above) during FY 2026-27",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbGtvNkQ1N2x0aUZwV2pmM2E2NnpkV25tSi1sXzRnRlBudEtoM1BrdFMtdUxjdmNrTmVEOEI5YVV4UmtWRS1IaVU3NjduM3QybFowaU1FWmdQUElTSmRKS2dpdDFIbUZzR1BseFl1ZVJieDMxUzdDT19nemVKaDN3NVU0UXhXM29ldnF2V0J6b0lEQQ?oc=5",
-      "source_id": "cea_updates",
-      "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
-      "source_type": "official_html",
-      "reliability": "Tier 1 (Official Authority)",
-      "reliability_score": 5,
-      "published_at": "2026-12-14 20:37 IST",
-      "published_ts": 1797260871.0,
-      "raw_snippet": "",
-      "default_category": "power_energy",
-      "category": "power_energy",
-      "is_regulatory_order": true,
-      "priority_score": 20.8,
-      "tags": [],
-      "summary_bullets": [
-        "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): Executive Summary of Target and Achievement of Transmission Lines (220 kV and above) during FY 2026-27.",
-        "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
-        "Click 'Read original source' below for full data, quotes, and official document details."
-      ],
-      "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-14 20:37 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
-      "key_figures": [
-        "220 kV",
-        "FY 2026"
-      ],
-      "why_it_matters": "Direct regulatory or policy action involving Indian power-sector governance (key figures noted: 220 kV, FY 2026). Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
-      "fact_status": "Reported development",
-      "relevant_mechanisms": [],
-      "summarized_by": "extractive"
-    }
-  ],
+  "regulatory_orders": [],
   "sections": {
     "power_energy": [
       {
-        "article_id": "a88c4c323f86fe8656e2",
-        "title": "CERC Order: Petition under Sections 14, 15, 79(1)(e) of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other relat",
-        "url": "https://cercind.gov.in/2026/Orders/512-TL-2026-I.pdf",
-        "source_id": "cerc_recent_orders",
-        "source_name": "CERC – Recent Orders & Regulations",
-        "source_type": "official",
-        "reliability": "Tier 1 (Official Regulator)",
-        "reliability_score": 5,
-        "published_at": "2026-12-16 09:00 IST",
-        "published_ts": 1797391800.0,
-        "raw_snippet": "Official CERC order listing — 640 | 512/TL/2026 | Petition under Sections 14, 15, 79(1)(e) of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other related matters) Regulations, 2024 with respect to Transmission License to Krishnagiri REZ Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited). Krishnagiri REZ Transmission Limited |",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": true,
-        "priority_score": 49.0,
-        "tags": [
-          "CERC"
-        ],
-        "summary_bullets": [
-          "Official CERC order listing — 640 | 512/TL/2026 | Petition under Sections 14, 15, 79(1)(e) of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other related matters) Regulations, 2024 with respect to Transmission License to Krishnagiri REZ Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited).",
-          "Krishnagiri REZ Transmission Limited |"
-        ],
-        "background_context": "Published by CERC – Recent Orders & Regulations (Tier 1 (Official Regulator)) on 2026-12-16 09:00 IST. Official CERC order listing — 640 | 512/TL/2026 | Petition under Sections 14, 15, 79(1)(e) of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other related matters) Regulations, 2024 with respect to Transmission License to Krishnagiri REZ Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited). Krishnagiri REZ Transmission Limited |",
-        "key_figures": [],
-        "why_it_matters": "Direct regulatory or policy action involving CERC. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
-        "fact_status": "Confirmed official fact",
-        "relevant_mechanisms": [
-          "CERC"
-        ],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "f823713c115e9da2e9a1",
-        "title": "CERC Order: Approval under Section 62 read with Section 79(1)(d) of the Electricity Act, 2003 and under Regulation 15(1)(a) and Regulation 23 of the Central Electricity Regulatory Commission (Conduct of Business) Regulat",
-        "url": "https://cercind.gov.in/2026/Orders/405-TT-2025.pdf",
-        "source_id": "cerc_recent_orders",
-        "source_name": "CERC – Recent Orders & Regulations",
-        "source_type": "official",
-        "reliability": "Tier 1 (Official Regulator)",
-        "reliability_score": 5,
-        "published_at": "2026-12-20 09:00 IST",
-        "published_ts": 1797737400.0,
-        "raw_snippet": "Official CERC order listing — 646 | 405/TT/2025 | Approval under Section 62 read with Section 79(1)(d) of the Electricity Act, 2003 and under Regulation 15(1)(a) and Regulation 23 of the Central Electricity Regulatory Commission (Conduct of Business) Regulations, 2023 for truing-up of the transmission tariff for the 2019-24 period under the Central Electricity Regulatory Commission (Terms and Conditions of Tariff) Regulations, 2019 and determination of the transmission tariff",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": true,
-        "priority_score": 46.5,
-        "tags": [
-          "CERC"
-        ],
-        "summary_bullets": [
-          "Official CERC order listing — 646 | 405/TT/2025 | Approval under Section 62 read with Section 79(1)(d) of the Electricity Act, 2003 and under Regulation 15(1)(a) and Regulation 23 of the Central Electricity Regulatory Commission (Conduct of Business) Regulations, 2023 for truing-up of the transmission tariff for the 2019-24 period under the Central Electricity Regulatory Commission (Terms and Conditions of Tariff) Regulations, 2019 and determination of the transmission tariff"
-        ],
-        "background_context": "Published by CERC – Recent Orders & Regulations (Tier 1 (Official Regulator)) on 2026-12-20 09:00 IST. Only a brief public excerpt was available from the feed; refer to the original source for full tables and annexures.",
-        "key_figures": [
-          "2019-24"
-        ],
-        "why_it_matters": "Direct regulatory or policy action involving CERC (key figures noted: 2019-24). Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
-        "fact_status": "Confirmed official fact",
-        "relevant_mechanisms": [
-          "CERC"
-        ],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "dd67e22d8c91db728f55",
-        "title": "CERC Order: Petition under Section 63 of the Electricity Act, 2003 for the adoption of Transmission Charges with respect to the Transmission System being established by Krishnagiri REZ Transmission Limited (a 100% wholly",
-        "url": "https://cercind.gov.in/2026/Orders/513-AT-2026.pdf",
-        "source_id": "cerc_recent_orders",
-        "source_name": "CERC – Recent Orders & Regulations",
-        "source_type": "official",
-        "reliability": "Tier 1 (Official Regulator)",
-        "reliability_score": 5,
-        "published_at": "2026-12-20 09:00 IST",
-        "published_ts": 1797737400.0,
-        "raw_snippet": "Official CERC order listing — 645 | 513/AT/2026 | Petition under Section 63 of the Electricity Act, 2003 for the adoption of Transmission Charges with respect to the Transmission System being established by Krishnagiri REZ Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited). Krishnagiri REZ Transmission Limited | 20.12.2026 | 21.12.2026 | Adoption",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": true,
-        "priority_score": 43.0,
-        "tags": [
-          "CERC"
-        ],
-        "summary_bullets": [
-          "Official CERC order listing — 645 | 513/AT/2026 | Petition under Section 63 of the Electricity Act, 2003 for the adoption of Transmission Charges with respect to the Transmission System being established by Krishnagiri REZ Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited).",
-          "Krishnagiri REZ Transmission Limited | 20.12.2026 | 21.12.2026 | Adoption"
-        ],
-        "background_context": "Published by CERC – Recent Orders & Regulations (Tier 1 (Official Regulator)) on 2026-12-20 09:00 IST. Official CERC order listing — 645 | 513/AT/2026 | Petition under Section 63 of the Electricity Act, 2003 for the adoption of Transmission Charges with respect to the Transmission System being established by Krishnagiri REZ Transmission Limited (a 100% wholly owned subsidiary of Power Grid Corporation of India Limited). Krishnagiri REZ Transmission Limited | 20.12.2026 | 21.12.2026 | Adoption",
-        "key_figures": [],
-        "why_it_matters": "Direct regulatory or policy action involving CERC. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
-        "fact_status": "Confirmed official fact",
-        "relevant_mechanisms": [
-          "CERC"
-        ],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "794b18ef8661a304f061",
-        "title": "CEA APPLICATION",
-        "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxPTlpJOUUzR3pWVVd3UG8zWXVXUmVSd0M3OHdFOG9zQ2x4TDUyanhhRktKTGhEVFd4ZnZLNzlMeUM0TVE5TXhHRTFONThnbnltR0p4cGU1YTVkd19FeXYyRGNqX2l6RVFVQnN5ZXVzb3BIaGo3LWZwNFRfUGh4Z1lYVXVlWVg4MEtaRGljb0gzdnJvRkZadGhjRnFfWWdHQ2FWbXFFczREbVpodEZ3M3VLeFNRSFAxNXdRN0w4b2MxUEJ4djl4ZnJvYmh4cFUtS1E1SnJ1OVM5Vl9Qb3MyQUV5Ty1rcXMzMlBsdERhNEQ3NVlGMjBqc0xaRVNnNF9qUFFlNzVNOXhmd2Nua2MwZ0E5OW04bXJabTRJMl9TMmlXM3YxalFvRVpuOUFJN29LTnVNOE9lcnJrdFRLdXdoUVp5RlNEbGdBVDI1Mk5tS1J0SWZRS1g0R1RkNFVROGZDYkd6Uk1LRVgxc291MzQ0TnpaUlA0cHhEZW51NUYyeHlTQzFnT0t5TEtiMFdjTmpWdFplNFMyRzRqZlBfU2RpVTk1VGVEZk5YU1VaVUFIR2VSZGJ5UmNrelBMZkF1N0FyX0l2XzNDMk1pRUZ0TTZTdzVuT0pCRjVtbjJ0Y21iUWJ2WUl2czNRWTc2cVFsbjF6d19lUEYyMQ?oc=5",
-        "source_id": "cea_updates",
-        "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
-        "source_type": "official_html",
-        "reliability": "Tier 1 (Official Authority)",
-        "reliability_score": 5,
-        "published_at": "2026-12-15 13:30 IST",
-        "published_ts": 1797321600.0,
-        "raw_snippet": "",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": true,
-        "priority_score": 26.3,
-        "tags": [
-          "CEA"
-        ],
-        "summary_bullets": [
-          "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): CEA APPLICATION.",
-          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
-          "Click 'Read original source' below for full data, quotes, and official document details."
-        ],
-        "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-15 13:30 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
-        "key_figures": [],
-        "why_it_matters": "Direct regulatory or policy action involving CEA. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [
-          "CEA"
-        ],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "41491e0ef6c91007e597",
-        "title": "Progress of Transmission Sector in the Country up to Aug-20",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM2RHMXJJdm9QR3NMeWRrcUpSX3lTUk5HMXZ0cGU1OVVyXzNlRGhQQ2tOOXZDOVpwVHQyX3dobDJZVzh2WFRWS3FjcFcyOVFfZmM2QXhkOU1hX2VRQkN5Mzl2YWRtQ3RPajVnTWhkYVQ4a05NX0s1b1A5ZEFJWmU4S0pKQkdMdHBpX1FWSDh6cFhxLTJKNUYw?oc=5",
-        "source_id": "cea_updates",
-        "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
-        "source_type": "official_html",
-        "reliability": "Tier 1 (Official Authority)",
-        "reliability_score": 5,
-        "published_at": "2026-12-14 23:56 IST",
-        "published_ts": 1797272787.0,
-        "raw_snippet": "",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": true,
-        "priority_score": 20.8,
-        "tags": [],
-        "summary_bullets": [
-          "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): Progress of Transmission Sector in the Country up to Aug-20.",
-          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
-          "Click 'Read original source' below for full data, quotes, and official document details."
-        ],
-        "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-14 23:56 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
-        "key_figures": [],
-        "why_it_matters": "Direct regulatory or policy action involving Indian power-sector governance. Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "bf496a96a0a9e2f22661",
-        "title": "Executive Summary of Target and Achievement of Transmission Lines (220 kV and above) during FY 2026-27",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbGtvNkQ1N2x0aUZwV2pmM2E2NnpkV25tSi1sXzRnRlBudEtoM1BrdFMtdUxjdmNrTmVEOEI5YVV4UmtWRS1IaVU3NjduM3QybFowaU1FWmdQUElTSmRKS2dpdDFIbUZzR1BseFl1ZVJieDMxUzdDT19nemVKaDN3NVU0UXhXM29ldnF2V0J6b0lEQQ?oc=5",
-        "source_id": "cea_updates",
-        "source_name": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
-        "source_type": "official_html",
-        "reliability": "Tier 1 (Official Authority)",
-        "reliability_score": 5,
-        "published_at": "2026-12-14 20:37 IST",
-        "published_ts": 1797260871.0,
-        "raw_snippet": "",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": true,
-        "priority_score": 20.8,
-        "tags": [],
-        "summary_bullets": [
-          "Headline report (Central Electricity Authority (via CEA – Official Updates & Guidelines)): Executive Summary of Target and Achievement of Transmission Lines (220 kV and above) during FY 2026-27.",
-          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
-          "Click 'Read original source' below for full data, quotes, and official document details."
-        ],
-        "background_context": "Indexed from Central Electricity Authority (via CEA – Official Updates & Guidelines) (Tier 1 (Official Authority)) on 2026-12-14 20:37 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
-        "key_figures": [
-          "220 kV",
-          "FY 2026"
-        ],
-        "why_it_matters": "Direct regulatory or policy action involving Indian power-sector governance (key figures noted: 220 kV, FY 2026). Regulatory orders, draft amendments, and guidelines directly alter compliance obligations, tariff recovery, or market rules — review the primary notification for exact effective dates and stakeholder comment deadlines.",
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "4fd9d450929bc7e76c6e",
-        "title": "Proposed ALMM Mandate for Solar Inverters Could Raise Project Costs",
-        "url": "https://www.mercomindia.com/proposed-almm-mandate-solar-inverters-could-raise-project-costs",
+        "article_id": "13e43d50f6e0d83888c7",
+        "title": "Delhi Regulator Approves Seasonal Procurement of Solar Power with BESS",
+        "url": "https://www.mercomindia.com/delhi-regulator-approves-seasonal-procurement-of-solar-power-with-bess",
         "source_id": "mercom_india",
         "source_name": "Mercom India",
-        "source_type": "specialist",
-        "reliability": "Tier 2 (Specialist)",
-        "reliability_score": 4,
-        "published_at": "2026-12-21 15:48 IST",
-        "published_ts": 1797848292.0,
-        "raw_snippet": "The Ministry of New and Renewable Energy’s (MNRE) proposal to introduce an Approved List of Models and Manufacturers (ALMM) for solar inverters could strengthen India’s domestic manufacturing... The proposed framework could accelerate domestic manufacturing but pose localization and cost challenges Follow Mercom on WhatsApp for exclusive updates on clean energy news and insights The Ministry of New and Renewable Energy’s ( MNRE ) proposal to introduce an Approved List of Models and Manufacturers (ALMM) for solar inverters could strengthen India’s domestic manufacturing ecosystem and improve grid security. Where clean energy's most influential leaders get their intelligence Exclusive reporting, market intelligence, and insider access that shapes billion-dollar decisions in renewable energy and clean technology.",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-21 23:10 IST",
+        "published_ts": 1797874834.0,
+        "raw_snippet": "The Delhi Electricity Regulatory Commission (DERC) has granted in-principle approval to BSES Rajdhani Power (BRPL) and BSES Yamuna Power (BYPL) to procure a cumulative 500 MW of solar power with 2,000 MWh of battery energy storage systems (BESS) under a seasonal renewable energy procurement arrangement with Madhya Pradesh.",
         "default_category": "power_energy",
         "category": "power_energy",
         "is_regulatory_order": false,
-        "priority_score": 39.0,
+        "priority_score": 50.45,
         "tags": [
-          "MNRE",
-          "ALMM"
+          "BESS",
+          "Energy Storage"
         ],
         "summary_bullets": [
-          "The Ministry of New and Renewable Energy’s (MNRE) proposal to introduce an Approved List of Models and Manufacturers (ALMM) for solar inverters could strengthen India’s domestic manufacturing...",
-          "The proposed framework could accelerate domestic manufacturing but pose localization and cost challenges Follow Mercom on WhatsApp for exclusive updates on clean energy news and insights The Ministry of New and Renewable Energy’s ( MNRE ) proposal to introduce an Approved List of Models and Manufacturers (ALMM) for solar inverters could strengthen India’s domestic manufacturing ecosystem and improve grid security.",
-          "Where clean energy's most influential leaders get their intelligence Exclusive reporting, market intelligence, and insider access that shapes billion-dollar decisions in renewable energy and clean technology."
+          "The Delhi Electricity Regulatory Commission (DERC) has granted in-principle approval to BSES Rajdhani Power (BRPL) and BSES Yamuna Power (BYPL) to procure a cumulative 500 MW of solar power with 2,000 MWh of battery energy storage systems (BESS) under a seasonal renewable energy procurement arrangement with Madhya Pradesh."
         ],
-        "background_context": "Published by Mercom India (Tier 2 (Specialist)) on 2026-12-21 15:48 IST. The Ministry of New and Renewable Energy’s (MNRE) proposal to introduce an Approved List of Models and Manufacturers (ALMM) for solar inverters could strengthen India’s domestic manufacturing... The proposed framework could accelerate domestic manufacturing but pose localization and cost challenges Follow Mercom on WhatsApp for exclusive updates on clean energy news and insights The Ministry of New and Renewable Energy’s ( MNRE ) proposal to introduce an Approved List of Models and Manufacturers (ALMM) for solar inverters could strengthen India’s domestic...",
-        "key_figures": [],
-        "why_it_matters": "Fuel availability, clean-energy capacity additions, and transition economics directly shape India's generation mix and marginal cost of power (MNRE, ALMM).",
+        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-21 23:10 IST. Full details are available in the linked original report.",
+        "key_figures": [
+          "500 MW",
+          "2,000 MWh"
+        ],
         "fact_status": "Reported development",
         "relevant_mechanisms": [
-          "MNRE",
-          "ALMM"
+          "BESS",
+          "Energy Storage"
         ],
         "summarized_by": "extractive"
       },
       {
-        "article_id": "9e1e0922b0cf255bde64",
-        "title": "GAIL Announces Winner of 600 MW Solar Plus 550 MWh Battery Storage Auction",
-        "url": "https://www.mercomindia.com/gail-announces-winner-of-600-mw-solar-plus-550-mwh-battery-storage-auction",
-        "source_id": "mercom_india",
-        "source_name": "Mercom India",
-        "source_type": "specialist",
-        "reliability": "Tier 2 (Specialist)",
-        "reliability_score": 4,
-        "published_at": "2026-12-21 16:49 IST",
-        "published_ts": 1797851993.0,
-        "raw_snippet": "GAIL (India) has announced the winner of its auction to set up a 600 MW solar project integrated with a 275 MW/550 MWh battery energy storage system at the Tusco Jhansi Solar Park in Uttar Pradesh. Follow Mercom on WhatsApp for exclusive updates on clean energy news and insights Where clean energy's most influential leaders get their intelligence Exclusive reporting, market intelligence, and insider access that shapes billion-dollar decisions in renewable energy and clean technology.",
+        "article_id": "de73b35ebdb4bdb669e9",
+        "title": "India to step up transmission, energy storage tenders in 2027: S&P Global",
+        "url": "https://energy.economictimes.indiatimes.com/news/power/india-to-step-up-transmission-energy-storage-tenders-in-2027-sp-global/136918698",
+        "source_id": "et_energyworld_power",
+        "source_name": "ET Energyworld – Power",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-21 15:58 IST",
+        "published_ts": 1797848899.0,
+        "raw_snippet": "States are expected to translate ₹1.86 lakh crore GEC-III and ₹14,500 crore storage VGF schemes into project pipelines, amid rising grid constraints and renewable energy evacuation challenges.",
         "default_category": "power_energy",
         "category": "power_energy",
         "is_regulatory_order": false,
-        "priority_score": 34.6,
+        "priority_score": 32.39,
         "tags": [
           "Energy Storage"
         ],
         "summary_bullets": [
-          "GAIL (India) has announced the winner of its auction to set up a 600 MW solar project integrated with a 275 MW/550 MWh battery energy storage system at the Tusco Jhansi Solar Park in Uttar Pradesh.",
-          "Follow Mercom on WhatsApp for exclusive updates on clean energy news and insights Where clean energy's most influential leaders get their intelligence Exclusive reporting, market intelligence, and insider access that shapes billion-dollar decisions in renewable energy and clean technology."
+          "States are expected to translate ₹1.86 lakh crore GEC-III and ₹14,500 crore storage VGF schemes into project pipelines, amid rising grid constraints and renewable energy evacuation challenges."
         ],
-        "background_context": "Published by Mercom India (Tier 2 (Specialist)) on 2026-12-21 16:49 IST. GAIL (India) has announced the winner of its auction to set up a 600 MW solar project integrated with a 275 MW/550 MWh battery energy storage system at the Tusco Jhansi Solar Park in Uttar Pradesh. Follow Mercom on WhatsApp for exclusive updates on clean energy news and insights Where clean energy's most influential leaders get their intelligence Exclusive reporting, market intelligence, and insider access that shapes billion-dollar decisions in renewable energy and clean technology.",
+        "background_context": "Published by ET Energyworld – Power (Tier 1 (Indian Specialist, Free)) on 2026-12-21 15:58 IST. Full details are available in the linked original report.",
         "key_figures": [
-          "600 MW",
-          "550 MWh",
-          "275 MW"
+          "₹1.86 lakh",
+          "₹14,500 crore"
         ],
-        "why_it_matters": "Storage and grid flexibility address India's widening midday solar surplus and sharp evening peak ramp (Energy Storage) — figures cited: 600 MW, 550 MWh, 275 MW. Timely commissioning lowers curtailment risk and eases reliance on costly peak gas/thermal imports.",
         "fact_status": "Reported development",
         "relevant_mechanisms": [
           "Energy Storage"
@@ -715,611 +313,313 @@
         "summarized_by": "extractive"
       },
       {
-        "article_id": "c249cb8f6cb5ce7dc6e3",
-        "title": "Tamil Nadu Approves Procurement of 2.8 GWh of Assured Peak Renewable Power",
-        "url": "https://www.mercomindia.com/tamil-nadu-approves-procurement-of-2-8-gwh-of-assured-peak-renewable-power",
-        "source_id": "mercom_india",
-        "source_name": "Mercom India",
-        "source_type": "specialist",
-        "reliability": "Tier 2 (Specialist)",
+        "article_id": "2b855a04b6dfb9c907c4",
+        "title": "Germany May Need 50 New Power Plants to Keep the Lights On",
+        "url": "https://oilprice.com/Energy/Energy-General/Germany-May-Need-50-New-Power-Plants-to-Keep-the-Lights-On.html",
+        "source_id": "oilprice_main",
+        "source_name": "OilPrice.com – Global Energy Markets",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (International Specialist, Free)",
         "reliability_score": 4,
-        "published_at": "2026-12-21 18:47 IST",
-        "published_ts": 1797859037.0,
-        "raw_snippet": "The Tamil Nadu Electricity Regulatory Commission (TNERC) has approved Tamil Nadu Power Distribution Corporation (TNPDCL)’s procurement of 700 MW/2,800 MWh of firm and dispatchable renewable... The Commission will consider the tariff of ₹6.81/kWh in a separate proceeding Follow Mercom on WhatsApp for exclusive updates on clean energy news and insights The Tamil Nadu Electricity Regulatory Commission ( TNERC ) has approved Tamil Nadu Power Distribution Corporation ( TNPDCL )’s procurement of 700 MW/2,800 MWh of firm and dispatchable renewable energy (FDRE), with assured peak power supply for four hours, for 25 years. Where clean energy's most influential leaders get their intelligence Exclusive reporting, market intelligence, and insider access that shapes billion-dollar decisions in renewable energy and clean technology.",
+        "published_at": "2026-12-20 05:30 IST",
+        "published_ts": 1797724800.0,
+        "raw_snippet": "Germany has been the spearhead of the European Union's energy transition with its Energiewende program aiming to cut the country's reliance on hydrocarbons and nuclear in favor of wind and solar. This program has now led to the urgent need to build 50 new power plants—and even if they can be built, it may not be enough. The stark warning comes from the German Federal Network Agency, which said this week that the country's electricity supply is about to fall short of demand within a decade unless a lot of new generation capacity is brought…",
         "default_category": "power_energy",
         "category": "power_energy",
         "is_regulatory_order": false,
-        "priority_score": 31.4,
+        "priority_score": 32.25,
         "tags": [],
         "summary_bullets": [
-          "The Tamil Nadu Electricity Regulatory Commission (TNERC) has approved Tamil Nadu Power Distribution Corporation (TNPDCL)’s procurement of 700 MW/2,800 MWh of firm and dispatchable renewable...",
-          "The Commission will consider the tariff of ₹6.81/kWh in a separate proceeding Follow Mercom on WhatsApp for exclusive updates on clean energy news and insights The Tamil Nadu Electricity Regulatory Commission ( TNERC ) has approved Tamil Nadu Power Distribution Corporation ( TNPDCL )’s procurement of 700 MW/2,800 MWh of firm and dispatchable renewable energy (FDRE), with assured peak power supply for four hours, for 25 years.",
-          "Where clean energy's most influential leaders get their intelligence Exclusive reporting, market intelligence, and insider access that shapes billion-dollar decisions in renewable energy and clean technology."
+          "Germany has been the spearhead of the European Union's energy transition with its Energiewende program aiming to cut the country's reliance on hydrocarbons and nuclear in favor of wind and solar.",
+          "This program has now led to the urgent need to build 50 new power plants—and even if they can be built, it may not be enough.",
+          "The stark warning comes from the German Federal Network Agency, which said this week that the country's electricity supply is about to fall short of demand within a decade unless a lot of new generation capacity is brought…"
         ],
-        "background_context": "Published by Mercom India (Tier 2 (Specialist)) on 2026-12-21 18:47 IST. The Tamil Nadu Electricity Regulatory Commission (TNERC) has approved Tamil Nadu Power Distribution Corporation (TNPDCL)’s procurement of 700 MW/2,800 MWh of firm and dispatchable renewable... The Commission will consider the tariff of ₹6.81/kWh in a separate proceeding Follow Mercom on WhatsApp for exclusive updates on clean energy news and insights The Tamil Nadu Electricity Regulatory Commission ( TNERC ) has approved Tamil Nadu Power Distribution Corporation ( TNPDCL )’s procurement of 700 MW/2,800 MWh of firm and dispatchable renewable energy (FDRE), with...",
-        "key_figures": [
-          "2.8 GWh",
-          "700 MW",
-          "2,800 MWh",
-          "₹6.81"
-        ],
-        "why_it_matters": "Power & energy development affecting grid reliability, capacity expansion, or market economics — figures cited: 2.8 GWh, 700 MW, 2,800 MWh, ₹6.81. Verify exact contract terms, MW/GW figures, and timelines in the linked primary source.",
+        "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-20 05:30 IST. Germany has been the spearhead of the European Union's energy transition with its Energiewende program aiming to cut the country's reliance on hydrocarbons and nuclear in favor of wind and solar. This program has now led to the urgent need to build 50 new power plants—and even if they can be built, it may not be enough. The stark warning comes from the German Federal Network Agency, which said this week that the country's electricity supply is about to fall short of demand within a decade unless a lot of new generation capacity is brought…",
+        "key_figures": [],
         "fact_status": "Reported development",
         "relevant_mechanisms": [],
         "summarized_by": "extractive"
       },
       {
-        "article_id": "3dee43dca336d294690d",
-        "title": "Daily News Wrap-Up: MNRE Raises Minimum Solar Module Efficiency Thresholds",
-        "url": "https://www.mercomindia.com/daily-news-wrap-up-mnre-raises-minimum-solar-module-efficiency-thresholds",
-        "source_id": "mercom_india",
-        "source_name": "Mercom India",
-        "source_type": "specialist",
-        "reliability": "Tier 2 (Specialist)",
+        "article_id": "d69296c6ff6f4fdffec6",
+        "title": "Oil Prices Rise as Houthis Target Saudi Refineries Again",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Houthis-Target-Saudi-Refineries-Again.html",
+        "source_id": "oilprice_main",
+        "source_name": "OilPrice.com – Global Energy Markets",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (International Specialist, Free)",
         "reliability_score": 4,
-        "published_at": "2026-12-21 16:49 IST",
-        "published_ts": 1797851973.0,
-        "raw_snippet": "The Ministry of New and Renewable Energy (MNRE) revised the minimum efficiency thresholds for solar modules to be enlisted under the Approved List of Models and Manufacturers List-I, with the new... The Ministry advised the use of BIS-certified solar cables in government projects Follow Mercom on WhatsApp for exclusive updates on clean energy news and insights MNRE directed industry stakeholders to ensure compliance with the Solar DC Cable and Fire Survival Cable (Quality Control) Order, 2023. Government procuring agencies must consider incorporating provisions in their tender documents requiring the use of solar cables bearing the Bureau of Indian Standards Standard mark. SJVN invited bids to select developers to set up grid-connected rooftop solar projects without battery energy storage systems on central and state government buildings across India. The last date to submit the bids is January 7, 2027. Bids will be opened on the same day. The Military Engineer Services invited bids for comprehensive operation and maintenance of solar power projects at two of its facilities in Chennai, Tamil Nadu. The deadline for submitting bids is January 4, 2027. Bids will be opened on January 6. The Tamil Nadu Electricity Regulatory Commission (TNERC) adopted tariffs of ₹5.06 (~$0.056)/kWh for 120 MW and ₹5.07 (~$0.056)/kWh for 150 MW of round-the-clock renewable power to be procured by the Tamil Nadu Power Distribution Corporation (TNPDCL) from the Solar Energy Corporation of India for 25 years. TNERC approved an additional subsidy of ₹7.91 billion (~$85.70 million) for FY 2026-27 to compensate TNPDCL, following a 3.48% tariff revision effective from July 1, 2026.",
+        "published_at": "2026-12-21 11:15 IST",
+        "published_ts": 1797831900.0,
+        "raw_snippet": "Crude oil prices started the week with gains today, following reports on Friday of fresh Houthi attacks on Saudi targets including two Saudi oil refineries, two power stations, and a natural gas plant. At the time of writing, Brent crude was trading at $90.57 per barrel, and West Texas Intermediate was changing hands for $81.24 per barrel, after media reported the attacks, citing the Houthis. One of the targets was, once again, the Jazan refinery, which has become a favorite for the Yemeni group, along with the East-West pipeline that Aramco has…",
         "default_category": "power_energy",
         "category": "power_energy",
         "is_regulatory_order": false,
-        "priority_score": 30.0,
-        "tags": [
-          "MNRE"
-        ],
+        "priority_score": 32.15,
+        "tags": [],
         "summary_bullets": [
-          "The Ministry of New and Renewable Energy (MNRE) revised the minimum efficiency thresholds for solar modules to be enlisted under the Approved List of Models and Manufacturers List-I, with the new...",
-          "The Ministry advised the use of BIS-certified solar cables in government projects Follow Mercom on WhatsApp for exclusive updates on clean energy news and insights MNRE directed industry stakeholders to ensure compliance with the Solar DC Cable and Fire Survival Cable (Quality Control) Order, 2023.",
-          "Government procuring agencies must consider incorporating provisions in their tender documents requiring the use of solar cables bearing the Bureau of Indian Standards Standard mark.",
-          "SJVN invited bids to select developers to set up grid-connected rooftop solar projects without battery energy storage systems on central and state government buildings across India.",
-          "The deadline for submitting bids is January 4, 2027.",
-          "The Tamil Nadu Electricity Regulatory Commission (TNERC) adopted tariffs of ₹5.06 (~$0.056)/kWh for 120 MW and ₹5.07 (~$0.056)/kWh for 150 MW of round-the-clock renewable power to be procured by the Tamil Nadu Power Distribution Corporation (TNPDCL) from the Solar Energy Corporation of India for 25 years."
+          "Crude oil prices started the week with gains today, following reports on Friday of fresh Houthi attacks on Saudi targets including two Saudi oil refineries, two power stations, and a natural gas plant.",
+          "At the time of writing, Brent crude was trading at $90.57 per barrel, and West Texas Intermediate was changing hands for $81.24 per barrel, after media reported the attacks, citing the Houthis.",
+          "One of the targets was, once again, the Jazan refinery, which has become a favorite for the Yemeni group, along with the East-West pipeline that Aramco has…"
         ],
-        "background_context": "Published by Mercom India (Tier 2 (Specialist)) on 2026-12-21 16:49 IST. The Ministry of New and Renewable Energy (MNRE) revised the minimum efficiency thresholds for solar modules to be enlisted under the Approved List of Models and Manufacturers List-I, with the new... The Ministry advised the use of BIS-certified solar cables in government projects Follow Mercom on WhatsApp for exclusive updates on clean energy news and insights MNRE directed industry stakeholders to ensure compliance with the Solar DC Cable and Fire Survival Cable (Quality Control) Order, 2023. Government procuring agencies must consider incorporating provisions in...",
+        "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-21 11:15 IST. Crude oil prices started the week with gains today, following reports on Friday of fresh Houthi attacks on Saudi targets including two Saudi oil refineries, two power stations, and a natural gas plant. At the time of writing, Brent crude was trading at $90.57 per barrel, and West Texas Intermediate was changing hands for $81.24 per barrel, after media reported the attacks, citing the Houthis. One of the targets was, once again, the Jazan refinery, which has become a favorite for the Yemeni group, along with the East-West pipeline that Aramco has…",
         "key_figures": [
-          "₹5.06",
-          "$0.056",
-          "120 MW",
-          "₹5.07",
-          "150 MW",
-          "₹7.91 billion"
+          "$90.57",
+          "$81.24"
         ],
-        "why_it_matters": "Storage and grid flexibility address India's widening midday solar surplus and sharp evening peak ramp (MNRE) — figures cited: ₹5.06, $0.056, 120 MW, ₹5.07. Timely commissioning lowers curtailment risk and eases reliance on costly peak gas/thermal imports.",
         "fact_status": "Reported development",
-        "relevant_mechanisms": [
-          "MNRE"
-        ],
+        "relevant_mechanisms": [],
         "summarized_by": "extractive"
       },
       {
-        "article_id": "3cd498ddd17e95992d56",
-        "title": "SWREL secures solar and BESS orders worth over INR 2,520 crore",
-        "url": "https://www.pv-magazine-india.com/2026/12/21/swrel-secures-solar-and-bess-orders-worth-over-inr-2520-crore/",
-        "source_id": "pv_magazine_india",
-        "source_name": "PV Magazine India",
-        "source_type": "specialist",
-        "reliability": "Tier 2 (Specialist)",
-        "reliability_score": 4,
-        "published_at": "2026-12-21 13:57 IST",
-        "published_ts": 1797841665.0,
-        "raw_snippet": "The orders include a turnkey EPC contract for a 600 MW solar PV project integrated with 275 MW/550 MWh of BESS, along with five years of O&M services, awarded by a leading PSU. SWREL has also secured a BESS balance-of-system (BOS) package from a private developer. Sterling and Wilson Renewable Energy Ltd (SWREL) has secured two orders worth more than INR 2,520 crore, including taxes, from new customers in India. The company has secured a turnkey engineering, procurement and construction (EPC) contract for a 600 MW solar PV project integrated with a 275 MW/550 MWh battery energy storage system (BESS) in Uttar Pradesh. The project, awarded by a leading public sector undertaking (PSU) through competitive bidding, also includes five years of operation and maintenance (O&M) services. The order is valued at approximately INR 2,410 crore, including taxes. The scope of work includes design, engineering, procurement and supply, construction and erection, testing, commissioning, and O&M services for five years. The project is expected to generate 1,056 million units of clean electricity annually, equivalent to the annual electricity consumption of approximately 5.9 lakh Indian households, based on a Bureau of Energy Efficiency (BEE) survey. It is also expected to help offset around 0.75 million tonnes of CO2-equivalent emissions annually. SWREL has also secured a BESS balance-of-system (BOS) project worth over INR 110 crore, including taxes, from a leading private developer. The project will be located within the developer’s thermal power plant premises in Central India. Chandra Kishore Thakur, Global CEO, Sterling and Wilson Renewable Energy said these projects further strengthen SWREL’s growing capabilities in the rapidly evolving energy storage segment, positioning it at the forefront of India’s transition towards integrated renewable energy and storage infrastructure. “As India accelerates its renewable energy ambitions, we remain focused on combining engineering excellence, operational agility and a customer-centric approach to deliver projects that create lasting value. We look forward to translating these opportunities into successful outcomes while continuing to contribute meaningfully to the country’s evolving energy landscape,” he added.",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 26.4,
-        "tags": [
-          "BESS"
-        ],
-        "summary_bullets": [
-          "The orders include a turnkey EPC contract for a 600 MW solar PV project integrated with 275 MW/550 MWh of BESS, along with five years of O&M services, awarded by a leading PSU.",
-          "Sterling and Wilson Renewable Energy Ltd (SWREL) has secured two orders worth more than INR 2,520 crore, including taxes, from new customers in India.",
-          "The company has secured a turnkey engineering, procurement and construction (EPC) contract for a 600 MW solar PV project integrated with a 275 MW/550 MWh battery energy storage system (BESS) in Uttar Pradesh.",
-          "The order is valued at approximately INR 2,410 crore, including taxes.",
-          "The project is expected to generate 1,056 million units of clean electricity annually, equivalent to the annual electricity consumption of approximately 5.9 lakh Indian households, based on a Bureau of Energy Efficiency (BEE) survey.",
-          "SWREL has also secured a BESS balance-of-system (BOS) project worth over INR 110 crore, including taxes, from a leading private developer."
-        ],
-        "background_context": "Published by PV Magazine India (Tier 2 (Specialist)) on 2026-12-21 13:57 IST. The orders include a turnkey EPC contract for a 600 MW solar PV project integrated with 275 MW/550 MWh of BESS, along with five years of O&M services, awarded by a leading PSU. Sterling and Wilson Renewable Energy Ltd (SWREL) has secured two orders worth more than INR 2,520 crore, including taxes, from new customers in India. The company has secured a turnkey engineering, procurement and construction (EPC) contract for a 600 MW solar PV project integrated with a 275 MW/550 MWh battery energy storage system (BESS) in Uttar Pradesh.",
-        "key_figures": [
-          "600 MW",
-          "275 MW",
-          "550 MWh"
-        ],
-        "why_it_matters": "Storage and grid flexibility address India's widening midday solar surplus and sharp evening peak ramp (BESS) — figures cited: 600 MW, 275 MW, 550 MWh. Timely commissioning lowers curtailment risk and eases reliance on costly peak gas/thermal imports.",
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [
-          "BESS"
-        ],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "85a11c711a670f558c5b",
-        "title": "Stock markets decline in early trade on rising crude oil prices",
-        "url": "https://www.thehindu.com/business/markets/stock-markets-decline-in-early-trade-on-rising-crude-oil-prices/article71840086.ece",
-        "source_id": "the_hindu_business",
-        "source_name": "The Hindu – Business & Economy",
-        "source_type": "indian_media",
-        "reliability": "Tier 1 (National Daily)",
+        "article_id": "329ba5be47c84f1fc5e3",
+        "title": "India’s Nuclear Ambition: The Road to 100 GW by 2047",
+        "url": "https://www.thehindu.com/news/national/indias-nuclear-ambition-the-road-to-100-gw-by-2047/article71841386.ece",
+        "source_id": "the_hindu_national",
+        "source_name": "The Hindu – National",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
         "reliability_score": 5,
-        "published_at": "2026-12-21 10:14 IST",
-        "published_ts": 1797828294.0,
-        "raw_snippet": "Stock markets dip as crude oil rises; Sensex, Nifty fall while select stocks lead gains and losses globally. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the world of cinema and streaming. Today's Cache Your download of the top 5 technology stories of the day. Data Point Decoding the headlines with facts, figures, and numbers Health Matters Ramya Kannan writes to you on getting to good health, and staying there The Hindu On Books Books of the week, reviews, excerpts, new titles and features.",
+        "published_at": "2026-12-21 19:03 IST",
+        "published_ts": 1797860032.0,
+        "raw_snippet": "Coal still supplies more than 70% of India’s electricity, while nuclear power accounts for only roughly 3%. Yet, the conversation around energy has shifted drastically",
         "default_category": "business_economy",
         "category": "power_energy",
         "is_regulatory_order": false,
-        "priority_score": 26.1,
+        "priority_score": 29.48,
         "tags": [],
         "summary_bullets": [
-          "Stock markets dip as crude oil rises; Sensex, Nifty fall while select stocks lead gains and losses globally.",
-          "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more.",
-          "Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective.",
-          "First Day First Show News and reviews from the world of cinema and streaming.",
-          "Today's Cache Your download of the top 5 technology stories of the day.",
-          "Data Point Decoding the headlines with facts, figures, and numbers Health Matters Ramya Kannan writes to you on getting to good health, and staying there The Hindu On Books Books of the week, reviews, excerpts, new titles and features."
+          "Coal still supplies more than 70% of India’s electricity, while nuclear power accounts for only roughly 3%.",
+          "Yet, the conversation around energy has shifted drastically"
         ],
-        "background_context": "Published by The Hindu – Business & Economy (Tier 1 (National Daily)) on 2026-12-21 10:14 IST. Stock markets dip as crude oil rises; Sensex, Nifty fall while select stocks lead gains and losses globally. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective.",
-        "key_figures": [],
-        "why_it_matters": "Fuel availability, clean-energy capacity additions, and transition economics directly shape India's generation mix and marginal cost of power.",
+        "background_context": "Published by The Hindu – National (Tier 1 (National Daily, Free RSS)) on 2026-12-21 19:03 IST. Coal still supplies more than 70% of India’s electricity, while nuclear power accounts for only roughly 3%. Yet, the conversation around energy has shifted drastically",
+        "key_figures": [
+          "100 GW"
+        ],
         "fact_status": "Reported development",
         "relevant_mechanisms": [],
         "summarized_by": "extractive"
       },
       {
-        "article_id": "7af5f4b9cde620a0824e",
-        "title": "Ministry of Power sets phased 60 percent local content target for HVDC substations",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaktEc2ZlR3pEQTlxSXNjbHY5bWZ0VWx5MS1iNVBrWXlhNl9TRXN1ZWZFZ3pLSlBDSDRPR3k0cGplZmdtVU9mQ0hyOVlvWjBYSUlCVWVlc05vUmZaWTI5R2p3ZUJLQnhrYUt4endweHFBWkZmU2hHYlVPaWREMEViam8yRlUzZVVmOU1JWmo4V0N2clBBZ3BjZlk5N0I2YWFqN0lrbElMeUdMaFYtVGQwS2NMak1EdGY3VGZBZg?oc=5",
-        "source_id": "google_news_grid_india_mop",
-        "source_name": "Projects Today (via GRID-INDIA / MoP / MNRE / RLDC Watch)",
-        "source_type": "official_aggregator",
-        "reliability": "Tier 1 (Official/Curated)",
-        "reliability_score": 5,
-        "published_at": "2026-12-21 04:17 IST",
-        "published_ts": 1797806820.0,
-        "raw_snippet": "",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 24.3,
-        "tags": [
-          "HVDC"
-        ],
-        "summary_bullets": [
-          "Headline report (Projects Today (via GRID-INDIA / MoP / MNRE / RLDC Watch)): Ministry of Power sets phased 60 percent local content target for HVDC substations.",
-          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
-          "Click 'Read original source' below for full data, quotes, and official document details."
-        ],
-        "background_context": "Indexed from Projects Today (via GRID-INDIA / MoP / MNRE / RLDC Watch) (Tier 1 (Official/Curated)) on 2026-12-21 04:17 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
-        "key_figures": [
-          "60 percent"
-        ],
-        "why_it_matters": "Power & energy development affecting grid reliability, capacity expansion, or market economics (HVDC) — figures cited: 60 percent. Verify exact contract terms, MW/GW figures, and timelines in the linked primary source.",
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [
-          "HVDC"
-        ],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "298bf66c4c94720076d4",
-        "title": "MNRE allows case-specific ALMM List-II exemption for net-metering and open access projects",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNb3Q3OXdRZ2J1RGQwWm40Ym1oZGhLeXljX0hua0ZhMGUxd09zdmtkLUMwZXRuY2h3OHJNcDJyOWdXeVdDYW56N3Rkai13bUFEWVpMdjZ5S0ZCdG1SQ1lXcExSMXRTYzdtcDdidEQwWXpOMzdWX3Z1Ql91cjlMX3VUU0trMVdSSGtlTHlLX1Rkc2tBWjM5cFhwTDR6NDJNdnpwREc4S1JHbXRIUlFqSjdmVVZDSVF2T0dtZ01OYzl2UzliQzBlR3kwenZyTjhQNDBkVHBF?oc=5",
-        "source_id": "google_news_grid_india_mop",
-        "source_name": "Indian Infrastructure Magazine (via GRID-INDIA / MoP / MNRE / RLDC Watch)",
-        "source_type": "official_aggregator",
-        "reliability": "Tier 1 (Official/Curated)",
-        "reliability_score": 5,
-        "published_at": "2026-12-21 12:40 IST",
-        "published_ts": 1797837058.0,
-        "raw_snippet": "",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 24.1,
-        "tags": [
-          "MNRE",
-          "Open Access",
-          "ALMM"
-        ],
-        "summary_bullets": [
-          "Headline report (Indian Infrastructure Magazine (via GRID-INDIA / MoP / MNRE / RLDC Watch)): MNRE allows case-specific ALMM List-II exemption for net-metering and open access projects.",
-          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
-          "Click 'Read original source' below for full data, quotes, and official document details."
-        ],
-        "background_context": "Indexed from Indian Infrastructure Magazine (via GRID-INDIA / MoP / MNRE / RLDC Watch) (Tier 1 (Official/Curated)) on 2026-12-21 12:40 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
-        "key_figures": [],
-        "why_it_matters": "Power-exchange and open-access signals reveal short-term demand-supply tightness and bidding behaviour (MNRE, Open Access, ALMM). Changes in clearing volume or price bands influence DISCOM procurement strategies and generator scheduling.",
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [
-          "MNRE",
-          "Open Access",
-          "ALMM"
-        ],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "c6889ef7fb6bba8ce5e7",
-        "title": "Gujarat Allows Tariff Hike for 150 MW Solar Project Over Change-in-Law Event",
-        "url": "https://www.mercomindia.com/gujarat-allows-tariff-hike-for-150-mw-solar-project-over-change-in-law-event",
+        "article_id": "4c75c58a8ae6ebcd6f30",
+        "title": "Madhya Pradesh Approves Bidding Deviations for 200 MW of FDRE",
+        "url": "https://www.mercomindia.com/madhya-pradesh-approves-bidding-deviations-for-200-mw-of-fdre",
         "source_id": "mercom_india",
         "source_name": "Mercom India",
-        "source_type": "specialist",
-        "reliability": "Tier 2 (Specialist)",
-        "reliability_score": 4,
-        "published_at": "2026-12-21 16:51 IST",
-        "published_ts": 1797852110.0,
-        "raw_snippet": "The Gujarat Electricity Regulatory Commission (GERC) has approved an incremental tariff of ₹0.17 (~0.00184)/kWh for a power developer’s 150 MW solar power project, recognizing the imposition of... GERC admitted ₹519.53 million in additional project costs Follow Mercom on WhatsApp for exclusive updates on clean energy news and insights The Gujarat Electricity Regulatory Commission ( GERC ) has approved an incremental tariff of ₹0.17 (~0.00184)/kWh for a power developer’s 150 MW solar power project, recognizing the imposition of safeguard duty on imported solar modules as a change-in-law event. Where clean energy's most influential leaders get their intelligence Exclusive reporting, market intelligence, and insider access that shapes billion-dollar decisions in renewable energy and clean technology.",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 23.6,
-        "tags": [],
-        "summary_bullets": [
-          "The Gujarat Electricity Regulatory Commission (GERC) has approved an incremental tariff of ₹0.17 (~0.00184)/kWh for a power developer’s 150 MW solar power project, recognizing the imposition of...",
-          "GERC admitted ₹519.53 million in additional project costs Follow Mercom on WhatsApp for exclusive updates on clean energy news and insights The Gujarat Electricity Regulatory Commission ( GERC ) has approved an incremental tariff of ₹0.17 (~0.00184)/kWh for a power developer’s 150 MW solar power project, recognizing the imposition of safeguard duty on imported solar modules as a change-in-law event.",
-          "Where clean energy's most influential leaders get their intelligence Exclusive reporting, market intelligence, and insider access that shapes billion-dollar decisions in renewable energy and clean technology."
-        ],
-        "background_context": "Published by Mercom India (Tier 2 (Specialist)) on 2026-12-21 16:51 IST. The Gujarat Electricity Regulatory Commission (GERC) has approved an incremental tariff of ₹0.17 (~0.00184)/kWh for a power developer’s 150 MW solar power project, recognizing the imposition of... GERC admitted ₹519.53 million in additional project costs Follow Mercom on WhatsApp for exclusive updates on clean energy news and insights The Gujarat Electricity Regulatory Commission ( GERC ) has approved an incremental tariff of ₹0.17 (~0.00184)/kWh for a power developer’s 150 MW solar power project, recognizing the imposition of safeguard duty on imported solar modules...",
-        "key_figures": [
-          "150 MW",
-          "₹0.17",
-          "₹519.53 million"
-        ],
-        "why_it_matters": "Fuel availability, clean-energy capacity additions, and transition economics directly shape India's generation mix and marginal cost of power — figures cited: 150 MW, ₹0.17, ₹519.53 million.",
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "221226912b10a3631689",
-        "title": "Year End Review 2026: Ministry of Power 🔰 Highest Ever Power Demand Successfully Met During the Year, Power Shortages at record low, Availability Rises Across Rural & Urban Areas 🔰 Installed Capacity Reaches All Time High, RE-linked Inter-State Tran - X",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LN1JIM3A1STVRNzcxWHZla21RSXNBeDFQMjRjbmhrcnpZYnJBZlk3OU00dl80RU5pcVFMemUwTHpOcjB3TEtGbjJyTVF1eVZXQ25pQl9GOGR0RUxnR3FNUmVVN1U4UEhQaXc?oc=5",
-        "source_id": "google_news_grid_india_mop",
-        "source_name": "X (via GRID-INDIA / MoP / MNRE / RLDC Watch)",
-        "source_type": "official_aggregator",
-        "reliability": "Tier 1 (Official/Curated)",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
         "reliability_score": 5,
-        "published_at": "2026-12-21 12:15 IST",
-        "published_ts": 1797835554.0,
-        "raw_snippet": "",
+        "published_at": "2026-12-21 23:41 IST",
+        "published_ts": 1797876671.0,
+        "raw_snippet": "The Madhya Pradesh Electricity Regulatory Commission (MPERC) has approved several deviations from the Ministry of Power’s tariff-based competitive bidding guidelines for procuring 200 MW of firm and dispatchable renewable energy (FDRE) by Madhya Pradesh Power Management Company (MPPMCL).",
         "default_category": "power_energy",
         "category": "power_energy",
         "is_regulatory_order": false,
-        "priority_score": 22.8,
+        "priority_score": 28.7,
         "tags": [],
         "summary_bullets": [
-          "Headline report (X (via GRID-INDIA / MoP / MNRE / RLDC Watch)): Year End Review 2026: Ministry of Power 🔰 Highest Ever Power Demand Successfully Met During the Year, Power Shortages at record low, Availability Rises Across Rural & Urban Areas 🔰 Installed Capacity Reaches All Time High, RE-linked Inter-State Tran - X.",
-          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
-          "Click 'Read original source' below for full data, quotes, and official document details."
+          "The Madhya Pradesh Electricity Regulatory Commission (MPERC) has approved several deviations from the Ministry of Power’s tariff-based competitive bidding guidelines for procuring 200 MW of firm and dispatchable renewable energy (FDRE) by Madhya Pradesh Power Management Company (MPPMCL)."
         ],
-        "background_context": "Indexed from X (via GRID-INDIA / MoP / MNRE / RLDC Watch) (Tier 1 (Official/Curated)) on 2026-12-21 12:15 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
-        "key_figures": [],
-        "why_it_matters": "Power & energy development affecting grid reliability, capacity expansion, or market economics. Verify exact contract terms, MW/GW figures, and timelines in the linked primary source.",
+        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-21 23:41 IST. Full details are available in the linked original report.",
+        "key_figures": [
+          "200 MW"
+        ],
         "fact_status": "Reported development",
         "relevant_mechanisms": [],
         "summarized_by": "extractive"
       },
       {
-        "article_id": "815a965ee169ef4af061",
-        "title": "Rajasthan renewable energy body urges govt to resume accepting applications under rooftop solar scheme",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQjlrRUdPX1k2a0hXRlh1TGxiQUZ3Unlxa3dzT2FpLVRxVE1FNG5GRVV1UVZna1hiVDhoTDBYaEVWRDNNUnJRbzhLVzVvaktwVUdZckVqUFJtNVQ4dTdsLTZQY2FXbXU5SjJUS3ZucjhxQ0U3d29QMXZ4LVJXb2ZQbkFsMThxQV9WbXNoSVdkOE11MUFQOURmYWxKejk3R2lOdUN2Y3p0bHNGQmJOb3k5SmxiaDdaZlZxdUpvU2YyZVRSSmFXSWJ4dFJRQ0FKOVA1Rl8wQ091ZXQ3V0JvLWttaldQOWNoQ1FObms4cDg1RmJXaEtWMkZaNWlGaVhYdWJu0gGGAkFVX3lxTE9pRzh0cEZRa1JuUHJfY0V3ek1JSmh1aDZ1NG5GdWtrX1BVaVo1ZWxuemtOem84N2N0ci1QSlpFVm1QLV84d2tSMlljWm1MV2FiOFJ0TXRIcDVMTkhUX0E2NGdLZC1MLU54Qi1vSVMwYnJ5aTJSRHhXRG1BZGJpS29ObmhOVklTa21MREYxWGRVdmR3ZkpfaTFsZmk4U19KOUlIbW8yQUNmbjZUMVZzZ1UyQVJxM25Yc0tPVnh5Z29UQ1BYOVNGWjZ2UFMwSlVNcWZVc0pnR2pHWHhxWWRUa25Jbnh4clYtY2pOazE2UUV3cDh4Y0liSWtjOHJLZV85OW0zY3lOS0E?oc=5",
-        "source_id": "google_news_grid_india_mop",
-        "source_name": "ET EnergyWorld (via GRID-INDIA / MoP / MNRE / RLDC Watch)",
-        "source_type": "official_aggregator",
-        "reliability": "Tier 1 (Official/Curated)",
+        "article_id": "18d19f7c4827388d1288",
+        "title": "Sensex falls 377 points, Nifty declines 166 points amid crude oil prices, PSU bank sell-off",
+        "url": "https://www.thehindu.com/business/sensex-falls-377-points-nifty-declines-166-points-amid-crude-oil-prices-psu-bank-sell-off/article71840985.ece",
+        "source_id": "the_hindu_business",
+        "source_name": "The Hindu – Business",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
         "reliability_score": 5,
-        "published_at": "2026-12-21 10:52 IST",
-        "published_ts": 1797830568.0,
-        "raw_snippet": "",
-        "default_category": "power_energy",
+        "published_at": "2026-12-21 17:13 IST",
+        "published_ts": 1797853404.0,
+        "raw_snippet": "Elevated crude prices, bond yields and profit booking weigh on investor sentiment; PSU banks lead losses amid cybersecurity concerns and asset-quality risks",
+        "default_category": "business_economy",
         "category": "power_energy",
         "is_regulatory_order": false,
-        "priority_score": 22.6,
+        "priority_score": 27.3,
         "tags": [],
         "summary_bullets": [
-          "Headline report (ET EnergyWorld (via GRID-INDIA / MoP / MNRE / RLDC Watch)): Rajasthan renewable energy body urges govt to resume accepting applications under rooftop solar scheme.",
-          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
-          "Click 'Read original source' below for full data, quotes, and official document details."
+          "Elevated crude prices, bond yields and profit booking weigh on investor sentiment; PSU banks lead losses amid cybersecurity concerns and asset-quality risks"
         ],
-        "background_context": "Indexed from ET EnergyWorld (via GRID-INDIA / MoP / MNRE / RLDC Watch) (Tier 1 (Official/Curated)) on 2026-12-21 10:52 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2026-12-21 17:13 IST. Full details are available in the linked original report.",
         "key_figures": [],
-        "why_it_matters": "Fuel availability, clean-energy capacity additions, and transition economics directly shape India's generation mix and marginal cost of power.",
         "fact_status": "Reported development",
         "relevant_mechanisms": [],
         "summarized_by": "extractive"
       },
       {
-        "article_id": "a68fb9c8d8cdee0333ae",
-        "title": "Sterling and Wilson wins Rs 2,520 crore solar and BESS orders",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GSkxlakcyMl9JM0pNaGRYX2ZXemhmTE55c29ybzhJUWJLelN2TVpTZWpyd0djaDAza2p1bHBsS0xrOUphLWZpc19teFAzQnJTaWIwcDdWTU93RU9HZ01zcmNaQl9HdGhBYUljcXpFMlBGVFYwOVExbDJMb1Z0dw?oc=5",
-        "source_id": "google_news_bess_grid",
-        "source_name": "Power Peak Digest (via India Grid Security, BESS & Transmission)",
-        "source_type": "specialist_aggregator",
-        "reliability": "Tier 2 (Specialist)",
-        "reliability_score": 4,
-        "published_at": "2026-12-21 13:26 IST",
-        "published_ts": 1797839805.0,
-        "raw_snippet": "",
+        "article_id": "07e0d858da14aa4b0bbe",
+        "title": "Madhya Pradesh Approves FDRE Bidding Changes for Solar-Storage Projects",
+        "url": "https://www.mercomindia.com/madhya-pradesh-approves-fdre-bidding-changes-for-solar-storage-projects",
+        "source_id": "mercom_india",
+        "source_name": "Mercom India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-21 23:03 IST",
+        "published_ts": 1797874400.0,
+        "raw_snippet": "Listen to this article The Madhya Pradesh Electricity Regulatory Commission (MPERC) has approved multiple deviations from the firm and dispatchable renewable energy (FDRE) competitive bidding",
         "default_category": "power_energy",
         "category": "power_energy",
         "is_regulatory_order": false,
-        "priority_score": 22.4,
-        "tags": [
-          "BESS"
-        ],
+        "priority_score": 27.1,
+        "tags": [],
         "summary_bullets": [
-          "Headline report (Power Peak Digest (via India Grid Security, BESS & Transmission)): Sterling and Wilson wins Rs 2,520 crore solar and BESS orders.",
-          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
-          "Click 'Read original source' below for full data, quotes, and official document details."
+          "Listen to this article The Madhya Pradesh Electricity Regulatory Commission (MPERC) has approved multiple deviations from the firm and dispatchable renewable energy (FDRE) competitive bidding"
         ],
-        "background_context": "Indexed from Power Peak Digest (via India Grid Security, BESS & Transmission) (Tier 2 (Specialist)) on 2026-12-21 13:26 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
-        "key_figures": [
-          "Rs 2,520 crore"
-        ],
-        "why_it_matters": "Storage and grid flexibility address India's widening midday solar surplus and sharp evening peak ramp (BESS) — figures cited: Rs 2,520 crore. Timely commissioning lowers curtailment risk and eases reliance on costly peak gas/thermal imports.",
+        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-21 23:03 IST. Full details are available in the linked original report.",
+        "key_figures": [],
         "fact_status": "Reported development",
-        "relevant_mechanisms": [
-          "BESS"
-        ],
+        "relevant_mechanisms": [],
         "summarized_by": "extractive"
       },
       {
-        "article_id": "bf52fedfe86b50cb0ef9",
-        "title": "Scatec Begins Construction of 123 MW / 492 MWh BESS in South Africa",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQVdtVHFmSkh0U2hFbnUxbWxwY0FPYWRRMGR5aHVCVlhMeGJTYzlfNGd1czh0MXNDVG1JekhDSHc4a0dySElLZWFWMmttNkZVTFFMcTNZTEo1dWs5WldOMGFwQnFoOVA0VVdQMU1Zb2M2eGx2VnAtdkN0cUhVQzk3eUJtRmJyWDJRLW8tUG13Y3BjRXc1TEx6c0JuelZmQUdnd2VKeHpR?oc=5",
-        "source_id": "google_news_bess_grid",
-        "source_name": "Energetica India Magazine (via India Grid Security, BESS & Transmission)",
-        "source_type": "specialist_aggregator",
-        "reliability": "Tier 2 (Specialist)",
+        "article_id": "0b42312ca56ccdc664e4",
+        "title": "Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis",
+        "url": "https://oilprice.com/Alternative-Energy/Solar-Energy/Pakistans-Solar-Boom-Is-Shielding-It-From-the-Hormuz-Crisis.html",
+        "source_id": "oilprice_main",
+        "source_name": "OilPrice.com – Global Energy Markets",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (International Specialist, Free)",
         "reliability_score": 4,
-        "published_at": "2026-12-21 11:14 IST",
-        "published_ts": 1797831883.0,
-        "raw_snippet": "",
+        "published_at": "2026-12-20 21:30 IST",
+        "published_ts": 1797782400.0,
+        "raw_snippet": "Pakistan is pursuing a national energy security strategy through greater diversification to reduce its heavy reliance on fuel imports and bolster national security. After almost a year of energy trade restrictions following the U.S.-Israeli attack on Iran in February and subsequent restrictions on transit through the key Strait of Hormuz, Pakistan is aiming to transition away from fossil fuel imports by expanding its renewable energy capacity. For Pakistan, it has become clear that energy security equates to national security. The government now…",
         "default_category": "power_energy",
         "category": "power_energy",
         "is_regulatory_order": false,
-        "priority_score": 22.4,
-        "tags": [
-          "BESS"
-        ],
+        "priority_score": 27.06,
+        "tags": [],
         "summary_bullets": [
-          "Headline report (Energetica India Magazine (via India Grid Security, BESS & Transmission)): Scatec Begins Construction of 123 MW / 492 MWh BESS in South Africa.",
-          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
-          "Click 'Read original source' below for full data, quotes, and official document details."
+          "Pakistan is pursuing a national energy security strategy through greater diversification to reduce its heavy reliance on fuel imports and bolster national security.",
+          "After almost a year of energy trade restrictions following the U.S.-Israeli attack on Iran in February and subsequent restrictions on transit through the key Strait of Hormuz, Pakistan is aiming to transition away from fossil fuel imports by expanding its renewable energy capacity.",
+          "For Pakistan, it has become clear that energy security equates to national security."
         ],
-        "background_context": "Indexed from Energetica India Magazine (via India Grid Security, BESS & Transmission) (Tier 2 (Specialist)) on 2026-12-21 11:14 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
-        "key_figures": [
-          "123 MW",
-          "492 MWh"
-        ],
-        "why_it_matters": "Storage and grid flexibility address India's widening midday solar surplus and sharp evening peak ramp (BESS) — figures cited: 123 MW, 492 MWh. Timely commissioning lowers curtailment risk and eases reliance on costly peak gas/thermal imports.",
+        "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-20 21:30 IST. Pakistan is pursuing a national energy security strategy through greater diversification to reduce its heavy reliance on fuel imports and bolster national security. After almost a year of energy trade restrictions following the U.S.-Israeli attack on Iran in February and subsequent restrictions on transit through the key Strait of Hormuz, Pakistan is aiming to transition away from fossil fuel imports by expanding its renewable energy capacity. For Pakistan, it has become clear that energy security equates to national security.",
+        "key_figures": [],
         "fact_status": "Reported development",
-        "relevant_mechanisms": [
-          "BESS"
-        ],
+        "relevant_mechanisms": [],
         "summarized_by": "extractive"
       },
       {
-        "article_id": "362c7835805ec0b010eb",
-        "title": "NLC India Floats Global EPC Tender For 275 MW/550 MWh Gujarat BESS Project Under Pooled Tender",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPX3Y0dUp1NWVNaW9pSktJX2lwTThGOWdmeWM1cUs2WWp4UDFOSWMzRWs0SEhWYkpTMkdFbl9zSHFkOWJjaUdOOHBrT1BQajA3RlJJcm1TRmVMUjNCU1VCRUNwRklwRjg4UDZMSlE2U0JGOVE4SVRlc21TQlkzLU9wVmgxN0JjaDZKZ0szR05maXVCZVFTeW5lUDJ0THdkLTQ0alFnTlgwY2VSbHNEX0pqVVJmZkJtQ0FadktEYlI3Y3JFcG9mSDhWZERHQkc1LUhtci1OX190cHQ4czg0WHV2Ng?oc=5",
-        "source_id": "google_news_bess_grid",
-        "source_name": "Saur Energy (via India Grid Security, BESS & Transmission)",
-        "source_type": "specialist_aggregator",
-        "reliability": "Tier 2 (Specialist)",
+        "article_id": "6e2774e8029d046cb66e",
+        "title": "NLC India Invites Bids for 275 MW/550 MWh BESS in Gujarat",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeW43SmE2QlJnNDRVVi1HejlhZGNLdkY5TEdWdXZac3djLS1wZkhadTVncDBERFJJQ0U4SnAxcEpRN2x5VUJVLS1hX0NibG5WMUxqeTJTUks2N1hPTnBRa0xZUlB6Vm9IR3dnbG80eUgtTUJVZ3VuQVl0bVVNUHo0TEtCTGFxOXBOcVN1UnZaRTQ1T0JtQ0hMdzFB?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "Energetica India Magazine (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
         "reliability_score": 4,
-        "published_at": "2026-12-21 09:06 IST",
-        "published_ts": 1797824179.0,
+        "published_at": "2026-12-21 16:24 IST",
+        "published_ts": 1797850488.0,
         "raw_snippet": "",
         "default_category": "power_energy",
         "category": "power_energy",
         "is_regulatory_order": false,
-        "priority_score": 22.4,
+        "priority_score": 25.7,
         "tags": [
           "BESS"
         ],
         "summary_bullets": [
-          "Headline report (Saur Energy (via India Grid Security, BESS & Transmission)): NLC India Floats Global EPC Tender For 275 MW/550 MWh Gujarat BESS Project Under Pooled Tender.",
-          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
-          "Click 'Read original source' below for full data, quotes, and official document details."
+          "Reported by Energetica India Magazine (via India Power & Energy Headlines) on 2026-12-21 16:24 IST: NLC India Invites Bids for 275 MW/550 MWh BESS in Gujarat.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
         ],
-        "background_context": "Indexed from Saur Energy (via India Grid Security, BESS & Transmission) (Tier 2 (Specialist)) on 2026-12-21 09:06 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "background_context": "Indexed from Energetica India Magazine (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2026-12-21 16:24 IST.",
         "key_figures": [
           "275 MW",
           "550 MWh"
         ],
-        "why_it_matters": "Storage and grid flexibility address India's widening midday solar surplus and sharp evening peak ramp (BESS) — figures cited: 275 MW, 550 MWh. Timely commissioning lowers curtailment risk and eases reliance on costly peak gas/thermal imports.",
         "fact_status": "Reported development",
         "relevant_mechanisms": [
           "BESS"
         ],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "b723664d14d83aa283dd",
-        "title": "Rupee rises 14 paise to 92.24 against U.S. dollar",
-        "url": "https://www.thehindu.com/business/markets/rupee-rises-14-paise-to-9224-against-us-dollar/article71840074.ece",
-        "source_id": "the_hindu_business",
-        "source_name": "The Hindu – Business & Economy",
-        "source_type": "indian_media",
-        "reliability": "Tier 1 (National Daily)",
-        "reliability_score": 5,
-        "published_at": "2026-12-21 10:07 IST",
-        "published_ts": 1797827874.0,
-        "raw_snippet": "Rupee climbs 14 paise to 92.24 amid mixed cues—FII inflows, crude oil rise, and Fed rate-hike expectations shaping early trade. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the world of cinema and streaming. Today's Cache Your download of the top 5 technology stories of the day. Data Point Decoding the headlines with facts, figures, and numbers Health Matters Ramya Kannan writes to you on getting to good health, and staying there The Hindu On Books Books of the week, reviews, excerpts, new titles and features.",
-        "default_category": "business_economy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 22.3,
-        "tags": [],
-        "summary_bullets": [
-          "Rupee climbs 14 paise to 92.24 amid mixed cues—FII inflows, crude oil rise, and Fed rate-hike expectations shaping early trade.",
-          "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more.",
-          "Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective.",
-          "First Day First Show News and reviews from the world of cinema and streaming.",
-          "Today's Cache Your download of the top 5 technology stories of the day.",
-          "Data Point Decoding the headlines with facts, figures, and numbers Health Matters Ramya Kannan writes to you on getting to good health, and staying there The Hindu On Books Books of the week, reviews, excerpts, new titles and features."
-        ],
-        "background_context": "Published by The Hindu – Business & Economy (Tier 1 (National Daily)) on 2026-12-21 10:07 IST. Rupee climbs 14 paise to 92.24 amid mixed cues—FII inflows, crude oil rise, and Fed rate-hike expectations shaping early trade. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective.",
-        "key_figures": [],
-        "why_it_matters": "Fuel availability, clean-energy capacity additions, and transition economics directly shape India's generation mix and marginal cost of power.",
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
         "summarized_by": "extractive"
       }
     ],
     "business_economy": [
       {
-        "article_id": "8bdc02671c953bdc30ae",
-        "title": "Pernod Ricard India confidentially files draft papers with SEBI for proposed IPO",
-        "url": "https://www.thehindu.com/business/pernod-ricard-india-confidentially-files-draft-papers-with-sebi-for-proposed-ipo/article71840270.ece",
+        "article_id": "c91eb2b83f91fd8151ea",
+        "title": "SEBI issues caution over unregulated real estate investment platforms",
+        "url": "https://www.thehindu.com/business/sebi-issues-caution-over-unregulated-real-estate-investment-platforms/article71841589.ece",
         "source_id": "the_hindu_business",
-        "source_name": "The Hindu – Business & Economy",
-        "source_type": "indian_media",
-        "reliability": "Tier 1 (National Daily)",
+        "source_name": "The Hindu – Business",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
         "reliability_score": 5,
-        "published_at": "2026-12-21 12:51 IST",
-        "published_ts": 1797837700.0,
-        "raw_snippet": "Pernod Ricard has confidentially filed draft papers with SEBI for the IPO of its Indian business, via an offer for sale by its French parent. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the world of cinema and streaming. Today's Cache Your download of the top 5 technology stories of the day. Data Point Decoding the headlines with facts, figures, and numbers Health Matters Ramya Kannan writes to you on getting to good health, and staying there The Hindu On Books Books of the week, reviews, excerpts, new titles and features.",
+        "published_at": "2026-12-21 19:28 IST",
+        "published_ts": 1797861490.0,
+        "raw_snippet": "The regulator said certain technology platforms and entities are offering fractional ownerships in real estate properties to the public, which falls outside of SEBI’s Real Estate Investment Trusts (REITs) Regulations, 2014 purview",
         "default_category": "business_economy",
         "category": "business_economy",
         "is_regulatory_order": false,
-        "priority_score": 12.72,
+        "priority_score": 16.08,
         "tags": [],
         "summary_bullets": [
-          "Pernod Ricard has confidentially filed draft papers with SEBI for the IPO of its Indian business, via an offer for sale by its French parent.",
-          "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more.",
-          "Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective.",
-          "First Day First Show News and reviews from the world of cinema and streaming.",
-          "Today's Cache Your download of the top 5 technology stories of the day.",
-          "Data Point Decoding the headlines with facts, figures, and numbers Health Matters Ramya Kannan writes to you on getting to good health, and staying there The Hindu On Books Books of the week, reviews, excerpts, new titles and features."
+          "The regulator said certain technology platforms and entities are offering fractional ownerships in real estate properties to the public, which falls outside of SEBI’s Real Estate Investment Trusts (REITs) Regulations, 2014 purview"
         ],
-        "background_context": "Published by The Hindu – Business & Economy (Tier 1 (National Daily)) on 2026-12-21 12:51 IST. Pernod Ricard has confidentially filed draft papers with SEBI for the IPO of its Indian business, via an offer for sale by its French parent. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective.",
+        "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2026-12-21 19:28 IST. Full details are available in the linked original report.",
         "key_figures": [],
-        "why_it_matters": "Macroeconomic, industrial, or PSU capital-allocation signal relevant to India's electricity demand trajectory, industrial load growth, and utility financing costs.",
         "fact_status": "Reported development",
         "relevant_mechanisms": [],
         "summarized_by": "extractive"
       },
       {
-        "article_id": "26541f3ccdb2abbc1a74",
-        "title": "The customs thicket is next on India's chopping block",
-        "url": "https://www.livemint.com/economy/india-customs-duty-rationalization-union-budget-slabs-manufacturing-11797753690746.html",
-        "source_id": "livemint_economy",
-        "source_name": "Mint – Economy & Energy",
-        "source_type": "indian_media",
-        "reliability": "Tier 2 (Financial Daily)",
-        "reliability_score": 4,
-        "published_at": "2026-12-21 06:01 IST",
-        "published_ts": 1797813060.0,
-        "raw_snippet": "The budget may simplify customs duties by grouping imports into inputs, intermediate goods and finished products, with the lowest rates for inputs and highest for finished goods. The proposal aims to reduce manufacturing costs, encourage domestic value addition and simplify compliance India is looking to cut through its tangle of customs duties by consolidating imports into three broad categories instead of eight slabs, mirroring the goods and services tax (GST) overhaul that pared multiple rates down to three just a year ago. The Union budget may propose the customs duty slab rationalization based on where the goods lie in the manufacturing value chain—inputs, intermediate goods and finished products—three government officials aware of the matter said. While inputs will be taxed the least, intermediate goods will attract higher duties, and finished goods will face the highest rate. This also follows last year's GST reform, when the number of tax slabs were trimmed to three. “The plan aims to lower the cost of imported raw materials and intermediate inputs while retaining relatively higher duties on finished products, where necessary, to encourage domestic manufacturing and value addition,” one of the three officials cited above said on the condition of anonymity. The plan involves reducing the existing eight duty slabs to six initially, building on earlier tariff rationalization in the Union budgets for FY24 and FY26, which reduced the number of basic customs duty rates from 21 to eight, including the zero-duty rate, this official added. To illustrate, a finished refrigerator may attract the highest import duty, its compressor a moderate rate, and its copper coils and insulation the lowest. Such graded taxation aims to lower input costs and fuel local manufacturing rather than relying solely on imports. The proposed changes follow several trade deals India has recently concluded, which involve lowering of import duty barriers. Over the last week, India signed trade treaties with the European Union and Canada, as well as an interim trade deal with the US. All agreements are expected to take effect over the coming year. Also, India formalized trade treaties with the UK and New Zealand earlier this year. While India looks to maximize market access in these countries, lowered import barriers also call for competitive manufacturing and higher domestic value...",
+        "article_id": "7fd80f81dad20f1891bd",
+        "title": "Lokesh seeks national project status for Amaravati Quantum Valley",
+        "url": "https://www.thehindu.com/news/national/andhra-pradesh/lokesh-seeks-national-project-status-for-amaravati-quantum-valley/article71841516.ece",
+        "source_id": "the_hindu_national",
+        "source_name": "The Hindu – National",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability_score": 5,
+        "published_at": "2026-12-21 19:21 IST",
+        "published_ts": 1797861104.0,
+        "raw_snippet": "IT Minister urges Centre to provide dedicated funding in Union Budget 2027-28 for quantum research and manufacturing infrastructure",
         "default_category": "business_economy",
         "category": "business_economy",
         "is_regulatory_order": false,
-        "priority_score": 12.52,
+        "priority_score": 15.71,
         "tags": [],
         "summary_bullets": [
-          "The budget may simplify customs duties by grouping imports into inputs, intermediate goods and finished products, with the lowest rates for inputs and highest for finished goods.",
-          "The proposal aims to reduce manufacturing costs, encourage domestic value addition and simplify compliance India is looking to cut through its tangle of customs duties by consolidating imports into three broad categories instead of eight slabs, mirroring the goods and services tax (GST) overhaul that pared multiple rates down to three just a year ago.",
-          "The Union budget may propose the customs duty slab rationalization based on where the goods lie in the manufacturing value chain—inputs, intermediate goods and finished products—three government officials aware of the matter said.",
-          "The plan involves reducing the existing eight duty slabs to six initially, building on earlier tariff rationalization in the Union budgets for FY24 and FY26, which reduced the number of basic customs duty rates from 21 to eight, including the zero-duty rate, this official added.",
-          "To illustrate, a finished refrigerator may attract the highest import duty, its compressor a moderate rate, and its copper coils and insulation the lowest.",
-          "Over the last week, India signed trade treaties with the European Union and Canada, as well as an interim trade deal with the US."
+          "IT Minister urges Centre to provide dedicated funding in Union Budget 2027-28 for quantum research and manufacturing infrastructure"
         ],
-        "background_context": "Published by Mint – Economy & Energy (Tier 2 (Financial Daily)) on 2026-12-21 06:01 IST. The budget may simplify customs duties by grouping imports into inputs, intermediate goods and finished products, with the lowest rates for inputs and highest for finished goods. The proposal aims to reduce manufacturing costs, encourage domestic value addition and simplify compliance India is looking to cut through its tangle of customs duties by consolidating imports into three broad categories instead of eight slabs, mirroring the goods and services tax (GST) overhaul that pared multiple rates down to three just a year ago. The Union budget may...",
+        "background_context": "Published by The Hindu – National (Tier 1 (National Daily, Free RSS)) on 2026-12-21 19:21 IST. Full details are available in the linked original report.",
         "key_figures": [
-          "FY24",
-          "FY26"
+          "2027-28"
         ],
-        "why_it_matters": "Macroeconomic, industrial, or PSU capital-allocation signal (FY24, FY26) relevant to India's electricity demand trajectory, industrial load growth, and utility financing costs.",
         "fact_status": "Reported development",
         "relevant_mechanisms": [],
         "summarized_by": "extractive"
       },
       {
-        "article_id": "95570ae19e62c04f3760",
-        "title": "India's RBI discusses liquidity strain ahead of heavy bulk deposit maturities, bankers say",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb0hsU0E2UGtQTXZxejNvU1dtaHlYZ2xCZE9rWFpNOVBoS2hRbkJ3S1BrY1FMVHFraXYxWVg4Q05qdVZNYmtQSi1tQWVTSUFiLUVaVl9lT0EwdDNoaUhQcEdKVXctRDdXZ29FU2txeXl5UlVKYzE0Mk4yT0YzclF0LUx3R3ljM2RDVkQzTkp5YV8wa2pLbmh1ZVU2V0xrQmVzX0w5ajA5cWFqcmRpdjRwOFZySWtjSlZDUlBTOW13?oc=5",
-        "source_id": "google_news_reuters_ap_geopolitics",
-        "source_name": "Reuters / AP – India & Energy Geopolitics",
-        "source_type": "international_aggregator",
-        "reliability": "Tier 1 (Wire Services)",
-        "reliability_score": 5,
-        "published_at": "2026-12-21 14:17 IST",
-        "published_ts": 1797842841.0,
-        "raw_snippet": "",
-        "default_category": "international_relations",
+        "article_id": "8af5351a8125b83a07bb",
+        "title": "Stock Market Highlights, Sensex Today: Sensex Closes 480 Points Lower, Bank Stocks Drag",
+        "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-21-december-oil-price-12492085#publisher=newsstand",
+        "source_id": "ndtv_top_stories",
+        "source_name": "NDTV – Top Stories",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (Indian Media, Free)",
+        "reliability_score": 4,
+        "published_at": "2026-12-21 15:44 IST",
+        "published_ts": 1797848063.0,
+        "raw_snippet": "Sensex Today, Stock Market, Nifty, Share Market Highlights",
+        "default_category": "business_economy",
         "category": "business_economy",
         "is_regulatory_order": false,
-        "priority_score": 11.52,
+        "priority_score": 14.46,
         "tags": [],
         "summary_bullets": [
-          "Headline report (Reuters / AP – India & Energy Geopolitics): India's RBI discusses liquidity strain ahead of heavy bulk deposit maturities, bankers say.",
-          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
-          "Click 'Read original source' below for full data, quotes, and official document details."
+          "Sensex Today, Stock Market, Nifty, Share Market Highlights"
         ],
-        "background_context": "Indexed from Reuters / AP – India & Energy Geopolitics (Tier 1 (Wire Services)) on 2026-12-21 14:17 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
+        "background_context": "Published by NDTV – Top Stories (Tier 2 (Indian Media, Free)) on 2026-12-21 15:44 IST. Full details are available in the linked original report.",
         "key_figures": [],
-        "why_it_matters": "Macroeconomic, industrial, or PSU capital-allocation signal relevant to India's electricity demand trajectory, industrial load growth, and utility financing costs.",
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "7b156d032ce7119a7dc6",
-        "title": "Gold holds steady as markets await inflation data for Fed rate clues",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
-        "source_id": "google_news_reuters_ap_geopolitics",
-        "source_name": "Reuters / AP – India & Energy Geopolitics",
-        "source_type": "international_aggregator",
-        "reliability": "Tier 1 (Wire Services)",
-        "reliability_score": 5,
-        "published_at": "2026-12-21 11:47 IST",
-        "published_ts": 1797833869.0,
-        "raw_snippet": "",
-        "default_category": "international_relations",
-        "category": "business_economy",
-        "is_regulatory_order": false,
-        "priority_score": 10.92,
-        "tags": [],
-        "summary_bullets": [
-          "Headline report (Reuters / AP – India & Energy Geopolitics): Gold holds steady as markets await inflation data for Fed rate clues.",
-          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
-          "Click 'Read original source' below for full data, quotes, and official document details."
-        ],
-        "background_context": "Indexed from Reuters / AP – India & Energy Geopolitics (Tier 1 (Wire Services)) on 2026-12-21 11:47 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
-        "key_figures": [],
-        "why_it_matters": "Macroeconomic, industrial, or PSU capital-allocation signal relevant to India's electricity demand trajectory, industrial load growth, and utility financing costs.",
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "25a285f27d16de1f7052",
-        "title": "We're optimistic about the new Spanish government",
-        "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
-        "source_id": "bbc_world",
-        "source_name": "BBC News – World",
-        "source_type": "international",
-        "reliability": "Tier 1 (International)",
-        "reliability_score": 5,
-        "published_at": "2026-12-21 05:57 IST",
-        "published_ts": 1797812871.0,
-        "raw_snippet": "Some think the new administration will be good for the economy, but others say it is too right wing. Francisca Sanabria and Francisco Giménez hope the new government will make it easier to run a business Francisco Giménez is making an espresso while his wife, Francisca Sanabria, puts the finishing touches to the array of cakes and tarts on offer on the counter of their café in northeastern Madrid. The Paraguayan couple have been in Spain for more than two decades and they set up the Arbetana coffee shop three years ago. They believe taxes, red tape and the high cost of living have all hindered the running of their business. But Giménez and Sanabria have been heartened by the victory of the conservative People's Party (PP) in the 29 November general election. \"We're optimistic about the new government, because they're talking about reducing how much self-employed workers have to pay in social security contributions,\" says Sanabria. The jaunty jazz of Ella Fitzgerald plays in the background, underlining her mood. \"And we are hoping that with the new government things will be easier when it comes to taxes.\" She also points to the spiralling prices of food staples, particularly eggs, which her business uses in large quantities.",
-        "default_category": "international_relations",
-        "category": "business_economy",
-        "is_regulatory_order": false,
-        "priority_score": 10.32,
-        "tags": [],
-        "summary_bullets": [
-          "Some think the new administration will be good for the economy, but others say it is too right wing.",
-          "Francisca Sanabria and Francisco Giménez hope the new government will make it easier to run a business Francisco Giménez is making an espresso while his wife, Francisca Sanabria, puts the finishing touches to the array of cakes and tarts on offer on the counter of their café in northeastern Madrid.",
-          "They believe taxes, red tape and the high cost of living have all hindered the running of their business.",
-          "But Giménez and Sanabria have been heartened by the victory of the conservative People's Party (PP) in the 29 November general election.",
-          "\"We're optimistic about the new government, because they're talking about reducing how much self-employed workers have to pay in social security contributions,\" says Sanabria.",
-          "\"And we are hoping that with the new government things will be easier when it comes to taxes.\" She also points to the spiralling prices of food staples, particularly eggs, which her business uses in large quantities."
-        ],
-        "background_context": "Published by BBC News – World (Tier 1 (International)) on 2026-12-21 05:57 IST. Some think the new administration will be good for the economy, but others say it is too right wing. Francisca Sanabria and Francisco Giménez hope the new government will make it easier to run a business Francisco Giménez is making an espresso while his wife, Francisca Sanabria, puts the finishing touches to the array of cakes and tarts on offer on the counter of their café in northeastern Madrid. They believe taxes, red tape and the high cost of living have all hindered the running of their business.",
-        "key_figures": [],
-        "why_it_matters": "Macroeconomic, industrial, or PSU capital-allocation signal relevant to India's electricity demand trajectory, industrial load growth, and utility financing costs.",
         "fact_status": "Reported development",
         "relevant_mechanisms": [],
         "summarized_by": "extractive"
@@ -1327,125 +627,56 @@
     ],
     "international_relations": [
       {
-        "article_id": "1f66a3bd54a3f93f1d91",
-        "title": "Recent trade deals open up half the world economy for Indian businesses: Prime Minister Modi",
-        "url": "https://www.livemint.com/economy/recent-trade-deals-open-up-half-the-world-economy-for-indian-businesses-pm-modi-11797839115165.html",
-        "source_id": "livemint_economy",
-        "source_name": "Mint – Economy & Energy",
-        "source_type": "indian_media",
-        "reliability": "Tier 2 (Financial Daily)",
-        "reliability_score": 4,
-        "published_at": "2026-12-21 14:02 IST",
-        "published_ts": 1797841936.0,
-        "raw_snippet": "India has made three major trade announcements in less than a week this month: the conclusion of FTA negotiations with Canada, the interim deal with the US, and the signing of the FTA with the European Union (EU). Prime Minister Narendra Modi on Monday said that three advanced economies, accounting for 50% of global output, would be open to Indian businesses due to recent trade deals, and that the country is growing at a fast rate of nearly 8% despite global turmoil. Addressing the media at the parliament complex on the first day of the winter session, Modi said that while half the global economy is now open to Indian firms for preferential trade, Parliament has granted greater rights to women, who constitute half the country’s population, calling both the developments victories for India’s economy and democracy. Earlier this month, Parliament passed three bills in a special session to operationalize the 33% reservation for women in the Lok Sabha and state legislative assemblies by providing for a 50% expansion of the strength of legislatures and a fresh delimitation exercise. “I am confident that trade will expand and employment generation will pick up pace. And one thing is certain—the effort will be local, while the market will be global,” Modi said. Analysts expect the agreement with the EU to enter into force in early 2027, followed by those with Canada and the US. The FTA with the UK has been operational since mid-July. “Doors have opened for India… Shutters that were down for businesses once upon a time have been lifted,” Modi said, describing the current situation in the country as one of new hope, enthusiasm, and resolve. “May the Winter Session of Parliament be productive, with constructive debates, meaningful discussions and a positive exchange of ideas,” he said.",
-        "default_category": "business_economy",
-        "category": "international_relations",
-        "is_regulatory_order": false,
-        "priority_score": 12.08,
-        "tags": [],
-        "summary_bullets": [
-          "India has made three major trade announcements in less than a week this month: the conclusion of FTA negotiations with Canada, the interim deal with the US, and the signing of the FTA with the European Union (EU).",
-          "Prime Minister Narendra Modi on Monday said that three advanced economies, accounting for 50% of global output, would be open to Indian businesses due to recent trade deals, and that the country is growing at a fast rate of nearly 8% despite global turmoil.",
-          "Addressing the media at the parliament complex on the first day of the winter session, Modi said that while half the global economy is now open to Indian firms for preferential trade, Parliament has granted greater rights to women, who constitute half the country’s population, calling both the developments victories for India’s economy and democracy.",
-          "Earlier this month, Parliament passed three bills in a special session to operationalize the 33% reservation for women in the Lok Sabha and state legislative assemblies by providing for a 50% expansion of the strength of legislatures and a fresh delimitation exercise.",
-          "Analysts expect the agreement with the EU to enter into force in early 2027, followed by those with Canada and the US.",
-          "“Doors have opened for India… Shutters that were down for businesses once upon a time have been lifted,” Modi said, describing the current situation in the country as one of new hope, enthusiasm, and resolve."
-        ],
-        "background_context": "Published by Mint – Economy & Energy (Tier 2 (Financial Daily)) on 2026-12-21 14:02 IST. India has made three major trade announcements in less than a week this month: the conclusion of FTA negotiations with Canada, the interim deal with the US, and the signing of the FTA with the European Union (EU). Prime Minister Narendra Modi on Monday said that three advanced economies, accounting for 50% of global output, would be open to Indian businesses due to recent trade deals, and that the country is growing at a fast rate of nearly 8% despite global turmoil. Addressing the media at the parliament complex on the first day of the winter...",
-        "key_figures": [],
-        "why_it_matters": "Geopolitical or international trade development with potential knock-on effects on India's energy security, LNG/coal shipping, or cross-border power partnerships.",
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "cdb44ef2b9a1403a9629",
-        "title": "Ukraine Steel Industry Counts Cost of Russia's Targeted Attacks",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ21SdE02VU1WN3EtQ3FLRkpaVTJCYXg4WTFIUjVXWUQ0Q0NGR1NaRV9QZWRYdlA3VW5UVi1RQlJPZTJMV2xTUXIwV3NIaHdaUlRRMjVsYmctSUE1QWhuVXR0dUUxeUJ2SW1Mbk03cWJuUEI1dEstb0JoLTRlbUVqZllLRmJXSTRxSUdETTl2MXU0U2VDc0RKTl9kdU9GRFpPcldzbzAzdDhpYkxKa1pqbU9IYU0?oc=5",
-        "source_id": "google_news_global_power_specialist",
-        "source_name": "Bloomberg.com (via Global Power & Transition)",
-        "source_type": "specialist_aggregator",
-        "reliability": "Tier 2 (Global Specialist)",
-        "reliability_score": 4,
-        "published_at": "2026-12-21 11:00 IST",
-        "published_ts": 1797831000.0,
-        "raw_snippet": "",
-        "default_category": "power_energy",
-        "category": "international_relations",
-        "is_regulatory_order": false,
-        "priority_score": 12.08,
-        "tags": [],
-        "summary_bullets": [
-          "Headline report (Bloomberg.com (via Global Power & Transition)): Ukraine Steel Industry Counts Cost of Russia's Targeted Attacks.",
-          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
-          "Click 'Read original source' below for full data, quotes, and official document details."
-        ],
-        "background_context": "Indexed from Bloomberg.com (via Global Power & Transition) (Tier 2 (Global Specialist)) on 2026-12-21 11:00 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
-        "key_figures": [],
-        "why_it_matters": "Geopolitical or international trade development with potential knock-on effects on India's energy security, LNG/coal shipping, or cross-border power partnerships.",
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "9dc0e26e827cb42d7a42",
-        "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
-        "url": "https://www.thehindu.com/news/international/two-vessels-struck-by-projectiles-in-strait-of-hormuz-ukmto-says/article71839955.ece",
-        "source_id": "the_hindu_international",
-        "source_name": "The Hindu – International",
-        "source_type": "indian_media",
-        "reliability": "Tier 1 (National Daily)",
+        "article_id": "638979d10768197de245",
+        "title": "Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike",
+        "url": "https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike",
+        "source_id": "guardian_world",
+        "source_name": "The Guardian – World",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (International, No Paywall)",
         "reliability_score": 5,
-        "published_at": "2026-12-21 07:15 IST",
-        "published_ts": 1797817552.0,
-        "raw_snippet": "Two vessels struck by unknown projectiles in the Strait of Hormuz, causing fires, per UKMTO updates. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective. First Day First Show News and reviews from the world of cinema and streaming. Today's Cache Your download of the top 5 technology stories of the day. Data Point Decoding the headlines with facts, figures, and numbers Health Matters Ramya Kannan writes to you on getting to good health, and staying there The Hindu On Books Books of the week, reviews, excerpts, new titles and features.",
+        "published_at": "2026-12-21 19:19 IST",
+        "published_ts": 1797860958.0,
+        "raw_snippet": "Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea Russia has suspended rail traffic across the Kerch bridge linking mainland Russia to occupied Crimea after Ukraine struck the crossing on Sunday, further isolating the peninsula weeks after Kyiv destroyed a section of the road bridge. Ukraine targeted the bridge with drones and missiles over the weekend , with satellite images appearing to show a cruise missile had struck one of the piers supporting the railway section. The full scale of the damage was not immediately clear. Continue reading...",
         "default_category": "international_relations",
         "category": "international_relations",
         "is_regulatory_order": false,
-        "priority_score": 11.98,
+        "priority_score": 17.38,
         "tags": [],
         "summary_bullets": [
-          "Two vessels struck by unknown projectiles in the Strait of Hormuz, causing fires, per UKMTO updates.",
-          "Account subscription benefits alongside Premium Stories, Editorials, Opinions and more.",
-          "Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective.",
-          "First Day First Show News and reviews from the world of cinema and streaming.",
-          "Today's Cache Your download of the top 5 technology stories of the day.",
-          "Data Point Decoding the headlines with facts, figures, and numbers Health Matters Ramya Kannan writes to you on getting to good health, and staying there The Hindu On Books Books of the week, reviews, excerpts, new titles and features."
+          "Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea Russia has suspended rail traffic across the Kerch bridge linking mainland Russia to occupied Crimea after Ukraine struck the crossing on Sunday, further isolating the peninsula weeks after Kyiv destroyed a section of the road bridge.",
+          "Ukraine targeted the bridge with drones and missiles over the weekend , with satellite images appearing to show a cruise missile had struck one of the piers supporting the railway section.",
+          "The full scale of the damage was not immediately clear."
         ],
-        "background_context": "Published by The Hindu – International (Tier 1 (National Daily)) on 2026-12-21 07:15 IST. Two vessels struck by unknown projectiles in the Strait of Hormuz, causing fires, per UKMTO updates. Account subscription benefits alongside Premium Stories, Editorials, Opinions and more. Unlock these with Subscription The View From India Looking at World Affairs from the Indian perspective.",
+        "background_context": "Published by The Guardian – World (Tier 1 (International, No Paywall)) on 2026-12-21 19:19 IST. Stoppage means hazardous journey via occupied southern Ukraine is only overland route from Russia to Crimea Russia has suspended rail traffic across the Kerch bridge linking mainland Russia to occupied Crimea after Ukraine struck the crossing on Sunday, further isolating the peninsula weeks after Kyiv destroyed a section of the road bridge. Ukraine targeted the bridge with drones and missiles over the weekend , with satellite images appearing to show a cruise missile had struck one of the piers supporting the railway section. The full scale of the damage was not immediately clear.",
         "key_figures": [],
-        "why_it_matters": "Geopolitical or international trade development with potential knock-on effects on India's energy security, LNG/coal shipping, or cross-border power partnerships.",
         "fact_status": "Reported development",
         "relevant_mechanisms": [],
         "summarized_by": "extractive"
       },
       {
-        "article_id": "d923156447b81caac543",
-        "title": "India's NaBFID to raise $300 million from BRICS-backed bank as foreign funding touches new high",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZEVUSy02dGRveDVja0pCalRyakF4eHdFY2JDOTVaYUY0VU5YOFNJaXNWOW5qSUxvc3ZRaFI5MmFJcU15a2dyaXRVYWpSU2RCSThtRmxTTVc1c293SlhYOFVxcE4xdHNpdE5vQnhVaEtZVm9WTmszaklMcV9McWx5SGhrc05BUkpXRTBvVEdiYTJuMzVmV1VJQ1ctbHhCY0JpMzBuVFZPaWpNMVRsS1RhLWNfWFZBbF9hdVFEYlh2S3o3NG8?oc=5",
-        "source_id": "google_news_reuters_ap_geopolitics",
-        "source_name": "Reuters / AP – India & Energy Geopolitics",
-        "source_type": "international_aggregator",
-        "reliability": "Tier 1 (Wire Services)",
+        "article_id": "0420db72f686662f42e6",
+        "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
+        "url": "https://www.dw.com/en/christmas-in-ukraine-bombarded-by-russia-and-hoping-for-a-miracle/a-80256748?maca=en-rss-en-world-4025-rdf",
+        "source_id": "dw_world",
+        "source_name": "Deutsche Welle (DW) – World",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Public Broadcaster, Free)",
         "reliability_score": 5,
-        "published_at": "2026-12-21 14:35 IST",
-        "published_ts": 1797843958.0,
-        "raw_snippet": "",
+        "published_at": "2026-12-20 02:17 IST",
+        "published_ts": 1797713220.0,
+        "raw_snippet": "In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating holiday traditions and spending time with others.",
         "default_category": "international_relations",
         "category": "international_relations",
         "is_regulatory_order": false,
-        "priority_score": 11.48,
+        "priority_score": 17.38,
         "tags": [],
         "summary_bullets": [
-          "Headline report (Reuters / AP – India & Energy Geopolitics): India's NaBFID to raise $300 million from BRICS-backed bank as foreign funding touches new high.",
-          "This publisher's RSS feed only provides a headline without a public excerpt, and paywalls/robots.txt restrictions are respected.",
-          "Click 'Read original source' below for full data, quotes, and official document details."
+          "In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer.",
+          "Many find hope in celebrating holiday traditions and spending time with others."
         ],
-        "background_context": "Indexed from Reuters / AP – India & Energy Geopolitics (Tier 1 (Wire Services)) on 2026-12-21 14:35 IST. No public body excerpt could be retrieved automatically (common for Google News redirect links or subscription-gated sites).",
-        "key_figures": [
-          "$300 million"
-        ],
-        "why_it_matters": "Geopolitical or international trade development ($300 million) with potential knock-on effects on India's energy security, LNG/coal shipping, or cross-border power partnerships.",
+        "background_context": "Published by Deutsche Welle (DW) – World (Tier 1 (Public Broadcaster, Free)) on 2026-12-20 02:17 IST. In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating holiday traditions and spending time with others.",
+        "key_figures": [],
         "fact_status": "Reported development",
         "relevant_mechanisms": [],
         "summarized_by": "extractive"
@@ -1454,305 +685,260 @@
   },
   "what_to_watch": [
     {
-      "title": "CERC Order: Petition under Sections 14, 15, 79(1)(e) of the Electricity Act, 2003 read with the Central Electricity Regulatory Commission (Procedure, Terms and Conditions for Grant of Transmission License and other relat",
-      "source": "CERC – Recent Orders & Regulations",
-      "category": "power_energy",
-      "reason": "Regulatory order / consultation to monitor for compliance deadlines & grid impact.",
-      "url": "https://cercind.gov.in/2026/Orders/512-TL-2026-I.pdf"
-    },
-    {
-      "title": "CERC Order: Approval under Section 62 read with Section 79(1)(d) of the Electricity Act, 2003 and under Regulation 15(1)(a) and Regulation 23 of the Central Electricity Regulatory Commission (Conduct of Business) Regulat",
-      "source": "CERC – Recent Orders & Regulations",
-      "category": "power_energy",
-      "reason": "Regulatory order / consultation to monitor for compliance deadlines & grid impact.",
-      "url": "https://cercind.gov.in/2026/Orders/405-TT-2025.pdf"
-    },
-    {
-      "title": "CERC Order: Petition under Section 63 of the Electricity Act, 2003 for the adoption of Transmission Charges with respect to the Transmission System being established by Krishnagiri REZ Transmission Limited (a 100% wholly",
-      "source": "CERC – Recent Orders & Regulations",
-      "category": "power_energy",
-      "reason": "Regulatory order / consultation to monitor for compliance deadlines & grid impact.",
-      "url": "https://cercind.gov.in/2026/Orders/513-AT-2026.pdf"
-    },
-    {
-      "title": "CEA APPLICATION",
-      "source": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
-      "category": "power_energy",
-      "reason": "Regulatory order / consultation to monitor for compliance deadlines & grid impact.",
-      "url": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxPTlpJOUUzR3pWVVd3UG8zWXVXUmVSd0M3OHdFOG9zQ2x4TDUyanhhRktKTGhEVFd4ZnZLNzlMeUM0TVE5TXhHRTFONThnbnltR0p4cGU1YTVkd19FeXYyRGNqX2l6RVFVQnN5ZXVzb3BIaGo3LWZwNFRfUGh4Z1lYVXVlWVg4MEtaRGljb0gzdnJvRkZadGhjRnFfWWdHQ2FWbXFFczREbVpodEZ3M3VLeFNRSFAxNXdRN0w4b2MxUEJ4djl4ZnJvYmh4cFUtS1E1SnJ1OVM5Vl9Qb3MyQUV5Ty1rcXMzMlBsdERhNEQ3NVlGMjBqc0xaRVNnNF9qUFFlNzVNOXhmd2Nua2MwZ0E5OW04bXJabTRJMl9TMmlXM3YxalFvRVpuOUFJN29LTnVNOE9lcnJrdFRLdXdoUVp5RlNEbGdBVDI1Mk5tS1J0SWZRS1g0R1RkNFVROGZDYkd6Uk1LRVgxc291MzQ0TnpaUlA0cHhEZW51NUYyeHlTQzFnT0t5TEtiMFdjTmpWdFplNFMyRzRqZlBfU2RpVTk1VGVEZk5YU1VaVUFIR2VSZGJ5UmNrelBMZkF1N0FyX0l2XzNDMk1pRUZ0TTZTdzVuT0pCRjVtbjJ0Y21iUWJ2WUl2czNRWTc2cVFsbjF6d19lUEYyMQ?oc=5"
-    },
-    {
-      "title": "Progress of Transmission Sector in the Country up to Aug-20",
-      "source": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
-      "category": "power_energy",
-      "reason": "Regulatory order / consultation to monitor for compliance deadlines & grid impact.",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM2RHMXJJdm9QR3NMeWRrcUpSX3lTUk5HMXZ0cGU1OVVyXzNlRGhQQ2tOOXZDOVpwVHQyX3dobDJZVzh2WFRWS3FjcFcyOVFfZmM2QXhkOU1hX2VRQkN5Mzl2YWRtQ3RPajVnTWhkYVQ4a05NX0s1b1A5ZEFJWmU4S0pKQkdMdHBpX1FWSDh6cFhxLTJKNUYw?oc=5"
-    },
-    {
-      "title": "Executive Summary of Target and Achievement of Transmission Lines (220 kV and above) during FY 2026-27",
-      "source": "Central Electricity Authority (via CEA – Official Updates & Guidelines)",
-      "category": "power_energy",
-      "reason": "Regulatory order / consultation to monitor for compliance deadlines & grid impact.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbGtvNkQ1N2x0aUZwV2pmM2E2NnpkV25tSi1sXzRnRlBudEtoM1BrdFMtdUxjdmNrTmVEOEI5YVV4UmtWRS1IaVU3NjduM3QybFowaU1FWmdQUElTSmRKS2dpdDFIbUZzR1BseFl1ZVJieDMxUzdDT19nemVKaDN3NVU0UXhXM29ldnF2V0J6b0lEQQ?oc=5"
-    },
-    {
-      "title": "GAIL Announces Winner of 600 MW Solar Plus 550 MWh Battery Storage Auction",
+      "title": "Delhi Regulator Approves Seasonal Procurement of Solar Power with BESS",
       "source": "Mercom India",
       "category": "power_energy",
-      "reason": "Upcoming milestone, tender, consultation, or market-moving trigger noted in reporting.",
-      "url": "https://www.mercomindia.com/gail-announces-winner-of-600-mw-solar-plus-550-mwh-battery-storage-auction"
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://www.mercomindia.com/delhi-regulator-approves-seasonal-procurement-of-solar-power-with-bess"
     },
     {
-      "title": "Tamil Nadu Approves Procurement of 2.8 GWh of Assured Peak Renewable Power",
+      "title": "India to step up transmission, energy storage tenders in 2027: S&P Global",
+      "source": "ET Energyworld – Power",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://energy.economictimes.indiatimes.com/news/power/india-to-step-up-transmission-energy-storage-tenders-in-2027-sp-global/136918698"
+    },
+    {
+      "title": "Madhya Pradesh Approves Bidding Deviations for 200 MW of FDRE",
       "source": "Mercom India",
       "category": "power_energy",
-      "reason": "Upcoming milestone, tender, consultation, or market-moving trigger noted in reporting.",
-      "url": "https://www.mercomindia.com/tamil-nadu-approves-procurement-of-2-8-gwh-of-assured-peak-renewable-power"
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://www.mercomindia.com/madhya-pradesh-approves-bidding-deviations-for-200-mw-of-fdre"
     },
     {
-      "title": "Daily News Wrap-Up: MNRE Raises Minimum Solar Module Efficiency Thresholds",
+      "title": "Madhya Pradesh Approves FDRE Bidding Changes for Solar-Storage Projects",
       "source": "Mercom India",
       "category": "power_energy",
-      "reason": "Upcoming milestone, tender, consultation, or market-moving trigger noted in reporting.",
-      "url": "https://www.mercomindia.com/daily-news-wrap-up-mnre-raises-minimum-solar-module-efficiency-thresholds"
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://www.mercomindia.com/madhya-pradesh-approves-fdre-bidding-changes-for-solar-storage-projects"
     },
     {
-      "title": "SWREL secures solar and BESS orders worth over INR 2,520 crore",
-      "source": "PV Magazine India",
+      "title": "NLC India Invites Bids for 275 MW/550 MWh BESS in Gujarat",
+      "source": "Energetica India Magazine (via India Power & Energy Headlines)",
       "category": "power_energy",
-      "reason": "Upcoming milestone, tender, consultation, or market-moving trigger noted in reporting.",
-      "url": "https://www.pv-magazine-india.com/2026/12/21/swrel-secures-solar-and-bess-orders-worth-over-inr-2520-crore/"
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeW43SmE2QlJnNDRVVi1HejlhZGNLdkY5TEdWdXZac3djLS1wZkhadTVncDBERFJJQ0U4SnAxcEpRN2x5VUJVLS1hX0NibG5WMUxqeTJTUks2N1hPTnBRa0xZUlB6Vm9IR3dnbG80eUgtTUJVZ3VuQVl0bVVNUHo0TEtCTGFxOXBOcVN1UnZaRTQ1T0JtQ0hMdzFB?oc=5"
     }
   ],
   "source_statuses": [
     {
-      "source_id": "pib_power",
-      "source_name": "PIB India – Power & MNRE",
-      "reliability": "Tier 1 (Official)",
-      "status": "ok",
-      "fetched_entries": 100,
-      "kept_entries": 35,
-      "used_fallback": true,
-      "error": "Fallback used (HTTP 403)"
-    },
-    {
-      "source_id": "cerc_recent_orders",
-      "source_name": "CERC – Recent Orders & Regulations",
-      "reliability": "Tier 1 (Official Regulator)",
-      "status": "ok",
-      "fetched_entries": 30,
-      "kept_entries": 17,
-      "used_fallback": false,
-      "error": null
-    },
-    {
-      "source_id": "cerc_draft_regulations",
-      "source_name": "CERC – Draft Regulations & Consultations",
-      "reliability": "Tier 1 (Official Regulator)",
-      "status": "ok",
-      "fetched_entries": 25,
-      "kept_entries": 3,
-      "used_fallback": false,
-      "error": null
-    },
-    {
-      "source_id": "cea_updates",
-      "source_name": "CEA – Official Updates & Guidelines",
-      "reliability": "Tier 1 (Official Authority)",
-      "status": "ok",
-      "fetched_entries": 18,
-      "kept_entries": 17,
-      "used_fallback": true,
-      "error": "Fallback used (HTTPSConnectionPool(host='www.cea.nic.in', port=443): Max retries exceeded with url: /?lang=en (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] cer)"
-    },
-    {
-      "source_id": "google_news_grid_india_mop",
-      "source_name": "GRID-INDIA / MoP / MNRE / RLDC Watch",
-      "reliability": "Tier 1 (Official/Curated)",
-      "status": "ok",
-      "fetched_entries": 100,
-      "kept_entries": 35,
-      "used_fallback": false,
-      "error": null
-    },
-    {
-      "source_id": "google_news_power_markets",
-      "source_name": "Indian Power Markets Watch (GNA / DSM / SCED / IEX)",
-      "reliability": "Tier 2 (Specialist)",
-      "status": "ok",
-      "fetched_entries": 6,
-      "kept_entries": 6,
-      "used_fallback": false,
-      "error": null
-    },
-    {
-      "source_id": "google_news_bess_grid",
-      "source_name": "India Grid Security, BESS & Transmission",
-      "reliability": "Tier 2 (Specialist)",
-      "status": "ok",
-      "fetched_entries": 40,
-      "kept_entries": 30,
-      "used_fallback": false,
-      "error": null
+      "source_id": "gdelt_india_power_energy",
+      "source_name": "GDELT Open News API – India Power & Energy",
+      "reliability": "Tier 2 (Open-Source Global Index)",
+      "status": "failed",
+      "fetched_entries": 0,
+      "kept_entries": 0,
+      "dropped_old": 0,
+      "error": "HTTP 429"
     },
     {
       "source_id": "et_energyworld_power",
       "source_name": "ET Energyworld – Power",
-      "reliability": "Tier 2 (Indian Specialist)",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
       "status": "ok",
       "fetched_entries": 20,
-      "kept_entries": 4,
-      "used_fallback": false,
-      "error": null
-    },
-    {
-      "source_id": "mercom_india",
-      "source_name": "Mercom India",
-      "reliability": "Tier 2 (Specialist)",
-      "status": "ok",
-      "fetched_entries": 10,
-      "kept_entries": 9,
-      "used_fallback": false,
-      "error": null
-    },
-    {
-      "source_id": "pv_magazine_india",
-      "source_name": "PV Magazine India",
-      "reliability": "Tier 2 (Specialist)",
-      "status": "ok",
-      "fetched_entries": 10,
-      "kept_entries": 5,
-      "used_fallback": false,
+      "kept_entries": 7,
+      "dropped_old": 13,
       "error": null
     },
     {
       "source_id": "et_energyworld_renewable",
       "source_name": "ET Energyworld – Renewable",
-      "reliability": "Tier 2 (Indian Specialist)",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
       "status": "ok",
       "fetched_entries": 20,
       "kept_entries": 3,
-      "used_fallback": false,
+      "dropped_old": 17,
       "error": null
     },
     {
       "source_id": "et_energyworld_oil_gas",
       "source_name": "ET Energyworld – Oil & Gas",
-      "reliability": "Tier 2 (Indian Specialist)",
+      "reliability": "Tier 2 (Indian Specialist, Free)",
       "status": "ok",
       "fetched_entries": 20,
-      "kept_entries": 5,
-      "used_fallback": false,
+      "kept_entries": 6,
+      "dropped_old": 14,
       "error": null
     },
     {
       "source_id": "et_energyworld_coal",
       "source_name": "ET Energyworld – Coal",
-      "reliability": "Tier 2 (Indian Specialist)",
+      "reliability": "Tier 2 (Indian Specialist, Free)",
       "status": "ok",
       "fetched_entries": 20,
-      "kept_entries": 1,
-      "used_fallback": false,
+      "kept_entries": 2,
+      "dropped_old": 18,
       "error": null
     },
     {
-      "source_id": "iea_news",
-      "source_name": "IEA (International Energy Agency)",
-      "reliability": "Tier 1 (Multilateral)",
+      "source_id": "mercom_india",
+      "source_name": "Mercom India",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
       "status": "ok",
-      "fetched_entries": 57,
-      "kept_entries": 29,
-      "used_fallback": true,
-      "error": "Fallback used (HTTP 403)"
-    },
-    {
-      "source_id": "irena_world_bank_energy",
-      "source_name": "IRENA & World Bank – Energy Transition",
-      "reliability": "Tier 1 (Multilateral)",
-      "status": "ok",
-      "fetched_entries": 0,
-      "kept_entries": 0,
-      "used_fallback": false,
+      "fetched_entries": 10,
+      "kept_entries": 8,
+      "dropped_old": 2,
       "error": null
     },
     {
-      "source_id": "google_news_indian_dailies_power",
-      "source_name": "Indian Express / BS / FE – Power & Energy",
-      "reliability": "Tier 1 (Financial & National Dailies)",
+      "source_id": "pv_magazine_india",
+      "source_name": "PV Magazine India",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "status": "ok",
+      "fetched_entries": 10,
+      "kept_entries": 7,
+      "dropped_old": 3,
+      "error": null
+    },
+    {
+      "source_id": "guardian_energy",
+      "source_name": "The Guardian – Energy",
+      "reliability": "Tier 1 (International, No Paywall)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 3,
+      "dropped_old": 17,
+      "error": null
+    },
+    {
+      "source_id": "oilprice_main",
+      "source_name": "OilPrice.com – Global Energy Markets",
+      "reliability": "Tier 2 (International Specialist, Free)",
+      "status": "ok",
+      "fetched_entries": 15,
+      "kept_entries": 15,
+      "dropped_old": 0,
+      "error": null
+    },
+    {
+      "source_id": "cnbc_energy",
+      "source_name": "CNBC – Energy",
+      "reliability": "Tier 2 (International, Free)",
+      "status": "ok",
+      "fetched_entries": 30,
+      "kept_entries": 3,
+      "dropped_old": 27,
+      "error": null
+    },
+    {
+      "source_id": "gnews_india_power_d1",
+      "source_name": "India Power & Energy Headlines (Open Index, D/D-1)",
+      "reliability": "Tier 2 (Aggregated Headlines, Free)",
       "status": "ok",
       "fetched_entries": 100,
-      "kept_entries": 6,
-      "used_fallback": false,
+      "kept_entries": 25,
+      "dropped_old": 0,
+      "error": null
+    },
+    {
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu – National",
+      "reliability": "Tier 1 (National Daily, Free RSS)",
+      "status": "ok",
+      "fetched_entries": 60,
+      "kept_entries": 35,
+      "dropped_old": 0,
       "error": null
     },
     {
       "source_id": "the_hindu_business",
-      "source_name": "The Hindu – Business & Economy",
-      "reliability": "Tier 1 (National Daily)",
+      "source_name": "The Hindu – Business",
+      "reliability": "Tier 1 (National Daily, Free RSS)",
       "status": "ok",
       "fetched_entries": 60,
-      "kept_entries": 5,
-      "used_fallback": false,
+      "kept_entries": 17,
+      "dropped_old": 43,
       "error": null
     },
     {
       "source_id": "livemint_economy",
-      "source_name": "Mint – Economy & Energy",
-      "reliability": "Tier 2 (Financial Daily)",
+      "source_name": "Mint – Economy",
+      "reliability": "Tier 2 (Financial Daily, Free RSS)",
       "status": "ok",
       "fetched_entries": 35,
-      "kept_entries": 8,
-      "used_fallback": false,
+      "kept_entries": 9,
+      "dropped_old": 26,
+      "error": null
+    },
+    {
+      "source_id": "ndtv_top_stories",
+      "source_name": "NDTV – Top Stories",
+      "reliability": "Tier 2 (Indian Media, Free)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 20,
+      "dropped_old": 0,
+      "error": null
+    },
+    {
+      "source_id": "guardian_business",
+      "source_name": "The Guardian – Business",
+      "reliability": "Tier 1 (International, No Paywall)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 1,
+      "dropped_old": 19,
       "error": null
     },
     {
       "source_id": "the_hindu_international",
       "source_name": "The Hindu – International",
-      "reliability": "Tier 1 (National Daily)",
+      "reliability": "Tier 1 (National Daily, Free RSS)",
       "status": "ok",
       "fetched_entries": 60,
-      "kept_entries": 39,
-      "used_fallback": false,
+      "kept_entries": 35,
+      "dropped_old": 11,
+      "error": null
+    },
+    {
+      "source_id": "guardian_world",
+      "source_name": "The Guardian – World",
+      "reliability": "Tier 1 (International, No Paywall)",
+      "status": "ok",
+      "fetched_entries": 45,
+      "kept_entries": 35,
+      "dropped_old": 10,
       "error": null
     },
     {
       "source_id": "bbc_world",
       "source_name": "BBC News – World",
-      "reliability": "Tier 1 (International)",
+      "reliability": "Tier 1 (Public Broadcaster, Free)",
+      "status": "ok",
+      "fetched_entries": 31,
+      "kept_entries": 29,
+      "dropped_old": 2,
+      "error": null
+    },
+    {
+      "source_id": "aljazeera_english",
+      "source_name": "Al Jazeera English",
+      "reliability": "Tier 2 (International, No Paywall)",
       "status": "ok",
       "fetched_entries": 25,
-      "kept_entries": 19,
-      "used_fallback": false,
+      "kept_entries": 25,
+      "dropped_old": 0,
       "error": null
     },
     {
-      "source_id": "cnbc_energy",
-      "source_name": "CNBC – Energy & Global Markets",
-      "reliability": "Tier 2 (International)",
+      "source_id": "dw_world",
+      "source_name": "Deutsche Welle (DW) – World",
+      "reliability": "Tier 1 (Public Broadcaster, Free)",
       "status": "ok",
-      "fetched_entries": 30,
-      "kept_entries": 3,
-      "used_fallback": false,
+      "fetched_entries": 12,
+      "kept_entries": 7,
+      "dropped_old": 5,
       "error": null
     },
     {
-      "source_id": "google_news_reuters_ap_geopolitics",
-      "source_name": "Reuters / AP – India & Energy Geopolitics",
-      "reliability": "Tier 1 (Wire Services)",
+      "source_id": "npr_world",
+      "source_name": "NPR News",
+      "reliability": "Tier 1 (Public Broadcaster, Free)",
       "status": "ok",
-      "fetched_entries": 100,
-      "kept_entries": 35,
-      "used_fallback": false,
-      "error": null
-    },
-    {
-      "source_id": "google_news_global_power_specialist",
-      "source_name": "Global Power & Transition (S&P / Bloomberg / FT public)",
-      "reliability": "Tier 2 (Global Specialist)",
-      "status": "ok",
-      "fetched_entries": 100,
-      "kept_entries": 35,
-      "used_fallback": false,
+      "fetched_entries": 10,
+      "kept_entries": 10,
+      "dropped_old": 0,
       "error": null
     }
   ]
