@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-21 19:45 IST",
+  "last_successful_run": "2026-12-21 20:10 IST",
   "ai_meta": {
     "mode": "extractive_fallback",
     "model": null,
@@ -8,7 +8,7 @@
     "daily_requests_limit": 20,
     "articles_ai_summarized": 0,
     "articles_cached": 0,
-    "articles_extractive": 15,
+    "articles_extractive": 9,
     "circuit_breaker_triggered": false,
     "notice": "No GEMINI_API_KEY configured; used zero-cost extractive summaries."
   },
@@ -74,8 +74,8 @@
       "reliability": "Tier 1 (Indian Specialist, Free)",
       "status": "ok",
       "fetched_entries": 10,
-      "kept_entries": 8,
-      "dropped_old": 2,
+      "kept_entries": 6,
+      "dropped_old": 4,
       "error": null
     },
     {
@@ -144,8 +144,8 @@
       "reliability": "Tier 1 (National Daily, Free RSS)",
       "status": "ok",
       "fetched_entries": 60,
-      "kept_entries": 17,
-      "dropped_old": 43,
+      "kept_entries": 18,
+      "dropped_old": 42,
       "error": null
     },
     {
@@ -203,8 +203,8 @@
       "source_name": "BBC News – World",
       "reliability": "Tier 1 (Public Broadcaster, Free)",
       "status": "ok",
-      "fetched_entries": 31,
-      "kept_entries": 29,
+      "fetched_entries": 32,
+      "kept_entries": 30,
       "dropped_old": 2,
       "error": null
     },
@@ -240,13 +240,13 @@
     }
   ],
   "counts": {
-    "total_curated": 15,
-    "power_energy": 10,
+    "total_curated": 9,
+    "power_energy": 7,
     "regulatory_orders": 0,
-    "business_economy": 3,
-    "international_relations": 2,
+    "business_economy": 1,
+    "international_relations": 1,
     "total_fetched": 302,
-    "duplicates_removed": 92,
+    "duplicates_removed": 271,
     "sources_ok": 21,
     "sources_total": 22
   }
