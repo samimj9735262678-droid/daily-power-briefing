@@ -29,14 +29,14 @@ def _article_word_count(a: Article) -> int:
 def estimate_reading_and_pages(
     curated: dict[str, list[Article]],
     wpm: int = 190,
-    words_per_page: int = 420,
-    max_pages: int = 10,
+    words_per_page: int = 380,
+    max_pages: int = 12,
 ) -> tuple[int, int, int]:
     words = 180
     for items in curated.values():
         for a in items:
             words += _article_word_count(a)
-    reading_mins = max(3, min(45, int(math.ceil(words / max(wpm, 120)))))
+    reading_mins = max(3, min(50, int(math.ceil(words / max(wpm, 120)))))
     est_pages = max(1, min(max_pages, int(math.ceil(words / max(words_per_page, 250)))))
     return words, reading_mins, est_pages
 
@@ -65,14 +65,14 @@ def extract_what_to_watch(curated: dict[str, list[Article]]) -> list[dict[str, s
                         "url": art.url,
                     }
                 )
-    return watch_items[:8]
+    return watch_items[:10]
 
 
-def pick_executive_brief(curated: dict[str, list[Article]], max_items: int = 7) -> list[Article]:
+def pick_executive_brief(curated: dict[str, list[Article]], max_items: int = 8) -> list[Article]:
     pool: list[Article] = []
-    pool.extend(curated.get("power_energy", [])[:5])
+    pool.extend(curated.get("power_energy", [])[:6])
     pool.extend(curated.get("business_economy", [])[:2])
-    pool.extend(curated.get("international_relations", [])[:1])
+    pool.extend(curated.get("international_relations", [])[:2])
     seen_ids: set[str] = set()
     unique: list[Article] = []
     for art in sorted(pool, key=lambda a: (a.priority_score, a.is_regulatory_order), reverse=True):
@@ -94,15 +94,16 @@ def build_report_json(
 ) -> dict[str, Any]:
     rt_cfg = settings.get("reading_time", {})
     wpm = int(rt_cfg.get("words_per_minute", 190))
-    words_per_page = int(rt_cfg.get("words_per_page", 420))
-    max_pages = int(rt_cfg.get("max_printable_pages", 10))
+    words_per_page = int(rt_cfg.get("words_per_page", 380))
+    target_pages = int(rt_cfg.get("target_pages", 10))
+    max_pages = int(rt_cfg.get("max_printable_pages", 12))
     total_words, reading_minutes, est_pages = estimate_reading_and_pages(
         curated,
         wpm=wpm,
         words_per_page=words_per_page,
         max_pages=max_pages,
     )
-    exec_brief = pick_executive_brief(curated, max_items=7)
+    exec_brief = pick_executive_brief(curated, max_items=8)
     pe_items = curated.get("power_energy", [])
     regulatory_orders = [a for a in pe_items if a.is_regulatory_order]
     watch_list = extract_what_to_watch(curated)
@@ -117,6 +118,7 @@ def build_report_json(
         "total_words": total_words,
         "reading_time_minutes": reading_minutes,
         "estimated_pages": est_pages,
+        "target_pages": target_pages,
         "max_printable_pages": max_pages,
         "counts": {
             "total_curated": sum(len(v) for v in curated.values()),

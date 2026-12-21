@@ -1,0 +1,88 @@
+name: Analyze Marked Important News
+
+on:
+  workflow_dispatch:
+    inputs:
+      article_title:
+        description: 'Headline of the article marked Important'
+        required: true
+        type: string
+      article_url:
+        description: 'Original URL of the article'
+        required: true
+        type: string
+      article_source:
+        description: 'Source / Publisher name'
+        required: false
+        default: ''
+        type: string
+      article_snippet:
+        description: 'Optional article summary/excerpt for deeper context'
+        required: false
+        default: ''
+        type: string
+      published_at:
+        description: 'Published date/time (IST)'
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install minimal dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run deep analysis on marked story
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL }}
+          ARTICLE_TITLE: ${{ inputs.article_title }}
+          ARTICLE_URL: ${{ inputs.article_url }}
+          ARTICLE_SOURCE: ${{ inputs.article_source }}
+          ARTICLE_SNIPPET: ${{ inputs.article_snippet }}
+          ARTICLE_PUBLISHED_AT: ${{ inputs.published_at }}
+        run: |
+          python -m src.analyzer \
+            --title "$ARTICLE_TITLE" \
+            --url "$ARTICLE_URL" \
+            --source "$ARTICLE_SOURCE" \
+            --snippet "$ARTICLE_SNIPPET" \
+            --published-at "$ARTICLE_PUBLISHED_AT"
+
+      - name: Commit deep analysis result
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/analyses/
+          if git diff --cached --quiet; then
+            echo "No analysis changes to commit."
+          else
+            git commit -m "chore: deep analysis for marked important story"
+            git pull --rebase origin main || true
+            git push
+          fi
+
+      - name: Upload GitHub Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - name: Deploy GitHub Pages
+        uses: actions/deploy-pages@v4

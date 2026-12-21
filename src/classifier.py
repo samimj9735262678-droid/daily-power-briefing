@@ -145,9 +145,14 @@ def classify_and_score(articles: list[Article], settings: dict[str, Any]) -> lis
             raw_scores["power_energy"] = 0.0
             title_scores["power_energy"] = 0.0
 
-        # FX/stock headline guard: keep in business_economy unless headline itself is energy-related
-        if re.search(r"\b(rupee|sensex|nifty|stock markets?|gold|ipo|bond yield)\b", title_low) and title_scores["power_energy"] < 4.0:
+        # FX/stock headline guard: keep Sensex/Nifty/Rupee/Gold/IPO in business_economy
+        # unless the headline itself mentions electricity/grid/power-sector assets.
+        if re.search(r"\b(rupee|sensex|nifty|stock markets?|gold|ipo|bond yield)\b", title_low) and not re.search(
+            r"\b(electricity|power grid|power plant|power sector|bess|solar|wind|ntpc|powergrid|discom|transmission|hydropower|nuclear|green hydrogen)\b",
+            title_low,
+        ):
             raw_scores["power_energy"] = min(raw_scores["power_energy"], 1.5)
+            title_scores["power_energy"] = 0.0
 
         default_cat = art.default_category
         if default_cat in ("power_sector", "energy_sector"):
@@ -163,15 +168,15 @@ def classify_and_score(articles: list[Article], settings: dict[str, Any]) -> lis
         best_cat = max(prior_scores.items(), key=lambda kv: kv[1])[0]
         best_raw = raw_scores[best_cat]
 
-        # Mandatory relevance gates — prioritize quality & importance over count
-        if best_cat == "power_energy" and best_raw < 3.2:
+        # Mandatory relevance gates — prioritize genuine relevance & depth
+        if best_cat == "power_energy" and best_raw < 3.0:
             alt_cat = max(("business_economy", "international_relations"), key=lambda c: raw_scores[c])
-            if raw_scores[alt_cat] >= 3.0:
+            if raw_scores[alt_cat] >= 2.8:
                 best_cat = alt_cat
                 best_raw = raw_scores[alt_cat]
             else:
                 continue
-        elif best_raw < 2.8:
+        elif best_raw < 2.6:
             continue
 
         art.category = best_cat
@@ -189,10 +194,10 @@ def classify_and_score(articles: list[Article], settings: dict[str, Any]) -> lis
 
         cat_weight_bonus = float(weights_cfg.get(best_cat, {}).get("weight_percent", 12)) / 25.0
         reg_bonus = 5.0 if art.is_regulatory_order else 0.0
-        snippet_bonus = 1.5 if len(art.raw_snippet) >= 160 else 0.0
+        snippet_bonus = 1.8 if len(art.raw_snippet) >= 160 else 0.0
         erldc_bonus = 4.0 if any(
             _keyword_matches(combined, k)
-            for k in ("erldc", "nldc", "grid-india", "dsm", "sced", "scuc", "gna", "tgna", "noar", "iegc", "cerc", "cea", "bess", "rtm", "dam", "hvdc", "discom", "ntpc", "powergrid")
+            for k in ("erldc", "nldc", "grid-india", "dsm", "sced", "scuc", "gna", "tgna", "noar", "iegc", "cerc", "cea", "bess", "rtm", "dam", "hvdc", "discom", "ntpc", "powergrid", "fdre")
         ) else 0.0
         art.priority_score = round(
             best_raw + (art.reliability_score * 1.4) + cat_weight_bonus + reg_bonus + erldc_bonus + snippet_bonus,
@@ -203,12 +208,25 @@ def classify_and_score(articles: list[Article], settings: dict[str, Any]) -> lis
     return kept
 
 
+def _estimate_card_words(art: Article) -> int:
+    # Conservative estimate matching rendered HTML card (title + context + bullets + metadata)
+    snippet_words = len((art.raw_snippet or "").split())
+    return max(90, min(280, snippet_words + 65))
+
+
 def select_curated_briefing(
     articles: list[Article],
     settings: dict[str, Any],
 ) -> dict[str, list[Article]]:
-    """Select top important items per category enforcing 70 / 18 / 12 weight allocation (max 15 total)."""
+    """Select high-priority D/D-1 stories targeting 10 full pages (11–12 allowed for major news)."""
     weights_cfg = settings.get("category_weights", {})
+    rt_cfg = settings.get("reading_time", {})
+    target_pages = int(rt_cfg.get("target_pages", 10))
+    max_pages = int(rt_cfg.get("max_printable_pages", 12))
+    words_per_page = int(rt_cfg.get("words_per_page", 380))
+    target_words = target_pages * words_per_page
+    max_words = max_pages * words_per_page
+
     ordered_cats = ("power_energy", "business_economy", "international_relations")
     buckets: dict[str, list[Article]] = {c: [] for c in ordered_cats}
     for art in articles:
@@ -218,20 +236,44 @@ def select_curated_briefing(
     for cat in buckets:
         buckets[cat].sort(key=lambda a: (a.priority_score, a.is_regulatory_order, a.published_ts), reverse=True)
 
-    pe_cap = int(weights_cfg.get("power_energy", {}).get("max_items", 10))
-    pe_selected = buckets.get("power_energy", [])[:pe_cap]
-    pe_count = len(pe_selected)
+    # First pass: take configured balanced baseline (min_items up to max_items while respecting 70/18/12)
+    curated: dict[str, list[Article]] = {c: [] for c in ordered_cats}
+    used_words = 200
+    pe_min = int(weights_cfg.get("power_energy", {}).get("min_items", 14))
+    pe_max = int(weights_cfg.get("power_energy", {}).get("max_items", 26))
+    biz_min = int(weights_cfg.get("business_economy", {}).get("min_items", 4))
+    biz_max = int(weights_cfg.get("business_economy", {}).get("max_items", 7))
+    ir_min = int(weights_cfg.get("international_relations", {}).get("min_items", 3))
+    ir_max = int(weights_cfg.get("international_relations", {}).get("max_items", 5))
 
-    curated: dict[str, list[Article]] = {"power_energy": pe_selected}
-    for cat, ratio in (
-        ("business_economy", 18.0 / 70.0),
-        ("international_relations", 12.0 / 70.0),
-    ):
-        cfg_cap = int(weights_cfg.get(cat, {}).get("max_items", 3))
-        if pe_count >= 5:
-            dynamic_cap = max(1, min(cfg_cap, round(pe_count * ratio)))
-        else:
-            dynamic_cap = cfg_cap
-        curated[cat] = buckets.get(cat, [])[:dynamic_cap]
+    for cat, cap in (("power_energy", pe_min), ("business_economy", biz_min), ("international_relations", ir_min)):
+        for art in buckets.get(cat, [])[:cap]:
+            w = _estimate_card_words(art)
+            if used_words + w > max_words and len(curated[cat]) >= 2:
+                break
+            curated[cat].append(art)
+            used_words += w
+
+    # Second pass: keep adding high-value D/D-1 stories until ~10 full pages (stopping before 12 pages)
+    max_map = {"power_energy": pe_max, "business_economy": biz_max, "international_relations": ir_max}
+    # Weighted round-robin order mirroring 70 / 18 / 12
+    cycle = ("power_energy", "power_energy", "power_energy", "business_economy", "power_energy", "international_relations")
+    progressed = True
+    while used_words < target_words and progressed:
+        progressed = False
+        for cat in cycle:
+            if used_words >= target_words:
+                break
+            idx = len(curated[cat])
+            pool = buckets.get(cat, [])
+            if idx >= len(pool) or idx >= max_map[cat]:
+                continue
+            cand = pool[idx]
+            w = _estimate_card_words(cand)
+            if used_words + w > max_words:
+                continue
+            curated[cat].append(cand)
+            used_words += w
+            progressed = True
 
     return curated

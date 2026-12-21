@@ -385,12 +385,26 @@ def collect_from_sources(
 
             title, display_source = _clean_source_and_title(title, entry, sname, is_aggregator)
 
-            raw_desc = entry.get("summary") or entry.get("description") or ""
-            snippet = clean_html_text(raw_desc)
+            content_val = ""
+            raw_content = entry.get("content")
+            if isinstance(raw_content, list) and raw_content:
+                first_c = raw_content[0]
+                if isinstance(first_c, dict):
+                    content_val = first_c.get("value") or ""
+                elif hasattr(first_c, "get"):
+                    content_val = first_c.get("value") or ""
+            elif isinstance(raw_content, str):
+                content_val = raw_content
+
+            raw_summary = entry.get("summary") or entry.get("description") or ""
+            clean_c = clean_html_text(content_val)
+            clean_s = clean_html_text(raw_summary)
+            # Prefer whichever official RSS field gives fuller context (still zero webpage scraping)
+            snippet = clean_c if len(clean_c) > len(clean_s) else clean_s
             if not _is_meaningful_snippet(title, snippet):
                 snippet = ""
-            if len(snippet) > 2400:
-                snippet = snippet[:2397].rsplit(" ", 1)[0] + "..."
+            if len(snippet) > 3200:
+                snippet = snippet[:3197].rsplit(" ", 1)[0] + "..."
 
             article_id = _stable_article_id(sid, link)
             collected.append(

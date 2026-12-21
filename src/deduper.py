@@ -58,6 +58,12 @@ CANON_TOKENS = {
     "rupees": "rs",
     "pgcil": "powergrid",
     "cil": "coalindia",
+    "deviations": "revision",
+    "deviation": "revision",
+    "changes": "revision",
+    "change": "revision",
+    "amendments": "revision",
+    "amendment": "revision",
 }
 
 PHRASE_ALIASES = [
