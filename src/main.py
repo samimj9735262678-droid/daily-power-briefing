@@ -226,6 +226,20 @@ def run_pipeline(
     report_html_path.write_text(html_report, encoding="utf-8")
     latest_html_path.write_text(html_report, encoding="utf-8")
 
+    # Auto-generate permission-based WhatsApp self-message text (phone number never stored in public repo)
+    wa_cfg = settings.get("whatsapp", {})
+    if wa_cfg.get("enabled", True):
+        from .whatsapp import build_whatsapp_message
+
+        wa_text = build_whatsapp_message(
+            report,
+            dashboard_url=dashboard_url,
+            max_headlines=int(wa_cfg.get("max_headlines", 8)),
+            max_chars=int(wa_cfg.get("max_chars", 3200)),
+        )
+        (store.reports_dir / f"whatsapp-{date_str}.txt").write_text(wa_text, encoding="utf-8")
+        (store.reports_dir / "whatsapp-latest.txt").write_text(wa_text, encoding="utf-8")
+
     # Update archive manifest
     archive_entry = {
         "date": date_str,

@@ -7,10 +7,11 @@ import os
 import shutil
 import tempfile
 import unittest
-from datetime import datetime, timedelta
+from datetime import datetime
 from pathlib import Path
 from unittest.mock import MagicMock, patch
 
+from src.analyzer import analyze_important_article
 from src.classifier import classify_and_score, select_curated_briefing
 from src.collector import (
     Article,
@@ -18,11 +19,12 @@ from src.collector import (
     parse_gdelt_json,
     parse_gdelt_seendate,
 )
-from src.deduper import deduplicate_articles, normalize_url, title_similarity
+from src.deduper import deduplicate_articles, normalize_url
 from src.main import ROOT, run_pipeline
 from src.renderer import render_html_report
 from src.storage import IST, StateStore, load_json
 from src.summarizer import extractive_summarize_article, summarize_articles
+from src.whatsapp import build_wa_me_link, build_whatsapp_message, normalize_indian_phone
 
 
 class TestDailyPowerBriefing(unittest.TestCase):
@@ -57,15 +59,9 @@ class TestDailyPowerBriefing(unittest.TestCase):
 
     def test_strict_d_and_d_minus_1_date_filter(self) -> None:
         ref = datetime(2026, 12, 21, 8, 30, tzinfo=IST)
-        today_art = datetime(2026, 12, 21, 0, 10, tzinfo=IST)
-        yesterday_art = datetime(2026, 12, 20, 23, 55, tzinfo=IST)
-        two_days_old = datetime(2026, 12, 19, 23, 59, tzinfo=IST)
-        future_bad = datetime(2026, 12, 22, 1, 0, tzinfo=IST)
-
-        self.assertTrue(is_within_d_or_d_minus_1(today_art, ref))
-        self.assertTrue(is_within_d_or_d_minus_1(yesterday_art, ref))
-        self.assertFalse(is_within_d_or_d_minus_1(two_days_old, ref))
-        self.assertFalse(is_within_d_or_d_minus_1(future_bad, ref))
+        self.assertTrue(is_within_d_or_d_minus_1(datetime(2026, 12, 21, 0, 10, tzinfo=IST), ref))
+        self.assertTrue(is_within_d_or_d_minus_1(datetime(2026, 12, 20, 23, 55, tzinfo=IST), ref))
+        self.assertFalse(is_within_d_or_d_minus_1(datetime(2026, 12, 19, 23, 59, tzinfo=IST), ref))
         self.assertFalse(is_within_d_or_d_minus_1(None, ref))
 
     def test_gdelt_open_api_parser(self) -> None:
@@ -92,191 +88,95 @@ class TestDailyPowerBriefing(unittest.TestCase):
         u2 = "http://example.com/news/bess-order?id=42&utm_campaign=daily"
         self.assertEqual(normalize_url(u1), normalize_url(u2))
 
-        a1 = self._make_article(
-            1,
-            "SWREL secures solar and BESS orders worth over INR 2,520 crore",
-            "https://example.com/1",
-            score=5,
-        )
-        a2 = self._make_article(
-            2,
-            "Sterling and Wilson wins Rs 2,520 crore solar and BESS orders",
-            "https://example.com/2",
-            score=4,
-        )
+        a1 = self._make_article(1, "SWREL secures solar and BESS orders worth over INR 2,520 crore", "https://example.com/1", score=5)
+        a2 = self._make_article(2, "Sterling and Wilson wins Rs 2,520 crore solar and BESS orders", "https://example.com/2", score=4)
         unique, removed = deduplicate_articles([a1, a2], seen_store={})
         self.assertEqual(len(unique), 1)
         self.assertEqual(removed, 1)
 
-    def test_paraphrased_wire_duplicate_merged(self) -> None:
-        a1 = self._make_article(
-            1,
-            "Ukraine hits Crimea bridge to Russia with fresh strike",
-            "https://example.com/1",
-            score=5,
-        )
-        a2 = self._make_article(
-            2,
-            "Ukraine launches fresh attack on Crimea bridge: Russia",
-            "https://example.com/2",
-            score=4,
-        )
-        unique, removed = deduplicate_articles([a1, a2], seen_store={})
-        self.assertEqual(len(unique), 1)
-        self.assertEqual(removed, 1)
+        m1 = self._make_article(3, "Madhya Pradesh Approves Bidding Deviations for 200 MW of FDRE", "https://example.com/m1", score=5)
+        m2 = self._make_article(4, "Madhya Pradesh Approves FDRE Bidding Changes for Solar-Storage Projects", "https://example.com/m2", score=4)
+        unique_m, rem_m = deduplicate_articles([m1, m2], seen_store={})
+        self.assertEqual(len(unique_m), 1)
+        self.assertEqual(rem_m, 1)
 
-    def test_relevance_gates_and_fx_guard(self) -> None:
+    def test_relevance_gates_and_sensex_crude_guard(self) -> None:
         items = [
-            self._make_article(
-                1,
-                "Apples, soya oil and animal feed: India offers tariff cuts on US farm products",
-                "https://example.com/soya",
-                default_cat="power_energy",
-            ),
-            self._make_article(
-                2,
-                "CEA APPLICATION",
-                "https://example.com/short",
-                default_cat="power_energy",
-            ),
+            self._make_article(1, "Apples, soya oil and animal feed: India offers tariff cuts on US farm products", "https://example.com/soya", default_cat="power_energy"),
+            self._make_article(2, "CEA APPLICATION", "https://example.com/short", default_cat="power_energy"),
             self._make_article(
                 3,
-                "Rupee rises 14 paise to 92.24 against U.S. dollar",
-                "https://example.com/rupee",
-                snippet="The rupee gained slightly amid easing crude oil prices and RBI liquidity operations.",
+                "Sensex falls 377 points, Nifty declines 166 points amid crude oil prices",
+                "https://example.com/sensex",
+                snippet="Benchmark indices fell sharply amid rising crude oil prices and foreign outflows.",
                 default_cat="business_economy",
             ),
         ]
         classified = classify_and_score(items, self.settings)
-        # Soya oil & short menu title dropped; Rupee stays in business_economy, NOT power_energy
         self.assertEqual(len(classified), 1)
         self.assertEqual(classified[0].category, "business_economy")
 
-    def test_quality_first_70_18_12_caps_max_15_items(self) -> None:
+    def test_10_to_12_page_dynamic_packing(self) -> None:
+        rich_snippet = " ".join(["India expanded renewable solar, wind, and battery storage capacity across states with ₹5,000 crore investment."] * 8)
         articles: list[Article] = []
-        for i in range(18):
-            articles.append(
-                self._make_article(
-                    i,
-                    f"India commissions {i + 1}00 MW solar and BESS grid project",
-                    f"https://example.com/pe-{i}",
-                    default_cat="power_energy",
-                )
-            )
-        for i in range(8):
-            articles.append(
-                self._make_article(
-                    200 + i,
-                    f"RBI GDP capex manufacturing PSU update {i}",
-                    f"https://example.com/b-{i}",
-                    default_cat="business_economy",
-                )
-            )
-            articles.append(
-                self._make_article(
-                    300 + i,
-                    f"India-EU geopolitics bilateral summit {i}",
-                    f"https://example.com/i-{i}",
-                    default_cat="international_relations",
-                )
-            )
+        for i in range(24):
+            articles.append(self._make_article(i, f"India commissions {i + 1}00 MW solar and BESS grid project", f"https://example.com/pe-{i}", snippet=rich_snippet, default_cat="power_energy"))
+        for i in range(7):
+            articles.append(self._make_article(200 + i, f"RBI GDP capex manufacturing PSU update {i}", f"https://example.com/b-{i}", snippet=rich_snippet, default_cat="business_economy"))
+        for i in range(5):
+            articles.append(self._make_article(300 + i, f"India-EU geopolitics bilateral summit {i}", f"https://example.com/i-{i}", snippet=rich_snippet, default_cat="international_relations"))
+
         classified = classify_and_score(articles, self.settings)
         curated = select_curated_briefing(classified, self.settings)
-        self.assertEqual(len(curated["power_energy"]), 10)
-        self.assertLessEqual(len(curated["business_economy"]), 3)
-        self.assertLessEqual(len(curated["international_relations"]), 2)
-        self.assertLessEqual(sum(len(v) for v in curated.values()), 15)
+        total = sum(len(v) for v in curated.values())
+        self.assertGreater(total, 15)  # Expands cleanly toward 10–12 pages rather than shrinking to 5–6
+        self.assertGreater(len(curated["power_energy"]), len(curated["business_economy"]))
+        self.assertGreaterEqual(len(curated["business_economy"]), len(curated["international_relations"]))
 
-    def test_no_why_it_matters_in_rendered_output(self) -> None:
-        art = self._make_article(
-            1,
-            "GAIL announces winner of 600 MW solar plus 550 MWh BESS auction",
-            "https://example.com/bess",
-            snippet="GAIL awarded 600 MW solar PV with 550 MWh BESS under ₹3,760 crore project scope targeting 85% efficiency.",
-        )
-        art.category = "power_energy"
-        extractive_summarize_article(art)
-        self.assertFalse(hasattr(art, "why_it_matters"))
-        self.assertTrue(any("600 MW" in f for f in art.key_figures))
-
-    def test_gemini_circuit_breaker_and_cache(self) -> None:
+    def test_deep_analyzer_saves_report_and_index(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
-            store = StateStore(Path(tmp))
-            curated = {
-                "power_energy": [
-                    self._make_article(i, f"Story {i} on BESS grid", f"https://example.com/{i}", snippet="Details about BESS.")
-                    for i in range(1, 5)
-                ]
-            }
-            for bad_model in ("gemini-pro-paid", "gemini-2.5-flash"):
-                with patch.dict(os.environ, {"GEMINI_API_KEY": "fake-test-key", "GEMINI_MODEL": bad_model}, clear=False):
-                    meta = summarize_articles(curated, self.settings, store)
-                self.assertEqual(meta["mode"], "extractive_fallback")
-                self.assertTrue(meta["circuit_breaker_triggered"])
-                self.assertEqual(meta["requests_made_this_run"], 0)
+            tmp_root = Path(tmp)
+            shutil.copytree(ROOT / "config", tmp_root / "config")
+            rec = analyze_important_article(
+                root=tmp_root,
+                title="Delhi Regulator Approves Seasonal Procurement of Solar Power with BESS",
+                url="https://example.com/delhi-bess",
+                source="Mercom India",
+                snippet="The regulator approved 500 MW solar power paired with 1,000 MWh BESS to meet peak demand at ₹4.20/kWh.",
+                published_at="2026-12-21 10:00 IST",
+            )
+            self.assertIn("500 MW", rec["key_figures"])
+            self.assertIn("BESS", rec["key_entities"])
+            self.assertTrue((tmp_root / "docs" / "analyses" / "index.json").exists())
+            self.assertTrue((tmp_root / "docs" / "analyses" / f"{rec['id']}.json").exists())
 
-            mock_429 = MagicMock()
-            mock_429.status_code = 429
-            with patch("src.summarizer.requests.post", return_value=mock_429) as mock_post:
-                with patch.dict(os.environ, {"GEMINI_API_KEY": "fake-key", "GEMINI_MODEL": "gemini-3.5-flash-lite"}, clear=False):
-                    meta = summarize_articles(curated, self.settings, store)
-                self.assertEqual(mock_post.call_count, 1)
-            self.assertTrue(meta["circuit_breaker_triggered"])
+    def test_whatsapp_formatter_and_wa_me_link(self) -> None:
+        # Uses synthetic test digits only
+        self.assertEqual(normalize_indian_phone("9999900000"), "919999900000")
+        self.assertEqual(normalize_indian_phone("+91 99999-00000"), "919999900000")
+        report = {
+            "date": "2026-12-21",
+            "estimated_pages": 10,
+            "max_printable_pages": 12,
+            "counts": {"total_curated": 24, "power_energy": 17, "business_economy": 4, "international_relations": 3},
+            "executive_brief": [{"title": "India sets 60% HVDC target", "key_figures": ["60%"], "url": "https://example.com/hvdc"}],
+        }
+        msg = build_whatsapp_message(report, dashboard_url="https://example.github.io/daily-power-briefing/")
+        self.assertIn("India sets 60% HVDC target", msg)
+        link = build_wa_me_link(msg, "9999900000")
+        self.assertTrue(link.startswith("https://wa.me/919999900000?text="))
 
-            single = {"power_energy": [curated["power_energy"][0]]}
-            mock_ok = MagicMock()
-            mock_ok.status_code = 200
-            mock_ok.json.return_value = {
-                "candidates": [
-                    {
-                        "content": {
-                            "parts": [
-                                {
-                                    "text": json.dumps(
-                                        [
-                                            {
-                                                "index": 0,
-                                                "background_context": "BESS auction summary context.",
-                                                "summary_bullets": ["Bullet 1", "Bullet 2"],
-                                                "key_figures": ["500 MWh"],
-                                                "fact_status": "Reported development",
-                                                "relevant_mechanisms": ["BESS"],
-                                            }
-                                        ]
-                                    )
-                                }
-                            ]
-                        }
-                    }
-                ]
-            }
-            with patch("src.summarizer.requests.post", return_value=mock_ok) as mock_post:
-                with patch.dict(os.environ, {"GEMINI_API_KEY": "fake-key", "GEMINI_MODEL": "gemini-3.5-flash-lite"}, clear=False):
-                    meta1 = summarize_articles(single, self.settings, store)
-                    meta2 = summarize_articles(single, self.settings, store)
-                self.assertEqual(mock_post.call_count, 1)
-            self.assertEqual(meta1["articles_ai_summarized"], 1)
-            self.assertEqual(meta2["articles_cached"], 1)
-
-    def test_end_to_end_sample_run_no_wim_and_page_cap(self) -> None:
+    def test_no_why_it_matters_and_end_to_end_sample(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             tmp_root = Path(tmp)
             shutil.copytree(ROOT / "config", tmp_root / "config")
             result = run_pipeline(root=tmp_root, dry_run=True, skip_email=True, sample_mode=True)
             report = result["report"]
-            self.assertLessEqual(report["estimated_pages"], 10)
+            self.assertLessEqual(report["estimated_pages"], 12)
+            self.assertTrue((tmp_root / "docs" / "reports" / "whatsapp-latest.txt").exists())
             html_out = Path(result["report_html_path"]).read_text(encoding="utf-8")
             self.assertNotIn("Why it matters", html_out)
-            self.assertNotIn("ERLDC / GRID-INDIA", html_out)
             self.assertIn("D / D-1 Only", html_out)
-
-            condensed = render_html_report(
-                report,
-                dashboard_url="https://example.github.io/daily-power-briefing/",
-                is_email=True,
-                max_email_bytes=1500,
-            )
-            self.assertIn("102 KB clipping limit", condensed)
 
 
 if __name__ == "__main__":

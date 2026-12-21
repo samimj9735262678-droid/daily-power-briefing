@@ -9,33 +9,37 @@
   "request_timeout_seconds": 15,
   "max_retries": 2,
   "retry_backoff_seconds": 2,
-  "user_agent": "DailyPowerEnergyBriefing/2.0 (+https://github.com/samimj9735262678-droid/daily-power-briefing; free open-source personal briefing)",
+  "user_agent": "DailyPowerEnergyBriefing/2.1 (+https://github.com/samimj9735262678-droid/daily-power-briefing; free open-source personal briefing)",
   "reading_time": {
-    "target_min_minutes": 15,
-    "target_max_minutes": 30,
-    "hard_max_minutes": 45,
-    "max_printable_pages": 10,
-    "words_per_page": 420,
+    "target_min_minutes": 20,
+    "target_max_minutes": 38,
+    "hard_max_minutes": 50,
+    "target_pages": 10,
+    "max_printable_pages": 12,
+    "words_per_page": 380,
     "words_per_minute": 190
   },
   "category_weights": {
     "power_energy": {
       "label": "Power & Energy Sector",
       "weight_percent": 70,
-      "max_items": 10,
-      "target_minutes": "10–18 min"
+      "min_items": 14,
+      "max_items": 26,
+      "target_minutes": "15–26 min"
     },
     "business_economy": {
       "label": "Business & Economy",
       "weight_percent": 18,
-      "max_items": 3,
-      "target_minutes": "3–5 min"
+      "min_items": 4,
+      "max_items": 7,
+      "target_minutes": "4–7 min"
     },
     "international_relations": {
       "label": "International Relations",
       "weight_percent": 12,
-      "max_items": 2,
-      "target_minutes": "2–4 min"
+      "min_items": 3,
+      "max_items": 5,
+      "target_minutes": "3–5 min"
     }
   },
   "gemini": {
@@ -63,5 +67,13 @@
     "prevent_duplicates": true,
     "max_html_bytes": 92000,
     "subject_prefix": "Daily Power & Energy Briefing"
+  },
+  "whatsapp": {
+    "enabled": true,
+    "require_permission": true,
+    "auto_send": false,
+    "max_headlines": 8,
+    "max_chars": 3200,
+    "privacy_note": "Phone number is NEVER committed to the public repo; supply WHATSAPP_PHONE as a GitHub Secret or save privately in browser localStorage."
   }
 }
