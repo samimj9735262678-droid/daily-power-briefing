@@ -1,6 +1,20 @@
 {
   "reports": [
     {
+      "date": "2026-12-22",
+      "generated_at_ist": "2026-12-22 10:21 IST",
+      "reading_time_minutes": 20,
+      "estimated_pages": 10,
+      "total_curated": 31,
+      "power_energy": 21,
+      "regulatory_orders": 0,
+      "sources_ok": 21,
+      "sources_total": 22,
+      "ai_mode": "extractive_fallback",
+      "json_path": "reports/2026-12-22.json",
+      "html_path": "reports/2026-12-22.html"
+    },
+    {
       "date": "2026-12-21",
       "generated_at_ist": "2026-12-21 20:10 IST",
       "reading_time_minutes": 6,
@@ -28,5 +42,5 @@
       "html_path": "reports/2026-12-20.html"
     }
   ],
-  "updated_at": "2026-12-21T20:10:41.164267+05:30"
+  "updated_at": "2026-12-22T10:22:01.539207+05:30"
 }
