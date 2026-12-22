@@ -1,7 +1,24 @@
 {
-  "last_successful_run": "2026-12-22 10:21 IST",
+  "last_successful_run": "2026-12-22 15:07 IST",
   "email_sent_dates": [],
   "runs": [
+    {
+      "date": "2026-12-22",
+      "timestamp_ist": "2026-12-22 15:07 IST",
+      "status": "success",
+      "sample_mode": false,
+      "dry_run": false,
+      "total_fetched": 318,
+      "total_curated": 29,
+      "duplicates_removed": 173,
+      "sources_ok": 21,
+      "sources_total": 22,
+      "ai_mode": "extractive_fallback",
+      "ai_requests_this_run": 0,
+      "ai_notice": "No GEMINI_API_KEY configured; used zero-cost extractive summaries.",
+      "email_sent": false,
+      "email_note": "Missing one or more Gmail OAuth secrets (GMAIL_CLIENT_ID, GMAIL_CLIENT_SECRET, GMAIL_REFRESH_TOKEN, GMAIL_RECIPIENT_EMAIL)."
+    },
     {
       "date": "2026-12-22",
       "timestamp_ist": "2026-12-22 10:21 IST",

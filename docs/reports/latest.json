@@ -1,20 +1,20 @@
 {
   "date": "2026-12-22",
-  "generated_at_ist": "2026-12-22 10:21 IST",
+  "generated_at_ist": "2026-12-22 15:07 IST",
   "window_policy": "D / D-1 only (IST)",
-  "total_words": 3651,
-  "reading_time_minutes": 20,
+  "total_words": 3559,
+  "reading_time_minutes": 19,
   "estimated_pages": 10,
   "target_pages": 10,
   "max_printable_pages": 12,
   "counts": {
-    "total_curated": 31,
-    "power_energy": 21,
-    "regulatory_orders": 0,
-    "business_economy": 6,
+    "total_curated": 29,
+    "power_energy": 20,
+    "regulatory_orders": 1,
+    "business_economy": 5,
     "international_relations": 4,
-    "total_fetched": 300,
-    "duplicates_removed": 127,
+    "total_fetched": 318,
+    "duplicates_removed": 173,
     "sources_ok": 21,
     "sources_total": 22
   },
@@ -26,38 +26,163 @@
     "daily_requests_limit": 20,
     "articles_ai_summarized": 0,
     "articles_cached": 0,
-    "articles_extractive": 31,
+    "articles_extractive": 29,
     "circuit_breaker_triggered": false,
     "notice": "No GEMINI_API_KEY configured; used zero-cost extractive summaries."
   },
   "executive_brief": [
     {
-      "article_id": "a5f5cb006cac34013f46",
-      "title": "Delhi Regulator Clears Bidding for 65 MW/130 MWh Battery Storage Projects",
-      "url": "https://www.mercomindia.com/delhi-regulator-clears-bidding-for-65-mw-130-mwh-battery-storage-projects",
-      "source_id": "mercom_india",
-      "source_name": "Mercom India",
+      "article_id": "7805d9c39f7e55f31880",
+      "title": "India’s power sector steps into self-reliance and systemic maturity",
+      "url": "https://www.pv-magazine-india.com/2026/12/22/indias-power-sector-steps-into-self-reliance-and-systemic-maturity/",
+      "source_id": "pv_magazine_india",
+      "source_name": "PV Magazine India",
       "source_type": "open_rss",
       "reliability": "Tier 1 (Indian Specialist, Free)",
       "reliability_score": 5,
-      "published_at": "2026-12-22 00:32 IST",
-      "published_ts": 1797879749.0,
-      "raw_snippet": "The Delhi Electricity Regulatory Commission (DERC) has granted in-principle approval to BSES Yamuna Power (BYPL) to conduct a competitive bidding process to procure battery energy storage systems with a combined capacity of 65 MW/130 MWh. The distribution licensee will select an entity to own and operate the systems through competitive bidding.",
+      "published_at": "2026-12-22 11:52 IST",
+      "published_ts": 1797920528.0,
+      "raw_snippet": "India’s power sector demonstrated remarkable resilience in 2026 despite deepening geopolitical fragmentation and global economic volatility. More importantly, it is moving beyond simply building generation to integrating and dispatching it effectively. After years of measuring progress by installed capacity, our focus has rightly shifted to when, where, and how reliably clean power reaches the grid. This transition is essential as India marches toward its Viksit Bharat goal, rising power demand and economic expansion must be anchored in reliable green energy. Backed by the government’s plan to integrate over 900 GW of installed non-fossil capacity by 2035, the path ahead is clear for India to build a clean-powered developed economy from the ground up. Major wins of 2026 In 2026, resolute policy intent met record execution. Having crossed 50% non-fossil installed electricity capacity five years early in 2025, the government revised its Nationally Determined Contribution in March 2026 to further raise the share of non-fossil fuel-based energy resources to 60% of the installed electric power capacity by 2035. On the ground, India surpassed 180 GW solar capacity, having achieved the world’s second-largest solar growth market status a year ago. Further, the first eight months of FY27 saw 30.3 GW of solar and 3.7 GW of wind capacity additions, lifting cumulative renewable installations to 309.7 GW as of November 30, 2026. Clean generation scaled to meet historic consumption this year. Driven by heatwaves and economic expansion, peak demand hit a record 270 GW in May 2026—a 12% jump over 242.5 GW the prior year. Even under that surge, fossil fuels slipped below 70% of India’s electricity mix for the first time, with non-fossil sources supplying a third of total power and anchoring daytime loads. To sustain this momentum, the sector pivoted toward reliable, grid-integrated delivery. Standalone tenders gave way to hybrid, pumped storage, and battery-backed projects; wind rebounded in 2026 tenders to restore vital non-solar generation; and new non-lithium storage mandates signalled a clear push to curb import dependencies. Heavy fiscal and infrastructure backing reinforced this shift. The Union Budget 2026–27 has already laid the groundwork by raising MNRE’s allocation to ₹32,914.67 crore (up from ₹26,549.38 crore in 2025–26), pairing customs exemptions on solar glass and battery equipment with a five-year carbon capture push and rare-earth corridors to insulate domestic supply chains. Building on this policy momentum, the upcoming ₹1,86,405 crore Green Energy Corridor Phase-III scheme will unlock 135 GW of green power evacuation and 50 GWh of BESS, easing grid congestion and curtailment. Headwinds faced this year Rapid growth nonetheless exposed three operational and financial friction points. First, converting auction wins into signed Power Sale Agreements with distribution utilities remained slow. As project finance and investor confidence rely heavily on enforceable off-take visibility, this caused tender volumes to ease from their 2024 peak despite strong developer appetite. Second, grid balancing became a daily test as heavy midday solar...",
       "default_category": "power_energy",
       "category": "power_energy",
       "is_regulatory_order": false,
-      "priority_score": 35.16,
+      "priority_score": 67.63,
+      "tags": [
+        "MNRE",
+        "BESS"
+      ],
+      "summary_bullets": [
+        "India’s power sector demonstrated remarkable resilience in 2026 despite deepening geopolitical fragmentation and global economic volatility.",
+        "Backed by the government’s plan to integrate over 900 GW of installed non-fossil capacity by 2035, the path ahead is clear for India to build a clean-powered developed economy from the ground up.",
+        "On the ground, India surpassed 180 GW solar capacity, having achieved the world’s second-largest solar growth market status a year ago.",
+        "Further, the first eight months of FY27 saw 30.3 GW of solar and 3.7 GW of wind capacity additions, lifting cumulative renewable installations to 309.7 GW as of November 30, 2026.",
+        "Standalone tenders gave way to hybrid, pumped storage, and battery-backed projects; wind rebounded in 2026 tenders to restore vital non-solar generation; and new non-lithium storage mandates signalled a clear push to curb import dependencies.",
+        "The Union Budget 2026–27 has already laid the groundwork by raising MNRE’s allocation to ₹32,914.67 crore (up from ₹26,549.38 crore in 2025–26), pairing customs exemptions on solar glass and battery equipment with a five-year carbon capture push and rare-earth corridors to insulate domestic supply chains."
+      ],
+      "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 11:52 IST. India’s power sector demonstrated remarkable resilience in 2026 despite deepening geopolitical fragmentation and global economic volatility. Backed by the government’s plan to integrate over 900 GW of installed non-fossil capacity by 2035, the path ahead is clear for India to build a clean-powered developed economy from the ground up. On the ground, India surpassed 180 GW solar capacity, having achieved the world’s second-largest solar growth market status a year ago.",
+      "key_figures": [
+        "900 GW",
+        "180 GW",
+        "FY27",
+        "30.3 GW",
+        "3.7 GW",
+        "309.7 GW"
+      ],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "MNRE",
+        "BESS"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "c46e314cb93d78ee24d5",
+      "title": "Intertek CEA sees 64% chance of US Section 232 curbs on battery imports",
+      "url": "https://www.pv-magazine-india.com/2026/12/22/intertek-cea-sees-64-chance-of-us-section-232-curbs-on-battery-imports/",
+      "source_id": "pv_magazine_india",
+      "source_name": "PV Magazine India",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "reliability_score": 5,
+      "published_at": "2026-12-22 11:10 IST",
+      "published_ts": 1797918000.0,
+      "raw_snippet": "Buyers still sourcing batteries for US projects safe-harbored before Jan. 1, 2026, stand to be hit hardest if the US Department of Commerce’s Section 232 investigation into battery imports ends in trade barriers, according to analysis by Intertek CEA. The consultancy put the chance of either tariffs or a combination of minimum import prices (MIP) and tariffs at 64%, based on the outcomes of the 11 Section 232 investigations concluded so far under the second Trump administration. Commerce initiated the investigation on Nov. 3, 2026. It covers battery cells and upstream components including anodes, cathodes and electrolytes, as well as the parts and components of battery energy storage systems (BESS), “such as inverters or other power conversion systems, capacitors, and battery management systems and associated software.” If tariffs alone are imposed, Intertek CEA’s base case is a 25% rate. If Commerce opts for minimum import prices, the firm expects the structure and rates to mirror the earlier polysilicon Section 232 case . “We believe that MIP levels in the polysilicon 232 were based on modeling the cost of an entirely US-based supply chain from polysilicon to module,” Intertek CEA said. Applying the same method, it expects an MIP of $95/kWh on BESS cells and $180/kWh on containerized BESS, with other named products also potentially covered, plus a 15% tariff on the declared price of all subject goods. Intertek CEA said the earliest date for measures to take effect is April 1, 2027, and the latest April 1, 2028, with Jan. 1, 2028, as its base case. Under the statute, Commerce has 270 days from initiation to report its findings to the president, who then has 90 days to decide whether to act. The Bureau of Industry and Security is accepting public comments until Jan. 6, 2027. An affirmative ruling would raise prices significantly for imported BESS, and modestly for domestically made systems by increasing the cost of upstream inputs, the firm said. However, it said the measures are “unlikely to result in significant demand destruction, as the US BESS market is already moving sharply away from imported BESS cells and modules.” It attributed that shift to growing domestic cell supply, foreign entity of concern (FEOC) limits on the Section 48E tax credit, multiple Section 301 tariffs on imported BESS, and concerns about the implementation of the Bulk Power System executive order , EO 14421. Intertek CEA said it expects buyers to accelerate imports of BESS products before any trade barriers take effect. It also said the measures are likely to strengthen the economic case for domestic production of cathode active material and anode active material, but that it is unclear whether they would be enough on their own to drive new upstream processing capacity, because of non-price factors. The polysilicon measures Intertek CEA uses as its template took effect on Dec. 4, 2026. They pair stage-by-stage minimum import prices of $21/kg for polysilicon, $100/kg for ingots and wafers, $0.22/W for cells and $0.38/W for modules with a 15% ad valorem tariff on the downstream products.",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 45.62,
+      "tags": [
+        "CEA",
+        "BESS",
+        "Energy Storage"
+      ],
+      "summary_bullets": [
+        "Buyers still sourcing batteries for US projects safe-harbored before Jan.",
+        "1, 2026, stand to be hit hardest if the US Department of Commerce’s Section 232 investigation into battery imports ends in trade barriers, according to analysis by Intertek CEA.",
+        "The consultancy put the chance of either tariffs or a combination of minimum import prices (MIP) and tariffs at 64%, based on the outcomes of the 11 Section 232 investigations concluded so far under the second Trump administration.",
+        "It covers battery cells and upstream components including anodes, cathodes and electrolytes, as well as the parts and components of battery energy storage systems (BESS), “such as inverters or other power conversion systems, capacitors, and battery management systems and associated software.” If tariffs alone are imposed, Intertek CEA’s base case is a 25% rate.",
+        "“We believe that MIP levels in the polysilicon 232 were based on modeling the cost of an entirely US-based supply chain from polysilicon to module,” Intertek CEA said.",
+        "Applying the same method, it expects an MIP of $95/kWh on BESS cells and $180/kWh on containerized BESS, with other named products also potentially covered, plus a 15% tariff on the declared price of all subject goods."
+      ],
+      "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 11:10 IST. Buyers still sourcing batteries for US projects safe-harbored before Jan. 1, 2026, stand to be hit hardest if the US Department of Commerce’s Section 232 investigation into battery imports ends in trade barriers, according to analysis by Intertek CEA. The consultancy put the chance of either tariffs or a combination of minimum import prices (MIP) and tariffs at 64%, based on the outcomes of the 11 Section 232 investigations concluded so far under the second Trump administration.",
+      "key_figures": [
+        "$95",
+        "$180",
+        "$21",
+        "$100",
+        "$0.22",
+        "$0.38"
+      ],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "CEA",
+        "BESS",
+        "Energy Storage"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "891c1d1669b992689106",
+      "title": "DVC explores nuclear power generation, plans renewable energy subsidiary",
+      "url": "https://energy.economictimes.indiatimes.com/news/power/dvc-explores-nuclear-power-generation-plans-renewable-energy-subsidiary/136940257",
+      "source_id": "et_energyworld_power",
+      "source_name": "ET Energyworld – Power",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "reliability_score": 5,
+      "published_at": "2026-12-22 10:59 IST",
+      "published_ts": 1797917362.0,
+      "raw_snippet": "The proposed collaboration is at a preliminary stage, with no project capacity or location finalised. The two entities will hold technical discussions and assess potential sites, including within DVC's command area in West Bengal and Jharkhand and in other states.",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 41.84,
+      "tags": [],
+      "summary_bullets": [
+        "The proposed collaboration is at a preliminary stage, with no project capacity or location finalised.",
+        "The two entities will hold technical discussions and assess potential sites, including within DVC's command area in West Bengal and Jharkhand and in other states."
+      ],
+      "background_context": "Published by ET Energyworld – Power (Tier 1 (Indian Specialist, Free)) on 2026-12-22 10:59 IST. The proposed collaboration is at a preliminary stage, with no project capacity or location finalised. The two entities will hold technical discussions and assess potential sites, including within DVC's command area in West Bengal and Jharkhand and in other states.",
+      "key_figures": [],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "c453599e3884570a7129",
+      "title": "What if we store water, cold and heat instead of electricity?",
+      "url": "https://www.pv-magazine-india.com/2026/12/22/what-if-we-store-water-cold-and-heat-instead-of-electricity/",
+      "source_id": "pv_magazine_india",
+      "source_name": "PV Magazine India",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "reliability_score": 5,
+      "published_at": "2026-12-22 11:37 IST",
+      "published_ts": 1797919637.0,
+      "raw_snippet": "Arecent initiative in Sicily raises a question that extends well beyond the island’s water infrastructure. The regional government has presented a project to supply three desalination plants in Gela, Porto Empedocle and Trapani with 13.9 MW of solar PV capacity and 42 MWh of battery energy storage, for a total investment exceeding €60 million ($64.2 million). The initiative addresses two important challenges: water security and energy competitiveness. But it also invites us to reconsider how renewable electricity should be used. If a desalination plant needs to deliver drinking water in the evening, must we necessarily store solar electricity during the day to operate the plant later? Or could we produce more water when solar electricity is abundant and store the water instead? The distinction may seem simple, but its implications for industrial infrastructure and energy system planning could be substantial. Storing the product instead of the electricity Modern seawater reverse-osmosis desalination typically requires around 3–4 kWh of electricity per cubic meter of freshwater produced. On that basis, a reservoir with 20,000 cubic meters of usable capacity could represent approximately 60–80 MWh of electricity consumption shifted to an earlier period, depending on the plant’s specific energy requirements. This is not equivalent to storing 60–80 MWh of electricity in a battery. The water cannot be converted back into electricity, and its storage serves a specific purpose. Nevertheless, if the objective is to guarantee water availability while reducing electricity purchases during expensive hours, it may deliver a similar operational benefit. The same principle can be applied to many other industrial processes. Cold-storage facilities, for example, could use periods of inexpensive electricity to produce and store cooling capacity. Industrial heat pumps could charge large thermal reservoirs when renewable generation is abundant, supplying heat to manufacturing processes later. The relevant question is therefore not always how much electricity we can store, but how much electricity consumption we can move to a different time. Thermal storage and industrial electrification Consider a thermal reservoir containing 10,000 cubic meters of water operating across a useful temperature difference of 40 C. Its theoretical storage capacity would be approximately 465 MWh of thermal energy. With a heat pump operating at an average coefficient of performance of three, this could represent roughly 155 MWh of electricity consumption shifted to an earlier period, before accounting for thermal losses and operational constraints. At higher temperatures, storage technologies based on sand, rocks, ceramics and other refractory materials may offer further opportunities. Such systems are particularly relevant to the electrification of industrial heat, including applications in food processing, paper manufacturing, textiles and chemicals. They also highlight an important distinction between energy efficiency and economic efficiency. A configuration that minimizes electricity consumption is not necessarily the configuration that minimizes operating costs. In a system...",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 36.39,
       "tags": [
         "Energy Storage"
       ],
       "summary_bullets": [
-        "The Delhi Electricity Regulatory Commission (DERC) has granted in-principle approval to BSES Yamuna Power (BYPL) to conduct a competitive bidding process to procure battery energy storage systems with a combined capacity of 65 MW/130 MWh.",
-        "The distribution licensee will select an entity to own and operate the systems through competitive bidding."
+        "Arecent initiative in Sicily raises a question that extends well beyond the island’s water infrastructure.",
+        "The regional government has presented a project to supply three desalination plants in Gela, Porto Empedocle and Trapani with 13.9 MW of solar PV capacity and 42 MWh of battery energy storage, for a total investment exceeding €60 million ($64.2 million).",
+        "On that basis, a reservoir with 20,000 cubic meters of usable capacity could represent approximately 60–80 MWh of electricity consumption shifted to an earlier period, depending on the plant’s specific energy requirements.",
+        "This is not equivalent to storing 60–80 MWh of electricity in a battery.",
+        "Thermal storage and industrial electrification Consider a thermal reservoir containing 10,000 cubic meters of water operating across a useful temperature difference of 40 C.",
+        "Its theoretical storage capacity would be approximately 465 MWh of thermal energy."
       ],
-      "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 00:32 IST. The Delhi Electricity Regulatory Commission (DERC) has granted in-principle approval to BSES Yamuna Power (BYPL) to conduct a competitive bidding process to procure battery energy storage systems with a combined capacity of 65 MW/130 MWh. The distribution licensee will select an entity to own and operate the systems through competitive bidding.",
+      "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 11:37 IST. Arecent initiative in Sicily raises a question that extends well beyond the island’s water infrastructure. The regional government has presented a project to supply three desalination plants in Gela, Porto Empedocle and Trapani with 13.9 MW of solar PV capacity and 42 MWh of battery energy storage, for a total investment exceeding €60 million ($64.2 million). On that basis, a reservoir with 20,000 cubic meters of usable capacity could represent approximately 60–80 MWh of electricity consumption shifted to an earlier period, depending on the plant’s specific energy requirements.",
       "key_figures": [
-        "65 MW",
-        "130 MWh"
+        "13.9 MW",
+        "42 MWh",
+        "$64.2 million",
+        "4 kWh",
+        "80 MWh",
+        "465 MWh"
       ],
       "fact_status": "Reported development",
       "relevant_mechanisms": [
@@ -66,236 +191,322 @@
       "summarized_by": "extractive"
     },
     {
-      "article_id": "be7a87538d4bfad72076",
-      "title": "Govt rolls out National Electricity Data Sharing Framework to boost AI-led power sector innovation",
-      "url": "https://energy.economictimes.indiatimes.com/news/power/govt-rolls-out-national-electricity-data-sharing-framework-to-boost-ai-led-power-sector-innovation/136938003",
-      "source_id": "et_energyworld_power",
-      "source_name": "ET Energyworld – Power",
-      "source_type": "open_rss",
-      "reliability": "Tier 1 (Indian Specialist, Free)",
-      "reliability_score": 5,
-      "published_at": "2026-12-22 09:07 IST",
-      "published_ts": 1797910660.0,
-      "raw_snippet": "The voluntary framework aims to standardise secure data sharing across the power sector, enabling applications such as demand forecasting and grid management while offering preferential data access to eligible Indian developers and startups.",
-      "default_category": "power_energy",
-      "category": "power_energy",
-      "is_regulatory_order": false,
-      "priority_score": 27.05,
-      "tags": [],
-      "summary_bullets": [
-        "The voluntary framework aims to standardise secure data sharing across the power sector, enabling applications such as demand forecasting and grid management while offering preferential data access to eligible Indian developers and startups."
-      ],
-      "background_context": "Published by ET Energyworld – Power (Tier 1 (Indian Specialist, Free)) on 2026-12-22 09:07 IST. Full details are available in the linked original report.",
-      "key_figures": [],
-      "fact_status": "Reported development",
-      "relevant_mechanisms": [],
-      "summarized_by": "extractive"
-    },
-    {
-      "article_id": "84b3503119e6db3df557",
-      "title": "India's core sector growth slows to 4.5% in November as fertiliser, cement output contracts",
-      "url": "https://energy.economictimes.indiatimes.com/news/coal/indias-core-sector-growth-slows-to-4-5-in-november-as-fertiliser-cement-output-contracts/136925595",
-      "source_id": "et_energyworld_coal",
-      "source_name": "ET Energyworld – Coal",
-      "source_type": "open_rss",
-      "reliability": "Tier 2 (Indian Specialist, Free)",
-      "reliability_score": 4,
-      "published_at": "2026-12-21 19:55 IST",
-      "published_ts": 1797863129.0,
-      "raw_snippet": "India’s core industries expanded 4.5 per cent in November, slowing from October’s revised 11.6 per cent. Electricity recorded the strongest growth at 12.1 per cent, alongside gains in iron ore, coal, refinery products and steel. Fertiliser output plunged 20.5 per cent, while natural gas, crude oil and cement also declined.",
-      "default_category": "power_energy",
-      "category": "power_energy",
-      "is_regulatory_order": false,
-      "priority_score": 23.12,
-      "tags": [],
-      "summary_bullets": [
-        "India’s core industries expanded 4.5 per cent in November, slowing from October’s revised 11.6 per cent.",
-        "Electricity recorded the strongest growth at 12.1 per cent, alongside gains in iron ore, coal, refinery products and steel.",
-        "Fertiliser output plunged 20.5 per cent, while natural gas, crude oil and cement also declined."
-      ],
-      "background_context": "Published by ET Energyworld – Coal (Tier 2 (Indian Specialist, Free)) on 2026-12-21 19:55 IST. India’s core industries expanded 4.5 per cent in November, slowing from October’s revised 11.6 per cent. Electricity recorded the strongest growth at 12.1 per cent, alongside gains in iron ore, coal, refinery products and steel. Fertiliser output plunged 20.5 per cent, while natural gas, crude oil and cement also declined.",
-      "key_figures": [
-        "4.5 per cent",
-        "11.6 per cent",
-        "12.1 per cent",
-        "20.5 per cent"
-      ],
-      "fact_status": "Reported development",
-      "relevant_mechanisms": [],
-      "summarized_by": "extractive"
-    },
-    {
-      "article_id": "7679beb4e6a3f564009e",
-      "title": "From 3 GW to 162 GW: The rise of India’s solar power sector",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa2U0TTMybTFNWHdIeFozSnZUS1ZzN3dkVWZQVDNucWRIOUZNRjBqaEdPb3lsSTRuQWlHd1J4OHZvbktSVnhlaTFlcEhwWWxRMl93OHlKNC1fNE15UGhBZEVEVnRsZGd4aDZjMTFEZ3RPSUtXM05FVEU3WnNKcG5nVUdmMGFJY3U4N3Zr?oc=5",
-      "source_id": "gnews_india_power_d1",
-      "source_name": "DD News (via India Power & Energy Headlines)",
-      "source_type": "open_aggregator",
-      "reliability": "Tier 2 (Aggregated Headlines, Free)",
-      "reliability_score": 4,
-      "published_at": "2026-12-22 00:16 IST",
-      "published_ts": 1797878797.0,
-      "raw_snippet": "",
-      "default_category": "power_energy",
-      "category": "power_energy",
-      "is_regulatory_order": false,
-      "priority_score": 23.1,
-      "tags": [],
-      "summary_bullets": [
-        "Reported by DD News (via India Power & Energy Headlines) on 2026-12-22 00:16 IST: From 3 GW to 162 GW: The rise of India’s solar power sector.",
-        "This feed provides headline metadata only; open the original source link for complete figures and statements."
-      ],
-      "background_context": "Indexed from DD News (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2026-12-22 00:16 IST.",
-      "key_figures": [
-        "3 GW",
-        "162 GW"
-      ],
-      "fact_status": "Reported development",
-      "relevant_mechanisms": [],
-      "summarized_by": "extractive"
-    },
-    {
-      "article_id": "84438d912c941ecbed70",
-      "title": "NVVN Invites Bids to Set Up Solar Project in Uttar Pradesh",
-      "url": "https://www.mercomindia.com/nvvn-invites-bids-to-set-up-solar-project-in-uttar-pradesh",
+      "article_id": "7f888f7b5592e6b8ed06",
+      "title": "Five Lowest Renewable Plus Storage Auction Tariffs in India in 2026 (Infographics)",
+      "url": "https://www.mercomindia.com/five-lowest-renewable-plus-storage-auction-tariffs-in-india-in-2026-infographics",
       "source_id": "mercom_india",
       "source_name": "Mercom India",
       "source_type": "open_rss",
       "reliability": "Tier 1 (Indian Specialist, Free)",
       "reliability_score": 5,
-      "published_at": "2026-12-22 00:53 IST",
-      "published_ts": 1797880992.0,
-      "raw_snippet": "Listen to this article NTPC Vidyut Vyapar Nigam (NVVN) has invited bids to set up a solar power project at NTPC Zone-3 in Sonbhadra district,",
+      "published_at": "2026-12-22 15:59 IST",
+      "published_ts": 1797935353.0,
+      "raw_snippet": "Renewable energy implementing agencies in India are increasingly prioritizing the integration of energy storage with renewable energy projects to address the intermittency of solar and wind power generation.",
       "default_category": "power_energy",
       "category": "power_energy",
       "is_regulatory_order": false,
-      "priority_score": 22.63,
-      "tags": [],
-      "summary_bullets": [
-        "Listen to this article NTPC Vidyut Vyapar Nigam (NVVN) has invited bids to set up a solar power project at NTPC Zone-3 in Sonbhadra district,"
+      "priority_score": 32.08,
+      "tags": [
+        "Energy Storage"
       ],
-      "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 00:53 IST. Full details are available in the linked original report.",
+      "summary_bullets": [
+        "Renewable energy implementing agencies in India are increasingly prioritizing the integration of energy storage with renewable energy projects to address the intermittency of solar and wind power generation."
+      ],
+      "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 15:59 IST. Full details are available in the linked original report.",
       "key_figures": [],
       "fact_status": "Reported development",
-      "relevant_mechanisms": [],
+      "relevant_mechanisms": [
+        "Energy Storage"
+      ],
       "summarized_by": "extractive"
     },
     {
-      "article_id": "5463e37fabd10d10ae5e",
-      "title": "POWERGRID opens 14 MW public data center in Haryana",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbkdBSFFBeFRkWXlPdVJ0S1ZQUmU2dnFOLTR5TGZ3aHFOZUFNQkM5amtydWtEdlJlMzZWNXlxWmlJQUg5bWFxVEpsYzNIaXByLVNVWkVHM2JDejRpTkhVZWdaSGYzQTlob2IxUG0tTW1DTmlKZ1pRTlY2VWRaZUUtM2FHME5LS3NOZEx2cERldF80RVFNMFFyU3JYR1pSbGlQU1ozdHB3VEtmMVVoT1FNWS1hNFViYWk4TmhoZWtTMXFEbFBtUnZidGFDY2p2QdIB0wFBVV95cUxNR2dCY1Z4MmtSOXA3WVo4Y2VNUFQ0dEM4QndjZE9KdElXMXhuWG5OVGxiNDRNOXRlZUJxWExYYnU4NGJBUnhDd2p2ZEFaa2thbEctV0lILUIwVnhtQW5aX0R4czNPblFXZUpTYWdNVGVHa25USFphVmRUM0F3TTFNMXRoLVY0U1VJdXVySjQ0VVprU19VOHJmcE5CR2MzdTFqbkRDZHhSam9rMFhjQmpSMVNjc25JMXZCQ3FpVFNkNWIwOG51MDVLZVhPa1Y1aWxPRjhF?oc=5",
-      "source_id": "gnews_india_power_d1",
-      "source_name": "ET Datacenters (via India Power & Energy Headlines)",
-      "source_type": "open_aggregator",
-      "reliability": "Tier 2 (Aggregated Headlines, Free)",
-      "reliability_score": 4,
-      "published_at": "2026-12-21 23:14 IST",
-      "published_ts": 1797875058.0,
-      "raw_snippet": "",
-      "default_category": "power_energy",
-      "category": "power_energy",
-      "is_regulatory_order": false,
-      "priority_score": 21.22,
-      "tags": [],
-      "summary_bullets": [
-        "Reported by ET Datacenters (via India Power & Energy Headlines) on 2026-12-21 23:14 IST: POWERGRID opens 14 MW public data center in Haryana.",
-        "This feed provides headline metadata only; open the original source link for complete figures and statements."
-      ],
-      "background_context": "Indexed from ET Datacenters (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2026-12-21 23:14 IST.",
-      "key_figures": [
-        "14 MW"
-      ],
-      "fact_status": "Reported development",
-      "relevant_mechanisms": [],
-      "summarized_by": "extractive"
-    },
-    {
-      "article_id": "aa0500cb6641cae2226c",
-      "title": "Saudi Arabia Overtakes Russia as China’s Top Oil Supplier in November",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Overtakes-Russia-as-Chinas-Top-Oil-Supplier-in-November.html",
+      "article_id": "59289b79e6ec563ce392",
+      "title": "Oil Prices Slip as Saudi Crude Exports Hit an Eight-Month High",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html",
       "source_id": "oilprice_main",
       "source_name": "OilPrice.com – Global Energy Markets",
       "source_type": "open_rss",
       "reliability": "Tier 2 (International Specialist, Free)",
       "reliability_score": 4,
-      "published_at": "2026-12-22 04:30 IST",
-      "published_ts": 1797894000.0,
-      "raw_snippet": "China’s crude oil imports from the Middle East are rebounding, and purchases from Russia and Iran dipped, supporting reports of recovering crude flows out of the Persian Gulf. China is replenishing its oil inventories right now, but demand is soon about to peak. According to customs data released Sunday, China imported some 2.93 million barrels daily of Saudi crude last month. This was a 60% annual increase and a monthly increase of 53%. At 12.04 million tons, the Saudi total for November compared with 9.76 million tons of Russian crude…",
+      "published_at": "2026-12-22 11:20 IST",
+      "published_ts": 1797918600.0,
+      "raw_snippet": "Crude oil prices moved lower today as news of a strong rebound in Saudi exports in October weighed on the market following Monday’s gains. At the time of writing, Brent crude was trading at $90.39 per barrel and West Texas Intermediate was changing hands for $81.43 per barrel, after media reported that Saudi Arabia exported oil at a daily rate of 6.27 million barrels daily in October. This was the highest export rate in eight months and a 16.5% increase over September, the Joint Organizations Data Initiative reported Monday. The accompanying…",
       "default_category": "power_energy",
-      "category": "international_relations",
+      "category": "power_energy",
       "is_regulatory_order": false,
-      "priority_score": 17.88,
+      "priority_score": 29.05,
       "tags": [],
       "summary_bullets": [
-        "China’s crude oil imports from the Middle East are rebounding, and purchases from Russia and Iran dipped, supporting reports of recovering crude flows out of the Persian Gulf.",
-        "China is replenishing its oil inventories right now, but demand is soon about to peak.",
-        "According to customs data released Sunday, China imported some 2.93 million barrels daily of Saudi crude last month.",
-        "This was a 60% annual increase and a monthly increase of 53%.",
-        "At 12.04 million tons, the Saudi total for November compared with 9.76 million tons of Russian crude…"
+        "Crude oil prices moved lower today as news of a strong rebound in Saudi exports in October weighed on the market following Monday’s gains.",
+        "At the time of writing, Brent crude was trading at $90.39 per barrel and West Texas Intermediate was changing hands for $81.43 per barrel, after media reported that Saudi Arabia exported oil at a daily rate of 6.27 million barrels daily in October.",
+        "This was the highest export rate in eight months and a 16.5% increase over September, the Joint Organizations Data Initiative reported Monday."
       ],
-      "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-22 04:30 IST. China’s crude oil imports from the Middle East are rebounding, and purchases from Russia and Iran dipped, supporting reports of recovering crude flows out of the Persian Gulf. China is replenishing its oil inventories right now, but demand is soon about to peak. According to customs data released Sunday, China imported some 2.93 million barrels daily of Saudi crude last month.",
+      "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-22 11:20 IST. Crude oil prices moved lower today as news of a strong rebound in Saudi exports in October weighed on the market following Monday’s gains. At the time of writing, Brent crude was trading at $90.39 per barrel and West Texas Intermediate was changing hands for $81.43 per barrel, after media reported that Saudi Arabia exported oil at a daily rate of 6.27 million barrels daily in October. This was the highest export rate in eight months and a 16.5% increase over September, the Joint Organizations Data Initiative reported Monday.",
+      "key_figures": [
+        "$90.39",
+        "$81.43"
+      ],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "f5f1aa98a46a541efa03",
+      "title": "UK borrows less than expected in November as debt interest rates fall",
+      "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+      "source_id": "guardian_world",
+      "source_name": "The Guardian – World",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (International, No Paywall)",
+      "reliability_score": 5,
+      "published_at": "2026-12-22 13:35 IST",
+      "published_ts": 1797926714.0,
+      "raw_snippet": "ONS reports figure of £8.7bn for last month, much lower than £10.2bn forecast by City economists Business live –latest updates The UK government borrowed £8.7bn in November, lower than expected, after a fall in global interest rates and lower debt payments covering the state-backed student loans scheme. The Office for National Statistics (ONS) said was lower than the previous month and below the figure in November last year, keeping the chancellor, John Healey, on course to meet his budget forecasts. Continue reading...",
+      "default_category": "international_relations",
+      "category": "business_economy",
+      "is_regulatory_order": false,
+      "priority_score": 16.27,
+      "tags": [],
+      "summary_bullets": [
+        "ONS reports figure of £8.7bn for last month, much lower than £10.2bn forecast by City economists Business live –latest updates The UK government borrowed £8.7bn in November, lower than expected, after a fall in global interest rates and lower debt payments covering the state-backed student loans scheme.",
+        "The Office for National Statistics (ONS) said was lower than the previous month and below the figure in November last year, keeping the chancellor, John Healey, on course to meet his budget forecasts."
+      ],
+      "background_context": "Published by The Guardian – World (Tier 1 (International, No Paywall)) on 2026-12-22 13:35 IST. ONS reports figure of £8.7bn for last month, much lower than £10.2bn forecast by City economists Business live –latest updates The UK government borrowed £8.7bn in November, lower than expected, after a fall in global interest rates and lower debt payments covering the state-backed student loans scheme. The Office for National Statistics (ONS) said was lower than the previous month and below the figure in November last year, keeping the chancellor, John Healey, on course to meet his budget forecasts.",
       "key_figures": [],
       "fact_status": "Reported development",
       "relevant_mechanisms": [],
       "summarized_by": "extractive"
     },
     {
-      "article_id": "3f7db993b25489c97ec2",
-      "title": "Stock markets fall in early trade; Sensex drops nearly 400 points",
-      "url": "https://www.thehindu.com/business/markets/stock-markets-oil-prices-december-22-2026-bse-nse/article71843848.ece",
-      "source_id": "the_hindu_business",
-      "source_name": "The Hindu – Business",
+      "article_id": "c5a74b0e16d3cff1974d",
+      "title": "Beyond the bottom line: How Ind AS 118 seeks to end corporate earnings ambiguity",
+      "url": "https://www.thehindu.com/business/companies-with-comparable-businesses-could-report-divergent-operating-profits-by-classifying-expenses-differently-or-excluding-costs-through-management-adjusted-performance-measures-this-complicates-i/article71844155.ece",
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu – National",
       "source_type": "open_rss",
       "reliability": "Tier 1 (National Daily, Free RSS)",
       "reliability_score": 5,
-      "published_at": "2026-12-22 10:09 IST",
-      "published_ts": 1797914382.0,
-      "raw_snippet": "From the Sensex pack, UltraTech Cement, NTPC, Kotak Mahindra Bank, Eternal, Asian Paints and Bajaj Finserv were among the firms trading lower",
+      "published_at": "2026-12-22 13:32 IST",
+      "published_ts": 1797926576.0,
+      "raw_snippet": "Companies with comparable businesses could report divergent operating profits by classifying expenses differently or excluding costs through management-adjusted performance measures; this complicates investors’ efforts to distinguish genuine operational strength from accounting presentation",
       "default_category": "business_economy",
       "category": "business_economy",
       "is_regulatory_order": false,
-      "priority_score": 17.74,
+      "priority_score": 15.12,
       "tags": [],
       "summary_bullets": [
-        "From the Sensex pack, UltraTech Cement, NTPC, Kotak Mahindra Bank, Eternal, Asian Paints and Bajaj Finserv were among the firms trading lower"
+        "Companies with comparable businesses could report divergent operating profits by classifying expenses differently or excluding costs through management-adjusted performance measures; this complicates investors’ efforts to distinguish genuine operational strength from accounting presentation"
       ],
-      "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2026-12-22 10:09 IST. Full details are available in the linked original report.",
+      "background_context": "Published by The Hindu – National (Tier 1 (National Daily, Free RSS)) on 2026-12-22 13:32 IST. Full details are available in the linked original report.",
       "key_figures": [],
       "fact_status": "Reported development",
       "relevant_mechanisms": [],
       "summarized_by": "extractive"
     }
   ],
-  "regulatory_orders": [],
+  "regulatory_orders": [
+    {
+      "article_id": "c46e314cb93d78ee24d5",
+      "title": "Intertek CEA sees 64% chance of US Section 232 curbs on battery imports",
+      "url": "https://www.pv-magazine-india.com/2026/12/22/intertek-cea-sees-64-chance-of-us-section-232-curbs-on-battery-imports/",
+      "source_id": "pv_magazine_india",
+      "source_name": "PV Magazine India",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "reliability_score": 5,
+      "published_at": "2026-12-22 11:10 IST",
+      "published_ts": 1797918000.0,
+      "raw_snippet": "Buyers still sourcing batteries for US projects safe-harbored before Jan. 1, 2026, stand to be hit hardest if the US Department of Commerce’s Section 232 investigation into battery imports ends in trade barriers, according to analysis by Intertek CEA. The consultancy put the chance of either tariffs or a combination of minimum import prices (MIP) and tariffs at 64%, based on the outcomes of the 11 Section 232 investigations concluded so far under the second Trump administration. Commerce initiated the investigation on Nov. 3, 2026. It covers battery cells and upstream components including anodes, cathodes and electrolytes, as well as the parts and components of battery energy storage systems (BESS), “such as inverters or other power conversion systems, capacitors, and battery management systems and associated software.” If tariffs alone are imposed, Intertek CEA’s base case is a 25% rate. If Commerce opts for minimum import prices, the firm expects the structure and rates to mirror the earlier polysilicon Section 232 case . “We believe that MIP levels in the polysilicon 232 were based on modeling the cost of an entirely US-based supply chain from polysilicon to module,” Intertek CEA said. Applying the same method, it expects an MIP of $95/kWh on BESS cells and $180/kWh on containerized BESS, with other named products also potentially covered, plus a 15% tariff on the declared price of all subject goods. Intertek CEA said the earliest date for measures to take effect is April 1, 2027, and the latest April 1, 2028, with Jan. 1, 2028, as its base case. Under the statute, Commerce has 270 days from initiation to report its findings to the president, who then has 90 days to decide whether to act. The Bureau of Industry and Security is accepting public comments until Jan. 6, 2027. An affirmative ruling would raise prices significantly for imported BESS, and modestly for domestically made systems by increasing the cost of upstream inputs, the firm said. However, it said the measures are “unlikely to result in significant demand destruction, as the US BESS market is already moving sharply away from imported BESS cells and modules.” It attributed that shift to growing domestic cell supply, foreign entity of concern (FEOC) limits on the Section 48E tax credit, multiple Section 301 tariffs on imported BESS, and concerns about the implementation of the Bulk Power System executive order , EO 14421. Intertek CEA said it expects buyers to accelerate imports of BESS products before any trade barriers take effect. It also said the measures are likely to strengthen the economic case for domestic production of cathode active material and anode active material, but that it is unclear whether they would be enough on their own to drive new upstream processing capacity, because of non-price factors. The polysilicon measures Intertek CEA uses as its template took effect on Dec. 4, 2026. They pair stage-by-stage minimum import prices of $21/kg for polysilicon, $100/kg for ingots and wafers, $0.22/W for cells and $0.38/W for modules with a 15% ad valorem tariff on the downstream products.",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 45.62,
+      "tags": [
+        "CEA",
+        "BESS",
+        "Energy Storage"
+      ],
+      "summary_bullets": [
+        "Buyers still sourcing batteries for US projects safe-harbored before Jan.",
+        "1, 2026, stand to be hit hardest if the US Department of Commerce’s Section 232 investigation into battery imports ends in trade barriers, according to analysis by Intertek CEA.",
+        "The consultancy put the chance of either tariffs or a combination of minimum import prices (MIP) and tariffs at 64%, based on the outcomes of the 11 Section 232 investigations concluded so far under the second Trump administration.",
+        "It covers battery cells and upstream components including anodes, cathodes and electrolytes, as well as the parts and components of battery energy storage systems (BESS), “such as inverters or other power conversion systems, capacitors, and battery management systems and associated software.” If tariffs alone are imposed, Intertek CEA’s base case is a 25% rate.",
+        "“We believe that MIP levels in the polysilicon 232 were based on modeling the cost of an entirely US-based supply chain from polysilicon to module,” Intertek CEA said.",
+        "Applying the same method, it expects an MIP of $95/kWh on BESS cells and $180/kWh on containerized BESS, with other named products also potentially covered, plus a 15% tariff on the declared price of all subject goods."
+      ],
+      "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 11:10 IST. Buyers still sourcing batteries for US projects safe-harbored before Jan. 1, 2026, stand to be hit hardest if the US Department of Commerce’s Section 232 investigation into battery imports ends in trade barriers, according to analysis by Intertek CEA. The consultancy put the chance of either tariffs or a combination of minimum import prices (MIP) and tariffs at 64%, based on the outcomes of the 11 Section 232 investigations concluded so far under the second Trump administration.",
+      "key_figures": [
+        "$95",
+        "$180",
+        "$21",
+        "$100",
+        "$0.22",
+        "$0.38"
+      ],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "CEA",
+        "BESS",
+        "Energy Storage"
+      ],
+      "summarized_by": "extractive"
+    }
+  ],
   "sections": {
     "power_energy": [
       {
-        "article_id": "a5f5cb006cac34013f46",
-        "title": "Delhi Regulator Clears Bidding for 65 MW/130 MWh Battery Storage Projects",
-        "url": "https://www.mercomindia.com/delhi-regulator-clears-bidding-for-65-mw-130-mwh-battery-storage-projects",
-        "source_id": "mercom_india",
-        "source_name": "Mercom India",
+        "article_id": "7805d9c39f7e55f31880",
+        "title": "India’s power sector steps into self-reliance and systemic maturity",
+        "url": "https://www.pv-magazine-india.com/2026/12/22/indias-power-sector-steps-into-self-reliance-and-systemic-maturity/",
+        "source_id": "pv_magazine_india",
+        "source_name": "PV Magazine India",
         "source_type": "open_rss",
         "reliability": "Tier 1 (Indian Specialist, Free)",
         "reliability_score": 5,
-        "published_at": "2026-12-22 00:32 IST",
-        "published_ts": 1797879749.0,
-        "raw_snippet": "The Delhi Electricity Regulatory Commission (DERC) has granted in-principle approval to BSES Yamuna Power (BYPL) to conduct a competitive bidding process to procure battery energy storage systems with a combined capacity of 65 MW/130 MWh. The distribution licensee will select an entity to own and operate the systems through competitive bidding.",
+        "published_at": "2026-12-22 11:52 IST",
+        "published_ts": 1797920528.0,
+        "raw_snippet": "India’s power sector demonstrated remarkable resilience in 2026 despite deepening geopolitical fragmentation and global economic volatility. More importantly, it is moving beyond simply building generation to integrating and dispatching it effectively. After years of measuring progress by installed capacity, our focus has rightly shifted to when, where, and how reliably clean power reaches the grid. This transition is essential as India marches toward its Viksit Bharat goal, rising power demand and economic expansion must be anchored in reliable green energy. Backed by the government’s plan to integrate over 900 GW of installed non-fossil capacity by 2035, the path ahead is clear for India to build a clean-powered developed economy from the ground up. Major wins of 2026 In 2026, resolute policy intent met record execution. Having crossed 50% non-fossil installed electricity capacity five years early in 2025, the government revised its Nationally Determined Contribution in March 2026 to further raise the share of non-fossil fuel-based energy resources to 60% of the installed electric power capacity by 2035. On the ground, India surpassed 180 GW solar capacity, having achieved the world’s second-largest solar growth market status a year ago. Further, the first eight months of FY27 saw 30.3 GW of solar and 3.7 GW of wind capacity additions, lifting cumulative renewable installations to 309.7 GW as of November 30, 2026. Clean generation scaled to meet historic consumption this year. Driven by heatwaves and economic expansion, peak demand hit a record 270 GW in May 2026—a 12% jump over 242.5 GW the prior year. Even under that surge, fossil fuels slipped below 70% of India’s electricity mix for the first time, with non-fossil sources supplying a third of total power and anchoring daytime loads. To sustain this momentum, the sector pivoted toward reliable, grid-integrated delivery. Standalone tenders gave way to hybrid, pumped storage, and battery-backed projects; wind rebounded in 2026 tenders to restore vital non-solar generation; and new non-lithium storage mandates signalled a clear push to curb import dependencies. Heavy fiscal and infrastructure backing reinforced this shift. The Union Budget 2026–27 has already laid the groundwork by raising MNRE’s allocation to ₹32,914.67 crore (up from ₹26,549.38 crore in 2025–26), pairing customs exemptions on solar glass and battery equipment with a five-year carbon capture push and rare-earth corridors to insulate domestic supply chains. Building on this policy momentum, the upcoming ₹1,86,405 crore Green Energy Corridor Phase-III scheme will unlock 135 GW of green power evacuation and 50 GWh of BESS, easing grid congestion and curtailment. Headwinds faced this year Rapid growth nonetheless exposed three operational and financial friction points. First, converting auction wins into signed Power Sale Agreements with distribution utilities remained slow. As project finance and investor confidence rely heavily on enforceable off-take visibility, this caused tender volumes to ease from their 2024 peak despite strong developer appetite. Second, grid balancing became a daily test as heavy midday solar...",
         "default_category": "power_energy",
         "category": "power_energy",
         "is_regulatory_order": false,
-        "priority_score": 35.16,
+        "priority_score": 67.63,
+        "tags": [
+          "MNRE",
+          "BESS"
+        ],
+        "summary_bullets": [
+          "India’s power sector demonstrated remarkable resilience in 2026 despite deepening geopolitical fragmentation and global economic volatility.",
+          "Backed by the government’s plan to integrate over 900 GW of installed non-fossil capacity by 2035, the path ahead is clear for India to build a clean-powered developed economy from the ground up.",
+          "On the ground, India surpassed 180 GW solar capacity, having achieved the world’s second-largest solar growth market status a year ago.",
+          "Further, the first eight months of FY27 saw 30.3 GW of solar and 3.7 GW of wind capacity additions, lifting cumulative renewable installations to 309.7 GW as of November 30, 2026.",
+          "Standalone tenders gave way to hybrid, pumped storage, and battery-backed projects; wind rebounded in 2026 tenders to restore vital non-solar generation; and new non-lithium storage mandates signalled a clear push to curb import dependencies.",
+          "The Union Budget 2026–27 has already laid the groundwork by raising MNRE’s allocation to ₹32,914.67 crore (up from ₹26,549.38 crore in 2025–26), pairing customs exemptions on solar glass and battery equipment with a five-year carbon capture push and rare-earth corridors to insulate domestic supply chains."
+        ],
+        "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 11:52 IST. India’s power sector demonstrated remarkable resilience in 2026 despite deepening geopolitical fragmentation and global economic volatility. Backed by the government’s plan to integrate over 900 GW of installed non-fossil capacity by 2035, the path ahead is clear for India to build a clean-powered developed economy from the ground up. On the ground, India surpassed 180 GW solar capacity, having achieved the world’s second-largest solar growth market status a year ago.",
+        "key_figures": [
+          "900 GW",
+          "180 GW",
+          "FY27",
+          "30.3 GW",
+          "3.7 GW",
+          "309.7 GW"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "MNRE",
+          "BESS"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "c46e314cb93d78ee24d5",
+        "title": "Intertek CEA sees 64% chance of US Section 232 curbs on battery imports",
+        "url": "https://www.pv-magazine-india.com/2026/12/22/intertek-cea-sees-64-chance-of-us-section-232-curbs-on-battery-imports/",
+        "source_id": "pv_magazine_india",
+        "source_name": "PV Magazine India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-22 11:10 IST",
+        "published_ts": 1797918000.0,
+        "raw_snippet": "Buyers still sourcing batteries for US projects safe-harbored before Jan. 1, 2026, stand to be hit hardest if the US Department of Commerce’s Section 232 investigation into battery imports ends in trade barriers, according to analysis by Intertek CEA. The consultancy put the chance of either tariffs or a combination of minimum import prices (MIP) and tariffs at 64%, based on the outcomes of the 11 Section 232 investigations concluded so far under the second Trump administration. Commerce initiated the investigation on Nov. 3, 2026. It covers battery cells and upstream components including anodes, cathodes and electrolytes, as well as the parts and components of battery energy storage systems (BESS), “such as inverters or other power conversion systems, capacitors, and battery management systems and associated software.” If tariffs alone are imposed, Intertek CEA’s base case is a 25% rate. If Commerce opts for minimum import prices, the firm expects the structure and rates to mirror the earlier polysilicon Section 232 case . “We believe that MIP levels in the polysilicon 232 were based on modeling the cost of an entirely US-based supply chain from polysilicon to module,” Intertek CEA said. Applying the same method, it expects an MIP of $95/kWh on BESS cells and $180/kWh on containerized BESS, with other named products also potentially covered, plus a 15% tariff on the declared price of all subject goods. Intertek CEA said the earliest date for measures to take effect is April 1, 2027, and the latest April 1, 2028, with Jan. 1, 2028, as its base case. Under the statute, Commerce has 270 days from initiation to report its findings to the president, who then has 90 days to decide whether to act. The Bureau of Industry and Security is accepting public comments until Jan. 6, 2027. An affirmative ruling would raise prices significantly for imported BESS, and modestly for domestically made systems by increasing the cost of upstream inputs, the firm said. However, it said the measures are “unlikely to result in significant demand destruction, as the US BESS market is already moving sharply away from imported BESS cells and modules.” It attributed that shift to growing domestic cell supply, foreign entity of concern (FEOC) limits on the Section 48E tax credit, multiple Section 301 tariffs on imported BESS, and concerns about the implementation of the Bulk Power System executive order , EO 14421. Intertek CEA said it expects buyers to accelerate imports of BESS products before any trade barriers take effect. It also said the measures are likely to strengthen the economic case for domestic production of cathode active material and anode active material, but that it is unclear whether they would be enough on their own to drive new upstream processing capacity, because of non-price factors. The polysilicon measures Intertek CEA uses as its template took effect on Dec. 4, 2026. They pair stage-by-stage minimum import prices of $21/kg for polysilicon, $100/kg for ingots and wafers, $0.22/W for cells and $0.38/W for modules with a 15% ad valorem tariff on the downstream products.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": true,
+        "priority_score": 45.62,
+        "tags": [
+          "CEA",
+          "BESS",
+          "Energy Storage"
+        ],
+        "summary_bullets": [
+          "Buyers still sourcing batteries for US projects safe-harbored before Jan.",
+          "1, 2026, stand to be hit hardest if the US Department of Commerce’s Section 232 investigation into battery imports ends in trade barriers, according to analysis by Intertek CEA.",
+          "The consultancy put the chance of either tariffs or a combination of minimum import prices (MIP) and tariffs at 64%, based on the outcomes of the 11 Section 232 investigations concluded so far under the second Trump administration.",
+          "It covers battery cells and upstream components including anodes, cathodes and electrolytes, as well as the parts and components of battery energy storage systems (BESS), “such as inverters or other power conversion systems, capacitors, and battery management systems and associated software.” If tariffs alone are imposed, Intertek CEA’s base case is a 25% rate.",
+          "“We believe that MIP levels in the polysilicon 232 were based on modeling the cost of an entirely US-based supply chain from polysilicon to module,” Intertek CEA said.",
+          "Applying the same method, it expects an MIP of $95/kWh on BESS cells and $180/kWh on containerized BESS, with other named products also potentially covered, plus a 15% tariff on the declared price of all subject goods."
+        ],
+        "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 11:10 IST. Buyers still sourcing batteries for US projects safe-harbored before Jan. 1, 2026, stand to be hit hardest if the US Department of Commerce’s Section 232 investigation into battery imports ends in trade barriers, according to analysis by Intertek CEA. The consultancy put the chance of either tariffs or a combination of minimum import prices (MIP) and tariffs at 64%, based on the outcomes of the 11 Section 232 investigations concluded so far under the second Trump administration.",
+        "key_figures": [
+          "$95",
+          "$180",
+          "$21",
+          "$100",
+          "$0.22",
+          "$0.38"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "CEA",
+          "BESS",
+          "Energy Storage"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "891c1d1669b992689106",
+        "title": "DVC explores nuclear power generation, plans renewable energy subsidiary",
+        "url": "https://energy.economictimes.indiatimes.com/news/power/dvc-explores-nuclear-power-generation-plans-renewable-energy-subsidiary/136940257",
+        "source_id": "et_energyworld_power",
+        "source_name": "ET Energyworld – Power",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-22 10:59 IST",
+        "published_ts": 1797917362.0,
+        "raw_snippet": "The proposed collaboration is at a preliminary stage, with no project capacity or location finalised. The two entities will hold technical discussions and assess potential sites, including within DVC's command area in West Bengal and Jharkhand and in other states.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 41.84,
+        "tags": [],
+        "summary_bullets": [
+          "The proposed collaboration is at a preliminary stage, with no project capacity or location finalised.",
+          "The two entities will hold technical discussions and assess potential sites, including within DVC's command area in West Bengal and Jharkhand and in other states."
+        ],
+        "background_context": "Published by ET Energyworld – Power (Tier 1 (Indian Specialist, Free)) on 2026-12-22 10:59 IST. The proposed collaboration is at a preliminary stage, with no project capacity or location finalised. The two entities will hold technical discussions and assess potential sites, including within DVC's command area in West Bengal and Jharkhand and in other states.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "c453599e3884570a7129",
+        "title": "What if we store water, cold and heat instead of electricity?",
+        "url": "https://www.pv-magazine-india.com/2026/12/22/what-if-we-store-water-cold-and-heat-instead-of-electricity/",
+        "source_id": "pv_magazine_india",
+        "source_name": "PV Magazine India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-22 11:37 IST",
+        "published_ts": 1797919637.0,
+        "raw_snippet": "Arecent initiative in Sicily raises a question that extends well beyond the island’s water infrastructure. The regional government has presented a project to supply three desalination plants in Gela, Porto Empedocle and Trapani with 13.9 MW of solar PV capacity and 42 MWh of battery energy storage, for a total investment exceeding €60 million ($64.2 million). The initiative addresses two important challenges: water security and energy competitiveness. But it also invites us to reconsider how renewable electricity should be used. If a desalination plant needs to deliver drinking water in the evening, must we necessarily store solar electricity during the day to operate the plant later? Or could we produce more water when solar electricity is abundant and store the water instead? The distinction may seem simple, but its implications for industrial infrastructure and energy system planning could be substantial. Storing the product instead of the electricity Modern seawater reverse-osmosis desalination typically requires around 3–4 kWh of electricity per cubic meter of freshwater produced. On that basis, a reservoir with 20,000 cubic meters of usable capacity could represent approximately 60–80 MWh of electricity consumption shifted to an earlier period, depending on the plant’s specific energy requirements. This is not equivalent to storing 60–80 MWh of electricity in a battery. The water cannot be converted back into electricity, and its storage serves a specific purpose. Nevertheless, if the objective is to guarantee water availability while reducing electricity purchases during expensive hours, it may deliver a similar operational benefit. The same principle can be applied to many other industrial processes. Cold-storage facilities, for example, could use periods of inexpensive electricity to produce and store cooling capacity. Industrial heat pumps could charge large thermal reservoirs when renewable generation is abundant, supplying heat to manufacturing processes later. The relevant question is therefore not always how much electricity we can store, but how much electricity consumption we can move to a different time. Thermal storage and industrial electrification Consider a thermal reservoir containing 10,000 cubic meters of water operating across a useful temperature difference of 40 C. Its theoretical storage capacity would be approximately 465 MWh of thermal energy. With a heat pump operating at an average coefficient of performance of three, this could represent roughly 155 MWh of electricity consumption shifted to an earlier period, before accounting for thermal losses and operational constraints. At higher temperatures, storage technologies based on sand, rocks, ceramics and other refractory materials may offer further opportunities. Such systems are particularly relevant to the electrification of industrial heat, including applications in food processing, paper manufacturing, textiles and chemicals. They also highlight an important distinction between energy efficiency and economic efficiency. A configuration that minimizes electricity consumption is not necessarily the configuration that minimizes operating costs. In a system...",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 36.39,
         "tags": [
           "Energy Storage"
         ],
         "summary_bullets": [
-          "The Delhi Electricity Regulatory Commission (DERC) has granted in-principle approval to BSES Yamuna Power (BYPL) to conduct a competitive bidding process to procure battery energy storage systems with a combined capacity of 65 MW/130 MWh.",
-          "The distribution licensee will select an entity to own and operate the systems through competitive bidding."
+          "Arecent initiative in Sicily raises a question that extends well beyond the island’s water infrastructure.",
+          "The regional government has presented a project to supply three desalination plants in Gela, Porto Empedocle and Trapani with 13.9 MW of solar PV capacity and 42 MWh of battery energy storage, for a total investment exceeding €60 million ($64.2 million).",
+          "On that basis, a reservoir with 20,000 cubic meters of usable capacity could represent approximately 60–80 MWh of electricity consumption shifted to an earlier period, depending on the plant’s specific energy requirements.",
+          "This is not equivalent to storing 60–80 MWh of electricity in a battery.",
+          "Thermal storage and industrial electrification Consider a thermal reservoir containing 10,000 cubic meters of water operating across a useful temperature difference of 40 C.",
+          "Its theoretical storage capacity would be approximately 465 MWh of thermal energy."
         ],
-        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 00:32 IST. The Delhi Electricity Regulatory Commission (DERC) has granted in-principle approval to BSES Yamuna Power (BYPL) to conduct a competitive bidding process to procure battery energy storage systems with a combined capacity of 65 MW/130 MWh. The distribution licensee will select an entity to own and operate the systems through competitive bidding.",
+        "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 11:37 IST. Arecent initiative in Sicily raises a question that extends well beyond the island’s water infrastructure. The regional government has presented a project to supply three desalination plants in Gela, Porto Empedocle and Trapani with 13.9 MW of solar PV capacity and 42 MWh of battery energy storage, for a total investment exceeding €60 million ($64.2 million). On that basis, a reservoir with 20,000 cubic meters of usable capacity could represent approximately 60–80 MWh of electricity consumption shifted to an earlier period, depending on the plant’s specific energy requirements.",
         "key_figures": [
-          "65 MW",
-          "130 MWh"
+          "13.9 MW",
+          "42 MWh",
+          "$64.2 million",
+          "4 kWh",
+          "80 MWh",
+          "465 MWh"
         ],
         "fact_status": "Reported development",
         "relevant_mechanisms": [
@@ -304,75 +515,405 @@
         "summarized_by": "extractive"
       },
       {
-        "article_id": "be7a87538d4bfad72076",
-        "title": "Govt rolls out National Electricity Data Sharing Framework to boost AI-led power sector innovation",
-        "url": "https://energy.economictimes.indiatimes.com/news/power/govt-rolls-out-national-electricity-data-sharing-framework-to-boost-ai-led-power-sector-innovation/136938003",
-        "source_id": "et_energyworld_power",
-        "source_name": "ET Energyworld – Power",
+        "article_id": "7f888f7b5592e6b8ed06",
+        "title": "Five Lowest Renewable Plus Storage Auction Tariffs in India in 2026 (Infographics)",
+        "url": "https://www.mercomindia.com/five-lowest-renewable-plus-storage-auction-tariffs-in-india-in-2026-infographics",
+        "source_id": "mercom_india",
+        "source_name": "Mercom India",
         "source_type": "open_rss",
         "reliability": "Tier 1 (Indian Specialist, Free)",
         "reliability_score": 5,
-        "published_at": "2026-12-22 09:07 IST",
-        "published_ts": 1797910660.0,
-        "raw_snippet": "The voluntary framework aims to standardise secure data sharing across the power sector, enabling applications such as demand forecasting and grid management while offering preferential data access to eligible Indian developers and startups.",
+        "published_at": "2026-12-22 15:59 IST",
+        "published_ts": 1797935353.0,
+        "raw_snippet": "Renewable energy implementing agencies in India are increasingly prioritizing the integration of energy storage with renewable energy projects to address the intermittency of solar and wind power generation.",
         "default_category": "power_energy",
         "category": "power_energy",
         "is_regulatory_order": false,
-        "priority_score": 27.05,
+        "priority_score": 32.08,
+        "tags": [
+          "Energy Storage"
+        ],
+        "summary_bullets": [
+          "Renewable energy implementing agencies in India are increasingly prioritizing the integration of energy storage with renewable energy projects to address the intermittency of solar and wind power generation."
+        ],
+        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 15:59 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "Energy Storage"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "59289b79e6ec563ce392",
+        "title": "Oil Prices Slip as Saudi Crude Exports Hit an Eight-Month High",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html",
+        "source_id": "oilprice_main",
+        "source_name": "OilPrice.com – Global Energy Markets",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (International Specialist, Free)",
+        "reliability_score": 4,
+        "published_at": "2026-12-22 11:20 IST",
+        "published_ts": 1797918600.0,
+        "raw_snippet": "Crude oil prices moved lower today as news of a strong rebound in Saudi exports in October weighed on the market following Monday’s gains. At the time of writing, Brent crude was trading at $90.39 per barrel and West Texas Intermediate was changing hands for $81.43 per barrel, after media reported that Saudi Arabia exported oil at a daily rate of 6.27 million barrels daily in October. This was the highest export rate in eight months and a 16.5% increase over September, the Joint Organizations Data Initiative reported Monday. The accompanying…",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 29.05,
         "tags": [],
         "summary_bullets": [
-          "The voluntary framework aims to standardise secure data sharing across the power sector, enabling applications such as demand forecasting and grid management while offering preferential data access to eligible Indian developers and startups."
+          "Crude oil prices moved lower today as news of a strong rebound in Saudi exports in October weighed on the market following Monday’s gains.",
+          "At the time of writing, Brent crude was trading at $90.39 per barrel and West Texas Intermediate was changing hands for $81.43 per barrel, after media reported that Saudi Arabia exported oil at a daily rate of 6.27 million barrels daily in October.",
+          "This was the highest export rate in eight months and a 16.5% increase over September, the Joint Organizations Data Initiative reported Monday."
         ],
-        "background_context": "Published by ET Energyworld – Power (Tier 1 (Indian Specialist, Free)) on 2026-12-22 09:07 IST. Full details are available in the linked original report.",
+        "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-22 11:20 IST. Crude oil prices moved lower today as news of a strong rebound in Saudi exports in October weighed on the market following Monday’s gains. At the time of writing, Brent crude was trading at $90.39 per barrel and West Texas Intermediate was changing hands for $81.43 per barrel, after media reported that Saudi Arabia exported oil at a daily rate of 6.27 million barrels daily in October. This was the highest export rate in eight months and a 16.5% increase over September, the Joint Organizations Data Initiative reported Monday.",
+        "key_figures": [
+          "$90.39",
+          "$81.43"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "43dfd84c959554e82a06",
+        "title": "India's Power Sector Makes Historic Strides in 2026: Record Demand Met, Renewable Energy Expands & Infrastructure Gets Major Boost",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQm5kaTBCck1GQm5SRWh4LUdITjlyN0RXWGhQbk9Fa0czeXVhdGFFLUxBZHFyLVNaT1BvNk14bEotaUlhRXlzdGtLZC1wR3B3MjU2cVFIVXlHdmVoLXhKeXZtX3RJbjNJMW9JRjlRaDV0ejNDamIwN0pMUVZtbDdPbkh1bi1tV1JCNjVLRVhCbjg5QnF4aWxpV3o3NVhxMkNjQU9wNkJtcWtPUHRrMmdHTC1LMmxqMjFWSmln?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "Indian Masterminds (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2026-12-22 13:18 IST",
+        "published_ts": 1797925717.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 27.02,
+        "tags": [],
+        "summary_bullets": [
+          "Reported by Indian Masterminds (via India Power & Energy Headlines) on 2026-12-22 13:18 IST: India's Power Sector Makes Historic Strides in 2026: Record Demand Met, Renewable Energy Expands & Infrastructure Gets Major Boost.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from Indian Masterminds (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2026-12-22 13:18 IST.",
         "key_figures": [],
         "fact_status": "Reported development",
         "relevant_mechanisms": [],
         "summarized_by": "extractive"
       },
       {
-        "article_id": "84b3503119e6db3df557",
-        "title": "India's core sector growth slows to 4.5% in November as fertiliser, cement output contracts",
-        "url": "https://energy.economictimes.indiatimes.com/news/coal/indias-core-sector-growth-slows-to-4-5-in-november-as-fertiliser-cement-output-contracts/136925595",
-        "source_id": "et_energyworld_coal",
-        "source_name": "ET Energyworld – Coal",
+        "article_id": "4a75cbbd28e809445f9f",
+        "title": "Where Standalone Solar Module Makers Are Turning as Margins Shrink",
+        "url": "https://www.mercomindia.com/where-standalone-solar-module-makers-are-turning-as-margins-shrink",
+        "source_id": "mercom_india",
+        "source_name": "Mercom India",
         "source_type": "open_rss",
-        "reliability": "Tier 2 (Indian Specialist, Free)",
-        "reliability_score": 4,
-        "published_at": "2026-12-21 19:55 IST",
-        "published_ts": 1797863129.0,
-        "raw_snippet": "India’s core industries expanded 4.5 per cent in November, slowing from October’s revised 11.6 per cent. Electricity recorded the strongest growth at 12.1 per cent, alongside gains in iron ore, coal, refinery products and steel. Fertiliser output plunged 20.5 per cent, while natural gas, crude oil and cement also declined.",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-22 16:24 IST",
+        "published_ts": 1797936857.0,
+        "raw_snippet": "The rapid expansion of India’s solar module manufacturing capacity, intensifying price competition, and limited availability of domestically manufactured solar cells are prompting smaller module manufacturers to rethink their business strategies. The implementation of the Approved List of Models and Manufacturers (ALMM) List II for solar cells has widened the competitive gap between standalone and vertically integrated manufacturers. While integrated manufacturers have greater control over input costs and supply chains, independent manufacturers must contend with external procurement costs, supply uncertainties, and increasingly competitive module prices.",
         "default_category": "power_energy",
         "category": "power_energy",
         "is_regulatory_order": false,
-        "priority_score": 23.12,
+        "priority_score": 26.62,
+        "tags": [
+          "ALMM"
+        ],
+        "summary_bullets": [
+          "The rapid expansion of India’s solar module manufacturing capacity, intensifying price competition, and limited availability of domestically manufactured solar cells are prompting smaller module manufacturers to rethink their business strategies.",
+          "The implementation of the Approved List of Models and Manufacturers (ALMM) List II for solar cells has widened the competitive gap between standalone and vertically integrated manufacturers.",
+          "While integrated manufacturers have greater control over input costs and supply chains, independent manufacturers must contend with external procurement costs, supply uncertainties, and increasingly competitive module prices."
+        ],
+        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 16:24 IST. The rapid expansion of India’s solar module manufacturing capacity, intensifying price competition, and limited availability of domestically manufactured solar cells are prompting smaller module manufacturers to rethink their business strategies. The implementation of the Approved List of Models and Manufacturers (ALMM) List II for solar cells has widened the competitive gap between standalone and vertically integrated manufacturers. While integrated manufacturers have greater control over input costs and supply chains, independent manufacturers must contend with external procurement costs, supply...",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "ALMM"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "39200dca2b485feac236",
+        "title": "DVC and NPCIL Collaborate on Potential Nuclear Power Initiatives",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZzAtemg3Q2ZxTmJXZDFNWVY0MEpzRmR0ZmE1Y3Q4bXhmSTdneE1GR3dkblBySUlMYWxtUXI3aUdzTlBiRUlKM053SVpqc0VQSU1TZExZb1NZVFJYdG15X3lVbFQwVVRpWURkNlBZMnZwTTBRSzVWNXdteXc2d2JRNWhrSmhoVVVwRGhFMm1lSmZ2a3RDdmc?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "FlipItMoney (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2026-12-22 14:20 IST",
+        "published_ts": 1797929437.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 26.32,
         "tags": [],
         "summary_bullets": [
-          "India’s core industries expanded 4.5 per cent in November, slowing from October’s revised 11.6 per cent.",
-          "Electricity recorded the strongest growth at 12.1 per cent, alongside gains in iron ore, coal, refinery products and steel.",
-          "Fertiliser output plunged 20.5 per cent, while natural gas, crude oil and cement also declined."
+          "Reported by FlipItMoney (via India Power & Energy Headlines) on 2026-12-22 14:20 IST: DVC and NPCIL Collaborate on Potential Nuclear Power Initiatives.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
         ],
-        "background_context": "Published by ET Energyworld – Coal (Tier 2 (Indian Specialist, Free)) on 2026-12-21 19:55 IST. India’s core industries expanded 4.5 per cent in November, slowing from October’s revised 11.6 per cent. Electricity recorded the strongest growth at 12.1 per cent, alongside gains in iron ore, coal, refinery products and steel. Fertiliser output plunged 20.5 per cent, while natural gas, crude oil and cement also declined.",
+        "background_context": "Indexed from FlipItMoney (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2026-12-22 14:20 IST.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "ec7c5cf378b9fa10bfc3",
+        "title": "CMPDI Floats EPC Tender for Solar Projects in Odisha",
+        "url": "https://www.mercomindia.com/cmpdi-floats-epc-tender-for-solar-projects-in-odisha",
+        "source_id": "mercom_india",
+        "source_name": "Mercom India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-22 17:15 IST",
+        "published_ts": 1797939938.0,
+        "raw_snippet": "The Central Mine Planning and Design Institute (CMPDI), a subsidiary of Coal India, has invited bids for the engineering, procurement, and construction (EPC) of grid-connected, ground-mounted solar power projects for Mahanadi Coalfields in Odisha.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 25.87,
+        "tags": [],
+        "summary_bullets": [
+          "The Central Mine Planning and Design Institute (CMPDI), a subsidiary of Coal India, has invited bids for the engineering, procurement, and construction (EPC) of grid-connected, ground-mounted solar power projects for Mahanadi Coalfields in Odisha."
+        ],
+        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 17:15 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "c62f980e8c9fcb634a52",
+        "title": "Oil prices inch down as rising supply in Middle East offsets shipping risks",
+        "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-prices-inch-down-as-rising-supply-in-middle-east-offsets-shipping-risks/136940127",
+        "source_id": "et_energyworld_oil_gas",
+        "source_name": "ET Energyworld – Oil & Gas",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (Indian Specialist, Free)",
+        "reliability_score": 4,
+        "published_at": "2026-12-22 10:51 IST",
+        "published_ts": 1797916904.0,
+        "raw_snippet": "Brent crude futures fell 12 cents, or 0.1%, to $90.49 a barrel by 0444 GMT, while US West Texas Intermediate crude futures slipped 16 cents, or 0.2%, to $81.51 a barrel.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 25.23,
+        "tags": [],
+        "summary_bullets": [
+          "Brent crude futures fell 12 cents, or 0.1%, to $90.49 a barrel by 0444 GMT, while US West Texas Intermediate crude futures slipped 16 cents, or 0.2%, to $81.51 a barrel."
+        ],
+        "background_context": "Published by ET Energyworld – Oil & Gas (Tier 2 (Indian Specialist, Free)) on 2026-12-22 10:51 IST. Full details are available in the linked original report.",
         "key_figures": [
-          "4.5 per cent",
-          "11.6 per cent",
-          "12.1 per cent",
-          "20.5 per cent"
+          "$90.49",
+          "$81.51"
         ],
         "fact_status": "Reported development",
         "relevant_mechanisms": [],
         "summarized_by": "extractive"
       },
       {
-        "article_id": "7679beb4e6a3f564009e",
-        "title": "From 3 GW to 162 GW: The rise of India’s solar power sector",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa2U0TTMybTFNWHdIeFozSnZUS1ZzN3dkVWZQVDNucWRIOUZNRjBqaEdPb3lsSTRuQWlHd1J4OHZvbktSVnhlaTFlcEhwWWxRMl93OHlKNC1fNE15UGhBZEVEVnRsZGd4aDZjMTFEZ3RPSUtXM05FVEU3WnNKcG5nVUdmMGFJY3U4N3Zr?oc=5",
+        "article_id": "66ba918a85eea35bb392",
+        "title": "Metafin secures INR 150 crore in Lightrock-led funding round to expand rural solar financing",
+        "url": "https://www.pv-magazine-india.com/2026/12/22/metafin-rural-solar-financing-lightrock-funding/",
+        "source_id": "pv_magazine_india",
+        "source_name": "PV Magazine India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-22 13:57 IST",
+        "published_ts": 1797928071.0,
+        "raw_snippet": "Metafin, a non-banking financial company (NBFC) specializing in financing off-grid solar projects in rural India, has raised INR 150 crore in a Series B funding round led by London-headquartered global investment firm Lightrock, with participation from existing investors. Founded by Sandeep Chopra and Aditya Shah in 2018, Metafin provides financing solutions to households and micro, small and medium-sized enterprises (MSMEs) to support their transition to sustainable energy. It has delivered 11,000 projects across 11 states and served 7,000 villages, and has facilitated the largest off-grid solar financing portfolio in India at 134 MW. Off-grid solar is a critical means of empowering businesses and driving climate mitigation. For micro and small enterprises, where power can account for up to 70% of operating costs, it can lift net income by 30-40%. Metafin targets the underserved rural segment with a specialized tech-first approach to credit, managing underwriting, monitoring, and collections centrally, while enabling more than 800 trusted installer partners to serve customers in their own communities. Loans are secured against solar systems and paired with insurance and IoT-enabled monitoring. Lightrock made the investment as per its Accelerate7 strategy, which backs businesses working towards UN SDG7 (affordable, reliable, sustainable and modern energy for all). The proceeds of the round will help Metafin deepen its presence in existing states and expand into new ones, while investing further in technology, credit and its service offering. “Four in ten of our customers are borrowing for the first time, and most repay within three years. That proves the demand and the discipline are both real. With Lightrock’s backing and our deep understanding of rural consumers, we can move faster toward powering 1 million solar users by 2030,” said Sandeep Chopra, Founder and CEO of Metafin. Aditya Shah, Co-founder of Metafin said: “We’ve seen firsthand what access to reliable energy and finance can do for rural customers, and the ambition to replicate that across a million such customers is quite enormous and exciting.” Aayush Parwal, Principal at Lightrock, commented: “Rural India is central to the country’s energy transition ambitions, yet households and small businesses there remain largely underserved by conventional credit and the off-grid segment has received limited focus so far. Metafin has shown that financing solar for them can be done profitably and at scale delivering both commercial value and meaningful impact.”",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 24.68,
+        "tags": [],
+        "summary_bullets": [
+          "Metafin, a non-banking financial company (NBFC) specializing in financing off-grid solar projects in rural India, has raised INR 150 crore in a Series B funding round led by London-headquartered global investment firm Lightrock, with participation from existing investors.",
+          "Founded by Sandeep Chopra and Aditya Shah in 2018, Metafin provides financing solutions to households and micro, small and medium-sized enterprises (MSMEs) to support their transition to sustainable energy.",
+          "It has delivered 11,000 projects across 11 states and served 7,000 villages, and has facilitated the largest off-grid solar financing portfolio in India at 134 MW.",
+          "Off-grid solar is a critical means of empowering businesses and driving climate mitigation.",
+          "Metafin targets the underserved rural segment with a specialized tech-first approach to credit, managing underwriting, monitoring, and collections centrally, while enabling more than 800 trusted installer partners to serve customers in their own communities.",
+          "Lightrock made the investment as per its Accelerate7 strategy, which backs businesses working towards UN SDG7 (affordable, reliable, sustainable and modern energy for all)."
+        ],
+        "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 13:57 IST. Metafin, a non-banking financial company (NBFC) specializing in financing off-grid solar projects in rural India, has raised INR 150 crore in a Series B funding round led by London-headquartered global investment firm Lightrock, with participation from existing investors. Founded by Sandeep Chopra and Aditya Shah in 2018, Metafin provides financing solutions to households and micro, small and medium-sized enterprises (MSMEs) to support their transition to sustainable energy. It has delivered 11,000 projects across 11 states and served 7,000 villages, and has facilitated the largest off-grid solar...",
+        "key_figures": [
+          "134 MW"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "5b8b899819c154031e6a",
+        "title": "BPCL to begin work in January on India's first LNG bunkering facility at Vizhinjam port",
+        "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/bpcl-to-begin-work-in-january-on-indias-first-lng-bunkering-facility-at-vizhinjam-port/136941002",
+        "source_id": "et_energyworld_oil_gas",
+        "source_name": "ET Energyworld – Oil & Gas",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (Indian Specialist, Free)",
+        "reliability_score": 4,
+        "published_at": "2026-12-22 11:35 IST",
+        "published_ts": 1797919519.0,
+        "raw_snippet": "The development follows an agreement between BPCL and Adani Vizhinjam Port Pvt Ltd to establish India’s first ship-to-ship (STS) liquefied natural gas (LNG) bunkering facility at the port.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 23.96,
+        "tags": [
+          "LNG"
+        ],
+        "summary_bullets": [
+          "The development follows an agreement between BPCL and Adani Vizhinjam Port Pvt Ltd to establish India’s first ship-to-ship (STS) liquefied natural gas (LNG) bunkering facility at the port."
+        ],
+        "background_context": "Published by ET Energyworld – Oil & Gas (Tier 2 (Indian Specialist, Free)) on 2026-12-22 11:35 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "LNG"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "2cae4da949cd3c23c16e",
+        "title": "Pace Digitek Limited commissions 1.37 GWh BESS for MSEDCL",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVXUtdDRVcEN3bTg0OVZiVnVmYmppUUNRcEFuMzY1QkdMQzdROVVjQldLUzl6cVVESndTalRoZTBUendkQmJLWnRDb0NHbldhYXFuZUFOVFB6TVdoQlFFMW1lb3VNYWNfc1drdC1YMVVZMnRBT2tyb3Rpc3YyVEV5Q2ZxTURBSG11d2xNckJyc2ljeFhLSURF?oc=5",
         "source_id": "gnews_india_power_d1",
-        "source_name": "DD News (via India Power & Energy Headlines)",
+        "source_name": "Multibagg AI (via India Power & Energy Headlines)",
         "source_type": "open_aggregator",
         "reliability": "Tier 2 (Aggregated Headlines, Free)",
         "reliability_score": 4,
-        "published_at": "2026-12-22 00:16 IST",
-        "published_ts": 1797878797.0,
+        "published_at": "2026-12-22 15:00 IST",
+        "published_ts": 1797931804.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 23.6,
+        "tags": [
+          "BESS"
+        ],
+        "summary_bullets": [
+          "Reported by Multibagg AI (via India Power & Energy Headlines) on 2026-12-22 15:00 IST: Pace Digitek Limited commissions 1.37 GWh BESS for MSEDCL.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from Multibagg AI (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2026-12-22 15:00 IST.",
+        "key_figures": [
+          "1.37 GWh"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "BESS"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "1bfe42be7c822c552576",
+        "title": "India’s Renewable Energy Capacity Reaches 309.70 GW, Attracts $123 Bn Investment Since 2021: Govt",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWkpza3hHdDRXMHBwaXRuSWtzbWlkNndrbDVyZDZxdDN1MVI1ZkZLTkRfVUFmVzlQZzlqc2x0M3BCNFhPdVFUVXFhaFZjZDlTTlQtU1dfZzlfaDRCSnNJVWV5NEh5TVBuS1hyVjNQSm9VRkZPMEFXTG1KSDRuLUk1NVBWRU5salBVLVloc041dXRUZUNiRTAxUXp6T1hiOUo4MkJMT0h4Q1J6cGQ0NnZuVmpGZnljV3hYc25QVjE4QlVmSnoxVGI2d1FNNA?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "Ommcom News (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2026-12-22 14:42 IST",
+        "published_ts": 1797930724.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 23.52,
+        "tags": [],
+        "summary_bullets": [
+          "Reported by Ommcom News (via India Power & Energy Headlines) on 2026-12-22 14:42 IST: India’s Renewable Energy Capacity Reaches 309.70 GW, Attracts $123 Bn Investment Since 2021: Govt.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from Ommcom News (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2026-12-22 14:42 IST.",
+        "key_figures": [
+          "309.70 GW",
+          "$123 Bn"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "6a14292cb3b704efcaf4",
+        "title": "Cubico to Acquire 130 MW Agrivoltaic Portfolio in Italy",
+        "url": "https://www.mercomindia.com/cubico-to-acquire-130-mw-agrivoltaic-portfolio-in-italy",
+        "source_id": "mercom_india",
+        "source_name": "Mercom India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-22 16:31 IST",
+        "published_ts": 1797937306.0,
+        "raw_snippet": "Renewable energy company Cubico Sustainable Investments has signed agreements with Boca Solar to acquire three…",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 23.2,
+        "tags": [],
+        "summary_bullets": [
+          "Renewable energy company Cubico Sustainable Investments has signed agreements with Boca Solar to acquire three…"
+        ],
+        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 16:31 IST. Full details are available in the linked original report.",
+        "key_figures": [
+          "130 MW"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "c9f8cd27b1f35e466d20",
+        "title": "NLC India floats 550 MWh BESS EPC tender in Gujarat",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUFM1blUwOVNfT1V3V0NZS3ZVR3hHT1NwdUtCWEllNzZHWThRaXN5cUI3WEVGanBXQ1BYNU9JSnZia1hzeHhidDM3bi1aYXNTWHg5VEllT3NDSzh3VW1aSTB1RjhCZ1F1UVh3Zm9iQXVHdWZoMFVPdlpOcnNKeUFBSzN5dHRLTE5BU0NKSFdDSUpjSUZEQlE?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "Renewable Watch (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2026-12-22 12:37 IST",
+        "published_ts": 1797923260.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 23.18,
+        "tags": [
+          "BESS"
+        ],
+        "summary_bullets": [
+          "Reported by Renewable Watch (via India Power & Energy Headlines) on 2026-12-22 12:37 IST: NLC India floats 550 MWh BESS EPC tender in Gujarat.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from Renewable Watch (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2026-12-22 12:37 IST.",
+        "key_figures": [
+          "550 MWh"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "BESS"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "e8fb38dc7be16c5c0c85",
+        "title": "India could rank second globally in pumped storage capacity after China post-2032: Additional Secretary, Ministry of Power",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSDF2a3V1ZUNjZDg1SmNWU2lLelQtZ0VjYWlwbm1Lb2JVbjZwc3JJeXgzeHpxVUxzLUUzQ2QzVGdtVi1hUV9HSlJFNGZ4b21rOG4zYXM4OE5OTk1xWjdQbGg2MTg5U2ZkYWNFdzYweEEzc3ZmYV9McTNFQnEzVi03ZVVQX2Q5TThLUTNLc3VwX2ZRbnVCUlVsUXRmckFVNEZnWDNrWktfVG92ZWRVOE5ZRjktS2JxbTlrel96M0xLOWxUVjJHUVdDcFlwMWptWmowOXFQX3JhRTg2N051aTdIdTZZNGx3Q3JNSlZwY3pNb0gxN2tVYVRvN0JENHNYeFVKTEE?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "ANI News (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2026-12-22 14:47 IST",
+        "published_ts": 1797931020.0,
         "raw_snippet": "",
         "default_category": "power_energy",
         "category": "power_energy",
@@ -380,506 +921,65 @@
         "priority_score": 23.1,
         "tags": [],
         "summary_bullets": [
-          "Reported by DD News (via India Power & Energy Headlines) on 2026-12-22 00:16 IST: From 3 GW to 162 GW: The rise of India’s solar power sector.",
+          "Reported by ANI News (via India Power & Energy Headlines) on 2026-12-22 14:47 IST: India could rank second globally in pumped storage capacity after China post-2032: Additional Secretary, Ministry of Power.",
           "This feed provides headline metadata only; open the original source link for complete figures and statements."
         ],
-        "background_context": "Indexed from DD News (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2026-12-22 00:16 IST.",
-        "key_figures": [
-          "3 GW",
-          "162 GW"
-        ],
+        "background_context": "Indexed from ANI News (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2026-12-22 14:47 IST.",
+        "key_figures": [],
         "fact_status": "Reported development",
         "relevant_mechanisms": [],
         "summarized_by": "extractive"
       },
       {
-        "article_id": "84438d912c941ecbed70",
-        "title": "NVVN Invites Bids to Set Up Solar Project in Uttar Pradesh",
-        "url": "https://www.mercomindia.com/nvvn-invites-bids-to-set-up-solar-project-in-uttar-pradesh",
+        "article_id": "8ed75bdf6d02c664670d",
+        "title": "India calls for integrated South Asian electricity market, stronger cross-border power links: MoS Power",
+        "url": "https://energy.economictimes.indiatimes.com/news/power/india-calls-for-integrated-south-asian-electricity-market-stronger-cross-border-power-links-mos-power/136942293",
+        "source_id": "et_energyworld_power",
+        "source_name": "ET Energyworld – Power",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-22 12:24 IST",
+        "published_ts": 1797922492.0,
+        "raw_snippet": "India is looking to strengthen regional electricity cooperation by exchanging power with neighbouring countries, using hydropower from Nepal during night-time and supplying solar energy during the day, Minister of State for Power Shripad Yesso Naik said on Tuesday.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 22.88,
+        "tags": [],
+        "summary_bullets": [
+          "India is looking to strengthen regional electricity cooperation by exchanging power with neighbouring countries, using hydropower from Nepal during night-time and supplying solar energy during the day, Minister of State for Power Shripad Yesso Naik said on Tuesday."
+        ],
+        "background_context": "Published by ET Energyworld – Power (Tier 1 (Indian Specialist, Free)) on 2026-12-22 12:24 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "6c0a8f5f2568e2f7b49c",
+        "title": "Madhya Pradesh Power Generator Tenders Floating Solar Project",
+        "url": "https://www.mercomindia.com/madhya-pradesh-power-generator-tenders-floating-solar-project",
         "source_id": "mercom_india",
         "source_name": "Mercom India",
         "source_type": "open_rss",
         "reliability": "Tier 1 (Indian Specialist, Free)",
         "reliability_score": 5,
-        "published_at": "2026-12-22 00:53 IST",
-        "published_ts": 1797880992.0,
-        "raw_snippet": "Listen to this article NTPC Vidyut Vyapar Nigam (NVVN) has invited bids to set up a solar power project at NTPC Zone-3 in Sonbhadra district,",
+        "published_at": "2026-12-22 18:14 IST",
+        "published_ts": 1797943442.0,
+        "raw_snippet": "The Madhya Pradesh Power Generating Company (MPPGCL) has invited bids from engineering, procurement and construction (EPC) contractors for developing a floating solar power project at a water body at Satpura Thermal Power Station in Sarni, Betul district. The scope of work for the 2 MW project entails design, engineering, supply, construction, erection, testing and commissioning including civil works on turnkey basis along with five years of operations and maintenance (O&M) services.",
         "default_category": "power_energy",
         "category": "power_energy",
         "is_regulatory_order": false,
-        "priority_score": 22.63,
+        "priority_score": 22.13,
         "tags": [],
         "summary_bullets": [
-          "Listen to this article NTPC Vidyut Vyapar Nigam (NVVN) has invited bids to set up a solar power project at NTPC Zone-3 in Sonbhadra district,"
+          "The Madhya Pradesh Power Generating Company (MPPGCL) has invited bids from engineering, procurement and construction (EPC) contractors for developing a floating solar power project at a water body at Satpura Thermal Power Station in Sarni, Betul district.",
+          "The scope of work for the 2 MW project entails design, engineering, supply, construction, erection, testing and commissioning including civil works on turnkey basis along with five years of operations and maintenance (O&M) services."
         ],
-        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 00:53 IST. Full details are available in the linked original report.",
-        "key_figures": [],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "5463e37fabd10d10ae5e",
-        "title": "POWERGRID opens 14 MW public data center in Haryana",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbkdBSFFBeFRkWXlPdVJ0S1ZQUmU2dnFOLTR5TGZ3aHFOZUFNQkM5amtydWtEdlJlMzZWNXlxWmlJQUg5bWFxVEpsYzNIaXByLVNVWkVHM2JDejRpTkhVZWdaSGYzQTlob2IxUG0tTW1DTmlKZ1pRTlY2VWRaZUUtM2FHME5LS3NOZEx2cERldF80RVFNMFFyU3JYR1pSbGlQU1ozdHB3VEtmMVVoT1FNWS1hNFViYWk4TmhoZWtTMXFEbFBtUnZidGFDY2p2QdIB0wFBVV95cUxNR2dCY1Z4MmtSOXA3WVo4Y2VNUFQ0dEM4QndjZE9KdElXMXhuWG5OVGxiNDRNOXRlZUJxWExYYnU4NGJBUnhDd2p2ZEFaa2thbEctV0lILUIwVnhtQW5aX0R4czNPblFXZUpTYWdNVGVHa25USFphVmRUM0F3TTFNMXRoLVY0U1VJdXVySjQ0VVprU19VOHJmcE5CR2MzdTFqbkRDZHhSam9rMFhjQmpSMVNjc25JMXZCQ3FpVFNkNWIwOG51MDVLZVhPa1Y1aWxPRjhF?oc=5",
-        "source_id": "gnews_india_power_d1",
-        "source_name": "ET Datacenters (via India Power & Energy Headlines)",
-        "source_type": "open_aggregator",
-        "reliability": "Tier 2 (Aggregated Headlines, Free)",
-        "reliability_score": 4,
-        "published_at": "2026-12-21 23:14 IST",
-        "published_ts": 1797875058.0,
-        "raw_snippet": "",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 21.22,
-        "tags": [],
-        "summary_bullets": [
-          "Reported by ET Datacenters (via India Power & Energy Headlines) on 2026-12-21 23:14 IST: POWERGRID opens 14 MW public data center in Haryana.",
-          "This feed provides headline metadata only; open the original source link for complete figures and statements."
-        ],
-        "background_context": "Indexed from ET Datacenters (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2026-12-21 23:14 IST.",
+        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 18:14 IST. The Madhya Pradesh Power Generating Company (MPPGCL) has invited bids from engineering, procurement and construction (EPC) contractors for developing a floating solar power project at a water body at Satpura Thermal Power Station in Sarni, Betul district. The scope of work for the 2 MW project entails design, engineering, supply, construction, erection, testing and commissioning including civil works on turnkey basis along with five years of operations and maintenance (O&M) services.",
         "key_figures": [
-          "14 MW"
-        ],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "a78e1442bcb7b507ac72",
-        "title": "Centre seeks Rs 1.1 lakh crore additional spend; renewable energy to get biggest share",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPLW9qRW9FRlh3c2cyTlhZSFJKYUtTV2xGcW5CTTJ3UW14dTZaeW1ZMGtaRlRlN1hOaUFjZ29pVDFJMTJ4ZjJXeW9EZ0J4T0E1M3RQTFBORHdWTkRrYkRrQVRMUEpLczkyT2NLQW1ZbHBLRFlPSHFTdTEwSmczbE5Ia1hjZlhXTDNWVjJkZXFvQmMzaXJWdk1HWGxibGFwV01hcXliUXNGRzMzOUladUt1cVppSnBqQ2tWbEdqQ3hlRFFTY085UWxPcFM3R0pObFBhQ0ZiaG1zcUZBWlpuSm0xUTB4RE5XUWUydFA5VHZ4V1poUdIB9wFBVV95cUxOMmlEY19MUXFVazE3SHpydTVoTkdNUG8zZWUxS1B0cWdYaGlhb04tYmhULTRWUDQzd0RucXNsV0dISi01dkhKeDVPNW1fMHdkcUlzLTlMVFB0cTE0Rmt2MlpGNmdZRGVIZkhVazByN1dxbHg4RnNhTWJ3bzdUMGJEeDc4N21MclJRV0xSb3QxNV9GOXdQMEJDMDcyUjZHQnJNZjFpRWQ3M2YwOEVEc3lYSmJSaGtwOWtoZWowdkUtdzM0cklwUHpsenNpSlhhSjhmdGVVbmlMUHNVSFkyTld5WkRmdFNsY09KMkwxMlU4VFpBS0lzeTJJ?oc=5",
-        "source_id": "gnews_india_power_d1",
-        "source_name": "The Economic Times (via India Power & Energy Headlines)",
-        "source_type": "open_aggregator",
-        "reliability": "Tier 2 (Aggregated Headlines, Free)",
-        "reliability_score": 4,
-        "published_at": "2026-12-21 23:37 IST",
-        "published_ts": 1797876437.0,
-        "raw_snippet": "",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 20.72,
-        "tags": [],
-        "summary_bullets": [
-          "Reported by The Economic Times (via India Power & Energy Headlines) on 2026-12-21 23:37 IST: Centre seeks Rs 1.1 lakh crore additional spend; renewable energy to get biggest share.",
-          "This feed provides headline metadata only; open the original source link for complete figures and statements."
-        ],
-        "background_context": "Indexed from The Economic Times (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2026-12-21 23:37 IST.",
-        "key_figures": [
-          "Rs 1.1 lakh"
-        ],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "50ef9ec36d847fc5c575",
-        "title": "Russia’s LNG Output Remains Flat at 32.9 Million Tons as EU Ban Looms",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Output-Remains-Flat-at-329-Million-Tons-as-EU-Ban-Looms.html",
-        "source_id": "oilprice_main",
-        "source_name": "OilPrice.com – Global Energy Markets",
-        "source_type": "open_rss",
-        "reliability": "Tier 2 (International Specialist, Free)",
-        "reliability_score": 4,
-        "published_at": "2026-12-21 22:00 IST",
-        "published_ts": 1797870600.0,
-        "raw_snippet": "Russia’s LNG production is set to remain flat this year compared to 2025, but Moscow will have to pivot to new export markets after the EU ban on LNG imports takes effect on January 1. Russia’s production of liquefied natural gas is expected to remain this year at the 2025 level of 32.9 million metric tons, according to a report in Russian newspaper Izvestia, quoting the energy ministry. Around half of this year’s production has been exported to Europe, Kirill Bakhtin, an analyst at BCS World of Investments, told Izvestia.…",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 19.48,
-        "tags": [
-          "LNG"
-        ],
-        "summary_bullets": [
-          "Russia’s LNG production is set to remain flat this year compared to 2025, but Moscow will have to pivot to new export markets after the EU ban on LNG imports takes effect on January 1.",
-          "Russia’s production of liquefied natural gas is expected to remain this year at the 2025 level of 32.9 million metric tons, according to a report in Russian newspaper Izvestia, quoting the energy ministry.",
-          "Around half of this year’s production has been exported to Europe, Kirill Bakhtin, an analyst at BCS World of Investments, told Izvestia.…"
-        ],
-        "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-21 22:00 IST. Russia’s LNG production is set to remain flat this year compared to 2025, but Moscow will have to pivot to new export markets after the EU ban on LNG imports takes effect on January 1. Russia’s production of liquefied natural gas is expected to remain this year at the 2025 level of 32.9 million metric tons, according to a report in Russian newspaper Izvestia, quoting the energy ministry. Around half of this year’s production has been exported to Europe, Kirill Bakhtin, an analyst at BCS World of Investments, told Izvestia.…",
-        "key_figures": [],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [
-          "LNG"
-        ],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "7cf88805dd0fffc72207",
-        "title": "ONGC's Kankpul-1 gas discovery in West Bengal to begin commercial production by Q4 FY28: Govt",
-        "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/ongcs-kankpul-1-gas-discovery-in-west-bengal-to-begin-commercial-production-by-q4-fy28-govt/136936702",
-        "source_id": "et_energyworld_oil_gas",
-        "source_name": "ET Energyworld – Oil & Gas",
-        "source_type": "open_rss",
-        "reliability": "Tier 2 (Indian Specialist, Free)",
-        "reliability_score": 4,
-        "published_at": "2026-12-22 07:45 IST",
-        "published_ts": 1797905709.0,
-        "raw_snippet": "Commercial gas production from ONGC's Kankpul-1 discovery in West Bengal is planned to commence by the fourth quarter of FY2027-28, Minister of State for Petroleum and Natural Gas Suresh Gopi said in a written reply to the Rajya Sabha on Monday.",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 18.92,
-        "tags": [],
-        "summary_bullets": [
-          "Commercial gas production from ONGC's Kankpul-1 discovery in West Bengal is planned to commence by the fourth quarter of FY2027-28, Minister of State for Petroleum and Natural Gas Suresh Gopi said in a written reply to the Rajya Sabha on Monday."
-        ],
-        "background_context": "Published by ET Energyworld – Oil & Gas (Tier 2 (Indian Specialist, Free)) on 2026-12-22 07:45 IST. Full details are available in the linked original report.",
-        "key_figures": [
-          "FY28",
-          "FY2027"
-        ],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "f70e0e75bf42589aa86c",
-        "title": "Washington Moves Against Cuba's Solar Supply",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Washington-Moves-Against-Cubas-Solar-Supply.html",
-        "source_id": "oilprice_main",
-        "source_name": "OilPrice.com – Global Energy Markets",
-        "source_type": "open_rss",
-        "reliability": "Tier 2 (International Specialist, Free)",
-        "reliability_score": 4,
-        "published_at": "2026-12-21 23:00 IST",
-        "published_ts": 1797874200.0,
-        "raw_snippet": "The State Department on Friday sanctioned two companies that import Chinese solar panels into Cuba, where solar has kept roughly a fifth of the island's electricity running through nearly a year of U.S. fuel blockade. In the same week, defense officials confirmed plans to send hundreds of troops to Guantánamo Bay, and Havana forecast a fall of about 12% in GDP. ALBUS, a Cuban wholesale trader, set up SUMAI in 2025 as a joint venture with a Chinese company to import panels, which SUMAI sells from storefronts in Havana, Holguín and…",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 18.52,
-        "tags": [],
-        "summary_bullets": [
-          "The State Department on Friday sanctioned two companies that import Chinese solar panels into Cuba, where solar has kept roughly a fifth of the island's electricity running through nearly a year of U.S. fuel blockade.",
-          "In the same week, defense officials confirmed plans to send hundreds of troops to Guantánamo Bay, and Havana forecast a fall of about 12% in GDP.",
-          "ALBUS, a Cuban wholesale trader, set up SUMAI in 2025 as a joint venture with a Chinese company to import panels, which SUMAI sells from storefronts in Havana, Holguín and…"
-        ],
-        "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-21 23:00 IST. The State Department on Friday sanctioned two companies that import Chinese solar panels into Cuba, where solar has kept roughly a fifth of the island's electricity running through nearly a year of U.S. fuel blockade. In the same week, defense officials confirmed plans to send hundreds of troops to Guantánamo Bay, and Havana forecast a fall of about 12% in GDP. ALBUS, a Cuban wholesale trader, set up SUMAI in 2025 as a joint venture with a Chinese company to import panels, which SUMAI sells from storefronts in Havana, Holguín and…",
-        "key_figures": [],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "cad5619d417ff3593c17",
-        "title": "Solar Outlook 2027: Can The Grid, Storage And Factories Keep Up With The Sun?",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNX283am1UWFMyNzBzaVhTbFYtVkxVbGRjb25PcXFwSWNYazR6TG9iTmNKQzFyVF9vOUhuNmFsQlZUeVRvX3pmQzd2VUVhVXhYUjk1cTIzUVo5UXBRa091Mm1TVko4RUlKSWdOSDBQc0xpQ0JnX1l3bFNQSXNmOEdYU2kxRzM5cGZNZDZfTERYY2VBN0NUM0FxbHZDQTdUX2gyMVdDdjN5VWJfVWpXNmtzV1RtblhMcE00Rnh1UUM2N2ZPZk1rYXJqR2p0aw?oc=5",
-        "source_id": "gnews_india_power_d1",
-        "source_name": "TradingView (via India Power & Energy Headlines)",
-        "source_type": "open_aggregator",
-        "reliability": "Tier 2 (Aggregated Headlines, Free)",
-        "reliability_score": 4,
-        "published_at": "2026-12-22 05:46 IST",
-        "published_ts": 1797898560.0,
-        "raw_snippet": "",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 17.5,
-        "tags": [],
-        "summary_bullets": [
-          "Reported by TradingView (via India Power & Energy Headlines) on 2026-12-22 05:46 IST: Solar Outlook 2027: Can The Grid, Storage And Factories Keep Up With The Sun?.",
-          "This feed provides headline metadata only; open the original source link for complete figures and statements."
-        ],
-        "background_context": "Indexed from TradingView (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2026-12-22 05:46 IST.",
-        "key_figures": [],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "483d7ef2292dbdb339bb",
-        "title": "Livguard launches all-in-one wall-mounted energy storage system for homes",
-        "url": "https://www.pv-magazine-india.com/2026/12/21/livguard-launches-wall-mounted-lithium-inverter-battery/",
-        "source_id": "pv_magazine_india",
-        "source_name": "PV Magazine India",
-        "source_type": "open_rss",
-        "reliability": "Tier 1 (Indian Specialist, Free)",
-        "reliability_score": 5,
-        "published_at": "2026-12-21 21:13 IST",
-        "published_ts": 1797867821.0,
-        "raw_snippet": "Livguard, a part of the SAR Group, has launched the Lithium X Lite, a compact, all-in-one inverter and lithium battery system designed to meet everyday home power backup needs. The product offers an alternative to conventional setups comprising a separate inverter and lead-acid battery. The Lithium X Lite combines a 1100VA pure sine wave inverter with a 100 Ah lithium battery in a single, wall-mounted unit. “Lithium-based power backup is built to last longer and perform more consistently than traditional lead-acid solutions. Premium Grade A lithium cells limit backup performance deterioration to just 5-10%, compared with up to 70% in lead-acid batteries. This means the backup time in year five stays close to what it was on day one,” stated the company. “Lithium solutions also last up to 10 years, against 3-5 years for lead-acid, and can lower the overall cost of ownership by up to 25%. The savings come from fewer replacements, higher efficiency, and zero maintenance spend.” The Lithium X Lite comes with five-year warranty on backup performance. It recharges in 4-5 hours compared to 8-9 hours for lead-acid batteries. The system features an in-built, made-in-India battery management system (BMS) that guards against overheating and overcharging, automatically cutting off when the charging limit is exceeded. Bluetooth-enabled monitoring is available through the Liv Monitor 360 app, allowing users to track load percentage, remaining backup time, power cut prediction and more from their phone. The pure sine wave inverter technology ensures the safe operation of sensitive electronic devices, such as laptops and mobile phones, while delivering low-noise performance. “The Lithium X Lite is the newest advent in our X Series, and it incorporates all the technological advancements of the modern era. With its all-in-one design, fast charging, intelligent in-built protection and app-based monitoring, it brings the full strength of lithium technology to Indian homes in a form that is simple, reliable and beautiful to live with. This launch reflects our commitment to making dependable, future-ready power backup accessible to every household,” said Rakesh Malhotra, Founder of Livguard. The Lithium X Lite is now available across India at Livguard’s authorised dealers.",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 17.48,
-        "tags": [
-          "Energy Storage"
-        ],
-        "summary_bullets": [
-          "Livguard, a part of the SAR Group, has launched the Lithium X Lite, a compact, all-in-one inverter and lithium battery system designed to meet everyday home power backup needs.",
-          "The product offers an alternative to conventional setups comprising a separate inverter and lead-acid battery.",
-          "The Lithium X Lite combines a 1100VA pure sine wave inverter with a 100 Ah lithium battery in a single, wall-mounted unit.",
-          "Premium Grade A lithium cells limit backup performance deterioration to just 5-10%, compared with up to 70% in lead-acid batteries.",
-          "“Lithium solutions also last up to 10 years, against 3-5 years for lead-acid, and can lower the overall cost of ownership by up to 25%.",
-          "It recharges in 4-5 hours compared to 8-9 hours for lead-acid batteries."
-        ],
-        "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-21 21:13 IST. Livguard, a part of the SAR Group, has launched the Lithium X Lite, a compact, all-in-one inverter and lithium battery system designed to meet everyday home power backup needs. The product offers an alternative to conventional setups comprising a separate inverter and lead-acid battery. The Lithium X Lite combines a 1100VA pure sine wave inverter with a 100 Ah lithium battery in a single, wall-mounted unit.",
-        "key_figures": [],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [
-          "Energy Storage"
-        ],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "e3fbd0ecb5f91bdd93b1",
-        "title": "North Korean leader Kim calls for further expansion of nuclear forces in 2027",
-        "url": "https://www.thehindu.com/news/international/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027/article71843639.ece",
-        "source_id": "the_hindu_international",
-        "source_name": "The Hindu – International",
-        "source_type": "open_rss",
-        "reliability": "Tier 1 (National Daily, Free RSS)",
-        "reliability_score": 5,
-        "published_at": "2026-12-22 07:24 IST",
-        "published_ts": 1797904474.0,
-        "raw_snippet": "Mr. Kim said North Korea's military capabilities had “almost reached our ultimate goal” but argued that the current geopolitical situation underscored the need to further strengthen its nuclear forces",
-        "default_category": "international_relations",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 17.2,
-        "tags": [],
-        "summary_bullets": [
-          "Kim said North Korea's military capabilities had “almost reached our ultimate goal” but argued that the current geopolitical situation underscored the need to further strengthen its nuclear forces"
-        ],
-        "background_context": "Published by The Hindu – International (Tier 1 (National Daily, Free RSS)) on 2026-12-22 07:24 IST. Full details are available in the linked original report.",
-        "key_figures": [],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "26b5094670a093e9381d",
-        "title": "Skipper Bags ₹15.2 Billion Orders for Transmission and Distribution Projects",
-        "url": "https://www.mercomindia.com/skipper-bags-₹15-2-billion-orders-for-transmission-and-distribution-projects",
-        "source_id": "mercom_india",
-        "source_name": "Mercom India",
-        "source_type": "open_rss",
-        "reliability": "Tier 1 (Indian Specialist, Free)",
-        "reliability_score": 5,
-        "published_at": "2026-12-22 01:07 IST",
-        "published_ts": 1797881856.0,
-        "raw_snippet": "Power transmission and distribution (T&D) infrastructure manufacturer Skipper has secured new orders worth ₹15.2 billion (~$164.51 million) across domestic and international markets, taking its outstanding order book to more than ₹120 billion (~$1.3 billion).",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 17.2,
-        "tags": [],
-        "summary_bullets": [
-          "Power transmission and distribution (T&D) infrastructure manufacturer Skipper has secured new orders worth ₹15.2 billion (~$164.51 million) across domestic and international markets, taking its outstanding order book to more than ₹120 billion (~$1.3 billion)."
-        ],
-        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 01:07 IST. Full details are available in the linked original report.",
-        "key_figures": [
-          "₹15.2 Billion",
-          "$164.51 million",
-          "₹120 billion",
-          "$1.3 billion"
-        ],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "b8aab93381b349a339ed",
-        "title": "CPWD Floats Tender for Rooftop Solar Project in New Delhi",
-        "url": "https://www.mercomindia.com/cpwd-floats-tender-for-rooftop-solar-project-in-new-delhi",
-        "source_id": "mercom_india",
-        "source_name": "Mercom India",
-        "source_type": "open_rss",
-        "reliability": "Tier 1 (Indian Specialist, Free)",
-        "reliability_score": 5,
-        "published_at": "2026-12-22 00:24 IST",
-        "published_ts": 1797879263.0,
-        "raw_snippet": "The Central Public Works Department (CPWD) has invited bids for providing rooftop solar power systems at the General Pool Office Accommodation Complex at West Block I to VIII and Sewa Bhawan in R.K. Puram, New Delhi.",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 17.2,
-        "tags": [],
-        "summary_bullets": [
-          "The Central Public Works Department (CPWD) has invited bids for providing rooftop solar power systems at the General Pool Office Accommodation Complex at West Block I to VIII and Sewa Bhawan in R.K."
-        ],
-        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 00:24 IST. Full details are available in the linked original report.",
-        "key_figures": [],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "3e3a234be57044801814",
-        "title": "India's solar capacity could cross 200 GW by March 2027",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVkh2ak5YeEswUzV1MGNINTdTbnIyR0NzMDdnSGtUbUk0bXFVMkhWUWRaUmlVVEh2cURJLWtUbENKVzlSWFJiVFZVb05kS0p6WkUway1hLXlHY0hsYlZXWFpKTFQweFN1Y1prYmlTcjdLSy1QUnVSUmpBYUVRREVxRzVGMWI0VHA0R0FQbmlydzNqYmdOanVBWXFJZ2o4dTIt?oc=5",
-        "source_id": "gnews_india_power_d1",
-        "source_name": "NewsBytes (via India Power & Energy Headlines)",
-        "source_type": "open_aggregator",
-        "reliability": "Tier 2 (Aggregated Headlines, Free)",
-        "reliability_score": 4,
-        "published_at": "2026-12-22 06:43 IST",
-        "published_ts": 1797902012.0,
-        "raw_snippet": "",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 16.8,
-        "tags": [],
-        "summary_bullets": [
-          "Reported by NewsBytes (via India Power & Energy Headlines) on 2026-12-22 06:43 IST: India's solar capacity could cross 200 GW by March 2027.",
-          "This feed provides headline metadata only; open the original source link for complete figures and statements."
-        ],
-        "background_context": "Indexed from NewsBytes (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2026-12-22 06:43 IST.",
-        "key_figures": [
-          "200 GW"
-        ],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "5726a4eb5662e3262d83",
-        "title": "Inside India's solar boom: 100 GW in 15 years, another 100 in just 2?",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZzdVM1hrbnJuTTJaSHJmbGprUGF5M2s3US1mazdQT2R3TGJDU19YTElDa05HQmN1MGZMVXdBbnlRSE5rclF0SklNV3ZsMFVJNm8wLVZ3ZHpGTURVNmY3REJ1NFFXaHEwM1dqWllrYjRpQkhUeDlQUzBJYWQwN3JUWXB2RTJoTTgzbFhtNndJaGF1bHN2UmNSeDBzVXdpbmpYVnJBUUlzSTI0VFdIQTN1N1RlcVdSQzhqa2hNdnM0eUFtd9IBxwFBVV95cUxPbXM2UjFtQjVlaXBNYkpuVGtBYmxMbjBEakVicUI4MzVIeEJqa0UwRWFwVElhSFNLcHd2S1RiVWhveTd1SEtyQWVzYzhBWXR5bElqQVRuc3R1VmFVVmVsVU5HdFBXT2NpaEswcElmMUpPRk1BcnhQOUU1SDk3azFHdV9mbGtxQzd2dVZac0lHRHdYS0JUdTJJQ0h5ZWV4NS1jRTZwWkJDandFRnBRdEpQVU84U0Z6UGhjeXFPa081akFnZzh0d1Bz?oc=5",
-        "source_id": "gnews_india_power_d1",
-        "source_name": "India Today (via India Power & Energy Headlines)",
-        "source_type": "open_aggregator",
-        "reliability": "Tier 2 (Aggregated Headlines, Free)",
-        "reliability_score": 4,
-        "published_at": "2026-12-22 06:30 IST",
-        "published_ts": 1797901200.0,
-        "raw_snippet": "",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 16.8,
-        "tags": [],
-        "summary_bullets": [
-          "Reported by India Today (via India Power & Energy Headlines) on 2026-12-22 06:30 IST: Inside India's solar boom: 100 GW in 15 years, another 100 in just 2?.",
-          "This feed provides headline metadata only; open the original source link for complete figures and statements."
-        ],
-        "background_context": "Indexed from India Today (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2026-12-22 06:30 IST.",
-        "key_figures": [
-          "100 GW"
-        ],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "a2b2bd54a80f15d248de",
-        "title": "LevelTen Energy Floats 500 MW Wind And Solar Tender In India For Global Hyperscaler",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbHI2OEJSdVpYbWJPeWxwWkRVVnREaWFyaFF4V2NKNURnemVXUVktRUFRdExPdV8wZ0pXa3dOcmRWN2Z5cF9yendYRFRUMFd0R3JPbklVZk1vNkNZeXU4aE5qb2hJQXFBeXlleUpBWHViM1p0TnF3Z3dvOTRaVFJzQUFObUJYQTZhd2xIRWFidV92S0xUQ1dhSnhuOGRoZHJNWGxwNnB6Z19EMXhGMVlLTEV0VGZscG94V1QxbXJ4ZGdrcWVXNEg4bExidlBLZkozMkxr?oc=5",
-        "source_id": "gnews_india_power_d1",
-        "source_name": "Saur Energy (via India Power & Energy Headlines)",
-        "source_type": "open_aggregator",
-        "reliability": "Tier 2 (Aggregated Headlines, Free)",
-        "reliability_score": 4,
-        "published_at": "2026-12-22 08:42 IST",
-        "published_ts": 1797909165.0,
-        "raw_snippet": "",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 16.52,
-        "tags": [],
-        "summary_bullets": [
-          "Reported by Saur Energy (via India Power & Energy Headlines) on 2026-12-22 08:42 IST: LevelTen Energy Floats 500 MW Wind And Solar Tender In India For Global Hyperscaler.",
-          "This feed provides headline metadata only; open the original source link for complete figures and statements."
-        ],
-        "background_context": "Indexed from Saur Energy (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2026-12-22 08:42 IST.",
-        "key_figures": [
-          "500 MW"
-        ],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "3204d8970060319c620a",
-        "title": "Four projects approved under ₹37,500-crore coal gasification scheme",
-        "url": "https://www.thehindu.com/business/Economy/four-projects-approved-under-37500-crore-coal-gasification-scheme/article71842420.ece",
-        "source_id": "the_hindu_business",
-        "source_name": "The Hindu – Business",
-        "source_type": "open_rss",
-        "reliability": "Tier 1 (National Daily, Free RSS)",
-        "reliability_score": 5,
-        "published_at": "2026-12-21 21:41 IST",
-        "published_ts": 1797869500.0,
-        "raw_snippet": "The current ₹37,500 crore incentive package – approved in May this year – received nine applications till date across two sixty-day rolling application windows.",
-        "default_category": "business_economy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 16.5,
-        "tags": [],
-        "summary_bullets": [
-          "The current ₹37,500 crore incentive package – approved in May this year – received nine applications till date across two sixty-day rolling application windows."
-        ],
-        "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2026-12-21 21:41 IST. Full details are available in the linked original report.",
-        "key_figures": [
-          "₹37,500",
-          "₹37,500 crore"
-        ],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "239e4751876507ea1d20",
-        "title": "BAAJA Cuts Federal Red Tape, but Solar's Real Bottleneck Is Local",
-        "url": "https://oilprice.com/Alternative-Energy/Solar-Energy/BAAJA-Cuts-Federal-Red-Tape-but-Solars-Real-Bottleneck-Is-Local.html",
-        "source_id": "oilprice_main",
-        "source_name": "OilPrice.com – Global Energy Markets",
-        "source_type": "open_rss",
-        "reliability": "Tier 2 (International Specialist, Free)",
-        "reliability_score": 4,
-        "published_at": "2026-12-22 03:30 IST",
-        "published_ts": 1797890400.0,
-        "raw_snippet": "The United States just passed the most sweeping energy policy reform in decades, with major implications for the nation’s soaring solar industry. While the Bipartisan American Affordability and Jobs Act (BAAJA) is aimed at cutting away the red tape and improving connectivity times for energy projects including large-scale solar power, the actual impact of the law will be a mixed bag, as some of solar’s biggest bottlenecks will remain outside the reach of the permitting reform. The last two years have been a complex and contradictory…",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 15.8,
-        "tags": [],
-        "summary_bullets": [
-          "The United States just passed the most sweeping energy policy reform in decades, with major implications for the nation’s soaring solar industry.",
-          "While the Bipartisan American Affordability and Jobs Act (BAAJA) is aimed at cutting away the red tape and improving connectivity times for energy projects including large-scale solar power, the actual impact of the law will be a mixed bag, as some of solar’s biggest bottlenecks will remain outside the reach of the permitting reform.",
-          "The last two years have been a complex and contradictory…"
-        ],
-        "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-22 03:30 IST. The United States just passed the most sweeping energy policy reform in decades, with major implications for the nation’s soaring solar industry. While the Bipartisan American Affordability and Jobs Act (BAAJA) is aimed at cutting away the red tape and improving connectivity times for energy projects including large-scale solar power, the actual impact of the law will be a mixed bag, as some of solar’s biggest bottlenecks will remain outside the reach of the permitting reform. The last two years have been a complex and contradictory…",
-        "key_figures": [],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "a20cd42693ba72c745ec",
-        "title": "The US Microreactor Race Heats Up With $465 Million in Fresh Funding",
-        "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-US-Microreactor-Race-Heats-Up-With-465-Million-in-Fresh-Funding.html",
-        "source_id": "oilprice_main",
-        "source_name": "OilPrice.com – Global Energy Markets",
-        "source_type": "open_rss",
-        "reliability": "Tier 2 (International Specialist, Free)",
-        "reliability_score": 4,
-        "published_at": "2026-12-21 22:30 IST",
-        "published_ts": 1797872400.0,
-        "raw_snippet": "With the previous week's nuclear headlines being dominated by France's final investment decision for the first phase of their new grid-scale reactor fleet, the opposite end of the capacity spectrum was left to the back page. This recent week was different. Over just the past week, a funding round pushed almost half a billion dollars, two new microreactors split atoms for the first time, and the first power reactor from the DOE Reactor Pilot Program lost its training wheels. Antares raises $465 million Our regular readers are no strangers to Antares…",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 15.73,
-        "tags": [],
-        "summary_bullets": [
-          "With the previous week's nuclear headlines being dominated by France's final investment decision for the first phase of their new grid-scale reactor fleet, the opposite end of the capacity spectrum was left to the back page.",
-          "This recent week was different.",
-          "Over just the past week, a funding round pushed almost half a billion dollars, two new microreactors split atoms for the first time, and the first power reactor from the DOE Reactor Pilot Program lost its training wheels.",
-          "Antares raises $465 million Our regular readers are no strangers to Antares…"
-        ],
-        "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-21 22:30 IST. With the previous week's nuclear headlines being dominated by France's final investment decision for the first phase of their new grid-scale reactor fleet, the opposite end of the capacity spectrum was left to the back page. This recent week was different. Over just the past week, a funding round pushed almost half a billion dollars, two new microreactors split atoms for the first time, and the first power reactor from the DOE Reactor Pilot Program lost its training wheels.",
-        "key_figures": [
-          "$465 Million"
+          "2 MW"
         ],
         "fact_status": "Reported development",
         "relevant_mechanisms": [],
@@ -888,164 +988,134 @@
     ],
     "business_economy": [
       {
-        "article_id": "3f7db993b25489c97ec2",
-        "title": "Stock markets fall in early trade; Sensex drops nearly 400 points",
-        "url": "https://www.thehindu.com/business/markets/stock-markets-oil-prices-december-22-2026-bse-nse/article71843848.ece",
-        "source_id": "the_hindu_business",
-        "source_name": "The Hindu – Business",
+        "article_id": "f5f1aa98a46a541efa03",
+        "title": "UK borrows less than expected in November as debt interest rates fall",
+        "url": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+        "source_id": "guardian_world",
+        "source_name": "The Guardian – World",
         "source_type": "open_rss",
-        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability": "Tier 1 (International, No Paywall)",
         "reliability_score": 5,
-        "published_at": "2026-12-22 10:09 IST",
-        "published_ts": 1797914382.0,
-        "raw_snippet": "From the Sensex pack, UltraTech Cement, NTPC, Kotak Mahindra Bank, Eternal, Asian Paints and Bajaj Finserv were among the firms trading lower",
-        "default_category": "business_economy",
+        "published_at": "2026-12-22 13:35 IST",
+        "published_ts": 1797926714.0,
+        "raw_snippet": "ONS reports figure of £8.7bn for last month, much lower than £10.2bn forecast by City economists Business live –latest updates The UK government borrowed £8.7bn in November, lower than expected, after a fall in global interest rates and lower debt payments covering the state-backed student loans scheme. The Office for National Statistics (ONS) said was lower than the previous month and below the figure in November last year, keeping the chancellor, John Healey, on course to meet his budget forecasts. Continue reading...",
+        "default_category": "international_relations",
         "category": "business_economy",
         "is_regulatory_order": false,
-        "priority_score": 17.74,
+        "priority_score": 16.27,
         "tags": [],
         "summary_bullets": [
-          "From the Sensex pack, UltraTech Cement, NTPC, Kotak Mahindra Bank, Eternal, Asian Paints and Bajaj Finserv were among the firms trading lower"
+          "ONS reports figure of £8.7bn for last month, much lower than £10.2bn forecast by City economists Business live –latest updates The UK government borrowed £8.7bn in November, lower than expected, after a fall in global interest rates and lower debt payments covering the state-backed student loans scheme.",
+          "The Office for National Statistics (ONS) said was lower than the previous month and below the figure in November last year, keeping the chancellor, John Healey, on course to meet his budget forecasts."
         ],
-        "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2026-12-22 10:09 IST. Full details are available in the linked original report.",
+        "background_context": "Published by The Guardian – World (Tier 1 (International, No Paywall)) on 2026-12-22 13:35 IST. ONS reports figure of £8.7bn for last month, much lower than £10.2bn forecast by City economists Business live –latest updates The UK government borrowed £8.7bn in November, lower than expected, after a fall in global interest rates and lower debt payments covering the state-backed student loans scheme. The Office for National Statistics (ONS) said was lower than the previous month and below the figure in November last year, keeping the chancellor, John Healey, on course to meet his budget forecasts.",
         "key_figures": [],
         "fact_status": "Reported development",
         "relevant_mechanisms": [],
         "summarized_by": "extractive"
       },
       {
-        "article_id": "971a6e12b9ec5c05a4e4",
-        "title": "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Trade Flat Amid Mixed Global Cues",
-        "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-22-december-oil-price-12496893#publisher=newsstand",
-        "source_id": "ndtv_top_stories",
-        "source_name": "NDTV – Top Stories",
-        "source_type": "open_rss",
-        "reliability": "Tier 2 (Indian Media, Free)",
-        "reliability_score": 4,
-        "published_at": "2026-12-22 09:16 IST",
-        "published_ts": 1797911199.0,
-        "raw_snippet": "Stock Market, Sensex, Share Market, Nifty LIVE Updates: Brent Crude Steady Near $82 As Middle East Ship Attacks, Trump-Eisenkot Meeting In Focus.",
-        "default_category": "business_economy",
-        "category": "business_economy",
-        "is_regulatory_order": false,
-        "priority_score": 15.84,
-        "tags": [],
-        "summary_bullets": [
-          "Stock Market, Sensex, Share Market, Nifty LIVE Updates: Brent Crude Steady Near $82 As Middle East Ship Attacks, Trump-Eisenkot Meeting In Focus."
-        ],
-        "background_context": "Published by NDTV – Top Stories (Tier 2 (Indian Media, Free)) on 2026-12-22 09:16 IST. Full details are available in the linked original report.",
-        "key_figures": [
-          "$82"
-        ],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "71032d47ec103acb1719",
-        "title": "Rupee falls 14 paise to 92.54 against U.S. dollar",
-        "url": "https://www.thehindu.com/business/markets/rupee-falls-14-paise-to-9254-against-us-dollar/article71843819.ece",
-        "source_id": "the_hindu_business",
-        "source_name": "The Hindu – Business",
-        "source_type": "open_rss",
-        "reliability": "Tier 1 (National Daily, Free RSS)",
-        "reliability_score": 5,
-        "published_at": "2026-12-22 09:52 IST",
-        "published_ts": 1797913346.0,
-        "raw_snippet": "Forex traders said with the dollar index holding near 106 level, just below its 21-month high and elevated crude oil prices near $90 per barrel, further dented investor sentiment",
-        "default_category": "business_economy",
-        "category": "business_economy",
-        "is_regulatory_order": false,
-        "priority_score": 13.02,
-        "tags": [],
-        "summary_bullets": [
-          "Forex traders said with the dollar index holding near 106 level, just below its 21-month high and elevated crude oil prices near $90 per barrel, further dented investor sentiment"
-        ],
-        "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2026-12-22 09:52 IST. Full details are available in the linked original report.",
-        "key_figures": [
-          "$90"
-        ],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "783a9848d0c3266215f3",
-        "title": "Big Oil Resists Spending Spree Despite Record 2026 Windfall",
-        "url": "https://oilprice.com/Energy/Crude-Oil/Big-Oil-Resists-Spending-Spree-Despite-Record-2026-Windfall.html",
-        "source_id": "oilprice_main",
-        "source_name": "OilPrice.com – Global Energy Markets",
-        "source_type": "open_rss",
-        "reliability": "Tier 2 (International Specialist, Free)",
-        "reliability_score": 4,
-        "published_at": "2026-12-22 02:30 IST",
-        "published_ts": 1797886800.0,
-        "raw_snippet": "The biggest international oil companies remain cautious about splurging the billions of dollars of extra cash they have amassed in 2026, one of the most turbulent years for global oil markets ever. ExxonMobil, Chevron, BP, Shell, and TotalEnergies have recently signaled no to little increase in 2027 budgets and careful consideration of every new investment going forward. The five majors will continue to prioritize debt reduction and shareholder payouts, even if they are expected to double last year’s combined profits to $178.5 billion in…",
-        "default_category": "power_energy",
-        "category": "business_economy",
-        "is_regulatory_order": false,
-        "priority_score": 12.71,
-        "tags": [],
-        "summary_bullets": [
-          "The biggest international oil companies remain cautious about splurging the billions of dollars of extra cash they have amassed in 2026, one of the most turbulent years for global oil markets ever.",
-          "ExxonMobil, Chevron, BP, Shell, and TotalEnergies have recently signaled no to little increase in 2027 budgets and careful consideration of every new investment going forward.",
-          "The five majors will continue to prioritize debt reduction and shareholder payouts, even if they are expected to double last year’s combined profits to $178.5 billion in…"
-        ],
-        "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-22 02:30 IST. The biggest international oil companies remain cautious about splurging the billions of dollars of extra cash they have amassed in 2026, one of the most turbulent years for global oil markets ever. ExxonMobil, Chevron, BP, Shell, and TotalEnergies have recently signaled no to little increase in 2027 budgets and careful consideration of every new investment going forward. The five majors will continue to prioritize debt reduction and shareholder payouts, even if they are expected to double last year’s combined profits to $178.5 billion in…",
-        "key_figures": [
-          "$178.5 billion"
-        ],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "d64f3eb32b5a13daedd8",
-        "title": "Parliament Winter Session LIVE: Lok Sabha to take up Corporate Laws Bill; Goyal to make statement on trade agreements",
-        "url": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece",
+        "article_id": "c5a74b0e16d3cff1974d",
+        "title": "Beyond the bottom line: How Ind AS 118 seeks to end corporate earnings ambiguity",
+        "url": "https://www.thehindu.com/business/companies-with-comparable-businesses-could-report-divergent-operating-profits-by-classifying-expenses-differently-or-excluding-costs-through-management-adjusted-performance-measures-this-complicates-i/article71844155.ece",
         "source_id": "the_hindu_national",
         "source_name": "The Hindu – National",
         "source_type": "open_rss",
         "reliability": "Tier 1 (National Daily, Free RSS)",
         "reliability_score": 5,
-        "published_at": "2026-12-22 09:25 IST",
-        "published_ts": 1797911706.0,
-        "raw_snippet": "The Opposition MPs resorted to loud protests, demanding a discussion on notices submitted by them over issues such as the rights of the Scheduled Tribes communities in light of the recent protests in Chhattisgarh",
+        "published_at": "2026-12-22 13:32 IST",
+        "published_ts": 1797926576.0,
+        "raw_snippet": "Companies with comparable businesses could report divergent operating profits by classifying expenses differently or excluding costs through management-adjusted performance measures; this complicates investors’ efforts to distinguish genuine operational strength from accounting presentation",
         "default_category": "business_economy",
         "category": "business_economy",
         "is_regulatory_order": false,
-        "priority_score": 12.32,
+        "priority_score": 15.12,
         "tags": [],
         "summary_bullets": [
-          "The Opposition MPs resorted to loud protests, demanding a discussion on notices submitted by them over issues such as the rights of the Scheduled Tribes communities in light of the recent protests in Chhattisgarh"
+          "Companies with comparable businesses could report divergent operating profits by classifying expenses differently or excluding costs through management-adjusted performance measures; this complicates investors’ efforts to distinguish genuine operational strength from accounting presentation"
         ],
-        "background_context": "Published by The Hindu – National (Tier 1 (National Daily, Free RSS)) on 2026-12-22 09:25 IST. Full details are available in the linked original report.",
+        "background_context": "Published by The Hindu – National (Tier 1 (National Daily, Free RSS)) on 2026-12-22 13:32 IST. Full details are available in the linked original report.",
         "key_figures": [],
         "fact_status": "Reported development",
         "relevant_mechanisms": [],
         "summarized_by": "extractive"
       },
       {
-        "article_id": "f2629b19bd0c7a3841c5",
-        "title": "New rules for SMS notifications for small digital transactions, including UPI: Here’s what to know",
-        "url": "https://www.thehindu.com/business/Industry/new-small-digital-transaction-rules-2026-explained-what-do-these-mean/article71841199.ece",
-        "source_id": "the_hindu_business",
-        "source_name": "The Hindu – Business",
+        "article_id": "794d4008d44076f11e0d",
+        "title": "Oswal Cables to launch ₹435-cr IPO on Dec 28; price band fixed at ₹100-106/share",
+        "url": "https://energy.economictimes.indiatimes.com/news/power/oswal-cables-to-launch-435-cr-ipo-on-dec-28-price-band-fixed-at-100-106/share/136940117",
+        "source_id": "et_energyworld_power",
+        "source_name": "ET Energyworld – Power",
         "source_type": "open_rss",
-        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
         "reliability_score": 5,
-        "published_at": "2026-12-22 09:04 IST",
-        "published_ts": 1797910449.0,
-        "raw_snippet": "New digital banking intimation rules will come into place on or after January 1, 2027, according to RBI guidelines.",
+        "published_at": "2026-12-22 10:50 IST",
+        "published_ts": 1797916843.0,
+        "raw_snippet": "The company caters to sectors such as power transmission and distribution, renewable energy, railways and industrial applications, with a presence in over 40 countries.",
+        "default_category": "power_energy",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 13.02,
+        "tags": [],
+        "summary_bullets": [
+          "The company caters to sectors such as power transmission and distribution, renewable energy, railways and industrial applications, with a presence in over 40 countries."
+        ],
+        "background_context": "Published by ET Energyworld – Power (Tier 1 (Indian Specialist, Free)) on 2026-12-22 10:50 IST. Full details are available in the linked original report.",
+        "key_figures": [
+          "₹435",
+          "₹100"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "67fb255a35bc9263aeb5",
+        "title": "India’s first green ammonia plants reach investment stage as fertiliser subsidy bill swells",
+        "url": "https://energy.economictimes.indiatimes.com/news/renewable/indias-first-green-ammonia-plants-reach-investment-stage-as-fertiliser-subsidy-bill-swells/136940447",
+        "source_id": "et_energyworld_renewable",
+        "source_name": "ET Energyworld – Renewable",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-22 11:05 IST",
+        "published_ts": 1797917758.0,
+        "raw_snippet": "A study by Climate Catalyst, which mapped over 100 organisations and consulted 57 stakeholders, identified timely execution of SECI contracts as critical to establishing the commercial and technological viability of green ammonia.",
+        "default_category": "power_energy",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 12.88,
+        "tags": [],
+        "summary_bullets": [
+          "A study by Climate Catalyst, which mapped over 100 organisations and consulted 57 stakeholders, identified timely execution of SECI contracts as critical to establishing the commercial and technological viability of green ammonia."
+        ],
+        "background_context": "Published by ET Energyworld – Renewable (Tier 1 (Indian Specialist, Free)) on 2026-12-22 11:05 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "9952b446c237cd78ed7b",
+        "title": "Akasa Air Eyes 2030 IPO As It Prepares To Take On Aviation Giants",
+        "url": "https://www.ndtv.com/business-news/akasa-air-eyes-2030-ipo-as-it-prepares-to-take-on-aviation-giants-12497679#publisher=newsstand",
+        "source_id": "ndtv_top_stories",
+        "source_name": "NDTV – Top Stories",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (Indian Media, Free)",
+        "reliability_score": 4,
+        "published_at": "2026-12-22 12:04 IST",
+        "published_ts": 1797921280.0,
+        "raw_snippet": "The carrier is evaluating fresh orders for deliveries beyond 2032, when its existing order book is expected to be fulfilled, Chief Executive Officer Vinay Dube said in an interview.",
         "default_category": "business_economy",
         "category": "business_economy",
         "is_regulatory_order": false,
-        "priority_score": 10.95,
+        "priority_score": 11.62,
         "tags": [],
         "summary_bullets": [
-          "New digital banking intimation rules will come into place on or after January 1, 2027, according to RBI guidelines."
+          "The carrier is evaluating fresh orders for deliveries beyond 2032, when its existing order book is expected to be fulfilled, Chief Executive Officer Vinay Dube said in an interview."
         ],
-        "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2026-12-22 09:04 IST. Full details are available in the linked original report.",
+        "background_context": "Published by NDTV – Top Stories (Tier 2 (Indian Media, Free)) on 2026-12-22 12:04 IST. Full details are available in the linked original report.",
         "key_figures": [],
         "fact_status": "Reported development",
         "relevant_mechanisms": [],
@@ -1054,116 +1124,108 @@
     ],
     "international_relations": [
       {
-        "article_id": "aa0500cb6641cae2226c",
-        "title": "Saudi Arabia Overtakes Russia as China’s Top Oil Supplier in November",
-        "url": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Overtakes-Russia-as-Chinas-Top-Oil-Supplier-in-November.html",
-        "source_id": "oilprice_main",
-        "source_name": "OilPrice.com – Global Energy Markets",
+        "article_id": "f480c1b5b11753c8e8d9",
+        "title": "Supreme Court gets two new judges, reaches full sanctioned strength of 38",
+        "url": "https://www.thehindu.com/news/national/supreme-court-gets-two-new-judges-reaches-full-sanctioned-strength-of-38/article71844051.ece",
+        "source_id": "the_hindu_national",
+        "source_name": "The Hindu – National",
         "source_type": "open_rss",
-        "reliability": "Tier 2 (International Specialist, Free)",
-        "reliability_score": 4,
-        "published_at": "2026-12-22 04:30 IST",
-        "published_ts": 1797894000.0,
-        "raw_snippet": "China’s crude oil imports from the Middle East are rebounding, and purchases from Russia and Iran dipped, supporting reports of recovering crude flows out of the Persian Gulf. China is replenishing its oil inventories right now, but demand is soon about to peak. According to customs data released Sunday, China imported some 2.93 million barrels daily of Saudi crude last month. This was a 60% annual increase and a monthly increase of 53%. At 12.04 million tons, the Saudi total for November compared with 9.76 million tons of Russian crude…",
-        "default_category": "power_energy",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability_score": 5,
+        "published_at": "2026-12-22 14:03 IST",
+        "published_ts": 1797928389.0,
+        "raw_snippet": "Justices Ashwani Kumar Mishra and K.M. Nataraj take oath; both are in line to become Chief Justices of India",
+        "default_category": "business_economy",
         "category": "international_relations",
         "is_regulatory_order": false,
-        "priority_score": 17.88,
+        "priority_score": 12.8,
         "tags": [],
         "summary_bullets": [
-          "China’s crude oil imports from the Middle East are rebounding, and purchases from Russia and Iran dipped, supporting reports of recovering crude flows out of the Persian Gulf.",
-          "China is replenishing its oil inventories right now, but demand is soon about to peak.",
-          "According to customs data released Sunday, China imported some 2.93 million barrels daily of Saudi crude last month.",
-          "This was a 60% annual increase and a monthly increase of 53%.",
-          "At 12.04 million tons, the Saudi total for November compared with 9.76 million tons of Russian crude…"
+          "Justices Ashwani Kumar Mishra and K.M.",
+          "Nataraj take oath; both are in line to become Chief Justices of India"
         ],
-        "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-22 04:30 IST. China’s crude oil imports from the Middle East are rebounding, and purchases from Russia and Iran dipped, supporting reports of recovering crude flows out of the Persian Gulf. China is replenishing its oil inventories right now, but demand is soon about to peak. According to customs data released Sunday, China imported some 2.93 million barrels daily of Saudi crude last month.",
+        "background_context": "Published by The Hindu – National (Tier 1 (National Daily, Free RSS)) on 2026-12-22 14:03 IST. Justices Ashwani Kumar Mishra and K.M. Nataraj take oath; both are in line to become Chief Justices of India",
         "key_figures": [],
         "fact_status": "Reported development",
         "relevant_mechanisms": [],
         "summarized_by": "extractive"
       },
       {
-        "article_id": "eaeb550edc459e028a47",
-        "title": "Ukraine Hits Crimea Bridge as Russia Pounds Power Grid Ahead of Holiday Truce",
-        "url": "https://oilprice.com/Geopolitics/Europe/Ukraine-Hits-Crimea-Bridge-as-Russia-Pounds-Power-Grid-Ahead-of-Holiday-Truce.html",
-        "source_id": "oilprice_main",
-        "source_name": "OilPrice.com – Global Energy Markets",
-        "source_type": "open_rss",
-        "reliability": "Tier 2 (International Specialist, Free)",
-        "reliability_score": 4,
-        "published_at": "2026-12-21 20:30 IST",
-        "published_ts": 1797865200.0,
-        "raw_snippet": "Rail traffic was temporarily suspended following an overnight attack on the key bridge linking the occupied Crimean Peninsula to Russia, as Ukrainian President Volodymyr Zelenskyy said Russian air strikes killed at least four people and injured 65 others in the past 24 hours. According to Sergei Aksyonov, the Russia-appointed administrator of annexed Crimea, 200 drones and missiles were fired at the Crimea Bridge over the Kerch Strait, which was already damaged from repeated strikes by Ukrainian forces in recent weeks. Road traffic across the Crimea…",
-        "default_category": "power_energy",
-        "category": "international_relations",
-        "is_regulatory_order": false,
-        "priority_score": 16.28,
-        "tags": [],
-        "summary_bullets": [
-          "Rail traffic was temporarily suspended following an overnight attack on the key bridge linking the occupied Crimean Peninsula to Russia, as Ukrainian President Volodymyr Zelenskyy said Russian air strikes killed at least four people and injured 65 others in the past 24 hours.",
-          "According to Sergei Aksyonov, the Russia-appointed administrator of annexed Crimea, 200 drones and missiles were fired at the Crimea Bridge over the Kerch Strait, which was already damaged from repeated strikes by Ukrainian forces in recent weeks.",
-          "Road traffic across the Crimea…"
-        ],
-        "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-21 20:30 IST. Rail traffic was temporarily suspended following an overnight attack on the key bridge linking the occupied Crimean Peninsula to Russia, as Ukrainian President Volodymyr Zelenskyy said Russian air strikes killed at least four people and injured 65 others in the past 24 hours. According to Sergei Aksyonov, the Russia-appointed administrator of annexed Crimea, 200 drones and missiles were fired at the Crimea Bridge over the Kerch Strait, which was already damaged from repeated strikes by Ukrainian forces in recent weeks. Road traffic across the Crimea…",
-        "key_figures": [],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "dfa28e59d639ccb87d44",
-        "title": "The $500 Billion U.S.-India Deal Targeting China’s Rare Earth Dominance",
-        "url": "https://oilprice.com/Geopolitics/Asia/The-500-Billion-US-India-Deal-Targeting-Chinas-Rare-Earth-Dominance.html",
-        "source_id": "oilprice_main",
-        "source_name": "OilPrice.com – Global Energy Markets",
-        "source_type": "open_rss",
-        "reliability": "Tier 2 (International Specialist, Free)",
-        "reliability_score": 4,
-        "published_at": "2026-12-21 21:30 IST",
-        "published_ts": 1797868800.0,
-        "raw_snippet": "From the 15 June 2020 military clash between India and China in the disputed territory of the Galwan Valley in the Himalayas to today, Washington has sought to cement New Delhi into the Western sphere of influence. The objective remains establishing India as the economic, political, and military regional counterbalance to China in Asia Pacific. At the same time, the strategy to achieve this has the corollary effect of boosting the U.S.’s cornerstone foreign policy initiative -- the Abraham Accords programme between Arab states and Israel,…",
-        "default_category": "power_energy",
-        "category": "international_relations",
-        "is_regulatory_order": false,
-        "priority_score": 14.81,
-        "tags": [],
-        "summary_bullets": [
-          "From the 15 June 2020 military clash between India and China in the disputed territory of the Galwan Valley in the Himalayas to today, Washington has sought to cement New Delhi into the Western sphere of influence.",
-          "The objective remains establishing India as the economic, political, and military regional counterbalance to China in Asia Pacific.",
-          "At the same time, the strategy to achieve this has the corollary effect of boosting the U.S.’s cornerstone foreign policy initiative -- the Abraham Accords programme between Arab states and Israel,…"
-        ],
-        "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-21 21:30 IST. From the 15 June 2020 military clash between India and China in the disputed territory of the Galwan Valley in the Himalayas to today, Washington has sought to cement New Delhi into the Western sphere of influence. The objective remains establishing India as the economic, political, and military regional counterbalance to China in Asia Pacific. At the same time, the strategy to achieve this has the corollary effect of boosting the U.S.’s cornerstone foreign policy initiative -- the Abraham Accords programme between Arab states and Israel,…",
-        "key_figures": [
-          "$500 Billion"
-        ],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "850943482cae7b628873",
-        "title": "Tussle for UNSG take a new turn with interim chief, experts blame U.S., Russia for logjam | Analysis",
-        "url": "https://www.thehindu.com/news/international/tussle-for-unsg-take-a-new-turn-with-interim-chief-experts-blame-us-russia-for-logjam-analysis/article71841625.ece",
+        "article_id": "373c90b97d3cf8e9e508",
+        "title": "Sheikh Hasina announces possible return to Bangladesh between Dec. 25 and 27",
+        "url": "https://www.thehindu.com/news/international/former-bangladesh-sheikh-hasina-return-updates/article71843878.ece",
         "source_id": "the_hindu_international",
         "source_name": "The Hindu – International",
         "source_type": "open_rss",
         "reliability": "Tier 1 (National Daily, Free RSS)",
         "reliability_score": 5,
-        "published_at": "2026-12-22 01:23 IST",
-        "published_ts": 1797882825.0,
-        "raw_snippet": "New Delhi, which is running for an elected, non-permanent two-year term in June 2027, is watching the developments closely, officials said, but the Ministry of External Affairs has made no comment",
+        "published_at": "2026-12-22 10:41 IST",
+        "published_ts": 1797916301.0,
+        "raw_snippet": "Sheikh Hasina's announcement was heard in a video shared by the party in the same post. Her voice could be heard addressing a gathering, while supporters stood with party banners and raised slogans",
         "default_category": "international_relations",
         "category": "international_relations",
         "is_regulatory_order": false,
-        "priority_score": 13.2,
+        "priority_score": 12.78,
         "tags": [],
         "summary_bullets": [
-          "New Delhi, which is running for an elected, non-permanent two-year term in June 2027, is watching the developments closely, officials said, but the Ministry of External Affairs has made no comment"
+          "Sheikh Hasina's announcement was heard in a video shared by the party in the same post.",
+          "Her voice could be heard addressing a gathering, while supporters stood with party banners and raised slogans"
         ],
-        "background_context": "Published by The Hindu – International (Tier 1 (National Daily, Free RSS)) on 2026-12-22 01:23 IST. Full details are available in the linked original report.",
+        "background_context": "Published by The Hindu – International (Tier 1 (National Daily, Free RSS)) on 2026-12-22 10:41 IST. Sheikh Hasina's announcement was heard in a video shared by the party in the same post. Her voice could be heard addressing a gathering, while supporters stood with party banners and raised slogans",
         "key_figures": [],
-        "fact_status": "Analysis / opinion",
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "d19b4579dd7ff1bc6e87",
+        "title": "U.S. lawmakers pass chip export restrictions aimed at China",
+        "url": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
+        "source_id": "the_hindu_international",
+        "source_name": "The Hindu – International",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability_score": 5,
+        "published_at": "2026-12-22 12:45 IST",
+        "published_ts": 1797923753.0,
+        "raw_snippet": "The export controls come in the wake of a scandal at artificial intelligence giant Nvidia after its CEO, Jensen Huang, had an affair with a woman accused of being a Chinese spy who circumvented existing export bans",
+        "default_category": "international_relations",
+        "category": "international_relations",
+        "is_regulatory_order": false,
+        "priority_score": 12.64,
+        "tags": [],
+        "summary_bullets": [
+          "The export controls come in the wake of a scandal at artificial intelligence giant Nvidia after its CEO, Jensen Huang, had an affair with a woman accused of being a Chinese spy who circumvented existing export bans"
+        ],
+        "background_context": "Published by The Hindu – International (Tier 1 (National Daily, Free RSS)) on 2026-12-22 12:45 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "59d5082e76244052c846",
+        "title": "The German government risks losing the public on foreign policy",
+        "url": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
+        "source_id": "aljazeera_english",
+        "source_name": "Al Jazeera English",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (International, No Paywall)",
+        "reliability_score": 4,
+        "published_at": "2026-12-22 13:48 IST",
+        "published_ts": 1797927509.0,
+        "raw_snippet": "The political centre has lost the language of peace to the fringes on the right and left.",
+        "default_category": "international_relations",
+        "category": "international_relations",
+        "is_regulatory_order": false,
+        "priority_score": 11.96,
+        "tags": [],
+        "summary_bullets": [
+          "The political centre has lost the language of peace to the fringes on the right and left."
+        ],
+        "background_context": "Published by Al Jazeera English (Tier 2 (International, No Paywall)) on 2026-12-22 13:48 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
         "relevant_mechanisms": [],
         "summarized_by": "extractive"
       }
@@ -1171,46 +1233,53 @@
   },
   "what_to_watch": [
     {
-      "title": "Delhi Regulator Clears Bidding for 65 MW/130 MWh Battery Storage Projects",
+      "title": "India’s power sector steps into self-reliance and systemic maturity",
+      "source": "PV Magazine India",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://www.pv-magazine-india.com/2026/12/22/indias-power-sector-steps-into-self-reliance-and-systemic-maturity/"
+    },
+    {
+      "title": "Intertek CEA sees 64% chance of US Section 232 curbs on battery imports",
+      "source": "PV Magazine India",
+      "category": "power_energy",
+      "reason": "Regulatory / policy item noted in D or D-1 news.",
+      "url": "https://www.pv-magazine-india.com/2026/12/22/intertek-cea-sees-64-chance-of-us-section-232-curbs-on-battery-imports/"
+    },
+    {
+      "title": "Five Lowest Renewable Plus Storage Auction Tariffs in India in 2026 (Infographics)",
       "source": "Mercom India",
       "category": "power_energy",
       "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
-      "url": "https://www.mercomindia.com/delhi-regulator-clears-bidding-for-65-mw-130-mwh-battery-storage-projects"
+      "url": "https://www.mercomindia.com/five-lowest-renewable-plus-storage-auction-tariffs-in-india-in-2026-infographics"
     },
     {
-      "title": "NVVN Invites Bids to Set Up Solar Project in Uttar Pradesh",
+      "title": "CMPDI Floats EPC Tender for Solar Projects in Odisha",
       "source": "Mercom India",
       "category": "power_energy",
       "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
-      "url": "https://www.mercomindia.com/nvvn-invites-bids-to-set-up-solar-project-in-uttar-pradesh"
+      "url": "https://www.mercomindia.com/cmpdi-floats-epc-tender-for-solar-projects-in-odisha"
     },
     {
-      "title": "CPWD Floats Tender for Rooftop Solar Project in New Delhi",
+      "title": "Pace Digitek Limited commissions 1.37 GWh BESS for MSEDCL",
+      "source": "Multibagg AI (via India Power & Energy Headlines)",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVXUtdDRVcEN3bTg0OVZiVnVmYmppUUNRcEFuMzY1QkdMQzdROVVjQldLUzl6cVVESndTalRoZTBUendkQmJLWnRDb0NHbldhYXFuZUFOVFB6TVdoQlFFMW1lb3VNYWNfc1drdC1YMVVZMnRBT2tyb3Rpc3YyVEV5Q2ZxTURBSG11d2xNckJyc2ljeFhLSURF?oc=5"
+    },
+    {
+      "title": "NLC India floats 550 MWh BESS EPC tender in Gujarat",
+      "source": "Renewable Watch (via India Power & Energy Headlines)",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUFM1blUwOVNfT1V3V0NZS3ZVR3hHT1NwdUtCWEllNzZHWThRaXN5cUI3WEVGanBXQ1BYNU9JSnZia1hzeHhidDM3bi1aYXNTWHg5VEllT3NDSzh3VW1aSTB1RjhCZ1F1UVh3Zm9iQXVHdWZoMFVPdlpOcnNKeUFBSzN5dHRLTE5BU0NKSFdDSUpjSUZEQlE?oc=5"
+    },
+    {
+      "title": "Madhya Pradesh Power Generator Tenders Floating Solar Project",
       "source": "Mercom India",
       "category": "power_energy",
       "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
-      "url": "https://www.mercomindia.com/cpwd-floats-tender-for-rooftop-solar-project-in-new-delhi"
-    },
-    {
-      "title": "LevelTen Energy Floats 500 MW Wind And Solar Tender In India For Global Hyperscaler",
-      "source": "Saur Energy (via India Power & Energy Headlines)",
-      "category": "power_energy",
-      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbHI2OEJSdVpYbWJPeWxwWkRVVnREaWFyaFF4V2NKNURnemVXUVktRUFRdExPdV8wZ0pXa3dOcmRWN2Z5cF9yendYRFRUMFd0R3JPbklVZk1vNkNZeXU4aE5qb2hJQXFBeXlleUpBWHViM1p0TnF3Z3dvOTRaVFJzQUFObUJYQTZhd2xIRWFidV92S0xUQ1dhSnhuOGRoZHJNWGxwNnB6Z19EMXhGMVlLTEV0VGZscG94V1QxbXJ4ZGdrcWVXNEg4bExidlBLZkozMkxr?oc=5"
-    },
-    {
-      "title": "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Trade Flat Amid Mixed Global Cues",
-      "source": "NDTV – Top Stories",
-      "category": "business_economy",
-      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
-      "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-22-december-oil-price-12496893#publisher=newsstand"
-    },
-    {
-      "title": "Parliament Winter Session LIVE: Lok Sabha to take up Corporate Laws Bill; Goyal to make statement on trade agreements",
-      "source": "The Hindu – National",
-      "category": "business_economy",
-      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
-      "url": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece"
+      "url": "https://www.mercomindia.com/madhya-pradesh-power-generator-tenders-floating-solar-project"
     }
   ],
   "source_statuses": [
@@ -1230,8 +1299,8 @@
       "reliability": "Tier 1 (Indian Specialist, Free)",
       "status": "ok",
       "fetched_entries": 20,
-      "kept_entries": 8,
-      "dropped_old": 12,
+      "kept_entries": 13,
+      "dropped_old": 7,
       "error": null
     },
     {
@@ -1240,8 +1309,8 @@
       "reliability": "Tier 1 (Indian Specialist, Free)",
       "status": "ok",
       "fetched_entries": 20,
-      "kept_entries": 1,
-      "dropped_old": 19,
+      "kept_entries": 4,
+      "dropped_old": 16,
       "error": null
     },
     {
@@ -1250,8 +1319,8 @@
       "reliability": "Tier 2 (Indian Specialist, Free)",
       "status": "ok",
       "fetched_entries": 20,
-      "kept_entries": 4,
-      "dropped_old": 16,
+      "kept_entries": 9,
+      "dropped_old": 11,
       "error": null
     },
     {
@@ -1260,8 +1329,8 @@
       "reliability": "Tier 2 (Indian Specialist, Free)",
       "status": "ok",
       "fetched_entries": 20,
-      "kept_entries": 2,
-      "dropped_old": 18,
+      "kept_entries": 4,
+      "dropped_old": 16,
       "error": null
     },
     {
@@ -1280,8 +1349,8 @@
       "reliability": "Tier 1 (Indian Specialist, Free)",
       "status": "ok",
       "fetched_entries": 10,
-      "kept_entries": 8,
-      "dropped_old": 2,
+      "kept_entries": 10,
+      "dropped_old": 0,
       "error": null
     },
     {
@@ -1340,8 +1409,8 @@
       "reliability": "Tier 1 (National Daily, Free RSS)",
       "status": "ok",
       "fetched_entries": 60,
-      "kept_entries": 21,
-      "dropped_old": 39,
+      "kept_entries": 23,
+      "dropped_old": 37,
       "error": null
     },
     {
@@ -1380,8 +1449,8 @@
       "reliability": "Tier 1 (National Daily, Free RSS)",
       "status": "ok",
       "fetched_entries": 60,
-      "kept_entries": 31,
-      "dropped_old": 29,
+      "kept_entries": 35,
+      "dropped_old": 21,
       "error": null
     },
     {
@@ -1390,8 +1459,8 @@
       "reliability": "Tier 1 (International, No Paywall)",
       "status": "ok",
       "fetched_entries": 45,
-      "kept_entries": 31,
-      "dropped_old": 14,
+      "kept_entries": 33,
+      "dropped_old": 12,
       "error": null
     },
     {
@@ -1399,9 +1468,9 @@
       "source_name": "BBC News – World",
       "reliability": "Tier 1 (Public Broadcaster, Free)",
       "status": "ok",
-      "fetched_entries": 37,
-      "kept_entries": 32,
-      "dropped_old": 5,
+      "fetched_entries": 28,
+      "kept_entries": 25,
+      "dropped_old": 3,
       "error": null
     },
     {
