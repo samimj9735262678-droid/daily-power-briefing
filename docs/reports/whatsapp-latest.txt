@@ -1,23 +1,23 @@
-*Daily Power & Energy Briefing — 2026-12-22*
-D / D-1 Only | 29 stories (~10/12 pages)
-Mix: Power & Energy 20 | Business 5 | IR 4
+*Daily Power & Energy Briefing — 2026-12-23*
+D / D-1 Only | 23 stories (~11/12 pages)
+Mix: Power & Energy 16 | Business 4 | IR 3
 
 *Top Headlines:*
-1. India’s power sector steps into self-reliance and systemic maturity [900 GW, 180 GW]
-   https://www.pv-magazine-india.com/2026/12/22/indias-power-sector-steps-into-self-reliance-and-systemic-maturity/
-2. Intertek CEA sees 64% chance of US Section 232 curbs on battery imports [$95, $180]
-   https://www.pv-magazine-india.com/2026/12/22/intertek-cea-sees-64-chance-of-us-section-232-curbs-on-battery-imports/
-3. DVC explores nuclear power generation, plans renewable energy subsidiary
-   https://energy.economictimes.indiatimes.com/news/power/dvc-explores-nuclear-power-generation-plans-renewable-energy-subsidiary/136940257
-4. What if we store water, cold and heat instead of electricity? [13.9 MW, 42 MWh]
-   https://www.pv-magazine-india.com/2026/12/22/what-if-we-store-water-cold-and-heat-instead-of-electricity/
-5. Five Lowest Renewable Plus Storage Auction Tariffs in India in 2026 (Infographics)
-   https://www.mercomindia.com/five-lowest-renewable-plus-storage-auction-tariffs-in-india-in-2026-infographics
-6. Oil Prices Slip as Saudi Crude Exports Hit an Eight-Month High [$90.39, $81.43]
-   https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Saudi-Crude-Exports-Hit-an-Eight-Month-High.html
-7. UK borrows less than expected in November as debt interest rates fall
-   https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons
-8. Beyond the bottom line: How Ind AS 118 seeks to end corporate earnings ambiguity
-   https://www.thehindu.com/business/companies-with-comparable-businesses-could-report-divergent-operating-profits-by-classifying-expenses-differently-or-excluding-costs-through-management-adjusted-performance-measures-this-complicates-i/article71844155.ece
+1. Most of India’s standalone battery energy storage projects awarded in 2024 and 2025 face financial viability risks: IEEFA [$5,203, $1,604]
+   https://www.pv-magazine-india.com/2026/12/23/india-standalone-bess-projects-financial-viability-risks/
+2. Coal India Floats Tender for Battery Storage Projects in Odisha
+   https://www.mercomindia.com/coal-india-floats-tender-for-battery-storage-projects-in-odisha
+3. Pace Digitek commissions 1.37 GWh of BESS capacity under MSEDCL project [1.37 GWh, 1 GWh]
+   https://www.pv-magazine-india.com/2026/12/22/pace-digitek-1-37-gwh-bess-msedcl-project/
+4. NGE Green Energy commissions 75 MW of C&I solar projects in Tamil Nadu [75 MW, 40 MW]
+   https://www.pv-magazine-india.com/2026/12/23/nge-green-energy-75-mw-solar-projects-tamil-nadu/
+5. India could rank second globally in pumped storage capacity after China post-2032: Additional Secretary, Ministry of Power
+   https://energy.economictimes.indiatimes.com/news/power/india-could-rank-second-globally-in-pumped-storage-capacity-after-china-post-2032-additional-secretary-ministry-of-power/136946546
+6. AI data centers to drive new global storage demand in 2035 [315 GWh, 1,500 GWh]
+   https://www.pv-magazine-india.com/2026/12/22/ai-data-centers-to-drive-new-global-storage-demand-in-2035/
+7. Russian attacks on Ukraine kill at least 10 people before Christmas truce
+   https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit
+8. Could Russia-Ukraine Christmas truce lead to a longer ceasefire?
+   https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf
 
-*Full Printable Report:* https://samimj9735262678-droid.github.io/daily-power-briefing/reports/2026-12-22.html
+*Full Printable Report:* https://samimj9735262678-droid.github.io/daily-power-briefing/reports/2026-12-23.html

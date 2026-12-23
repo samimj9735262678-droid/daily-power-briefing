@@ -1,0 +1,1372 @@
+{
+  "date": "2026-12-23",
+  "generated_at_ist": "2026-12-23 14:42 IST",
+  "window_policy": "D / D-1 only (IST)",
+  "total_words": 3802,
+  "reading_time_minutes": 21,
+  "estimated_pages": 11,
+  "target_pages": 10,
+  "max_printable_pages": 12,
+  "counts": {
+    "total_curated": 23,
+    "power_energy": 16,
+    "regulatory_orders": 0,
+    "business_economy": 4,
+    "international_relations": 3,
+    "total_fetched": 362,
+    "duplicates_removed": 73,
+    "sources_ok": 21,
+    "sources_total": 22
+  },
+  "ai_meta": {
+    "mode": "extractive_fallback",
+    "model": null,
+    "requests_made_this_run": 0,
+    "daily_requests_total": 0,
+    "daily_requests_limit": 20,
+    "articles_ai_summarized": 0,
+    "articles_cached": 0,
+    "articles_extractive": 23,
+    "circuit_breaker_triggered": false,
+    "notice": "No GEMINI_API_KEY configured; used zero-cost extractive summaries."
+  },
+  "executive_brief": [
+    {
+      "article_id": "d3bce785d6b63f59c22e",
+      "title": "Most of India’s standalone battery energy storage projects awarded in 2024 and 2025 face financial viability risks: IEEFA",
+      "url": "https://www.pv-magazine-india.com/2026/12/23/india-standalone-bess-projects-financial-viability-risks/",
+      "source_id": "pv_magazine_india",
+      "source_name": "PV Magazine India",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "reliability_score": 5,
+      "published_at": "2026-12-23 13:01 IST",
+      "published_ts": 1798011118.0,
+      "raw_snippet": "Bid tariffs for standalone battery energy storage systems (BESS) in India have fallen faster than project costs, raising concerns about the financial viability of projects awarded in 2024 and 2025, according to a new report by the Institute for Energy Economics and Financial Analysis (IEEFA). Tariffs dropped by more than 60% in about two years, from INR 4.80 lakh/megawatt/month ($5,203/MW/month) in September 2023 to INR 1.48–1.85 lakh/MW/month ($1,604–2,005/MW/month) by late 2025. India’s battery storage sector is expanding rapidly, with the National Electricity Plan projecting a need for 236.22 GWh of battery storage by 2031-2032 to support the growing share of renewable energy generation. Accordingly, auctions to procure BESS capacity for co-located/hybrid or standalone projects have increased sharply in recent years. IEEFA tracked 71 standalone BESS tenders issued between September 2023 and February 2026, totalling approximately 62 GWh, reviewed contractual terms across 13 tenders, and assessed the financial viability of 20 comparable build-own-operate and build-own-operate-transfer (BOO/BOOT) projects. It also modelled financial returns for three projects representing high, median, and low bid prices. The analysis uses the 250MW/500 megawatt-hour (MWh) Rajasthan Rajya Vidyut Utpadan Nigam Limited (RVUNL) project, won by JSW Energy at INR 2.24 lakh/MW/month ($2,428/MW/month) in January 2025, as its median case. The high-tariff case is IndiGrid’s 20 MW/40 MWh BSES Rajdhani project, with a winning tariff of INR 4.80 lakh/MW/month ($5,203/MW/month). The selected low-tariff case is Power Grid Corp. of India’s 150 MW/300 MWh APTRANSCO Phase II project, with a winning tariff of INR 1.64 lakh/MW/month ($1,778/MW/month). Standalone BESS infrastructure developers typically require an equity internal rate of return (IRR) of 12%, which would necessitate a tariff of around INR 3.14 lakh/MW/month, according to IEEFA. Of the 20 projects assessed, 16 (80%) had bid tariffs below INR 2.67 lakh/MW/month— the modelled break-even tariff at which the equity IRR falls to zero. A bid below this benchmark raises concerns about whether a project will reach commissioning or, if commissioned, remain financially sustainable over the long term. It does not establish that an individual project is unviable. The 16 projects accounted for 22.47 GWh of the 25.01 GWh assessed, or nearly 90% of the capacity in the sample. “India’s battery storage auction design has prioritised capacity allocation and tariff reduction over ensuring projects can secure financing. Intense competition and lax technical qualification criteria have encouraged aggressive underbidding, pushing tariffs to unrealistic levels, with the lowest around 45% below the modelled threshold for positive equity returns,” says Dhruv Garg, energy finance analyst at IEEFA South Asia . The analysis finds that project returns are most sensitive to bid tariffs, followed by battery costs, debt interest rates, and capital subsidy. In the median project modelled, a 10% reduction in the bid tariff lowers the equity internal rate of return (IRR), a measure of investors’ annualised returns, by 9.93 percentage points....",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 55.95,
+      "tags": [
+        "BESS",
+        "Energy Storage"
+      ],
+      "summary_bullets": [
+        "Bid tariffs for standalone battery energy storage systems (BESS) in India have fallen faster than project costs, raising concerns about the financial viability of projects awarded in 2024 and 2025, according to a new report by the Institute for Energy Economics and Financial Analysis (IEEFA).",
+        "Tariffs dropped by more than 60% in about two years, from INR 4.80 lakh/megawatt/month ($5,203/MW/month) in September 2023 to INR 1.48–1.85 lakh/MW/month ($1,604–2,005/MW/month) by late 2025.",
+        "India’s battery storage sector is expanding rapidly, with the National Electricity Plan projecting a need for 236.22 GWh of battery storage by 2031-2032 to support the growing share of renewable energy generation.",
+        "IEEFA tracked 71 standalone BESS tenders issued between September 2023 and February 2026, totalling approximately 62 GWh, reviewed contractual terms across 13 tenders, and assessed the financial viability of 20 comparable build-own-operate and build-own-operate-transfer (BOO/BOOT) projects.",
+        "The selected low-tariff case is Power Grid Corp. of India’s 150 MW/300 MWh APTRANSCO Phase II project, with a winning tariff of INR 1.64 lakh/MW/month ($1,778/MW/month).",
+        "Standalone BESS infrastructure developers typically require an equity internal rate of return (IRR) of 12%, which would necessitate a tariff of around INR 3.14 lakh/MW/month, according to IEEFA."
+      ],
+      "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-23 13:01 IST. Bid tariffs for standalone battery energy storage systems (BESS) in India have fallen faster than project costs, raising concerns about the financial viability of projects awarded in 2024 and 2025, according to a new report by the Institute for Energy Economics and Financial Analysis (IEEFA). Tariffs dropped by more than 60% in about two years, from INR 4.80 lakh/megawatt/month ($5,203/MW/month) in September 2023 to INR 1.48–1.85 lakh/MW/month ($1,604–2,005/MW/month) by late 2025. India’s battery storage sector is expanding rapidly, with the National Electricity Plan projecting a need for 236.22...",
+      "key_figures": [
+        "$5,203",
+        "$1,604",
+        "236.22 GWh",
+        "2031-2032",
+        "62 GWh",
+        "250MW"
+      ],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "BESS",
+        "Energy Storage"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "06d48f718c3f60d9fb75",
+      "title": "Coal India Floats Tender for Battery Storage Projects in Odisha",
+      "url": "https://www.mercomindia.com/coal-india-floats-tender-for-battery-storage-projects-in-odisha",
+      "source_id": "mercom_india",
+      "source_name": "Mercom India",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "reliability_score": 5,
+      "published_at": "2026-12-23 17:07 IST",
+      "published_ts": 1798025865.0,
+      "raw_snippet": "Coal India, on behalf of its subsidiary Mahanadi Coalfields, has invited bids from engineering, procurement, and construction (EPC) contractors to develop standalone battery energy storage systems (BESS) at four locations in Odisha.",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 46.3,
+      "tags": [
+        "BESS",
+        "Energy Storage"
+      ],
+      "summary_bullets": [
+        "Coal India, on behalf of its subsidiary Mahanadi Coalfields, has invited bids from engineering, procurement, and construction (EPC) contractors to develop standalone battery energy storage systems (BESS) at four locations in Odisha."
+      ],
+      "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-23 17:07 IST. Full details are available in the linked original report.",
+      "key_figures": [],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "BESS",
+        "Energy Storage"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "db1570e1587455460ec3",
+      "title": "Pace Digitek commissions 1.37 GWh of BESS capacity under MSEDCL project",
+      "url": "https://www.pv-magazine-india.com/2026/12/22/pace-digitek-1-37-gwh-bess-msedcl-project/",
+      "source_id": "pv_magazine_india",
+      "source_name": "PV Magazine India",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "reliability_score": 5,
+      "published_at": "2026-12-22 16:32 IST",
+      "published_ts": 1797937329.0,
+      "raw_snippet": "Pace Digitek Ltd has successfully commissioned 1.37 GWh of battery energy storage system (BESS) capacity under its project with Maharashtra State Electricity Distribution Co. Ltd (MSEDCL), marking a key achievement in its energy storage business. The commissioning adds to Maharashtra’s decentralised energy storage capacity, supporting the state’s power distribution network and the integration of renewable energy. CRISIL’s Report on Indian Power Distribution Sector, dated December 1, 2026, identifies MSEDCL as the first power distribution utility in India to achieve 1 GWh of decentralised battery energy storage capacity. “Executing decentralised storage projects at this scale requires strong project management, system integration and on-ground execution capabilities. The experience gained through this project strengthens our ability to deliver complex energy storage solutions and pursue opportunities across India’s evolving BESS market,” said Venugopalrao Maddisetty, Chairman & Managing Director, Pace Digitek Ltd. Pace Digitek has an integrated presence across the BESS value chain, spanning manufacturing, system supply, EPC and long-term operations and maintenance. Its in-house BESS manufacturing capacity of 5 GWh is being expanded to 10 GWh, strengthening its ability to serve the growing demand for energy storage solutions. The company has an executable BESS project portfolio of 7.37 GWh.",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 45.24,
+      "tags": [
+        "BESS",
+        "Energy Storage"
+      ],
+      "summary_bullets": [
+        "Pace Digitek Ltd has successfully commissioned 1.37 GWh of battery energy storage system (BESS) capacity under its project with Maharashtra State Electricity Distribution Co.",
+        "Ltd (MSEDCL), marking a key achievement in its energy storage business.",
+        "The commissioning adds to Maharashtra’s decentralised energy storage capacity, supporting the state’s power distribution network and the integration of renewable energy.",
+        "CRISIL’s Report on Indian Power Distribution Sector, dated December 1, 2026, identifies MSEDCL as the first power distribution utility in India to achieve 1 GWh of decentralised battery energy storage capacity.",
+        "The experience gained through this project strengthens our ability to deliver complex energy storage solutions and pursue opportunities across India’s evolving BESS market,” said Venugopalrao Maddisetty, Chairman & Managing Director, Pace Digitek Ltd.",
+        "Its in-house BESS manufacturing capacity of 5 GWh is being expanded to 10 GWh, strengthening its ability to serve the growing demand for energy storage solutions."
+      ],
+      "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 16:32 IST. Pace Digitek Ltd has successfully commissioned 1.37 GWh of battery energy storage system (BESS) capacity under its project with Maharashtra State Electricity Distribution Co. Ltd (MSEDCL), marking a key achievement in its energy storage business. The commissioning adds to Maharashtra’s decentralised energy storage capacity, supporting the state’s power distribution network and the integration of renewable energy.",
+      "key_figures": [
+        "1.37 GWh",
+        "1 GWh",
+        "5 GWh",
+        "10 GWh",
+        "7.37 GWh"
+      ],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "BESS",
+        "Energy Storage"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "dbdd9d06f7949cb26200",
+      "title": "NGE Green Energy commissions 75 MW of C&I solar projects in Tamil Nadu",
+      "url": "https://www.pv-magazine-india.com/2026/12/23/nge-green-energy-75-mw-solar-projects-tamil-nadu/",
+      "source_id": "pv_magazine_india",
+      "source_name": "PV Magazine India",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "reliability_score": 5,
+      "published_at": "2026-12-23 11:53 IST",
+      "published_ts": 1798007032.0,
+      "raw_snippet": "NGE Green Energy (Natrinai Ventures Limited), a Coimbatore-based solar power company, today announced the commissioning of 75 MW of solar capacity in Tamil Nadu to supply power to eight industrial customers, mainly in textiles and heavy industry. The eight projects, built at a combined cost of about INR 300 crore, are expected to generate 12.8 crore units of electricity a year. All eight customers have signed power purchase agreements, which the company said would also help them meet their renewable purchase obligations where applicable. NGE Green commissioned 40 MW at Dharapuram in Tiruppur district and 35 MW at Athanakottai in Pudukkottai district. Supply to customers began in September 2026 as the plants came on stream in phases, and all eight projects now feed power into the grid through the company’s own 110 kV substations. NGE Green Energy contributed about INR 30 crore of the total investment and handled the engineering, procurement and construction of all eight projects. The company will operate and maintain the plants under long-term contracts. “We aim to manage 500 MW of solar capacity by the end of 2027, nearly 54% more than we do today. As we decide where to invest next, one of the first questions we ask is how soon we can connect to the grid. At Dharapuram and Athanakottai, having our own substations meant we could connect each plant as it was ready. For solar developers in India, a site with a little less sunshine can be a better investment if it means selling power months earlier,” said Ezhil Sudharman, whole-time director and chief executive officer of Natrinai Ventures Ltd. Tamil Nadu’s installed solar capacity overtook wind capacity this year. According to the Ministry of New and Renewable Energy, solar capacity in the state grew 31%, from 11.66 GW in December 2025 to 15.33 GW in November 2026, while wind capacity rose from 12.08 GW to 12.34 GW over the same period. NGE Green Energy now manages 325 MW of solar capacity, up from 250 MW, and aims to expand its portfolio to 500 MW by the end of 2027. Of the 175 MW needed to reach that target, 50 MW is under construction and a further 50 MW is under contract, with work yet to begin. The company’s plans include a 50 MW solar plant that it will own and operate at Tiruchuli in Virudhunagar district. India added a record 38.5 GW of solar capacity in January–September 2026, up 40.3% year on year, according to Mercom India. Demand from commercial and industrial buyers helped lift open-access solar installations by 29 per cent to 8.4 GW. NGE Green Energy (Natrinai Ventures) designs, builds and operates solar power plants and owns four 110 kV substations. Customers and investors own most of the capacity in its portfolio.",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 44.37,
+      "tags": [],
+      "summary_bullets": [
+        "NGE Green Energy (Natrinai Ventures Limited), a Coimbatore-based solar power company, today announced the commissioning of 75 MW of solar capacity in Tamil Nadu to supply power to eight industrial customers, mainly in textiles and heavy industry.",
+        "The eight projects, built at a combined cost of about INR 300 crore, are expected to generate 12.8 crore units of electricity a year.",
+        "NGE Green commissioned 40 MW at Dharapuram in Tiruppur district and 35 MW at Athanakottai in Pudukkottai district.",
+        "“We aim to manage 500 MW of solar capacity by the end of 2027, nearly 54% more than we do today.",
+        "According to the Ministry of New and Renewable Energy, solar capacity in the state grew 31%, from 11.66 GW in December 2025 to 15.33 GW in November 2026, while wind capacity rose from 12.08 GW to 12.34 GW over the same period.",
+        "India added a record 38.5 GW of solar capacity in January–September 2026, up 40.3% year on year, according to Mercom India."
+      ],
+      "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-23 11:53 IST. NGE Green Energy (Natrinai Ventures Limited), a Coimbatore-based solar power company, today announced the commissioning of 75 MW of solar capacity in Tamil Nadu to supply power to eight industrial customers, mainly in textiles and heavy industry. The eight projects, built at a combined cost of about INR 300 crore, are expected to generate 12.8 crore units of electricity a year. NGE Green commissioned 40 MW at Dharapuram in Tiruppur district and 35 MW at Athanakottai in Pudukkottai district.",
+      "key_figures": [
+        "75 MW",
+        "40 MW",
+        "35 MW",
+        "110 kV",
+        "500 MW",
+        "11.66 GW"
+      ],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "2ac1164442034626944c",
+      "title": "India could rank second globally in pumped storage capacity after China post-2032: Additional Secretary, Ministry of Power",
+      "url": "https://energy.economictimes.indiatimes.com/news/power/india-could-rank-second-globally-in-pumped-storage-capacity-after-china-post-2032-additional-secretary-ministry-of-power/136946546",
+      "source_id": "et_energyworld_power",
+      "source_name": "ET Energyworld – Power",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "reliability_score": 5,
+      "published_at": "2026-12-22 15:09 IST",
+      "published_ts": 1797932353.0,
+      "raw_snippet": "He highlighted the need to accelerate project execution, particularly as battery energy storage systems (BESS) offer shorter construction timelines and quicker returns on investment.",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 43.22,
+      "tags": [
+        "BESS",
+        "Energy Storage"
+      ],
+      "summary_bullets": [
+        "He highlighted the need to accelerate project execution, particularly as battery energy storage systems (BESS) offer shorter construction timelines and quicker returns on investment."
+      ],
+      "background_context": "Published by ET Energyworld – Power (Tier 1 (Indian Specialist, Free)) on 2026-12-22 15:09 IST. Full details are available in the linked original report.",
+      "key_figures": [],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "BESS",
+        "Energy Storage"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "dc1806c2190cf81ad6d3",
+      "title": "AI data centers to drive new global storage demand in 2035",
+      "url": "https://www.pv-magazine-india.com/2026/12/22/ai-data-centers-to-drive-new-global-storage-demand-in-2035/",
+      "source_id": "pv_magazine_india",
+      "source_name": "PV Magazine India",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "reliability_score": 5,
+      "published_at": "2026-12-22 15:59 IST",
+      "published_ts": 1797935358.0,
+      "raw_snippet": "Over the past decade, global energy storage demand has largely been driven by the expansion of solar and wind power, with energy storage initially deployed to facilitate grid integration and renewable energy utilization. As AI computing capacity expands rapidly, a new source of demand is emerging: AI data centers. According to the base-case scenario in InfoLink’s 2026 solar PV and energy storage white paper, AI data centers are projected to account for around 5.2% of new global energy storage demand in 2027, up from around 2% in 2025, with the share rising to around 10.5% in 2030 and approximately 24% in 2035. This would make AI data centers one of the energy storage applications expected to see the fastest and most pronounced gains in demand share over the next decade. AI impact Data centers have distinct load profiles compared with those of conventional commercial and industrial (C&I) users: high power density, continuous year-round operation, and more stringent requirements for power supply reliability and low-carbon electricity procurement. Meanwhile, data center development is shifting from individual sites toward regional clusters, with limited grid capacity already posing a major barrier to project deployment in some regions. In this context, the value of energy storage extends beyond electricity price arbitrage to encompass backup power, load smoothing, renewable energy utilization, and the mitigation of grid connection constraints. While solar PV primarily provides additional low-carbon electricity, energy storage can be deployed on the load side, alongside co-located power generation facilities, or on the grid side, more directly addressing data centers’ needs for reliable power supply and flexible power management. Historically, the energy storage market has focused primarily on cost per kWh when evaluating energy storage systems (ESS). For large-scale AI training centers, even brief power outages can result in substantial operational and financial losses. Voltage quality, instantaneous power support, backup power capabilities, and rapid response are becoming more important considerations than battery prices in investment decisions. AI is not only bringing new customers to the energy storage market but also broadening the criteria for evaluating ESS beyond cost per unit of capacity to include power response, power supply reliability, and system availability. Demand mix The growing share of energy storage demand from AI data centers signals a shift in the global energy storage demand mix. The share of storage paired with solar or wind power is expected to decline gradually from around 54% in 2025 to 33.5% in 2035, although absolute demand will continue to grow as renewable energy installations expand. Standalone storage is projected to increase its share from around 33% to 37% in 2030 before stabilizing at around 35%, while the share of behind-the-meter storage is expected to fall to around 6% by 2035. Annual global energy storage additions are forecast to grow from 315 GWh in 2025 to nearly 1,500 GWh in 2035. While the energy storage market is undergoing long-term structural shifts, near-term growth is moderating after a period...",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 41.94,
+      "tags": [
+        "Energy Storage"
+      ],
+      "summary_bullets": [
+        "Over the past decade, global energy storage demand has largely been driven by the expansion of solar and wind power, with energy storage initially deployed to facilitate grid integration and renewable energy utilization.",
+        "According to the base-case scenario in InfoLink’s 2026 solar PV and energy storage white paper, AI data centers are projected to account for around 5.2% of new global energy storage demand in 2027, up from around 2% in 2025, with the share rising to around 10.5% in 2030 and approximately 24% in 2035.",
+        "AI impact Data centers have distinct load profiles compared with those of conventional commercial and industrial (C&I) users: high power density, continuous year-round operation, and more stringent requirements for power supply reliability and low-carbon electricity procurement.",
+        "In this context, the value of energy storage extends beyond electricity price arbitrage to encompass backup power, load smoothing, renewable energy utilization, and the mitigation of grid connection constraints.",
+        "The share of storage paired with solar or wind power is expected to decline gradually from around 54% in 2025 to 33.5% in 2035, although absolute demand will continue to grow as renewable energy installations expand.",
+        "Standalone storage is projected to increase its share from around 33% to 37% in 2030 before stabilizing at around 35%, while the share of behind-the-meter storage is expected to fall to around 6% by 2035."
+      ],
+      "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 15:59 IST. Over the past decade, global energy storage demand has largely been driven by the expansion of solar and wind power, with energy storage initially deployed to facilitate grid integration and renewable energy utilization. According to the base-case scenario in InfoLink’s 2026 solar PV and energy storage white paper, AI data centers are projected to account for around 5.2% of new global energy storage demand in 2027, up from around 2% in 2025, with the share rising to around 10.5% in 2030 and approximately 24% in 2035. AI impact Data centers have distinct load profiles compared with those of...",
+      "key_figures": [
+        "315 GWh",
+        "1,500 GWh"
+      ],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "Energy Storage"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "bbf0c11bfae031491c65",
+      "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "source_id": "guardian_world",
+      "source_name": "The Guardian – World",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (International, No Paywall)",
+      "reliability_score": 5,
+      "published_at": "2026-12-23 13:19 IST",
+      "published_ts": 1798012141.0,
+      "raw_snippet": "Ballistic missile attacks launched hours before Moscow and Kyiv due to begin first of three holiday ceasefires Russia has launched ballistic missiles at Ukraine, killing at least 10 people, according to Ukrainian authorities, hours before a Christmas truce was set to take effect. In Kyiv, rescuers found two people dead at the sites of separate nighttime strikes that set houses ablaze, the state emergency service of Kyiv wrote on Telegram. Continue reading...",
+      "default_category": "international_relations",
+      "category": "international_relations",
+      "is_regulatory_order": false,
+      "priority_score": 17.68,
+      "tags": [],
+      "summary_bullets": [
+        "Ballistic missile attacks launched hours before Moscow and Kyiv due to begin first of three holiday ceasefires Russia has launched ballistic missiles at Ukraine, killing at least 10 people, according to Ukrainian authorities, hours before a Christmas truce was set to take effect.",
+        "In Kyiv, rescuers found two people dead at the sites of separate nighttime strikes that set houses ablaze, the state emergency service of Kyiv wrote on Telegram."
+      ],
+      "background_context": "Published by The Guardian – World (Tier 1 (International, No Paywall)) on 2026-12-23 13:19 IST. Ballistic missile attacks launched hours before Moscow and Kyiv due to begin first of three holiday ceasefires Russia has launched ballistic missiles at Ukraine, killing at least 10 people, according to Ukrainian authorities, hours before a Christmas truce was set to take effect. In Kyiv, rescuers found two people dead at the sites of separate nighttime strikes that set houses ablaze, the state emergency service of Kyiv wrote on Telegram.",
+      "key_figures": [],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "b1b269e26fa69f1f6e4e",
+      "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+      "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+      "source_id": "dw_world",
+      "source_name": "Deutsche Welle (DW) – World",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (Public Broadcaster, Free)",
+      "reliability_score": 5,
+      "published_at": "2026-12-23 11:32 IST",
+      "published_ts": 1798005720.0,
+      "raw_snippet": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
+      "default_category": "international_relations",
+      "category": "international_relations",
+      "is_regulatory_order": false,
+      "priority_score": 17.68,
+      "tags": [],
+      "summary_bullets": [
+        "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting.",
+        "DW spoke to experts about why both sides need it now."
+      ],
+      "background_context": "Published by Deutsche Welle (DW) – World (Tier 1 (Public Broadcaster, Free)) on 2026-12-23 11:32 IST. A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
+      "key_figures": [],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [],
+      "summarized_by": "extractive"
+    }
+  ],
+  "regulatory_orders": [],
+  "sections": {
+    "power_energy": [
+      {
+        "article_id": "d3bce785d6b63f59c22e",
+        "title": "Most of India’s standalone battery energy storage projects awarded in 2024 and 2025 face financial viability risks: IEEFA",
+        "url": "https://www.pv-magazine-india.com/2026/12/23/india-standalone-bess-projects-financial-viability-risks/",
+        "source_id": "pv_magazine_india",
+        "source_name": "PV Magazine India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-23 13:01 IST",
+        "published_ts": 1798011118.0,
+        "raw_snippet": "Bid tariffs for standalone battery energy storage systems (BESS) in India have fallen faster than project costs, raising concerns about the financial viability of projects awarded in 2024 and 2025, according to a new report by the Institute for Energy Economics and Financial Analysis (IEEFA). Tariffs dropped by more than 60% in about two years, from INR 4.80 lakh/megawatt/month ($5,203/MW/month) in September 2023 to INR 1.48–1.85 lakh/MW/month ($1,604–2,005/MW/month) by late 2025. India’s battery storage sector is expanding rapidly, with the National Electricity Plan projecting a need for 236.22 GWh of battery storage by 2031-2032 to support the growing share of renewable energy generation. Accordingly, auctions to procure BESS capacity for co-located/hybrid or standalone projects have increased sharply in recent years. IEEFA tracked 71 standalone BESS tenders issued between September 2023 and February 2026, totalling approximately 62 GWh, reviewed contractual terms across 13 tenders, and assessed the financial viability of 20 comparable build-own-operate and build-own-operate-transfer (BOO/BOOT) projects. It also modelled financial returns for three projects representing high, median, and low bid prices. The analysis uses the 250MW/500 megawatt-hour (MWh) Rajasthan Rajya Vidyut Utpadan Nigam Limited (RVUNL) project, won by JSW Energy at INR 2.24 lakh/MW/month ($2,428/MW/month) in January 2025, as its median case. The high-tariff case is IndiGrid’s 20 MW/40 MWh BSES Rajdhani project, with a winning tariff of INR 4.80 lakh/MW/month ($5,203/MW/month). The selected low-tariff case is Power Grid Corp. of India’s 150 MW/300 MWh APTRANSCO Phase II project, with a winning tariff of INR 1.64 lakh/MW/month ($1,778/MW/month). Standalone BESS infrastructure developers typically require an equity internal rate of return (IRR) of 12%, which would necessitate a tariff of around INR 3.14 lakh/MW/month, according to IEEFA. Of the 20 projects assessed, 16 (80%) had bid tariffs below INR 2.67 lakh/MW/month— the modelled break-even tariff at which the equity IRR falls to zero. A bid below this benchmark raises concerns about whether a project will reach commissioning or, if commissioned, remain financially sustainable over the long term. It does not establish that an individual project is unviable. The 16 projects accounted for 22.47 GWh of the 25.01 GWh assessed, or nearly 90% of the capacity in the sample. “India’s battery storage auction design has prioritised capacity allocation and tariff reduction over ensuring projects can secure financing. Intense competition and lax technical qualification criteria have encouraged aggressive underbidding, pushing tariffs to unrealistic levels, with the lowest around 45% below the modelled threshold for positive equity returns,” says Dhruv Garg, energy finance analyst at IEEFA South Asia . The analysis finds that project returns are most sensitive to bid tariffs, followed by battery costs, debt interest rates, and capital subsidy. In the median project modelled, a 10% reduction in the bid tariff lowers the equity internal rate of return (IRR), a measure of investors’ annualised returns, by 9.93 percentage points....",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 55.95,
+        "tags": [
+          "BESS",
+          "Energy Storage"
+        ],
+        "summary_bullets": [
+          "Bid tariffs for standalone battery energy storage systems (BESS) in India have fallen faster than project costs, raising concerns about the financial viability of projects awarded in 2024 and 2025, according to a new report by the Institute for Energy Economics and Financial Analysis (IEEFA).",
+          "Tariffs dropped by more than 60% in about two years, from INR 4.80 lakh/megawatt/month ($5,203/MW/month) in September 2023 to INR 1.48–1.85 lakh/MW/month ($1,604–2,005/MW/month) by late 2025.",
+          "India’s battery storage sector is expanding rapidly, with the National Electricity Plan projecting a need for 236.22 GWh of battery storage by 2031-2032 to support the growing share of renewable energy generation.",
+          "IEEFA tracked 71 standalone BESS tenders issued between September 2023 and February 2026, totalling approximately 62 GWh, reviewed contractual terms across 13 tenders, and assessed the financial viability of 20 comparable build-own-operate and build-own-operate-transfer (BOO/BOOT) projects.",
+          "The selected low-tariff case is Power Grid Corp. of India’s 150 MW/300 MWh APTRANSCO Phase II project, with a winning tariff of INR 1.64 lakh/MW/month ($1,778/MW/month).",
+          "Standalone BESS infrastructure developers typically require an equity internal rate of return (IRR) of 12%, which would necessitate a tariff of around INR 3.14 lakh/MW/month, according to IEEFA."
+        ],
+        "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-23 13:01 IST. Bid tariffs for standalone battery energy storage systems (BESS) in India have fallen faster than project costs, raising concerns about the financial viability of projects awarded in 2024 and 2025, according to a new report by the Institute for Energy Economics and Financial Analysis (IEEFA). Tariffs dropped by more than 60% in about two years, from INR 4.80 lakh/megawatt/month ($5,203/MW/month) in September 2023 to INR 1.48–1.85 lakh/MW/month ($1,604–2,005/MW/month) by late 2025. India’s battery storage sector is expanding rapidly, with the National Electricity Plan projecting a need for 236.22...",
+        "key_figures": [
+          "$5,203",
+          "$1,604",
+          "236.22 GWh",
+          "2031-2032",
+          "62 GWh",
+          "250MW"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "BESS",
+          "Energy Storage"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "06d48f718c3f60d9fb75",
+        "title": "Coal India Floats Tender for Battery Storage Projects in Odisha",
+        "url": "https://www.mercomindia.com/coal-india-floats-tender-for-battery-storage-projects-in-odisha",
+        "source_id": "mercom_india",
+        "source_name": "Mercom India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-23 17:07 IST",
+        "published_ts": 1798025865.0,
+        "raw_snippet": "Coal India, on behalf of its subsidiary Mahanadi Coalfields, has invited bids from engineering, procurement, and construction (EPC) contractors to develop standalone battery energy storage systems (BESS) at four locations in Odisha.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 46.3,
+        "tags": [
+          "BESS",
+          "Energy Storage"
+        ],
+        "summary_bullets": [
+          "Coal India, on behalf of its subsidiary Mahanadi Coalfields, has invited bids from engineering, procurement, and construction (EPC) contractors to develop standalone battery energy storage systems (BESS) at four locations in Odisha."
+        ],
+        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-23 17:07 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "BESS",
+          "Energy Storage"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "db1570e1587455460ec3",
+        "title": "Pace Digitek commissions 1.37 GWh of BESS capacity under MSEDCL project",
+        "url": "https://www.pv-magazine-india.com/2026/12/22/pace-digitek-1-37-gwh-bess-msedcl-project/",
+        "source_id": "pv_magazine_india",
+        "source_name": "PV Magazine India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-22 16:32 IST",
+        "published_ts": 1797937329.0,
+        "raw_snippet": "Pace Digitek Ltd has successfully commissioned 1.37 GWh of battery energy storage system (BESS) capacity under its project with Maharashtra State Electricity Distribution Co. Ltd (MSEDCL), marking a key achievement in its energy storage business. The commissioning adds to Maharashtra’s decentralised energy storage capacity, supporting the state’s power distribution network and the integration of renewable energy. CRISIL’s Report on Indian Power Distribution Sector, dated December 1, 2026, identifies MSEDCL as the first power distribution utility in India to achieve 1 GWh of decentralised battery energy storage capacity. “Executing decentralised storage projects at this scale requires strong project management, system integration and on-ground execution capabilities. The experience gained through this project strengthens our ability to deliver complex energy storage solutions and pursue opportunities across India’s evolving BESS market,” said Venugopalrao Maddisetty, Chairman & Managing Director, Pace Digitek Ltd. Pace Digitek has an integrated presence across the BESS value chain, spanning manufacturing, system supply, EPC and long-term operations and maintenance. Its in-house BESS manufacturing capacity of 5 GWh is being expanded to 10 GWh, strengthening its ability to serve the growing demand for energy storage solutions. The company has an executable BESS project portfolio of 7.37 GWh.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 45.24,
+        "tags": [
+          "BESS",
+          "Energy Storage"
+        ],
+        "summary_bullets": [
+          "Pace Digitek Ltd has successfully commissioned 1.37 GWh of battery energy storage system (BESS) capacity under its project with Maharashtra State Electricity Distribution Co.",
+          "Ltd (MSEDCL), marking a key achievement in its energy storage business.",
+          "The commissioning adds to Maharashtra’s decentralised energy storage capacity, supporting the state’s power distribution network and the integration of renewable energy.",
+          "CRISIL’s Report on Indian Power Distribution Sector, dated December 1, 2026, identifies MSEDCL as the first power distribution utility in India to achieve 1 GWh of decentralised battery energy storage capacity.",
+          "The experience gained through this project strengthens our ability to deliver complex energy storage solutions and pursue opportunities across India’s evolving BESS market,” said Venugopalrao Maddisetty, Chairman & Managing Director, Pace Digitek Ltd.",
+          "Its in-house BESS manufacturing capacity of 5 GWh is being expanded to 10 GWh, strengthening its ability to serve the growing demand for energy storage solutions."
+        ],
+        "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 16:32 IST. Pace Digitek Ltd has successfully commissioned 1.37 GWh of battery energy storage system (BESS) capacity under its project with Maharashtra State Electricity Distribution Co. Ltd (MSEDCL), marking a key achievement in its energy storage business. The commissioning adds to Maharashtra’s decentralised energy storage capacity, supporting the state’s power distribution network and the integration of renewable energy.",
+        "key_figures": [
+          "1.37 GWh",
+          "1 GWh",
+          "5 GWh",
+          "10 GWh",
+          "7.37 GWh"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "BESS",
+          "Energy Storage"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "dbdd9d06f7949cb26200",
+        "title": "NGE Green Energy commissions 75 MW of C&I solar projects in Tamil Nadu",
+        "url": "https://www.pv-magazine-india.com/2026/12/23/nge-green-energy-75-mw-solar-projects-tamil-nadu/",
+        "source_id": "pv_magazine_india",
+        "source_name": "PV Magazine India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-23 11:53 IST",
+        "published_ts": 1798007032.0,
+        "raw_snippet": "NGE Green Energy (Natrinai Ventures Limited), a Coimbatore-based solar power company, today announced the commissioning of 75 MW of solar capacity in Tamil Nadu to supply power to eight industrial customers, mainly in textiles and heavy industry. The eight projects, built at a combined cost of about INR 300 crore, are expected to generate 12.8 crore units of electricity a year. All eight customers have signed power purchase agreements, which the company said would also help them meet their renewable purchase obligations where applicable. NGE Green commissioned 40 MW at Dharapuram in Tiruppur district and 35 MW at Athanakottai in Pudukkottai district. Supply to customers began in September 2026 as the plants came on stream in phases, and all eight projects now feed power into the grid through the company’s own 110 kV substations. NGE Green Energy contributed about INR 30 crore of the total investment and handled the engineering, procurement and construction of all eight projects. The company will operate and maintain the plants under long-term contracts. “We aim to manage 500 MW of solar capacity by the end of 2027, nearly 54% more than we do today. As we decide where to invest next, one of the first questions we ask is how soon we can connect to the grid. At Dharapuram and Athanakottai, having our own substations meant we could connect each plant as it was ready. For solar developers in India, a site with a little less sunshine can be a better investment if it means selling power months earlier,” said Ezhil Sudharman, whole-time director and chief executive officer of Natrinai Ventures Ltd. Tamil Nadu’s installed solar capacity overtook wind capacity this year. According to the Ministry of New and Renewable Energy, solar capacity in the state grew 31%, from 11.66 GW in December 2025 to 15.33 GW in November 2026, while wind capacity rose from 12.08 GW to 12.34 GW over the same period. NGE Green Energy now manages 325 MW of solar capacity, up from 250 MW, and aims to expand its portfolio to 500 MW by the end of 2027. Of the 175 MW needed to reach that target, 50 MW is under construction and a further 50 MW is under contract, with work yet to begin. The company’s plans include a 50 MW solar plant that it will own and operate at Tiruchuli in Virudhunagar district. India added a record 38.5 GW of solar capacity in January–September 2026, up 40.3% year on year, according to Mercom India. Demand from commercial and industrial buyers helped lift open-access solar installations by 29 per cent to 8.4 GW. NGE Green Energy (Natrinai Ventures) designs, builds and operates solar power plants and owns four 110 kV substations. Customers and investors own most of the capacity in its portfolio.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 44.37,
+        "tags": [],
+        "summary_bullets": [
+          "NGE Green Energy (Natrinai Ventures Limited), a Coimbatore-based solar power company, today announced the commissioning of 75 MW of solar capacity in Tamil Nadu to supply power to eight industrial customers, mainly in textiles and heavy industry.",
+          "The eight projects, built at a combined cost of about INR 300 crore, are expected to generate 12.8 crore units of electricity a year.",
+          "NGE Green commissioned 40 MW at Dharapuram in Tiruppur district and 35 MW at Athanakottai in Pudukkottai district.",
+          "“We aim to manage 500 MW of solar capacity by the end of 2027, nearly 54% more than we do today.",
+          "According to the Ministry of New and Renewable Energy, solar capacity in the state grew 31%, from 11.66 GW in December 2025 to 15.33 GW in November 2026, while wind capacity rose from 12.08 GW to 12.34 GW over the same period.",
+          "India added a record 38.5 GW of solar capacity in January–September 2026, up 40.3% year on year, according to Mercom India."
+        ],
+        "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-23 11:53 IST. NGE Green Energy (Natrinai Ventures Limited), a Coimbatore-based solar power company, today announced the commissioning of 75 MW of solar capacity in Tamil Nadu to supply power to eight industrial customers, mainly in textiles and heavy industry. The eight projects, built at a combined cost of about INR 300 crore, are expected to generate 12.8 crore units of electricity a year. NGE Green commissioned 40 MW at Dharapuram in Tiruppur district and 35 MW at Athanakottai in Pudukkottai district.",
+        "key_figures": [
+          "75 MW",
+          "40 MW",
+          "35 MW",
+          "110 kV",
+          "500 MW",
+          "11.66 GW"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "2ac1164442034626944c",
+        "title": "India could rank second globally in pumped storage capacity after China post-2032: Additional Secretary, Ministry of Power",
+        "url": "https://energy.economictimes.indiatimes.com/news/power/india-could-rank-second-globally-in-pumped-storage-capacity-after-china-post-2032-additional-secretary-ministry-of-power/136946546",
+        "source_id": "et_energyworld_power",
+        "source_name": "ET Energyworld – Power",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-22 15:09 IST",
+        "published_ts": 1797932353.0,
+        "raw_snippet": "He highlighted the need to accelerate project execution, particularly as battery energy storage systems (BESS) offer shorter construction timelines and quicker returns on investment.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 43.22,
+        "tags": [
+          "BESS",
+          "Energy Storage"
+        ],
+        "summary_bullets": [
+          "He highlighted the need to accelerate project execution, particularly as battery energy storage systems (BESS) offer shorter construction timelines and quicker returns on investment."
+        ],
+        "background_context": "Published by ET Energyworld – Power (Tier 1 (Indian Specialist, Free)) on 2026-12-22 15:09 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "BESS",
+          "Energy Storage"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "dc1806c2190cf81ad6d3",
+        "title": "AI data centers to drive new global storage demand in 2035",
+        "url": "https://www.pv-magazine-india.com/2026/12/22/ai-data-centers-to-drive-new-global-storage-demand-in-2035/",
+        "source_id": "pv_magazine_india",
+        "source_name": "PV Magazine India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-22 15:59 IST",
+        "published_ts": 1797935358.0,
+        "raw_snippet": "Over the past decade, global energy storage demand has largely been driven by the expansion of solar and wind power, with energy storage initially deployed to facilitate grid integration and renewable energy utilization. As AI computing capacity expands rapidly, a new source of demand is emerging: AI data centers. According to the base-case scenario in InfoLink’s 2026 solar PV and energy storage white paper, AI data centers are projected to account for around 5.2% of new global energy storage demand in 2027, up from around 2% in 2025, with the share rising to around 10.5% in 2030 and approximately 24% in 2035. This would make AI data centers one of the energy storage applications expected to see the fastest and most pronounced gains in demand share over the next decade. AI impact Data centers have distinct load profiles compared with those of conventional commercial and industrial (C&I) users: high power density, continuous year-round operation, and more stringent requirements for power supply reliability and low-carbon electricity procurement. Meanwhile, data center development is shifting from individual sites toward regional clusters, with limited grid capacity already posing a major barrier to project deployment in some regions. In this context, the value of energy storage extends beyond electricity price arbitrage to encompass backup power, load smoothing, renewable energy utilization, and the mitigation of grid connection constraints. While solar PV primarily provides additional low-carbon electricity, energy storage can be deployed on the load side, alongside co-located power generation facilities, or on the grid side, more directly addressing data centers’ needs for reliable power supply and flexible power management. Historically, the energy storage market has focused primarily on cost per kWh when evaluating energy storage systems (ESS). For large-scale AI training centers, even brief power outages can result in substantial operational and financial losses. Voltage quality, instantaneous power support, backup power capabilities, and rapid response are becoming more important considerations than battery prices in investment decisions. AI is not only bringing new customers to the energy storage market but also broadening the criteria for evaluating ESS beyond cost per unit of capacity to include power response, power supply reliability, and system availability. Demand mix The growing share of energy storage demand from AI data centers signals a shift in the global energy storage demand mix. The share of storage paired with solar or wind power is expected to decline gradually from around 54% in 2025 to 33.5% in 2035, although absolute demand will continue to grow as renewable energy installations expand. Standalone storage is projected to increase its share from around 33% to 37% in 2030 before stabilizing at around 35%, while the share of behind-the-meter storage is expected to fall to around 6% by 2035. Annual global energy storage additions are forecast to grow from 315 GWh in 2025 to nearly 1,500 GWh in 2035. While the energy storage market is undergoing long-term structural shifts, near-term growth is moderating after a period...",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 41.94,
+        "tags": [
+          "Energy Storage"
+        ],
+        "summary_bullets": [
+          "Over the past decade, global energy storage demand has largely been driven by the expansion of solar and wind power, with energy storage initially deployed to facilitate grid integration and renewable energy utilization.",
+          "According to the base-case scenario in InfoLink’s 2026 solar PV and energy storage white paper, AI data centers are projected to account for around 5.2% of new global energy storage demand in 2027, up from around 2% in 2025, with the share rising to around 10.5% in 2030 and approximately 24% in 2035.",
+          "AI impact Data centers have distinct load profiles compared with those of conventional commercial and industrial (C&I) users: high power density, continuous year-round operation, and more stringent requirements for power supply reliability and low-carbon electricity procurement.",
+          "In this context, the value of energy storage extends beyond electricity price arbitrage to encompass backup power, load smoothing, renewable energy utilization, and the mitigation of grid connection constraints.",
+          "The share of storage paired with solar or wind power is expected to decline gradually from around 54% in 2025 to 33.5% in 2035, although absolute demand will continue to grow as renewable energy installations expand.",
+          "Standalone storage is projected to increase its share from around 33% to 37% in 2030 before stabilizing at around 35%, while the share of behind-the-meter storage is expected to fall to around 6% by 2035."
+        ],
+        "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 15:59 IST. Over the past decade, global energy storage demand has largely been driven by the expansion of solar and wind power, with energy storage initially deployed to facilitate grid integration and renewable energy utilization. According to the base-case scenario in InfoLink’s 2026 solar PV and energy storage white paper, AI data centers are projected to account for around 5.2% of new global energy storage demand in 2027, up from around 2% in 2025, with the share rising to around 10.5% in 2030 and approximately 24% in 2035. AI impact Data centers have distinct load profiles compared with those of...",
+        "key_figures": [
+          "315 GWh",
+          "1,500 GWh"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "Energy Storage"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "fea2a61afee062d3401b",
+        "title": "India’s PM Surya Ghar scheme reaches one-crore-household application target",
+        "url": "https://www.pv-magazine-india.com/2026/12/22/pm-surya-ghar-one-crore-household-application-target/",
+        "source_id": "pv_magazine_india",
+        "source_name": "PV Magazine India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-22 19:08 IST",
+        "published_ts": 1797946738.0,
+        "raw_snippet": "India’s residential rooftop solar subsidy programme, the PM Surya Ghar: Muft Bijli Yojana, has reached its target of one crore households in terms of active applications and sanctioned allocations under the Utility-Led Aggregation (ULA) model, prompting the Ministry of New and Renewable Energy (MNRE) to pause fresh applications under the non-ULA category. In a statement issued recently, the Ministry said the total number of active applications, including allocations sanctioned under the Utility-Led Aggregation (ULA) model, had reached the scheme’s one-crore-household target. Consequently, it has stopped accepting new applications under the non-ULA category, through which households apply directly on the scheme’s national portal. Launched in February 2024, the scheme aims to install rooftop solar (RTS) systems in one crore households by March 31, 2027, with central financial assistance to reduce the upfront cost of rooftop installations. The Ministry said that sanction has been issued to multiple States/UTs for around 28 lakh households to be covered under ULA model, which facilitates installation of RTS for low paying/weaker sections of the society through additional funding by respective state Governments. The active applications under the non-ULA category have reached 72 lakhs and therefore, no new applications are being accepted. However, steps have been taken by the Ministry to remove stagnant applications, occupying the space in the active applications pipeline, from time to time, to provide space for applicants willing to take benefit under the scheme. The Scheme has played a key role in accelerating residential rooftop solar adoption by making it more accessible through financial assistance. At Bharat RE Summit 2026, Union Minister for New and Renewable Energy Pralhad Joshi said one lakh new homes were becoming part of the solar movement every six days. The pace has since accelerated, with one lakh rooftop solar installations completed in just five days recently under PM Surya Ghar. According to MNRE data, India’s grid-connected rooftop solar capacity reached 38.50 GW as of November 30, 2026. Total installed solar capacity stood at 180.54 GW, comprising 129.64 GW of ground-mounted solar, 38.50 GW of grid-connected rooftop solar, 5.77 GW of the solar component of hybrid projects and 6.63 GW of off-grid solar installations. The figures highlight the growing contribution of distributed solar to India’s broader energy transition. According to the India Renewable Energy Market Report 2026 by the International Energy Agency (IEA), India’s installed solar PV capacity is expected to exceed 350 GW by 2030. This expansion is supported by strong cost competitiveness, sustained auction activity, growing demand through open access mechanisms and accelerating deployment of rooftop solar, according to IEA. Alongside PM Surya Ghar, the government’s Pradhan Mantri Kisan Urja Suraksha evam Utthaan Mahabhiyan (PM-KUSUM) is supporting the expansion of decentralised renewable energy in the agricultural sector. PM-KUSUM scheme is a central government initiative aimed at promoting solar energy in agriculture, providing financial assistance to farmers for...",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 41.86,
+        "tags": [
+          "MNRE",
+          "Open Access",
+          "IEA"
+        ],
+        "summary_bullets": [
+          "India’s residential rooftop solar subsidy programme, the PM Surya Ghar: Muft Bijli Yojana, has reached its target of one crore households in terms of active applications and sanctioned allocations under the Utility-Led Aggregation (ULA) model, prompting the Ministry of New and Renewable Energy (MNRE) to pause fresh applications under the non-ULA category.",
+          "Launched in February 2024, the scheme aims to install rooftop solar (RTS) systems in one crore households by March 31, 2027, with central financial assistance to reduce the upfront cost of rooftop installations.",
+          "The Ministry said that sanction has been issued to multiple States/UTs for around 28 lakh households to be covered under ULA model, which facilitates installation of RTS for low paying/weaker sections of the society through additional funding by respective state Governments.",
+          "At Bharat RE Summit 2026, Union Minister for New and Renewable Energy Pralhad Joshi said one lakh new homes were becoming part of the solar movement every six days.",
+          "According to MNRE data, India’s grid-connected rooftop solar capacity reached 38.50 GW as of November 30, 2026.",
+          "Total installed solar capacity stood at 180.54 GW, comprising 129.64 GW of ground-mounted solar, 38.50 GW of grid-connected rooftop solar, 5.77 GW of the solar component of hybrid projects and 6.63 GW of off-grid solar installations."
+        ],
+        "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-22 19:08 IST. India’s residential rooftop solar subsidy programme, the PM Surya Ghar: Muft Bijli Yojana, has reached its target of one crore households in terms of active applications and sanctioned allocations under the Utility-Led Aggregation (ULA) model, prompting the Ministry of New and Renewable Energy (MNRE) to pause fresh applications under the non-ULA category. Launched in February 2024, the scheme aims to install rooftop solar (RTS) systems in one crore households by March 31, 2027, with central financial assistance to reduce the upfront cost of rooftop installations. The Ministry said that sanction has...",
+        "key_figures": [
+          "38.50 GW",
+          "180.54 GW",
+          "129.64 GW",
+          "5.77 GW",
+          "6.63 GW",
+          "350 GW"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "MNRE",
+          "Open Access",
+          "IEA"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "50c961842432859bdf50",
+        "title": "Global database tracks nearly 5,000 battery storage projects",
+        "url": "https://www.pv-magazine-india.com/2026/12/23/global-database-tracks-nearly-5000-battery-storage-projects/",
+        "source_id": "pv_magazine_india",
+        "source_name": "PV Magazine India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-23 02:19 IST",
+        "published_ts": 1797972540.0,
+        "raw_snippet": "Battery Storage Projects, a market intelligence platform developed by Indian consultancy Blackridge Research & Consulting, has created a global database of grid-scale stationary energy storage projects. As of Dec. 21, 2026, the platform lists 4,927 projects under development across 60 countries, with information on power and energy capacity, duration, battery technology, investment, participating companies and development status. The database covers projects from initial grid connection applications and prequalification processes in capacity markets through permitting, contracting, construction, commissioning and subsequent capacity expansions. Each record includes the development status and a history of its main milestones. According to data published by the platform, the 4,927 identified projects represent $629 billion in announced investment. Coverage is concentrated in Europe, with 3,093 projects, followed by North America, with 1,345, and Asia-Pacific, with 351. The platform also includes projects in the Middle East, Latin America and Africa. The information is organized by development stage. Of the registered projects, 3,907 are in planning, 113 are in the study phase and 67 have reached contract award. Another 118 are in preconstruction and 640 are under construction. The database also records announced projects and cases at the design stage. The platform identifies 3,417 owners and developers with projects in their portfolios. Companies with the largest number of projects include Innova Renewables, with 28, Tempus Power Management, with 24, Vesper Energy Development, with 22, Hecate Energy, with 21, and Renewable Energy Systems (RES Group), also with 21. In addition to the developer and owner, records may include the system integrator, engineering, procurement and construction (EPC) contractor, cell manufacturers, investors and transformers, as well as contacts at the companies involved. The platform also includes information on tenders and supply awards. One of the database’s distinguishing features is its tracking of storage system technical characteristics. Records include power in MW, energy capacity in MWh, system duration and cell chemistry. The database also covers capacity expansion schedules and warranty terms when this information is available. Blackridge says information on power, energy capacity, duration and supply awards is cross-checked against two independent sources and accompanied by the date of the latest verification. Research draws on grid connection applications, capacity market records, utility procurement processes and planning documents, including documentation published in local languages. The geographic breakdown allows users to analyze the global project pipeline by region, country and project, while platform filters allow projects to be selected by development stage and technical characteristics. The system also allows users to save searches, track specific companies and receive alerts when a project reaches a new milestone. Among the projects with the largest announced investments currently listed in the database are the Pine Island Iron-Air Battery Energy Storage System in Minnesota, with 300 MW/30...",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 39.85,
+        "tags": [
+          "Energy Storage"
+        ],
+        "summary_bullets": [
+          "Battery Storage Projects, a market intelligence platform developed by Indian consultancy Blackridge Research & Consulting, has created a global database of grid-scale stationary energy storage projects.",
+          "21, 2026, the platform lists 4,927 projects under development across 60 countries, with information on power and energy capacity, duration, battery technology, investment, participating companies and development status.",
+          "According to data published by the platform, the 4,927 identified projects represent $629 billion in announced investment.",
+          "Coverage is concentrated in Europe, with 3,093 projects, followed by North America, with 1,345, and Asia-Pacific, with 351.",
+          "Of the registered projects, 3,907 are in planning, 113 are in the study phase and 67 have reached contract award.",
+          "Companies with the largest number of projects include Innova Renewables, with 28, Tempus Power Management, with 24, Vesper Energy Development, with 22, Hecate Energy, with 21, and Renewable Energy Systems (RES Group), also with 21."
+        ],
+        "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-23 02:19 IST. Battery Storage Projects, a market intelligence platform developed by Indian consultancy Blackridge Research & Consulting, has created a global database of grid-scale stationary energy storage projects. 21, 2026, the platform lists 4,927 projects under development across 60 countries, with information on power and energy capacity, duration, battery technology, investment, participating companies and development status. According to data published by the platform, the 4,927 identified projects represent $629 billion in announced investment.",
+        "key_figures": [
+          "$629 billion",
+          "300 MW"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "Energy Storage"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "1176164cb412559fc614",
+        "title": "India targets 24x7 affordable power in 2027, but ₹7 lakh cr discoms' losses pose hurdle",
+        "url": "https://energy.economictimes.indiatimes.com/news/power/india-targets-24x7-affordable-power-in-2027-but-7-lakh-cr-discoms-losses-pose-hurdle/136970908",
+        "source_id": "et_energyworld_power",
+        "source_name": "ET Energyworld – Power",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-23 11:12 IST",
+        "published_ts": 1798004565.0,
+        "raw_snippet": "Industry executives and power sector experts say the financial viability of discoms, which are ultimately responsible for supplying electricity to consumers, will be critical to making the transition from energy security to energy independence.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 38.82,
+        "tags": [
+          "DISCOM"
+        ],
+        "summary_bullets": [
+          "Industry executives and power sector experts say the financial viability of discoms, which are ultimately responsible for supplying electricity to consumers, will be critical to making the transition from energy security to energy independence."
+        ],
+        "background_context": "Published by ET Energyworld – Power (Tier 1 (Indian Specialist, Free)) on 2026-12-23 11:12 IST. Full details are available in the linked original report.",
+        "key_figures": [
+          "₹7 lakh"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "DISCOM"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "bd8307bc8e14eec1a8d5",
+        "title": "Coal India Floats 80 MW/320 MWh BESS EPC Tender in Odisha",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQWtqemtMWFk5TVJ3YjI0NVMwYzAzWmxqWXRmTVNlc1hfT2JGQ1p5YTJUWm9UT3ZGV1VFb09vVkFlOGNTU2EtYk5haE1BQVBmVlJkUldzZXo4d05VZ3M1ekdjZS1tUnFvbXc4QnpJOWdQUXpCRnRfMV9wcU83Ym5NYmM5OGJiTXE1aW1OZENJUjdTN1hybHc?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "Energetica India Magazine (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2026-12-23 13:00 IST",
+        "published_ts": 1798011029.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 36.48,
+        "tags": [
+          "BESS"
+        ],
+        "summary_bullets": [
+          "Reported by Energetica India Magazine (via India Power & Energy Headlines) on 2026-12-23 13:00 IST: Coal India Floats 80 MW/320 MWh BESS EPC Tender in Odisha.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from Energetica India Magazine (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2026-12-23 13:00 IST.",
+        "key_figures": [
+          "80 MW",
+          "320 MWh"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "BESS"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "3c0d5ab2f05cf4d51b37",
+        "title": "Germany awards 2.23 GW in oversubscribed solar auction",
+        "url": "https://www.pv-magazine-india.com/2026/12/23/germany-awards-2-23-gw-in-oversubscribed-solar-auction/",
+        "source_id": "pv_magazine_india",
+        "source_name": "PV Magazine India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-23 14:36 IST",
+        "published_ts": 1798016769.0,
+        "raw_snippet": "Germany’s Bundesnetzagentur has published the results of its third tender for ground-mounted solar projects this year shortly before the end of the year and the expiry of the state aid approval for the Renewable Energy Sources Act (EEG). The agency received 462 bids for solar projects with a total volume of 4,240 MW. It awarded contracts to 247 projects with a combined capacity of 2,231 MW in the round with a Dec. 1 deadline, it announced Tuesday. A total of 37 bids were excluded due to formal errors. The award prices determined by the Federal Network Agency through its bidding process ranged from €0.0300/kWh to €0.0477/kWh. The volume-weighted average award price was €0.0448/kWh, clearly below the previous round’s €0.0479/kWh. The significant oversubscription was also reflected in the price. Many project developers are also likely to have submitted very low bids because contracts for difference (CfDs) are due to be introduced next year. It will then no longer be possible to simply leave the EEG support scheme to conclude temporary power purchase agreements (PPAs) on the open market. The route back into the support scheme will also be blocked. Projects in Bavaria once again secured the most awards. The state accounted for 77 awards for solar plants with a total capacity of 704 MW. It was followed by Baden-Württemberg with 33 awards totaling 216 MW, Rhineland-Palatinate with 29 awards totaling 236 MW, Lower Saxony with 27 awards totaling 208 MW, and North Rhine-Westphalia with 23 awards totaling 228 MW. “The volume of bids submitted in the Dec. 1, 2026, tender round significantly exceeded the tender volume. Thus, every tender throughout 2026 was oversubscribed,” said Klaus Müller, president of the Federal Network Agency. Carsten Körnig, managing director of the German Solar and Battery Industry Association (BSB), said the average award price of €0.0448/kWh demonstrated the scope for further cost reductions in photovoltaics, noting that the last lower price was recorded in February 2018. He attributed the high level of oversubscription partly to developers bringing projects forward ahead of changes to the investment framework. Uncertainty over future investment conditions, combined with the impact of recently adopted regulatory changes, likely prompted some developers to secure projects under the current framework, he said, referring to EEG 2027.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 34.7,
+        "tags": [],
+        "summary_bullets": [
+          "Germany’s Bundesnetzagentur has published the results of its third tender for ground-mounted solar projects this year shortly before the end of the year and the expiry of the state aid approval for the Renewable Energy Sources Act (EEG).",
+          "The agency received 462 bids for solar projects with a total volume of 4,240 MW.",
+          "It awarded contracts to 247 projects with a combined capacity of 2,231 MW in the round with a Dec.",
+          "1 deadline, it announced Tuesday.",
+          "The volume-weighted average award price was €0.0448/kWh, clearly below the previous round’s €0.0479/kWh.",
+          "The state accounted for 77 awards for solar plants with a total capacity of 704 MW."
+        ],
+        "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-23 14:36 IST. Germany’s Bundesnetzagentur has published the results of its third tender for ground-mounted solar projects this year shortly before the end of the year and the expiry of the state aid approval for the Renewable Energy Sources Act (EEG). The agency received 462 bids for solar projects with a total volume of 4,240 MW. It awarded contracts to 247 projects with a combined capacity of 2,231 MW in the round with a Dec.",
+        "key_figures": [
+          "2.23 GW",
+          "4,240 MW",
+          "2,231 MW",
+          "704 MW",
+          "216 MW",
+          "236 MW"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "002b56dec8ca043e5de2",
+        "title": "Transmission Delays, Pending Power Sale Pacts And Rising Curtailment Challenge India's Renewable Energy Expansion",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY2E4eHI2dmhYLUNVWU9TQnFtM3J4cEQ3Wm42VjdnejFhWERQUTJINWpVdGdMYnV5dXRJdjlaM3lxUjk5TWZFUjhDSEFGdURHLURSWktSYXZVSGFySzlsMzZOdHRnRGhVSWdVWEMzVGl0aFh2WlhzSUNhOG8za2pKVTI4SThYbk44eUg4WlktVGZJeklJaXc1R1dWSXBSMzdCOF9jZjVaMmQ1UWdFWWduM0E2SnpBRFZsZWJ2U1BLU2RyXzZPWmpIWjVnTWZuUV9Xc1g3Q1NzLWdRRUhOYVM1dEFXenTSAfQBQVVfeXFMTmpQV0ZzUUx3STkzeWZsN0RCNy1sVGs1cE9zQ293c21ycHZ6YTM0WXR3VlBBT25PUHJ6eU9nbFV0dlYwTEhYOVU2X20tb3o1YzJtVFBrZDFSZGtyeVM2MzkyalJIRVVxWDVnUmdtUjdHV0I2bFY1Slh2U0hLN19iellZNkNsQXNYWm1DTXJQRWZlRkp5Vi1VZ1IzZnFuLVlDV0JQeHJ5OEVaSjFtQXNmSWVkYVVuOUJVbkQ2ckFNNkJMWHY3ZnNwVkliS1p6Rk90eWdHQktJTmtBVmQyVmVPR3hUYWE5ZjRHVk1DN0E2dHdlUmVxSw?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "Swarajya (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2026-12-23 12:23 IST",
+        "published_ts": 1798008836.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 32.62,
+        "tags": [],
+        "summary_bullets": [
+          "Reported by Swarajya (via India Power & Energy Headlines) on 2026-12-23 12:23 IST: Transmission Delays, Pending Power Sale Pacts And Rising Curtailment Challenge India's Renewable Energy Expansion.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from Swarajya (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2026-12-23 12:23 IST.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "d7a50385ad5b1584511c",
+        "title": "Shell Ditches More Renewable Energy Assets",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Shell-Ditches-More-Renewable-Energy-Assets.html",
+        "source_id": "oilprice_main",
+        "source_name": "OilPrice.com – Global Energy Markets",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (International Specialist, Free)",
+        "reliability_score": 4,
+        "published_at": "2026-12-22 23:00 IST",
+        "published_ts": 1797960600.0,
+        "raw_snippet": "Shell has agreed to sell its remaining 31% stake in U.S. solar developer Silicon Ranch to funds managed by Apollo Global Management for $1.46 billion, adding another renewable energy business to the list of assets the oil majors are shedding. Shell expects the sale to deliver about $1.28 billion in net value after closing adjustments. The transaction is expected to close in the first half of 2027, making Apollo-managed funds Silicon Ranch's largest shareholder. Silicon Ranch develops and operates utility-scale solar and battery storage projects,…",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 30.17,
+        "tags": [],
+        "summary_bullets": [
+          "Shell has agreed to sell its remaining 31% stake in U.S. solar developer Silicon Ranch to funds managed by Apollo Global Management for $1.46 billion, adding another renewable energy business to the list of assets the oil majors are shedding.",
+          "Shell expects the sale to deliver about $1.28 billion in net value after closing adjustments.",
+          "The transaction is expected to close in the first half of 2027, making Apollo-managed funds Silicon Ranch's largest shareholder.",
+          "Silicon Ranch develops and operates utility-scale solar and battery storage projects,…"
+        ],
+        "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-22 23:00 IST. Shell has agreed to sell its remaining 31% stake in U.S. solar developer Silicon Ranch to funds managed by Apollo Global Management for $1.46 billion, adding another renewable energy business to the list of assets the oil majors are shedding. Shell expects the sale to deliver about $1.28 billion in net value after closing adjustments. The transaction is expected to close in the first half of 2027, making Apollo-managed funds Silicon Ranch's largest shareholder.",
+        "key_figures": [
+          "$1.46 billion",
+          "$1.28 billion"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "d31be7dac7f6bc306b61",
+        "title": "India’s Renewable Energy Outlook 2027: Industry Leaders Highlight Energy Storage, Grid Integration And Domestic Manufacturing After Record Growth In 2026",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNSkI3ZFBseXo1a2ZOZ0JNZHRKam5mWUVCVEk1TGNTYzhsUGppZUhGTzdQclJEZlIxbTR0TU5FSDJUczZxSWp0d1dPeUFEbFdJcGNxOFFKZlFsT0VENU9ROW9IVkdMekRMcmJNOHlfX0xxa0puYnFLUU5uanpWNXAzODdvZENtNlliMmREa29JdU8wMWY2WnI1LTlsTFpEeUNGNlkxTkREYmlIX1VScWNFZXVTelU3dW1Tckd6dkNHazVONFlxNjNEVXh3dVIzMDMwTG5ZXzRjQjY3a1FHY3l2LWJiOTlQVU56aHE3REV1cGdoV0xoemh0YU1pbmpIaHpfUUlfSU9rb3lGdTJhR0tSdWlIMk5CUQ?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "SolarQuarter (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2026-12-23 14:00 IST",
+        "published_ts": 1798014619.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 30.1,
+        "tags": [
+          "Energy Storage"
+        ],
+        "summary_bullets": [
+          "Reported by SolarQuarter (via India Power & Energy Headlines) on 2026-12-23 14:00 IST: India’s Renewable Energy Outlook 2027: Industry Leaders Highlight Energy Storage, Grid Integration And Domestic Manufacturing After Record Growth In 2026.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from SolarQuarter (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2026-12-23 14:00 IST.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "Energy Storage"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "fbce6204c8d2f1f117a3",
+        "title": "India receives $123 bn investment in renewable energy in 2021- H1 2026",
+        "url": "https://energy.economictimes.indiatimes.com/news/renewable/india-receives-123-bn-investment-in-renewable-energy-in-2021-h1-2026/136972597",
+        "source_id": "et_energyworld_renewable",
+        "source_name": "ET Energyworld – Renewable",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-23 12:11 IST",
+        "published_ts": 1798008068.0,
+        "raw_snippet": "The investment of $123 billion includes $87.2 billion for solar and $31.3 billion for onshore wind energy projects.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 29.35,
+        "tags": [],
+        "summary_bullets": [
+          "The investment of $123 billion includes $87.2 billion for solar and $31.3 billion for onshore wind energy projects."
+        ],
+        "background_context": "Published by ET Energyworld – Renewable (Tier 1 (Indian Specialist, Free)) on 2026-12-23 12:11 IST. Full details are available in the linked original report.",
+        "key_figures": [
+          "$123 bn",
+          "$123 billion",
+          "$87.2 billion",
+          "$31.3 billion"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "04eccfc247ab6c82866f",
+        "title": "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html",
+        "source_id": "oilprice_main",
+        "source_name": "OilPrice.com – Global Energy Markets",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (International Specialist, Free)",
+        "reliability_score": 4,
+        "published_at": "2026-12-23 11:08 IST",
+        "published_ts": 1798004280.0,
+        "raw_snippet": "Crude oil prices moved lower today after President Trump said there were no immediate plans to resume strikes on Iran. At the time of writing, Brent crude was trading at $92.95 per barrel, and West Texas Intermediate was trading at $83.73, both down from Tuesday’s close but higher than they were at the start of the week as tanker attacks continued, affecting the rate of oil flows out of the Middle East. President Trump spoke about Iran after his meeting with Israel’s new Prime Minister, Gadi Eisenkot, saying that the U.S. and Israel…",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 29.05,
+        "tags": [],
+        "summary_bullets": [
+          "Crude oil prices moved lower today after President Trump said there were no immediate plans to resume strikes on Iran.",
+          "At the time of writing, Brent crude was trading at $92.95 per barrel, and West Texas Intermediate was trading at $83.73, both down from Tuesday’s close but higher than they were at the start of the week as tanker attacks continued, affecting the rate of oil flows out of the Middle East.",
+          "President Trump spoke about Iran after his meeting with Israel’s new Prime Minister, Gadi Eisenkot, saying that the U.S. and Israel…"
+        ],
+        "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-23 11:08 IST. Crude oil prices moved lower today after President Trump said there were no immediate plans to resume strikes on Iran. At the time of writing, Brent crude was trading at $92.95 per barrel, and West Texas Intermediate was trading at $83.73, both down from Tuesday’s close but higher than they were at the start of the week as tanker attacks continued, affecting the rate of oil flows out of the Middle East. President Trump spoke about Iran after his meeting with Israel’s new Prime Minister, Gadi Eisenkot, saying that the U.S. and Israel…",
+        "key_figures": [
+          "$92.95",
+          "$83.73"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      }
+    ],
+    "business_economy": [
+      {
+        "article_id": "348cf164a17dba8cea17",
+        "title": "India's RBI consults banks on rebuilding Forex reserves without hurting rupee, sources say",
+        "url": "https://www.thehindu.com/business/Industry/indias-rbi-consults-banks-on-rebuilding-forex-reserves-without-hurting-rupee-sources-say/article71846555.ece",
+        "source_id": "the_hindu_business",
+        "source_name": "The Hindu – Business",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability_score": 5,
+        "published_at": "2026-12-22 23:02 IST",
+        "published_ts": 1797960751.0,
+        "raw_snippet": "",
+        "default_category": "business_economy",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 16.54,
+        "tags": [],
+        "summary_bullets": [
+          "Reported by The Hindu – Business on 2026-12-22 23:02 IST: India's RBI consults banks on rebuilding Forex reserves without hurting rupee, sources say.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2026-12-22 23:02 IST.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "eb4229ca718762ea750e",
+        "title": "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Trade Flat, Oil Prices Slide Marginally",
+        "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-23-december-rbi-oil-prices-12501793#publisher=newsstand",
+        "source_id": "ndtv_top_stories",
+        "source_name": "NDTV – Top Stories",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (Indian Media, Free)",
+        "reliability_score": 4,
+        "published_at": "2026-12-23 12:57 IST",
+        "published_ts": 1798010863.0,
+        "raw_snippet": "Stock Market, Sensex, Share Market, Nifty LIVE Updates: Brent crude stands at $93.70 while WTI rose to $84.34 per barrel.",
+        "default_category": "business_economy",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 15.84,
+        "tags": [],
+        "summary_bullets": [
+          "Stock Market, Sensex, Share Market, Nifty LIVE Updates: Brent crude stands at $93.70 while WTI rose to $84.34 per barrel."
+        ],
+        "background_context": "Published by NDTV – Top Stories (Tier 2 (Indian Media, Free)) on 2026-12-23 12:57 IST. Full details are available in the linked original report.",
+        "key_figures": [
+          "$93.70",
+          "$84.34"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "054c4351c1e5e5951ffe",
+        "title": "Waaree Energies receives $38.35 million from US tax credit monetisation for FY26",
+        "url": "https://energy.economictimes.indiatimes.com/news/renewable/waaree-energies-receives-38-35-million-from-us-tax-credit-monetisation-for-fy26/136972826",
+        "source_id": "et_energyworld_renewable",
+        "source_name": "ET Energyworld – Renewable",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-23 12:19 IST",
+        "published_ts": 1798008577.0,
+        "raw_snippet": "The proceeds from Section 45X incentives under the Inflation Reduction Act are expected to strengthen cash flows and support the company's North American manufacturing operations.",
+        "default_category": "power_energy",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 14.96,
+        "tags": [],
+        "summary_bullets": [
+          "The proceeds from Section 45X incentives under the Inflation Reduction Act are expected to strengthen cash flows and support the company's North American manufacturing operations."
+        ],
+        "background_context": "Published by ET Energyworld – Renewable (Tier 1 (Indian Specialist, Free)) on 2026-12-23 12:19 IST. Full details are available in the linked original report.",
+        "key_figures": [
+          "$38.35 million",
+          "FY26"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "11ecbae6d8b5a49f2e91",
+        "title": "SEBI board removes additional disclosure framework for FPIs, eases SME IPO playbook",
+        "url": "https://www.thehindu.com/business/markets/sebi-board-removes-additional-disclosure-framework-for-fpis-eases-sme-ipo-playbook/article71846088.ece",
+        "source_id": "the_hindu_business",
+        "source_name": "The Hindu – Business",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability_score": 5,
+        "published_at": "2026-12-22 21:35 IST",
+        "published_ts": 1797955512.0,
+        "raw_snippet": "The move assumes significance amid sustained foreign portfolio outflows from Indian equities over the past two year",
+        "default_category": "business_economy",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 14.72,
+        "tags": [],
+        "summary_bullets": [
+          "The move assumes significance amid sustained foreign portfolio outflows from Indian equities over the past two year"
+        ],
+        "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2026-12-22 21:35 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      }
+    ],
+    "international_relations": [
+      {
+        "article_id": "bbf0c11bfae031491c65",
+        "title": "Russian attacks on Ukraine kill at least 10 people before Christmas truce",
+        "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+        "source_id": "guardian_world",
+        "source_name": "The Guardian – World",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (International, No Paywall)",
+        "reliability_score": 5,
+        "published_at": "2026-12-23 13:19 IST",
+        "published_ts": 1798012141.0,
+        "raw_snippet": "Ballistic missile attacks launched hours before Moscow and Kyiv due to begin first of three holiday ceasefires Russia has launched ballistic missiles at Ukraine, killing at least 10 people, according to Ukrainian authorities, hours before a Christmas truce was set to take effect. In Kyiv, rescuers found two people dead at the sites of separate nighttime strikes that set houses ablaze, the state emergency service of Kyiv wrote on Telegram. Continue reading...",
+        "default_category": "international_relations",
+        "category": "international_relations",
+        "is_regulatory_order": false,
+        "priority_score": 17.68,
+        "tags": [],
+        "summary_bullets": [
+          "Ballistic missile attacks launched hours before Moscow and Kyiv due to begin first of three holiday ceasefires Russia has launched ballistic missiles at Ukraine, killing at least 10 people, according to Ukrainian authorities, hours before a Christmas truce was set to take effect.",
+          "In Kyiv, rescuers found two people dead at the sites of separate nighttime strikes that set houses ablaze, the state emergency service of Kyiv wrote on Telegram."
+        ],
+        "background_context": "Published by The Guardian – World (Tier 1 (International, No Paywall)) on 2026-12-23 13:19 IST. Ballistic missile attacks launched hours before Moscow and Kyiv due to begin first of three holiday ceasefires Russia has launched ballistic missiles at Ukraine, killing at least 10 people, according to Ukrainian authorities, hours before a Christmas truce was set to take effect. In Kyiv, rescuers found two people dead at the sites of separate nighttime strikes that set houses ablaze, the state emergency service of Kyiv wrote on Telegram.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "b1b269e26fa69f1f6e4e",
+        "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+        "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+        "source_id": "dw_world",
+        "source_name": "Deutsche Welle (DW) – World",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Public Broadcaster, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-23 11:32 IST",
+        "published_ts": 1798005720.0,
+        "raw_snippet": "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
+        "default_category": "international_relations",
+        "category": "international_relations",
+        "is_regulatory_order": false,
+        "priority_score": 17.68,
+        "tags": [],
+        "summary_bullets": [
+          "A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting.",
+          "DW spoke to experts about why both sides need it now."
+        ],
+        "background_context": "Published by Deutsche Welle (DW) – World (Tier 1 (Public Broadcaster, Free)) on 2026-12-23 11:32 IST. A ceasefire between Russia and Ukraine over Christmas, New Year and Orthodox Christmas would bring three brief pauses in fighting. DW spoke to experts about why both sides need it now.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "5ed9ad72bdd1df46f76a",
+        "title": "Rubio Suggests the Iran War Is Becoming the New Normal for Global Oil Markets",
+        "url": "https://oilprice.com/Energy/Energy-General/Rubio-Suggests-the-Iran-War-Is-Becoming-the-New-Normal-for-Global-Oil-Markets.html",
+        "source_id": "oilprice_main",
+        "source_name": "OilPrice.com – Global Energy Markets",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (International Specialist, Free)",
+        "reliability_score": 4,
+        "published_at": "2026-12-22 23:30 IST",
+        "published_ts": 1797962400.0,
+        "raw_snippet": "Secretary of State Marco Rubio says the US is no closer to resolving the Iran war, now nearly ten months old. By early Monday, two days after his remarks aired on Fox News, two more ships had been hit by projectiles in the Strait of Hormuz and caught fire. Asked by Lara Trump whether the US was \"any closer to a resolution\" with Iran, Rubio answered, \"No, but what we are seeing is the world has adjusted to this in a way that I think is very real.\" The interview, taped on the sidelines of the G20 summit at Trump National Doral in Miami, aired Saturday…",
+        "default_category": "power_energy",
+        "category": "international_relations",
+        "is_regulatory_order": false,
+        "priority_score": 16.97,
+        "tags": [],
+        "summary_bullets": [
+          "Secretary of State Marco Rubio says the US is no closer to resolving the Iran war, now nearly ten months old.",
+          "By early Monday, two days after his remarks aired on Fox News, two more ships had been hit by projectiles in the Strait of Hormuz and caught fire.",
+          "Asked by Lara Trump whether the US was \"any closer to a resolution\" with Iran, Rubio answered, \"No, but what we are seeing is the world has adjusted to this in a way that I think is very real.\" The interview, taped on the sidelines of the G20 summit at Trump National Doral in Miami, aired Saturday…"
+        ],
+        "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-22 23:30 IST. Secretary of State Marco Rubio says the US is no closer to resolving the Iran war, now nearly ten months old. By early Monday, two days after his remarks aired on Fox News, two more ships had been hit by projectiles in the Strait of Hormuz and caught fire. Asked by Lara Trump whether the US was \"any closer to a resolution\" with Iran, Rubio answered, \"No, but what we are seeing is the world has adjusted to this in a way that I think is very real.\" The interview, taped on the sidelines of the G20 summit at Trump National Doral in Miami, aired Saturday…",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      }
+    ]
+  },
+  "what_to_watch": [
+    {
+      "title": "Most of India’s standalone battery energy storage projects awarded in 2024 and 2025 face financial viability risks: IEEFA",
+      "source": "PV Magazine India",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://www.pv-magazine-india.com/2026/12/23/india-standalone-bess-projects-financial-viability-risks/"
+    },
+    {
+      "title": "Coal India Floats Tender for Battery Storage Projects in Odisha",
+      "source": "Mercom India",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://www.mercomindia.com/coal-india-floats-tender-for-battery-storage-projects-in-odisha"
+    },
+    {
+      "title": "Pace Digitek commissions 1.37 GWh of BESS capacity under MSEDCL project",
+      "source": "PV Magazine India",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://www.pv-magazine-india.com/2026/12/22/pace-digitek-1-37-gwh-bess-msedcl-project/"
+    },
+    {
+      "title": "NGE Green Energy commissions 75 MW of C&I solar projects in Tamil Nadu",
+      "source": "PV Magazine India",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://www.pv-magazine-india.com/2026/12/23/nge-green-energy-75-mw-solar-projects-tamil-nadu/"
+    },
+    {
+      "title": "India’s PM Surya Ghar scheme reaches one-crore-household application target",
+      "source": "PV Magazine India",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://www.pv-magazine-india.com/2026/12/22/pm-surya-ghar-one-crore-household-application-target/"
+    },
+    {
+      "title": "Global database tracks nearly 5,000 battery storage projects",
+      "source": "PV Magazine India",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://www.pv-magazine-india.com/2026/12/23/global-database-tracks-nearly-5000-battery-storage-projects/"
+    },
+    {
+      "title": "Coal India Floats 80 MW/320 MWh BESS EPC Tender in Odisha",
+      "source": "Energetica India Magazine (via India Power & Energy Headlines)",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQWtqemtMWFk5TVJ3YjI0NVMwYzAzWmxqWXRmTVNlc1hfT2JGQ1p5YTJUWm9UT3ZGV1VFb09vVkFlOGNTU2EtYk5haE1BQVBmVlJkUldzZXo4d05VZ3M1ekdjZS1tUnFvbXc4QnpJOWdQUXpCRnRfMV9wcU83Ym5NYmM5OGJiTXE1aW1OZENJUjdTN1hybHc?oc=5"
+    },
+    {
+      "title": "Germany awards 2.23 GW in oversubscribed solar auction",
+      "source": "PV Magazine India",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://www.pv-magazine-india.com/2026/12/23/germany-awards-2-23-gw-in-oversubscribed-solar-auction/"
+    },
+    {
+      "title": "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran",
+      "source": "OilPrice.com – Global Energy Markets",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html"
+    }
+  ],
+  "source_statuses": [
+    {
+      "source_id": "gdelt_india_power_energy",
+      "source_name": "GDELT Open News API – India Power & Energy",
+      "reliability": "Tier 2 (Open-Source Global Index)",
+      "status": "failed",
+      "fetched_entries": 0,
+      "kept_entries": 0,
+      "dropped_old": 0,
+      "error": "HTTP 429"
+    },
+    {
+      "source_id": "et_energyworld_power",
+      "source_name": "ET Energyworld – Power",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 13,
+      "dropped_old": 7,
+      "error": null
+    },
+    {
+      "source_id": "et_energyworld_renewable",
+      "source_name": "ET Energyworld – Renewable",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 9,
+      "dropped_old": 11,
+      "error": null
+    },
+    {
+      "source_id": "et_energyworld_oil_gas",
+      "source_name": "ET Energyworld – Oil & Gas",
+      "reliability": "Tier 2 (Indian Specialist, Free)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 12,
+      "dropped_old": 8,
+      "error": null
+    },
+    {
+      "source_id": "et_energyworld_coal",
+      "source_name": "ET Energyworld – Coal",
+      "reliability": "Tier 2 (Indian Specialist, Free)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 8,
+      "dropped_old": 12,
+      "error": null
+    },
+    {
+      "source_id": "mercom_india",
+      "source_name": "Mercom India",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "status": "ok",
+      "fetched_entries": 10,
+      "kept_entries": 10,
+      "dropped_old": 0,
+      "error": null
+    },
+    {
+      "source_id": "pv_magazine_india",
+      "source_name": "PV Magazine India",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "status": "ok",
+      "fetched_entries": 10,
+      "kept_entries": 10,
+      "dropped_old": 0,
+      "error": null
+    },
+    {
+      "source_id": "guardian_energy",
+      "source_name": "The Guardian – Energy",
+      "reliability": "Tier 1 (International, No Paywall)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 2,
+      "dropped_old": 18,
+      "error": null
+    },
+    {
+      "source_id": "oilprice_main",
+      "source_name": "OilPrice.com – Global Energy Markets",
+      "reliability": "Tier 2 (International Specialist, Free)",
+      "status": "ok",
+      "fetched_entries": 15,
+      "kept_entries": 15,
+      "dropped_old": 0,
+      "error": null
+    },
+    {
+      "source_id": "cnbc_energy",
+      "source_name": "CNBC – Energy",
+      "reliability": "Tier 2 (International, Free)",
+      "status": "ok",
+      "fetched_entries": 30,
+      "kept_entries": 2,
+      "dropped_old": 28,
+      "error": null
+    },
+    {
+      "source_id": "gnews_india_power_d1",
+      "source_name": "India Power & Energy Headlines (Open Index, D/D-1)",
+      "reliability": "Tier 2 (Aggregated Headlines, Free)",
+      "status": "ok",
+      "fetched_entries": 100,
+      "kept_entries": 25,
+      "dropped_old": 0,
+      "error": null
+    },
+    {
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu – National",
+      "reliability": "Tier 1 (National Daily, Free RSS)",
+      "status": "ok",
+      "fetched_entries": 60,
+      "kept_entries": 35,
+      "dropped_old": 0,
+      "error": null
+    },
+    {
+      "source_id": "the_hindu_business",
+      "source_name": "The Hindu – Business",
+      "reliability": "Tier 1 (National Daily, Free RSS)",
+      "status": "ok",
+      "fetched_entries": 60,
+      "kept_entries": 21,
+      "dropped_old": 39,
+      "error": null
+    },
+    {
+      "source_id": "livemint_economy",
+      "source_name": "Mint – Economy",
+      "reliability": "Tier 2 (Financial Daily, Free RSS)",
+      "status": "ok",
+      "fetched_entries": 35,
+      "kept_entries": 6,
+      "dropped_old": 29,
+      "error": null
+    },
+    {
+      "source_id": "ndtv_top_stories",
+      "source_name": "NDTV – Top Stories",
+      "reliability": "Tier 2 (Indian Media, Free)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 20,
+      "dropped_old": 0,
+      "error": null
+    },
+    {
+      "source_id": "guardian_business",
+      "source_name": "The Guardian – Business",
+      "reliability": "Tier 1 (International, No Paywall)",
+      "status": "ok",
+      "fetched_entries": 39,
+      "kept_entries": 30,
+      "dropped_old": 9,
+      "error": null
+    },
+    {
+      "source_id": "the_hindu_international",
+      "source_name": "The Hindu – International",
+      "reliability": "Tier 1 (National Daily, Free RSS)",
+      "status": "ok",
+      "fetched_entries": 60,
+      "kept_entries": 35,
+      "dropped_old": 17,
+      "error": null
+    },
+    {
+      "source_id": "guardian_world",
+      "source_name": "The Guardian – World",
+      "reliability": "Tier 1 (International, No Paywall)",
+      "status": "ok",
+      "fetched_entries": 45,
+      "kept_entries": 35,
+      "dropped_old": 8,
+      "error": null
+    },
+    {
+      "source_id": "bbc_world",
+      "source_name": "BBC News – World",
+      "reliability": "Tier 1 (Public Broadcaster, Free)",
+      "status": "ok",
+      "fetched_entries": 36,
+      "kept_entries": 30,
+      "dropped_old": 6,
+      "error": null
+    },
+    {
+      "source_id": "aljazeera_english",
+      "source_name": "Al Jazeera English",
+      "reliability": "Tier 2 (International, No Paywall)",
+      "status": "ok",
+      "fetched_entries": 25,
+      "kept_entries": 25,
+      "dropped_old": 0,
+      "error": null
+    },
+    {
+      "source_id": "dw_world",
+      "source_name": "Deutsche Welle (DW) – World",
+      "reliability": "Tier 1 (Public Broadcaster, Free)",
+      "status": "ok",
+      "fetched_entries": 13,
+      "kept_entries": 9,
+      "dropped_old": 4,
+      "error": null
+    },
+    {
+      "source_id": "npr_world",
+      "source_name": "NPR News",
+      "reliability": "Tier 1 (Public Broadcaster, Free)",
+      "status": "ok",
+      "fetched_entries": 10,
+      "kept_entries": 10,
+      "dropped_old": 0,
+      "error": null
+    }
+  ]
+}
