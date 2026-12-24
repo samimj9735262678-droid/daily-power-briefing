@@ -1,5 +1,5 @@
 {
-  "last_successful_run": "2026-12-23 14:42 IST",
+  "last_successful_run": "2026-12-24 15:00 IST",
   "ai_meta": {
     "mode": "extractive_fallback",
     "model": null,
@@ -8,7 +8,7 @@
     "daily_requests_limit": 20,
     "articles_ai_summarized": 0,
     "articles_cached": 0,
-    "articles_extractive": 23,
+    "articles_extractive": 22,
     "circuit_breaker_triggered": false,
     "notice": "No GEMINI_API_KEY configured; used zero-cost extractive summaries."
   },
@@ -34,8 +34,8 @@
       "reliability": "Tier 1 (Indian Specialist, Free)",
       "status": "ok",
       "fetched_entries": 20,
-      "kept_entries": 13,
-      "dropped_old": 7,
+      "kept_entries": 12,
+      "dropped_old": 8,
       "error": null
     },
     {
@@ -44,8 +44,8 @@
       "reliability": "Tier 1 (Indian Specialist, Free)",
       "status": "ok",
       "fetched_entries": 20,
-      "kept_entries": 9,
-      "dropped_old": 11,
+      "kept_entries": 11,
+      "dropped_old": 9,
       "error": null
     },
     {
@@ -54,8 +54,8 @@
       "reliability": "Tier 2 (Indian Specialist, Free)",
       "status": "ok",
       "fetched_entries": 20,
-      "kept_entries": 12,
-      "dropped_old": 8,
+      "kept_entries": 8,
+      "dropped_old": 12,
       "error": null
     },
     {
@@ -64,8 +64,8 @@
       "reliability": "Tier 2 (Indian Specialist, Free)",
       "status": "ok",
       "fetched_entries": 20,
-      "kept_entries": 8,
-      "dropped_old": 12,
+      "kept_entries": 7,
+      "dropped_old": 13,
       "error": null
     },
     {
@@ -94,8 +94,8 @@
       "reliability": "Tier 1 (International, No Paywall)",
       "status": "ok",
       "fetched_entries": 20,
-      "kept_entries": 2,
-      "dropped_old": 18,
+      "kept_entries": 3,
+      "dropped_old": 17,
       "error": null
     },
     {
@@ -114,8 +114,8 @@
       "reliability": "Tier 2 (International, Free)",
       "status": "ok",
       "fetched_entries": 30,
-      "kept_entries": 2,
-      "dropped_old": 28,
+      "kept_entries": 4,
+      "dropped_old": 26,
       "error": null
     },
     {
@@ -144,8 +144,8 @@
       "reliability": "Tier 1 (National Daily, Free RSS)",
       "status": "ok",
       "fetched_entries": 60,
-      "kept_entries": 21,
-      "dropped_old": 39,
+      "kept_entries": 23,
+      "dropped_old": 37,
       "error": null
     },
     {
@@ -154,8 +154,8 @@
       "reliability": "Tier 2 (Financial Daily, Free RSS)",
       "status": "ok",
       "fetched_entries": 35,
-      "kept_entries": 6,
-      "dropped_old": 29,
+      "kept_entries": 4,
+      "dropped_old": 31,
       "error": null
     },
     {
@@ -173,9 +173,9 @@
       "source_name": "The Guardian – Business",
       "reliability": "Tier 1 (International, No Paywall)",
       "status": "ok",
-      "fetched_entries": 39,
-      "kept_entries": 30,
-      "dropped_old": 9,
+      "fetched_entries": 19,
+      "kept_entries": 5,
+      "dropped_old": 14,
       "error": null
     },
     {
@@ -195,7 +195,7 @@
       "status": "ok",
       "fetched_entries": 45,
       "kept_entries": 35,
-      "dropped_old": 8,
+      "dropped_old": 7,
       "error": null
     },
     {
@@ -203,9 +203,9 @@
       "source_name": "BBC News – World",
       "reliability": "Tier 1 (Public Broadcaster, Free)",
       "status": "ok",
-      "fetched_entries": 36,
-      "kept_entries": 30,
-      "dropped_old": 6,
+      "fetched_entries": 29,
+      "kept_entries": 29,
+      "dropped_old": 0,
       "error": null
     },
     {
@@ -223,8 +223,8 @@
       "source_name": "Deutsche Welle (DW) – World",
       "reliability": "Tier 1 (Public Broadcaster, Free)",
       "status": "ok",
-      "fetched_entries": 13,
-      "kept_entries": 9,
+      "fetched_entries": 12,
+      "kept_entries": 8,
       "dropped_old": 4,
       "error": null
     },
@@ -240,13 +240,13 @@
     }
   ],
   "counts": {
-    "total_curated": 23,
-    "power_energy": 16,
+    "total_curated": 22,
+    "power_energy": 15,
     "regulatory_orders": 0,
     "business_economy": 4,
     "international_relations": 3,
-    "total_fetched": 362,
-    "duplicates_removed": 73,
+    "total_fetched": 334,
+    "duplicates_removed": 71,
     "sources_ok": 21,
     "sources_total": 22
   }
