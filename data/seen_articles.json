@@ -9371,6 +9371,1338 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EY3dyR1RzVTIzZ3hRblI2enN1VkFBdWMzUzdmaFFQbzlGcGxGOXRsS1J1T3g4dDBGX2xfTUZ2cHhnMTJlZ205WWxOcS1tWG1OSXd1Z0xBb1Q3aFFJZGlqMTJFWk9Xc2NSU0hkaG5VZ21nTm9EaXlld3dzRV9ROWM",
       "source_id": "gnews_india_power_d1",
       "first_seen": "2026-12-24"
+    },
+    "8b10dbcfba3efa9f5549": {
+      "title": "India’s commissioned grid-scale BESS capacity jumps to 21 GWh from 0.8 GWh in a year: IESA",
+      "url": "https://pv-magazine-india.com/2026/12/24/india-commissioned-bess-capacity-2026",
+      "source_id": "pv_magazine_india",
+      "first_seen": "2026-12-25"
+    },
+    "356b58e8094314019759": {
+      "title": "Pace Digitek secures INR 367 crore BESS supply order from G R Infraprojects",
+      "url": "https://pv-magazine-india.com/2026/12/24/pace-digitek-secures-inr-367-crore-bess-supply-order-from-g-r-infraprojects",
+      "source_id": "pv_magazine_india",
+      "first_seen": "2026-12-25"
+    },
+    "17fc0307d40e8265d891": {
+      "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
+      "url": "https://theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
+      "source_id": "guardian_world",
+      "first_seen": "2026-12-25"
+    },
+    "2a088e3976712f86381b": {
+      "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
+      "url": "https://theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
+      "source_id": "guardian_world",
+      "first_seen": "2026-12-25"
+    },
+    "0c1e0739c2400cc461e2": {
+      "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+      "url": "https://theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
+      "source_id": "guardian_world",
+      "first_seen": "2026-12-25"
+    },
+    "19452bd60cd36b1abbbe": {
+      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+      "url": "https://theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+      "source_id": "guardian_world",
+      "first_seen": "2026-12-25"
+    },
+    "9a5edd90a59df6a514cd": {
+      "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
+      "url": "https://theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
+      "source_id": "guardian_world",
+      "first_seen": "2026-12-25"
+    },
+    "ed43333f50cdeb11d8aa": {
+      "title": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
+      "url": "https://theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
+      "source_id": "guardian_world",
+      "first_seen": "2026-12-25"
+    },
+    "c774c47e681c4e8707bb": {
+      "title": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+      "url": "https://theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+      "source_id": "guardian_world",
+      "first_seen": "2026-12-25"
+    },
+    "60596f62928540dbdf58": {
+      "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
+      "url": "https://theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+      "source_id": "guardian_world",
+      "first_seen": "2026-12-25"
+    },
+    "091744935de93e30cfbb": {
+      "title": "Judge tosses legal challenge to Trump’s planned Miami presidential library",
+      "url": "https://theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami",
+      "source_id": "guardian_world",
+      "first_seen": "2026-12-25"
+    },
+    "e1270c407483879e102e": {
+      "title": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
+      "url": "https://theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
+      "source_id": "guardian_world",
+      "first_seen": "2026-12-25"
+    },
+    "6003921e87180e6e1803": {
+      "title": "No money, no homes, no hope: Nepal flood survivors despair at slow progress",
+      "url": "https://theguardian.com/world/2026/dec/25/nepal-flood-survivors-depair-slow-progress",
+      "source_id": "guardian_world",
+      "first_seen": "2026-12-25"
+    },
+    "338cc223dcec28c71f19": {
+      "title": "Russia-Ukraine Christmas truce begins after deadly missile and drone attacks",
+      "url": "https://thehindu.com/videos/russia-ukraine-christmas-truce-begins-after-deadly-missile-and-drone-attacks/article71852578.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-25"
+    },
+    "d5de1af152ede94f45ce": {
+      "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
+      "url": "https://theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
+      "source_id": "guardian_world",
+      "first_seen": "2026-12-25"
+    },
+    "1ccb2af90f11c3e504ef": {
+      "title": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
+      "url": "https://theguardian.com/business/2026/dec/24/western-oil-firms-profits-iran-war-oil-gas-prices",
+      "source_id": "guardian_business",
+      "first_seen": "2026-12-25"
+    },
+    "dab56d24a291bc8f119f": {
+      "title": "Even on Christmas Day, the wheels of justice turn as people make their bid for freedom in online courtrooms",
+      "url": "https://theguardian.com/australia-news/2026/dec/25/christmas-day-wheels-of-justice-in-cyberspace-as-prisoners-make-bid-for-freedom-ntwnfb",
+      "source_id": "guardian_world",
+      "first_seen": "2026-12-25"
+    },
+    "5901171011b5a280aeaa": {
+      "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
+      "url": "https://theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
+      "source_id": "guardian_world",
+      "first_seen": "2026-12-25"
+    },
+    "dc2c458abbaab64041da": {
+      "title": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+      "url": "https://theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai",
+      "source_id": "guardian_world",
+      "first_seen": "2026-12-25"
+    },
+    "de7287fb3865d084715c": {
+      "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+      "url": "https://theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+      "source_id": "guardian_world",
+      "first_seen": "2026-12-25"
+    },
+    "a87ca43a86dd082b5b5d": {
+      "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
+      "url": "https://theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms",
+      "source_id": "guardian_energy",
+      "first_seen": "2026-12-25"
+    },
+    "d7a48914fa8333a6878b": {
+      "title": "Alarm at US building new Jerusalem embassy on Palestinian land",
+      "url": "https://theguardian.com/us-news/2026/dec/25/alarm-at-us-building-new-jerusalem-embassy-on-palestinian-land",
+      "source_id": "guardian_world",
+      "first_seen": "2026-12-25"
+    },
+    "f649dac7c2024425ecc9": {
+      "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
+      "url": "https://theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
+      "source_id": "guardian_world",
+      "first_seen": "2026-12-25"
+    },
+    "b2c375ac9d4ec95df433": {
+      "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+      "url": "https://theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+      "source_id": "guardian_world",
+      "first_seen": "2026-12-25"
+    },
+    "738966cab84a77678770": {
+      "title": "Most Britons uncomfortable over use of smart glasses, poll finds",
+      "url": "https://theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds",
+      "source_id": "guardian_world",
+      "first_seen": "2026-12-25"
+    },
+    "b951f85cbcda502dc719": {
+      "title": "Christmas storm brings snow and rain and threatens US holiday travelers",
+      "url": "https://theguardian.com/us-news/2026/dec/24/christmas-storm-us",
+      "source_id": "guardian_world",
+      "first_seen": "2026-12-25"
+    },
+    "a399766938e56e661f2d": {
+      "title": "Pedestrian, 18, dies after being hit by marked police car in south London",
+      "url": "https://theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london",
+      "source_id": "guardian_world",
+      "first_seen": "2026-12-25"
+    },
+    "8b41c0813c2a6de27b89": {
+      "title": "Kate says need for connection ‘never greater’ in Christmas message",
+      "url": "https://theguardian.com/uk-news/2026/dec/24/kate-princess-wales-need-connection-never-greater-christmas-message",
+      "source_id": "guardian_world",
+      "first_seen": "2026-12-25"
+    },
+    "7ecf405cdf72d139365c": {
+      "title": "Why did a Madras High Court judge warn of President’s rule in Tamil Nadu? | Explained",
+      "url": "https://thehindu.com/news/national/tamil-nadu/why-did-a-madras-high-court-judge-warn-of-presidents-rule-in-tamil-nadu-explained/article71855615.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "8b329fdede4225c2c8d6": {
+      "title": "Beyond retaliation: China’s export curbs",
+      "url": "https://thehindu.com/news/international/beyond-retaliation-chinas-export-curbs/article71854264.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-25"
+    },
+    "12dd602da73d61327744": {
+      "title": "Data centres, nuclear projects drive nearly half of India's capex pipeline, raise concentration risks: UBI",
+      "url": "https://energy.economictimes.indiatimes.com/news/power/data-centres-nuclear-projects-drive-nearly-half-of-indias-capex-pipeline-raise-concentration-risks-ubi/137034058",
+      "source_id": "et_energyworld_power",
+      "first_seen": "2026-12-25"
+    },
+    "8ef6984642bba2a28d3c": {
+      "title": "Why did T.N. Housing Board assert that CM Vijay’s Porur land does not require its NOC? | Explained",
+      "url": "https://thehindu.com/news/national/tamil-nadu/chief-minister-vijays-porur-land-does-not-require-noc-at-all-asserts-tamil-nadu-housing-board-but-how-explained/article71852694.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "f132cc47576efa92e447": {
+      "title": "Eicher Acquires 4.8% Stake in Electric Two-Wheeler Rental Firm Bounce",
+      "url": "https://mercomindia.com/eicher-acquires-4-8-stake-electric-two-wheeler-rental-firm-bounce",
+      "source_id": "mercom_india",
+      "first_seen": "2026-12-25"
+    },
+    "1abb5133a645d22d6d8a": {
+      "title": "City decked up for Christmas as festive celebrations spread beyond Fort Kochi",
+      "url": "https://thehindu.com/news/national/kerala/city-decked-up-for-christmas-as-festive-celebrations-spread-beyond-fort-kochi/article71852113.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "95baeca25c4ebfcc2276": {
+      "title": "Stronger Distribution Networks Key to India’s Solar Market Growth",
+      "url": "https://mercomindia.com/stronger-distribution-networks-key-to-indias-solar-market-growth",
+      "source_id": "mercom_india",
+      "first_seen": "2026-12-25"
+    },
+    "f2af5f26730f0ea78226": {
+      "title": "Juno Joule Secures $32 Million Grant from Germany for Green Hydrogen Project",
+      "url": "https://mercomindia.com/juno-joule-secures-32-million-grant-from-germany-for-green-hydrogen-project",
+      "source_id": "mercom_india",
+      "first_seen": "2026-12-25"
+    },
+    "74b53a69cd432dea79e2": {
+      "title": "Farmers protest private lenders over evictions amid debt crisis",
+      "url": "https://thehindu.com/news/national/karnataka/farmers-protest-against-private-lenders-over-evictions-amid-debt-crisis/article71855849.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "552bdc1f2ce289d38958": {
+      "title": "Maharashtra’s Renewable Energy Goals Get Regulatory Push from MERC",
+      "url": "https://mercomindia.com/maharashtras-renewable-energy-goals-get-regulatory-push-from-merc",
+      "source_id": "mercom_india",
+      "first_seen": "2026-12-25"
+    },
+    "d036aa6c43d782346c59": {
+      "title": "India records 'highest-ever' renewable energy capacity in November; solar leads growth",
+      "url": "https://energy.economictimes.indiatimes.com/news/renewable/india-records-highest-ever-renewable-energy-capacity-in-november-solar-leads-growth/137035730",
+      "source_id": "et_energyworld_renewable",
+      "first_seen": "2026-12-25"
+    },
+    "44cc2cb7b12020457b0e": {
+      "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+      "url": "https://npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+      "source_id": "npr_world",
+      "first_seen": "2026-12-25"
+    },
+    "7e88827329d9b21f224f": {
+      "title": "India needs ₹2.5 lakh cr annual investment in renewables from 2027 to meet 500-GW target",
+      "url": "https://energy.economictimes.indiatimes.com/news/renewable/india-needs-2-5-lakh-cr-annual-investment-in-renewables-from-2027-to-meet-500-gw-target/137034148",
+      "source_id": "et_energyworld_renewable",
+      "first_seen": "2026-12-25"
+    },
+    "ceeeb1aad756bb112fe5": {
+      "title": "Pakistan rejects Afghan Taliban’s ‘frivolous’ claim of airstrikes in Khyber Pakhtunkhwa",
+      "url": "https://thehindu.com/news/international/pakistan-rejects-afghan-talibans-frivolous-claim-of-airstrikes-in-khyber-pakhtunkhwa/article71854037.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-25"
+    },
+    "ba3b3454bd214f160bd8": {
+      "title": "Lok Sabha clears three GST Bills removing officials’ power to arrest, increasing prosecution ceiling",
+      "url": "https://thehindu.com/business/Economy/lok-sabha-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/article71852529.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-25"
+    },
+    "6bfafc5bf1c4c550d5c0": {
+      "title": "Russia, Ukraine accuse each other of violating Christmas ceasefire",
+      "url": "https://thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-25"
+    },
+    "04b36987743fbafb9879": {
+      "title": "Indian textile sector rounds off 2026 on a cautious note",
+      "url": "https://thehindu.com/business/indian-textile-sector-rounds-off-2026-on-a-cautious-note/article71853978.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-25"
+    },
+    "2ff24ee49b74d0c0cbd0": {
+      "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+      "url": "https://npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+      "source_id": "npr_world",
+      "first_seen": "2026-12-25"
+    },
+    "ad0542d69c938f871977": {
+      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+      "url": "https://npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+      "source_id": "npr_world",
+      "first_seen": "2026-12-25"
+    },
+    "4de4f73e108f72fe32fa": {
+      "title": "Sena MP introduces private bill to repeal Places of Worship Act",
+      "url": "https://thehindu.com/news/national/sena-mp-introduces-private-bill-to-repeal-places-of-worship-act/article71855819.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "128f2b40cf9c4b8cf08b": {
+      "title": "Sri Lanka says no talks with India on proposed land bridge since 2024",
+      "url": "https://thehindu.com/news/international/sri-lanka-says-no-talks-with-india-on-proposed-land-bridge-since-2024/article71854189.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-25"
+    },
+    "b4a42a5f8a274297a00f": {
+      "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+      "url": "https://npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+      "source_id": "npr_world",
+      "first_seen": "2026-12-25"
+    },
+    "de54442d9e26cc726753": {
+      "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+      "url": "https://npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+      "source_id": "npr_world",
+      "first_seen": "2026-12-25"
+    },
+    "716c1b32c38755ce35a7": {
+      "title": "Bethlehem celebrates Christmas with hopes for post-war turnaround",
+      "url": "https://thehindu.com/news/international/bethlehem-celebrates-christmas-with-hopes-for-post-war-turnaround/article71852922.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-25"
+    },
+    "c7ab5e36904a79292819": {
+      "title": "Tribal body seeks probe into Chhattisgarh Assembly siege, those involved to face strict action: CM",
+      "url": "https://thehindu.com/news/national/chhattisgarh//article71855957.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "016217766b4ceda9526c": {
+      "title": "Trump says weighing whether Cuba military action necessary: reports",
+      "url": "https://thehindu.com/news/international/trump-says-weighing-whether-cuba-military-action-necessary-reports/article71855502.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-25"
+    },
+    "2fc9261055be14809b65": {
+      "title": "Why Japan's LGBTQ+ campaigners see resistance as progress",
+      "url": "https://dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-world-4025-rdf",
+      "source_id": "dw_world",
+      "first_seen": "2026-12-25"
+    },
+    "34be941809238f7fb855": {
+      "title": "Maharashtra government must act on Jarange's demands amid rising tensions: NCP(SP) MP",
+      "url": "https://thehindu.com/news/national/maharashtra/maharashtra-government-must-act-on-jaranges-demands-amid-rising-tensions-ncpsp-mp/article71855816.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "c9cdd489d0eab62a00fb": {
+      "title": "Raj Thackeray being targeted to deflect attention from corruption charges: MNS",
+      "url": "https://thehindu.com/news/national/maharashtra/raj-thackeray-being-targeted-to-deflect-attention-from-corruption-charges-mns/article71855834.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "fadddc9a0f8793f62e5e": {
+      "title": "Three dead as Syria security source reports Damascus car bomb",
+      "url": "https://thehindu.com/news/international/damascus-car-bombing-incident-updates/article71855452.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-25"
+    },
+    "c39d51bed87c62e56e09": {
+      "title": "California encourages Colorado River states to follow its lead",
+      "url": "https://npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+      "source_id": "npr_world",
+      "first_seen": "2026-12-25"
+    },
+    "bab5539333d011bc3df2": {
+      "title": "PM Surya Ghar Reaches 7.5 Million Homes, 32,507 in a Single Day",
+      "url": "https://mercomindia.com/pm-surya-ghar-reaches-7-5-million-homes-32507-in-a-single-day",
+      "source_id": "mercom_india",
+      "first_seen": "2026-12-25"
+    },
+    "ca23cf8c23836d049f2b": {
+      "title": "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26",
+      "url": "https://thehindu.com/news/international/former-bangladesh-pm-sheikh-hasina-end-exile-return-to-bangladesh-december-26/article71851465.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-25"
+    },
+    "f68bbb305635f7171f1f": {
+      "title": "ENGIE bags 300 MW battery-backed renewable energy projects in India",
+      "url": "https://energy.economictimes.indiatimes.com/news/renewable/engie-bags-300-mw-battery-backed-renewable-energy-projects-in-india/137034008",
+      "source_id": "et_energyworld_renewable",
+      "first_seen": "2026-12-25"
+    },
+    "a5c3b42bd92f1bdc29c3": {
+      "title": "SEBI finds ‘prima facie’ violations in SCL governance",
+      "url": "https://thehindu.com/business/sebi-notice-puts-tvs-governance-under-spotlight-sundaram-clayton-director-quits-on-promoter-feud/article71853672.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-25"
+    },
+    "791b713a2a4313257130": {
+      "title": "Bondada bags ₹5,601 cr order for BharatNet Phase-III project in Gujarat",
+      "url": "https://thehindu.com/business/Industry/bondada-bags-5601-cr-order-for-bharatnet-phase-iii-project-in-gujarat/article71853256.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-25"
+    },
+    "5d713fc70ee3938d9907": {
+      "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
+      "url": "https://npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
+      "source_id": "npr_world",
+      "first_seen": "2026-12-25"
+    },
+    "4ff8495c8d7e59aa0983": {
+      "title": "Tamil Nadu govt. announces sports jerseys for Classes IX to XII, blue uniforms for Classes VI-VIII",
+      "url": "https://thehindu.com/news/national/tamil-nadu/tamil-nadu-govt-announces-sports-jerseys-for-classes-ix-to-xii-blue-uniforms-for-classes-vi-viii/article71855764.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "701ba2410f14310e69bb": {
+      "title": "BJP leader burnt to death as car catches fire after hitting tree in U.P.'s Lakhimpur Kheri",
+      "url": "https://thehindu.com/news/national/uttar-pradesh/bjp-leader-burnt-to-death-as-car-catches-fire-after-hitting-tree-in-ups-lakhimpur-kheri/article71855776.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "5935b355cd8b647be0f7": {
+      "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+      "url": "https://npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+      "source_id": "npr_world",
+      "first_seen": "2026-12-25"
+    },
+    "e830a2bd658cee6258f9": {
+      "title": "U.S. inflation fears trigger sell-off in Indian equities; Nifty falls 1%",
+      "url": "https://thehindu.com/business/markets/us-inflation-fears-trigger-sell-off-in-indian-equities-nifty-falls-1/article71852554.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-25"
+    },
+    "a8b5fd6e251ada59ddb1": {
+      "title": "Fujiyama Commissions 500 MWh Battery Manufacturing Facility in Uttar Pradesh",
+      "url": "https://mercomindia.com/fujiyama-commissions-500-mwh-battery-manufacturing-facility-in-uttar-pradesh",
+      "source_id": "mercom_india",
+      "first_seen": "2026-12-25"
+    },
+    "3b1255ca49ea54ee3235": {
+      "title": "Centre commits ₹1,214-cr. to 23 R&D projects under second RDI cohort",
+      "url": "https://thehindu.com/business/Industry/centre-commits-1214-cr-to-23-rd-projects-under-second-rdi-cohort/article71853217.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-25"
+    },
+    "eeca0c33634579f01646": {
+      "title": "MGNREGA left in disarray in Uttar Pradesh, CM must answer: Congress",
+      "url": "https://thehindu.com/news/national/uttar-pradesh/mgnrega-left-in-disarray-in-uttar-pradesh-cm-must-answer-congress/article71855777.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "d315bb3780518ec1410d": {
+      "title": "Fresh snowfall in Kashmir hits Srinagar airport operations; brings road, rail traffic to halt",
+      "url": "https://thehindu.com/news/national/jammu-and-kashmir/fresh-snowfall-in-kashmir-hits-srinagar-airport-operations/article71855733.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "4921795957296fcfba08": {
+      "title": "SEBI’s disclosure rollback: Ease of investment at the cost of market transparency?",
+      "url": "https://thehindu.com/business/Economy/sebis-disclosure-rollback-ease-of-investment-at-the-cost-of-market-transparency/article71855539.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-25"
+    },
+    "b2c04c6df62c9bc1d36e": {
+      "title": "China says U.S. should ‘cease threats of force’ against Cuba",
+      "url": "https://thehindu.com/news/international/china-says-us-should-cease-threats-of-force-against-cuba/article71855885.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-25"
+    },
+    "f1fea0f50bf63cf081a0": {
+      "title": "Former Uttar Pradesh RLD chief Ramashish Rai joins Congress",
+      "url": "https://thehindu.com/news/national/uttar-pradesh/former-uttar-pradesh-rld-chief-ramashish-rai-joins-congress/article71855916.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "63a7c6acfd2a1ebb6bc4": {
+      "title": "OpenAI's Altman warns AI reached turning point, urges stronger federal oversight",
+      "url": "https://thehindu.com/news/international/openais-altman-warns-ai-reached-turning-point-urges-stronger-federal-oversight/article71855650.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-25"
+    },
+    "1b226c6ef5f6288f43e9": {
+      "title": "Muted Christmas celebrations in West Bengal",
+      "url": "https://thehindu.com/news/national/west-bengal/muted-christmas-celebrations-in-west-bengal/article71852961.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "750ba8f3084644bafe29": {
+      "title": "Banking cyberattacks mount as BoI, CSB Bank report security breaches",
+      "url": "https://thehindu.com/business/banking-cyberattacks-mount-as-boi-csb-bank-report-security-breaches/article71853812.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "8fa60a2db76fa61fb6b5": {
+      "title": "SECI Announces Winner of 45.6 MW Wind Auction in Andhra Pradesh",
+      "url": "https://mercomindia.com/seci-announces-winner-of-45-6-mw-wind-auction-andhra-pradesh",
+      "source_id": "mercom_india",
+      "first_seen": "2026-12-25"
+    },
+    "67be1c4cb2a993e9497b": {
+      "title": "Bengal mine blast: Identities of 34 retrieved bodies confirmed through DNA profiling",
+      "url": "https://thehindu.com/news/national/west-bengal/chinakuri-asansol-mine-explosion-updates/article71855599.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "5858057c68775d8a7832": {
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "url": "https://bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-25"
+    },
+    "92946b1fc54e38f3f452": {
+      "title": "India and Pakistan close 2026 with old rows, new accusations",
+      "url": "https://dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-world-4025-rdf",
+      "source_id": "dw_world",
+      "first_seen": "2026-12-25"
+    },
+    "9c9379a5dda5fd3555fc": {
+      "title": "Trump orders review of offshoring of American jobs through GCCs",
+      "url": "https://thehindu.com/news/international/trump-orders-review-of-offshoring-of-american-jobs-through-gccs/article71855421.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-25"
+    },
+    "0cb6dae9cbe688fd4ee9": {
+      "title": "RECPDCL, PTC India sign MoU to explore power sector business",
+      "url": "https://energy.economictimes.indiatimes.com/news/power/recpdcl-ptc-india-sign-mou-to-explore-power-sector-business/137011870",
+      "source_id": "et_energyworld_power",
+      "first_seen": "2026-12-25"
+    },
+    "89261c1ea753aaf7a4a1": {
+      "title": "15 houseboats, sheds damaged in Dal Lake fire; no casualties",
+      "url": "https://thehindu.com/news/national/jammu-and-kashmir/several-houseboats-huts-catch-fire-on-jks-dal-lake-no-casualties/article71855545.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "886efb9d01eac07aec2d": {
+      "title": "NLC India Invites Bids for Battery Storage Project in Haryana",
+      "url": "https://mercomindia.com/nlc-india-invites-bids-for-battery-storage-project-in-haryana",
+      "source_id": "mercom_india",
+      "first_seen": "2026-12-25"
+    },
+    "3e04330092a3f2cce986": {
+      "title": "Congress calls decision to refer Banking Bill to House panel a minor victory",
+      "url": "https://thehindu.com/news/national/congress-calls-decision-to-refer-banking-bill-to-house-panel-a-minor-victory/article71852408.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-25"
+    },
+    "7877fe2263df6e8ec1d7": {
+      "title": "WHO says Chinese authorities reported no epidemiological links between MERS cases",
+      "url": "https://thehindu.com/sci-tech/health/who-says-chinese-authorities-reported-no-epidemiological-links-between-mers-cases/article71855696.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-25"
+    },
+    "87d18a6e50da805b039e": {
+      "title": "Nasscom urges U.S. to consider wider benefits of global technology operations",
+      "url": "https://thehindu.com/business/Industry/nasscom-urges-us-to-consider-wider-benefits-of-global-technology-operations/article71852917.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-25"
+    },
+    "88fea3123edcb36ef03e": {
+      "title": "Iran, his watches, 'Home Alone 2’: What Trump told kids, service members on Christmas Eve",
+      "url": "https://thehindu.com/news/international/iran-his-watches-home-alone-2-what-trump-told-kids-service-members-on-christmas-eve/article71855656.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-25"
+    },
+    "67a89d141f67dbe7bffe": {
+      "title": "Supreme Court invokes Article 142 powers to appoint Scheduled Caste woman as Delhi district judge",
+      "url": "https://thehindu.com/news/national/supreme-court-invokes-article-142-powers-to-appoint-scheduled-caste-woman-as-delhi-district-judge/article71855887.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "738d253d23e3e088f6c8": {
+      "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+      "url": "https://thehindu.com/news/international/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article71852249.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-25"
+    },
+    "c5704f962a112034fca2": {
+      "title": "Christmas has religious, secular significance, should not be boycotted: Bengal FM",
+      "url": "https://thehindu.com/news/national/west-bengal/christmas-has-religious-secular-significance-should-not-be-boycotted-bengal-fm/article71855798.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "5af07b27a469a1fe8cbc": {
+      "title": "Five killed in Iraq militia incident, cause disputed",
+      "url": "https://thehindu.com/news/international/five-killed-in-iraq-militia-incident-cause-disputed/article71854620.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-25"
+    },
+    "b805edb9a4914a8c7d6a": {
+      "title": "Another encounter in West Bengal, Kaliganj accident accused shot dead",
+      "url": "https://thehindu.com/news/national/west-bengal/bengal-school-van-crash-accused-truck-driver-killed-in-police-encounter/article71855611.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "bcba18b6112e9f22da34": {
+      "title": "National interest, protection of local industries cannot be subservient to foreign policy: Mehbooba",
+      "url": "https://thehindu.com/news/national/jammu-and-kashmir/national-interest-protection-of-local-industries-cannot-be-subservient-to-foreign-policy-mehbooba/article71855867.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "c7a5cefb92b66c36eba7": {
+      "title": "Markets tank on selling in IT, FMCG stocks; Sensex slumps 786 points",
+      "url": "https://thehindu.com/business/markets/markets-tank-on-selling-in-it-fmcg-stocks-sensex-slumps-786-points/article71852527.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-25"
+    },
+    "5a4190a03b022a2a0d80": {
+      "title": "Listen to NPR's favorite student podcasts from fourth graders",
+      "url": "https://npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
+      "source_id": "npr_world",
+      "first_seen": "2026-12-25"
+    },
+    "7eac79e0443335df8527": {
+      "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+      "url": "https://thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-25"
+    },
+    "b5757e2f3be71f66995c": {
+      "title": "Centre raises job guarantee to 175 days in drought-hit areas of five States",
+      "url": "https://thehindu.com/news/national/centre-raises-job-guarantee-to-175-days-in-drought-hit-areas-of-five-states/article71853653.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "70485cf92e1944e7d13d": {
+      "title": "Wretched weather in U.S. prompts holiday travel chaos",
+      "url": "https://thehindu.com/news/international/wretched-weather-in-us-prompts-holiday-travel-chaos/article71855658.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-25"
+    },
+    "9f529eb80eddd234340e": {
+      "title": "Dr. Reddy’s CEO Erez Israeli resigns, effective March 31, 2027",
+      "url": "https://thehindu.com/business/Industry/dr-reddys-ceo-erez-israeli-resigns-effective-march-31-2027/article71854372.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-25"
+    },
+    "a02be9bc4055f8b3fe2a": {
+      "title": "Here are the big stories from Karnataka today",
+      "url": "https://thehindu.com/newsletter/karnataka-today/here-are-the-big-stories-from-karnataka-today/article71855758.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "98ed0637875338f00c53": {
+      "title": "Making the best use of electricity storage: A tale of two FDRE bids",
+      "url": "https://energy.economictimes.indiatimes.com/news/power/making-the-best-use-of-electricity-storage-a-tale-of-two-fdre-bids/137010718",
+      "source_id": "et_energyworld_power",
+      "first_seen": "2026-12-25"
+    },
+    "9520d1067f6c239a5b22": {
+      "title": "How the ‘taxi mafia’ in Goa is driving tourists away | Explained",
+      "url": "https://thehindu.com/news/national/goa/how-the-taxi-mafia-in-goa-is-driving-tourists-away-explained/article71852087.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "9e6e15c80fca3c40d69c": {
+      "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+      "url": "https://bbc.co.uk/news/videos/cmd99ngq5yz0o?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-25"
+    },
+    "9530df248900d3efdac3": {
+      "title": "Bangladesh inks deal for purchase of Chinese J-10CE fighter jets",
+      "url": "https://thehindu.com/news/international/bangladesh-inks-deal-for-purchase-of-chinese-j-10ce-fighter-jets/article71854133.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-25"
+    },
+    "482a25ebd9331be8fc99": {
+      "title": "India’s net FDI rises to $9.6 billion in April-October; FPI inflows gather pace",
+      "url": "https://thehindu.com/business/Economy/indias-net-fdi-rises-to-96-billion-in-april-october-fpi-inflows-gather-pace/article71853904.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-25"
+    },
+    "f03ebd20398a3ee257e6": {
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "url": "https://bbc.co.uk/news/articles/c65yyrjn18vno?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-25"
+    },
+    "8eaee94c17cf617cd720": {
+      "title": "12 children injured as school bus overturns in Madhya Pradesh",
+      "url": "https://thehindu.com/news/national/madhya-pradesh/school-children-injured-as-bus-overturns-in-madhya-pradesh/article71855882.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "c36a55b74901385f43db": {
+      "title": "Annual report 2026: Yadadri Bhuvanagiri records 14% drop in crime",
+      "url": "https://thehindu.com/news/national/telangana/annual-report-2026-yadadri-bhuvanagiri-records-14-drop-in-crime/article71852934.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "99e4e05a0562dc1c73ab": {
+      "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+      "url": "https://bbc.co.uk/news/articles/c6999rjzyrnlo?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-25"
+    },
+    "d33df558b20d81d0442d": {
+      "title": "DTC to conduct surprise inspections at bus depots to enforce safety rules",
+      "url": "https://thehindu.com/news/cities/Delhi/dtc-to-conduct-surprise-inspections-at-bus-depots-to-enforce-safety-rules/article71855967.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "48ce10906a963946dd8b": {
+      "title": "Fisherfolk in Mangaluru urge government to develop three islands near Malpe as an ‘outer port’",
+      "url": "https://thehindu.com/news/cities/Mangalore/fisherfolk-in-mangaluru-urge-government-to-develop-three-islands-near-malpe-as-an-outer-port/article71855837.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "fe69877cbde61f62ea2f": {
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "url": "https://bbc.co.uk/news/articles/cr200g58l81yo?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-25"
+    },
+    "03632e917478ffe4fd6c": {
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "url": "https://bbc.co.uk/news/articles/cqj33m7vg8exo?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-25"
+    },
+    "5d58ab404bde62de6b64": {
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+      "url": "https://bbc.co.uk/news/articles/c6n88g99jy72o?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-25"
+    },
+    "f61d446e1b34a2673dc7": {
+      "title": "Cambridge University chiefs face calls to resign over 'inappropriate behaviour’ accusation",
+      "url": "https://thehindu.com/news/international/cambridge-university-chiefs-face-calls-to-resign-over-inappropriate-behaviour-accusation/article71853062.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-25"
+    },
+    "17a8d44dc033400c988f": {
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://bbc.co.uk/news/articles/cqdrrd642v36o?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-25"
+    },
+    "accb7fca5cc969d5aa40": {
+      "title": "Rupee falls 21 paise to close at 93.00 against U.S. dollar",
+      "url": "https://thehindu.com/business/markets/rupee-falls-21-paise-to-close-at-9300-against-us-dollar/article71852443.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-25"
+    },
+    "26fa9075026b894d07ce": {
+      "title": "Amid soaring living costs, Sri Lanka mulls fresh IMF deal",
+      "url": "https://thehindu.com/news/international/amid-soaring-living-costs-sri-lanka-mulls-fresh-imf-deal/article71852935.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-25"
+    },
+    "d7e14d6bc37448fa0b18": {
+      "title": "At least 115 people killed in Congo during days of flooding in Kinshasa",
+      "url": "https://thehindu.com/news/international/congo-deaths-during-days-of-flooding-in-kinshasa/article71854619.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-25"
+    },
+    "c44ef95f6d6f659b6412": {
+      "title": "Former BJP MLA, 11 other Hindu activists acquitted in 2006 Muzaffarnagar vandalism case",
+      "url": "https://thehindu.com/news/national/uttar-pradesh/former-bjp-mla-11-other-hindu-activists-acquitted-in-2006-muzaffarnagar-vandalism-case/article71855763.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "53341314cff988fa21bc": {
+      "title": "Why talk of US military action against Cuba is growing",
+      "url": "https://bbc.co.uk/news/videos/ckedd9l0edl9o?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-25"
+    },
+    "9172cb390a9d474959ac": {
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "url": "https://bbc.co.uk/news/articles/c6eww2r589vzo?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-25"
+    },
+    "f56385a68dd2cc66df92": {
+      "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+      "url": "https://bbc.co.uk/news/videos/c37004k7zk2ro?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-25"
+    },
+    "941249747e6467e242f1": {
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "url": "https://bbc.co.uk/news/articles/c3j44v14x8wzo?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-25"
+    },
+    "8b2493d6287aea5721f6": {
+      "title": "Bengal CM launches scheme for financial aid to farmers, ₹1,610 cr to be transferred to 33 lakh",
+      "url": "https://thehindu.com/news/national/west-bengal/bengal-cm-launches-scheme-for-financial-aid-to-farmers-1610-cr-to-be-transferred-to-33-lakh/article71855956.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "c36eae220827c388f8e7": {
+      "title": "20,300 police personnel, 2,201 CCTV cameras for Bengaluru New Year; Metro services extended till 3 a.m.",
+      "url": "https://thehindu.com/news/national/karnataka/20300-police-personnel-2201-cctv-cameras-for-bengaluru-new-year-metro-services-extended-till-3-am/article71855727.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "442944f75aaff4506bf4": {
+      "title": "Canada warns citizens, OCI cardholders against participating in anti-government protests in India",
+      "url": "https://thehindu.com/news/international/canada-warns-citizens-oci-cardholders-against-participating-in-anti-government-protests-in-india/article71855868.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "5db134e22a3de732ca75": {
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "url": "https://bbc.co.uk/news/articles/cmd77n2q87qno?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-25"
+    },
+    "870d7405021810feb2cd": {
+      "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+      "url": "https://bbc.co.uk/news/videos/cm799zrlxxx2o?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-25"
+    },
+    "3252757599dda2baac57": {
+      "title": "Storms spark US holiday travel chaos",
+      "url": "https://dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf",
+      "source_id": "dw_world",
+      "first_seen": "2026-12-25"
+    },
+    "93a58533d7428a07b131": {
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "url": "https://bbc.co.uk/news/articles/cw0779pndgngo?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-25"
+    },
+    "f71d226387bf61557b3a": {
+      "title": "Technology Development Board approves second cohort of 23 firms",
+      "url": "https://thehindu.com/sci-tech/technology/technology-development-board-approves-second-cohort-of-23-firms/article71853388.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-25"
+    },
+    "ee1036fd6bce8467eda6": {
+      "title": "Food inflation broadens as price pressures spread across states: RBI",
+      "url": "https://thehindu.com/business/Economy/food-inflation-broadens-as-price-pressures-spread-across-states-rbi/article71854070.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-25"
+    },
+    "c0f994272c432a7583b8": {
+      "title": "Meine Electric secures ₹25 crore RDI support for iron-air battery",
+      "url": "https://energy.economictimes.indiatimes.com/news/power/meine-electric-secures-25-crore-rdi-support-for-iron-air-battery/137034172",
+      "source_id": "et_energyworld_power",
+      "first_seen": "2026-12-25"
+    },
+    "27821ba95a27ec9721a4": {
+      "title": "US and China agree to extend trade truce by six months",
+      "url": "https://bbc.co.uk/news/articles/cwr55m6j35r9o?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-25"
+    },
+    "9ea82a26aaa209e676f1": {
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "url": "https://bbc.co.uk/news/articles/cq399ndx0wwzo?at_campaign=rss&at_medium=RSS",
+      "source_id": "bbc_world",
+      "first_seen": "2026-12-25"
+    },
+    "5b4f688843d60f688449": {
+      "title": "India, Nepal committed to taking ties to new heights: Modi",
+      "url": "https://thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-25"
+    },
+    "b0c5a9f37a7ad361973c": {
+      "title": "Lebanon on the brink: On the protests by Hezbollah",
+      "url": "https://thehindu.com/opinion/editorial/lebanon-on-the-brink-on-the-protests-by-hezbollah/article71852946.ece",
+      "source_id": "the_hindu_international",
+      "first_seen": "2026-12-25"
+    },
+    "288f864c21ecfef62a2b": {
+      "title": "Jharkhand votes for JMM-Cong. alliance, BJP tally slumps",
+      "url": "https://thehindu.com/elections/jharkhand-assembly/jharkhand-votes-for-jmm-cong-alliance-bjp-tally-slumps/article61603436.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "14c4566d7d4bf384975e": {
+      "title": "Father and daughter murdered over failure to repay money in Karnataka",
+      "url": "https://thehindu.com/news/national/karnataka/father-and-daughter-murdered-over-failure-to-repay-money-in-karnataka/article71855855.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "8f0e3f531f4f3d47fcc3": {
+      "title": "Irula families in Agaram Then to get own homes under Vetri Veedu Scheme",
+      "url": "https://thehindu.com/news/cities/chennai/irula-families-in-agaram-then-to-get-own-homes-under-vetri-veedu-scheme/article71854257.ece",
+      "source_id": "the_hindu_national",
+      "first_seen": "2026-12-25"
+    },
+    "b88b029d1344985e89dc": {
+      "title": "Panacea Biotec stock surges on ₹350 cr. UNICEF vaccine order",
+      "url": "https://thehindu.com/business/panacea-biotec-stock-surges-on-350-cr-unicef-vaccine-order/article71853552.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-25"
+    },
+    "cf2d22c1a787ba2ca2eb": {
+      "title": "Lupin’s Denosumab biosimilar gets approval in Japan",
+      "url": "https://thehindu.com/business/lupins-denosumab-biosimilar-gets-approval-in-japan/article71852705.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-25"
+    },
+    "48c2dfb853fac58694cd": {
+      "title": "SBI Life flags suspected cyber security event, blocks IP addresses",
+      "url": "https://thehindu.com/business/sbi-life-flags-suspected-cyber-security-event-blocks-ip-addresses/article71853946.ece",
+      "source_id": "the_hindu_business",
+      "first_seen": "2026-12-25"
+    },
+    "af4b8fdb2ad7a36e6a4b": {
+      "title": "These Zombie Energy Projects Are Rising From the Dead",
+      "url": "https://oilprice.com/Energy/Energy-General/These-Zombie-Energy-Projects-Are-Rising-From-the-Dead.html",
+      "source_id": "oilprice_main",
+      "first_seen": "2026-12-25"
+    },
+    "e0ad01490f8e2b828c05": {
+      "title": "Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions",
+      "url": "https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html",
+      "source_id": "oilprice_main",
+      "first_seen": "2026-12-25"
+    },
+    "0671b8c9e07d2abf367f": {
+      "title": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates",
+      "url": "https://oilprice.com/Energy/Energy-General/China-Eyes-Rare-Earth-Export-Ban-as-US-Chip-War-Escalates.html",
+      "source_id": "oilprice_main",
+      "first_seen": "2026-12-25"
+    },
+    "8665938b69756384246a": {
+      "title": "Japan’s Nuclear Comeback Is Running Out of Time",
+      "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html",
+      "source_id": "oilprice_main",
+      "first_seen": "2026-12-25"
+    },
+    "19e63b22f4bc66e300dd": {
+      "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
+      "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
+      "source_id": "oilprice_main",
+      "first_seen": "2026-12-25"
+    },
+    "b45226b75cda42bcb3d7": {
+      "title": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
+      "url": "https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html",
+      "source_id": "oilprice_main",
+      "first_seen": "2026-12-25"
+    },
+    "81b72e87bcc9ee223889": {
+      "title": "Tata Power's Mundra plant to run at full capacity till may 2027",
+      "url": "https://energy.economictimes.indiatimes.com/news/coal/tata-powers-mundra-plant-to-run-at-full-capacity-till-may-2027/137035672",
+      "source_id": "et_energyworld_coal",
+      "first_seen": "2026-12-25"
+    },
+    "f06328699498076b046a": {
+      "title": "Richest countries by 2040: These five economies set to lead the global GDP-per-capita rankings",
+      "url": "https://livemint.com/economy/richest-countries-by-2040-these-five-economies-set-to-lead-the-global-gdp-per-capita-rankings-11798119032362.html",
+      "source_id": "livemint_economy",
+      "first_seen": "2026-12-25"
+    },
+    "20abdeeb28c4f4bf086c": {
+      "title": "Gorakhpur to get ₹125 cr biogas plant at Suthni",
+      "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/gorakhpur-to-get-125-cr-biogas-plant-at-suthni/137032788",
+      "source_id": "et_energyworld_oil_gas",
+      "first_seen": "2026-12-25"
+    },
+    "3a0ab04114df8c5c4094": {
+      "title": "Oil Industry seeks removal of windfall tax on fuel exports",
+      "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/137033214",
+      "source_id": "et_energyworld_oil_gas",
+      "first_seen": "2026-12-25"
+    },
+    "565319f7a3c689e96bfb": {
+      "title": "India, Trinidad and Tobago explore geospatial, land cooperation",
+      "url": "https://livemint.com/economy/india-trinidad-and-tobago-explore-geospatial-land-cooperation-expertise-uav-based-survey-lidar-global-geospatial-data-11798107918319.html",
+      "source_id": "livemint_economy",
+      "first_seen": "2026-12-25"
+    },
+    "6358fb6575241036ebdc": {
+      "title": "Inflation more entrenched, food prices to remain under pressure in Dec: RBI report",
+      "url": "https://livemint.com/economy/inflation-more-entrenched-food-prices-remain-under-pressure-in-december-rbi-state-of-economy-report-11798123848035.html",
+      "source_id": "livemint_economy",
+      "first_seen": "2026-12-25"
+    },
+    "ce195f7dc73363a17150": {
+      "title": "Air quality 'very poor' as dense fog shrouds capital; pall to persist Friday morning, cautions IMD",
+      "url": "https://energy.economictimes.indiatimes.com/news/coal/air-quality-very-poor-as-dense-fog-shrouds-capital-pall-to-persist-friday-morning-cautions-imd/137032845",
+      "source_id": "et_energyworld_coal",
+      "first_seen": "2026-12-25"
+    },
+    "68cdcc0d5ac626d10ae7": {
+      "title": "No QR Payments Or Mobile Banking: What's Happening At Bank Of India, SBI Life",
+      "url": "https://ndtv.com/business-news/no-qr-payments-or-mobile-banking-whats-happening-at-bank-of-india-sbi-life-12511239",
+      "source_id": "ndtv_top_stories",
+      "first_seen": "2026-12-25"
+    },
+    "79e0810b883528f5f8fb": {
+      "title": "Government Job Promise, Fake IDs: How A Couple Looted Rs 4 Crore In Andhra",
+      "url": "https://ndtv.com/india-news/government-job-promise-fake-ids-how-a-couple-looted-rs-4-crore-in-andhra-12511116",
+      "source_id": "ndtv_top_stories",
+      "first_seen": "2026-12-25"
+    },
+    "37080d893e6f59a384bf": {
+      "title": "Sheikh Hasina Has A Backup Plan If Sunday Homecoming Fails: What We Know",
+      "url": "https://ndtv.com/world-news/sheikh-hasina-has-a-backup-plan-if-sunday-homecoming-fails-what-we-know-12511208",
+      "source_id": "ndtv_top_stories",
+      "first_seen": "2026-12-25"
+    },
+    "91e0ab0fbdecc573a572": {
+      "title": "Bengal mine blast: Families receive remains of 34 workers after DNA profiling",
+      "url": "https://energy.economictimes.indiatimes.com/news/coal/bengal-mine-blast-families-receive-remains-of-34-workers-after-dna-profiling/137036077",
+      "source_id": "et_energyworld_coal",
+      "first_seen": "2026-12-25"
+    },
+    "efe8751ecc67863c68d0": {
+      "title": "Over 160 Rajasthan Government Websites Go Offline After Cyberattack Threat",
+      "url": "https://ndtv.com/india-news/over-160-rajasthan-government-websites-go-offline-after-cyberattack-threat-12511527",
+      "source_id": "ndtv_top_stories",
+      "first_seen": "2026-12-25"
+    },
+    "cc3473ff1960522614c2": {
+      "title": "Video: All Flights Cancelled At Srinagar Airport Amid Heavy Snowfall",
+      "url": "https://ndtv.com/india-news/video-all-flights-cancelled-at-srinagar-airport-amid-heavy-snowfall-12511144",
+      "source_id": "ndtv_top_stories",
+      "first_seen": "2026-12-25"
+    },
+    "5503012aff804d697f80": {
+      "title": "17-Year-Old Called Out By 'Friends', Taken In Thar And Shot Dead In Delhi",
+      "url": "https://ndtv.com/delhi-news/17-year-old-called-out-by-friends-taken-in-thar-and-shot-dead-in-delhi-12511583",
+      "source_id": "ndtv_top_stories",
+      "first_seen": "2026-12-25"
+    },
+    "6f15a76d1510abae1738": {
+      "title": "Punjab Anti-Drug Activist Stabbed To Death While Returning Home From Farm",
+      "url": "https://ndtv.com/india-news/punjab-anti-drug-activist-stabbed-to-death-while-returning-home-from-farm-12511598",
+      "source_id": "ndtv_top_stories",
+      "first_seen": "2026-12-25"
+    },
+    "9839b7c017894c669ce8": {
+      "title": "Delhi Celebrates Warm Christmas, Weather Body Warns Of Change Soon",
+      "url": "https://ndtv.com/india-news/delhi-celebrates-warm-christmas-weather-body-warns-of-change-soon-imd-12511485",
+      "source_id": "ndtv_top_stories",
+      "first_seen": "2026-12-25"
+    },
+    "e951a2e5bdd05065f71b": {
+      "title": "Indian-Origin Man Kills Wife, Sleeps Beside Her In Bed At US Home",
+      "url": "https://ndtv.com/world-news/indian-origin-man-kills-wife-sleeps-beside-her-in-bed-at-us-home-12511489",
+      "source_id": "ndtv_top_stories",
+      "first_seen": "2026-12-25"
+    },
+    "a58ceed384f273eadf6e": {
+      "title": "Extortion Threats And Petrol Bomb: Manila-Based Gang's Punjab Op Busted",
+      "url": "https://ndtv.com/india-news/extortion-threats-and-petrol-bomb-manila-based-gangs-punjab-op-busted-12511169",
+      "source_id": "ndtv_top_stories",
+      "first_seen": "2026-12-25"
+    },
+    "7d90fdb670c31a5d08c5": {
+      "title": "Rs 210 Crore In Salary Dues: SpiceJet Employees Flag CEO's 'Exit Plan'",
+      "url": "https://ndtv.com/business-news/spicejet-crisis-rs-210-crore-in-salary-dues-employees-warn-centre-of-ceos-exit-plan-12511648",
+      "source_id": "ndtv_top_stories",
+      "first_seen": "2026-12-25"
+    },
+    "e54f858cf77df732a1fb": {
+      "title": "Samajwadi, Congress Face-Off Over 'Mohabbat Ki Dukaan' After \"Traitor\" Jibes",
+      "url": "https://ndtv.com/india-news/samajwadi-congress-face-off-over-mohabbat-ki-dukaan-on-up-seat-sharing-12511360",
+      "source_id": "ndtv_top_stories",
+      "first_seen": "2026-12-25"
+    },
+    "4e5770a3ba29dc57b9e4": {
+      "title": "India Plans New Rules For WhatsApp, VPNs And AI: Here's What May Change",
+      "url": "https://ndtv.com/business-news/india-plans-new-rules-for-whatsapp-vpns-and-ai-heres-what-may-change-12511726",
+      "source_id": "ndtv_top_stories",
+      "first_seen": "2026-12-25"
+    },
+    "9a6a6755621455191e5a": {
+      "title": "OMCs suffer over ₹74,000 crore in LPG under-recoveries as of November",
+      "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/omcs-suffer-over-74000-crore-in-lpg-under-recoveries-as-of-november/137010497",
+      "source_id": "et_energyworld_oil_gas",
+      "first_seen": "2026-12-25"
+    },
+    "50b12b7a871a01bc2c12": {
+      "title": "Christmas Eve flooding hits California’s Bay Area",
+      "url": "https://aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "38cc37b4db12354e018d": {
+      "title": "A Christmas of grief for Venezuela families six months after earthquake",
+      "url": "https://aljazeera.com/video/newsfeed/2026/12/25/a-christmas-of-grief-for-venezuela-families-six-months-after-earthquake?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "b819aa476996332cf98d": {
+      "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
+      "url": "https://aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "643b2cba27bc1173f5bc": {
+      "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+      "url": "https://aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "e9c7b0f4bbf8d12341ff": {
+      "title": "16 Hotels Sealed, 10 Arrested In Assam Crackdown On Illegal Meat Trade",
+      "url": "https://ndtv.com/india-news/16-hotels-sealed-10-arrested-in-assam-crackdown-on-illegal-meat-trade-12511671",
+      "source_id": "ndtv_top_stories",
+      "first_seen": "2026-12-25"
+    },
+    "c84cdfeff22db83ff133": {
+      "title": "Iraq’s prime minister says army to be deployed across country",
+      "url": "https://aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "75aff30e050792df18d8": {
+      "title": "Moment building collapses in Egypt’s Assiut governorate",
+      "url": "https://aljazeera.com/video/newsfeed/2026/12/25/moment-building-collapses-in-egypts-assiut-governorate?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "ca464354e2aaf94d920e": {
+      "title": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
+      "url": "https://aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "58193390ced65cdc04c4": {
+      "title": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+      "url": "https://aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "a14d6070c495a73a6fb0": {
+      "title": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
+      "url": "https://aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "221aa489192cac742c3d": {
+      "title": "US Travellers' Christmas Ruined As 400 Flights Cancelled, 10,000 Delayed",
+      "url": "https://ndtv.com/world-news/the-weather-outside-is-frightful-christmas-eve-travelers-face-delayed-flights-and-flooded-roads-12510744",
+      "source_id": "ndtv_top_stories",
+      "first_seen": "2026-12-25"
+    },
+    "f8744cc4e3633ae7d403": {
+      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+      "url": "https://aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "42884474bdf386ab9875": {
+      "title": "In Argentina and beyond, IMF surcharges are undermining democracy",
+      "url": "https://aljazeera.com/opinions/2026/12/25/in-argentina-and-beyond-imf-surcharges-are-undermining-democracy?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "1bdc82f7b280d9916fd2": {
+      "title": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+      "url": "https://aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "4f49a7cec7d695838c02": {
+      "title": "Rs 10 Diaper, Wanted Son, Dowry: Air India Employee Kills Wife With Hammer",
+      "url": "https://ndtv.com/india-news/air-india-employee-nitin-agarwal-who-killed-wife-with-hammer-wanted-son-dowry-12511365",
+      "source_id": "ndtv_top_stories",
+      "first_seen": "2026-12-25"
+    },
+    "8f5fefb15da40fdb9b75": {
+      "title": "A Ukrainian soldier prays for peace on Christmas",
+      "url": "https://aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "e5e7adf21b0eb92e7d12": {
+      "title": "Video: Massive Fire At Srinagar's Dal Lake, Several Houseboats Destroyed",
+      "url": "https://ndtv.com/india-news/video-massive-fire-at-srinagars-dal-lake-several-houseboats-destroyed-12511199",
+      "source_id": "ndtv_top_stories",
+      "first_seen": "2026-12-25"
+    },
+    "c49583d45b1482c1d1fd": {
+      "title": "Christmas is becoming a luxury for too many Africans",
+      "url": "https://aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "fe25dc40d9a5be3ce2e2": {
+      "title": "Hormuz tensions escalate as three vessels hit, Iran claims US drones downed",
+      "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/hormuz-tensions-escalate-as-three-vessels-hit-iran-claims-us-drones-downed/137032747",
+      "source_id": "et_energyworld_oil_gas",
+      "first_seen": "2026-12-25"
+    },
+    "4fbf440066c6f639b3c2": {
+      "title": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
+      "url": "https://aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "9bad21b43440566fb3d1": {
+      "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
+      "url": "https://aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "5dd2279ff0da805b9476": {
+      "title": "Trump welcomes Russia-Ukraine Christmas ceasefire",
+      "url": "https://aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "b8f6a468086aad2aa41d": {
+      "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
+      "url": "https://aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "74a9778113212def50fb": {
+      "title": "Japan boosts five-year spending on US troops to record $10.25bn",
+      "url": "https://aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "7f7d6059905b27b53776": {
+      "title": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
+      "url": "https://aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "564986f6b7799ad0d368": {
+      "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+      "url": "https://aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "b9b7b1b4299fffca4b5f": {
+      "title": "Opinion: 'King' Size: On Female Gaze And The Diminishing Charms Of A Shirtless SRK",
+      "url": "https://ndtv.com/opinion/king-size-on-the-charms-of-a-shirtless-srk-male-objectification-and-the-female-gaze-12511233",
+      "source_id": "ndtv_top_stories",
+      "first_seen": "2026-12-25"
+    },
+    "3bc222ecd8109a78490c": {
+      "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+      "url": "https://aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "2428eedb9a90d9c54cb0": {
+      "title": "Beyond The Smartphones: How India's Electronics Exports Are Rising",
+      "url": "https://ndtv.com/india-news/beyond-the-smartphones-how-indias-electronics-exports-are-rising-12511375",
+      "source_id": "ndtv_top_stories",
+      "first_seen": "2026-12-25"
+    },
+    "604a0be35eacd24c7057": {
+      "title": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
+      "url": "https://aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "dfff5172c024cec608a3": {
+      "title": "Syrians celebrate Christmas amid instability",
+      "url": "https://aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "9e7fda39c53862f4fd1e": {
+      "title": "Pope Leo XIV calls for peace around the world at Christmas mass",
+      "url": "https://aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss",
+      "source_id": "aljazeera_english",
+      "first_seen": "2026-12-25"
+    },
+    "7174865de867385d5637": {
+      "title": "India Crosses 300 GW Non-Fossil Capacity; Ranks 3rd in Global RE",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQS09LZWdtXzBxYmh1enhyYS1vaXd6NDZsMEI5cm1tMEZWZ096T001eF9WNjJWRWVENjBsRmFhb2RWXzljN3B5UVlnaGp5QVJDVzRPVkFfdUtEeU1VVmdWbllGRzYtTW5CR1NkQU9IMFBobnFINlhRZzZXbEtXeVZwYmpNckVsWDhnd2ZKSG13MUZ5ZlZvNnNhcnd4bmRxMUQ5eFIzWlhuRldKT1pyb2dwd25GYw",
+      "source_id": "gnews_india_power_d1",
+      "first_seen": "2026-12-25"
+    },
+    "8ca8f26e40f692b61262": {
+      "title": "Renewable Investment: India Faces a Grid Test After 2027",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIWmppQTJnTjFjLWJTSGgzeWFRX0hYYVdGQ29vUS1ISHVNN3BEUHlseXJ4MzZ5Y3dIOEZidk1mSDkycF8zOW9sSVJWNXYwWFNKTWpJaHJTSUV3Vi04NDd0ZTFfTmdBa1hhbUdyWTR3TERKXzRuV3B0cQ",
+      "source_id": "gnews_india_power_d1",
+      "first_seen": "2026-12-25"
+    },
+    "39042870709e5e4ca628": {
+      "title": "MNRE Invites Discoms To Pilot Smart Digital Grids Under INR 2 Crore DERMS Grant Scheme",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUHI1WWNrUVNGZ21DZ0E5V0lMTUlmVmFSS0k4bEVyRlY4X0Y5SFFsQVc0OE9xMjZteC1wNDNhX25IU2Y1NHFGQjlzTkVpV2hmSWgxQk1IZ0Jzd3dKRkYxenhYbHNpYzdoeWNXVnVaZHJoUEU4VlFlMlJWLVV3MVhuV0p1S3A2bGhNSUd6SDR6WWZhVWNIRkdodGIyY2NvbVZwQlktcFVjUkFyZG9sU1hBSy1kNzZtb19qWXViNnRCb24",
+      "source_id": "gnews_india_power_d1",
+      "first_seen": "2026-12-25"
+    },
+    "ee48411161edb3f22b98": {
+      "title": "New & Renewable Energy Ministry year-end review 2026: India crosses 300 GW non-fossil energy capacity milestone; renewable capacity reaches 309.70 GW in 2026",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbTFldFYyaVdYSUVJLXFOcmhPaTdQNmZwaTA5RjFpdVpsbVZCOEJheXV1MDMzVG5aWjNBMEJ2TUpUTHRFRGtwbEhVdTFoQWgweXE2WFZ5bDZLZ3pIUF8zeHR0NTJQencwcklDSkhzN0ZGMVZNZy04RXpTTXd3QkZnZ1B6a01yZw",
+      "source_id": "gnews_india_power_d1",
+      "first_seen": "2026-12-25"
+    },
+    "88d85631ba77a4cf8372": {
+      "title": "UPNEDA invites bids for solar systems in Roniharji Pur village",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSDNTT3g3cE54RGpjLWVYQjZnVmZLb01kNmxXdHJOMW1TTlV4dEdXZGltSWtKRDlQb3l6RE5ZR0tEaTAwa0FRSno2cFJoU2U5RUZ0Zm04RGtKdWtvUmN2VmgxYlgxV2dTN1E5WmZZNFNnNHZZZHhCaWQ3NGFNVEF6cy0zbFVKQ0tDYldGYjdDcWU5SndqRHBucEFCMHFUekgzcGxMT3I3bERDd0o4Zy1zRldJZjlVRVE",
+      "source_id": "gnews_india_power_d1",
+      "first_seen": "2026-12-25"
+    },
+    "e853cdd1521a62f57d3a": {
+      "title": "7 years after Haryana electricity department lineman died in road accident, insurer cited missing documen",
+      "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxQTDRyUFExNzlJVHdiMklHc3F6ei1XVGtrRzJkUmZqS2pRbll1aWZ5ci1qZ0wxc2lGeG9iQ3g5UW1VTHFnV1cwak1La25TZ0dwZnpBZ1hNbVFKOXBRSGpkemMxVC05czgtZDBfNWlZaTNLTHp4Yld1TzZTZFhMRmJYZGRxRThlczZJY1dMeVZNeEl0cmlNaS1VOWxTZE9xWWRMVnN6N21DY3BxZ1hZZ0FOZ1Zpd1FsU0t4b0NmUjM0enpYYmhtWlRYTTV6WU5pdEFuRVotcV9kYUl4djdhM2w0SF8zeEdCTjRTMF9fWFVUZEk5cVBjX3ZPdE93dlpLU0lPbXNpeGRTRXQwVFBuaTJ0QnRFVld2NjZhRjVITWZXZlZ1YU1YLURuOGpiZkRhb19mUDFmcFVFdVQzalc4LUV6WTBld0JGRVF1S1RtOVd4UVg0eHFNUEI4VmxLMVlOVzk0TUszRmJieUpHMXVoaWlTMjU0cjVaTlRmYnZ4Q3RTcGRXYXF6aHVuNmZuQ3FBY09KVG5QSTNQN0c2dWhKTXd5ZDZ4V1FnU21RazNoVlNab0lxSVRyVlZxUHdqN1_SAcIDQVVfeXFMTjdYdDZ5bWM5OGRWM1ZQZkNfeWZQOFJLNm95WUxlZ0owU19ubHZ0b2I1ZS12VGpiMGVBTDJla2thVWVsckRZcXI5cHNLRl8xN1RocXB1LVFWUWhSakd0bko5SjQ3RFdxb2gwdVZhb3QtNWRicWZ3VFNVaVlSbGIwOG56LTRnMnAzQ3lvMDNJVmE5WjZQUGloVHV6STdRa2pBZkJNemVLZ0NfY1h6OXoxRzAtNl9OMmo0bS1DT1hReU1ocVNtTFVlZmM1YWxfYjNiRlN5cVNGSGpYek5BY2t2c0ZrQ3NvWXd5RmNEQjRFUmI1WkRhMnpfa0xPRXJYLW5iWGFmWEFnVDZ6VjBLdTRnc2dpR1VYYlFEc3RrSGRrRWNQZUFFN0hZT3VyMUhlbjh1WE9lSEVxZTBoU2lWT0ZqUC01R3hkRkR0SGNqSHBQWHRpT1BYdFNuU3RGSS04VlA5NTd2c25aU3d3MVMybkVNM05YMVhESjd1VEF1QlVWcEd2TEtZWjNOa1ViWHVHUFhPX09QTHdMRzdJRFZpZE9PenVuTDViMENsZ0RubzcwaVBqU0tHNHhqeVFyUmNtb0Z1ZFRB",
+      "source_id": "gnews_india_power_d1",
+      "first_seen": "2026-12-25"
+    },
+    "d6dd7be5b809e94fade3": {
+      "title": "Year Ender 2026: India crosses 300 GW milestone, now 3rd globally in overall RE capacity",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd2lLQzBrTUY3eDJpazd0NkJfdHU4TUNtdUpHUFpfOFdLQVp0MmZBTXZGcmxab0lwNkdkNDVjZURkdDRXdGpnV2ZoQnlCcy1pY3JSaEhCeWVhT25mODBEVkFGTnFEVlJiTFZYdy1jVkZnYzhXUlZUaUZ5bzJ2U0Vxd1dNN2pYTW9wR2dReDZsMGVDclo5cnE3UXdoYmItdWlPRHNwV3JLc2FHeGxDaWlzNlNtQVVDTlJfang5ZUlKQlpEODhsakF4VGtkX0E",
+      "source_id": "gnews_india_power_d1",
+      "first_seen": "2026-12-25"
+    },
+    "3e79d1d35b398660779f": {
+      "title": "Dexter Energy signs 20-year PPA with Toyota Boshoku India for 500 kW solar project",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE16b002cm53aVFjRzlRNWtWZ2tsM3NxX3p2am03REZvTmlBTkpRRmRjVmNhUzJNMHNfT0pGSDdKYnd1Z0tYdEctbFJoVUVmQ29qXzdUY0tmWGhVOUExQ3Q5NnlHMzY1WUF4ZHc0eTgyVG9LRWFHdFlaQTVINTU",
+      "source_id": "gnews_india_power_d1",
+      "first_seen": "2026-12-25"
+    },
+    "376091d81b21e0e7a579": {
+      "title": "Renewable Investment Needed for India’s 2030 Power Goal",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IeG10dUJJVlV6T2VmT1A0OU45QXpNNmR0Z2VWVXNNc2Jadnl1VEQ3VkxVM2E5YnVOLUhPekVuTWJ6dV9ZVk1hN1pDT3REeUhVQ0Y0dFZKNDhqYjVaUDczeVNpZlk5RWtXazRFS1VHUllKWXh3TmEzNkpB",
+      "source_id": "gnews_india_power_d1",
+      "first_seen": "2026-12-25"
+    },
+    "386cb16cab732823232b": {
+      "title": "SECI Awards 1,200 MW FDRE Capacity At Tariffs Between ₹6.12 and ₹6.15/kWh",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRk5KcVlHa3lsQkhXbDJTVU03OG1lWk56OUVobkVZMTYzbzhSM3E4WTdZdjhqakhNTkp3UDgwLWREbGZUOVBNaXgzb3J0SGhzaWp5elRaeEhmeWo4d3U1cFNaVHBuNHhPVE1NS09meldmRzlYaWE0MHlMUG1sMllSOHpRa3Qxbko5Z2hHcVJ1aWpXNGVJbXRhdGRuR1Ztakdob1NNdmpIYU5ra0tGVG9sRFUzYUpzeHF4N3BLaThVNjFiVHM",
+      "source_id": "gnews_india_power_d1",
+      "first_seen": "2026-12-25"
+    },
+    "b53e9bbb538a039ea707": {
+      "title": "India’s PM Surya Ghar reaches 75.13 lakh beneficiary households",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcDQwV2hHWnpNVS1MTTF5QU5TWmJuM19ubUlmcUpEcDd3SDB1bEs4N1hwMkUwMjVoYTVYNkVTNmxuelBSc25yUDk2UnJ0TGRMN2NwLWlXVWl4aEN3WjN1MVVwTjBkVWJ6NEhoa0FtYU1lcUpfWG8zQjJwd0NWakpBMUo0WjZBOXZFY1dvdXFOR19pb09MSGdMUktSVUxjVW43TXRka2NrSk9ZT1d6YWh5ZUdOUjBJbEU",
+      "source_id": "gnews_india_power_d1",
+      "first_seen": "2026-12-25"
+    },
+    "3c9e8b795a6905650f55": {
+      "title": "'India's steel sector could consume 1-2 mnt of green hydrogen, but cost remains key barrier'-BigMint interview",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWERvZ1Y0Nk42MnJiSmZYYjlJNjNmVWl4dDhqS3BCZWI1cVd4aG14T0Fpc3NSTW8xV2VFRTgyZmR6dkYxUExNS0RCbzY1QkRkNEJ2N01wRWFhejRXTVJodkNYcGJfM2dST0UtUUhwWWkwVU15NmQyZUJMQWVSc2FJTlFUSTdrQVc1M0xDZExnd195T1hfbllrdldkdTFCcUdHc2RaVTI1SUVpQms0NGhpMk1jSVVXMms1TTB4eVU4eDN2cW5qaGRweGhCWFpZVXBac0FRVG80XzVhbVlRSGdlMUVoTXRUWlU",
+      "source_id": "gnews_india_power_d1",
+      "first_seen": "2026-12-25"
+    },
+    "c5d44be479717e0a7293": {
+      "title": "Renewable Energy Sector Faces Rs 2.5 Lakh Crore Need",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94SmxJd3lRbkpHSnVQMk00QmxuUmVuZG11OUdkM1BEMTVub0NTQ2NOWkxTRmpEZEw3ZEhIOHExNDNobVJrNlllM1NRQnhhLVdKYmJSSWk2Z1ZQcldRYWVSRFpxWTJySXl1MzhHYmVwTXZyRjhVQXgtUQ",
+      "source_id": "gnews_india_power_d1",
+      "first_seen": "2026-12-25"
+    },
+    "f5234f554ab28e30c48e": {
+      "title": "India Meets Record 271 GW Peak Power Demand As Energy Shortage Falls To 0.2% In 2026",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeFl5b0lqb0tRTFlCa0ZKSGlEaVI5WjR6Z3lSeXVLNWF3UjZwYnJmMnNKMUxkS1o3VnpmbWhjZXFwbzZ0ZjNzWl9GejdvUzV4c3QzTm40cTJfbEhoN21mWGVqNlliZUMzVWdDRW9UcEFHV0ZGTEdibVVBSUZISXRuTGRqZkNndmNlTktKUXZpUm5tdnNSQmV1SXAxYndDUTFGV2RPcThEQ0VCTExGYlJTTHNPa1hiREtLLVktcw",
+      "source_id": "gnews_india_power_d1",
+      "first_seen": "2026-12-25"
     }
   }
 }

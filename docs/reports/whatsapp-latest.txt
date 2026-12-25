@@ -1,23 +1,23 @@
-*Daily Power & Energy Briefing — 2026-12-24*
-D / D-1 Only | 22 stories (~10/12 pages)
-Mix: Power & Energy 15 | Business 4 | IR 3
+*Daily Power & Energy Briefing — 2026-12-25*
+D / D-1 Only | 33 stories (~10/12 pages)
+Mix: Power & Energy 22 | Business 6 | IR 5
 
 *Top Headlines:*
-1. BESS in India: What 2026 changed and what 2027 holds
-   https://www.pv-magazine-india.com/2026/12/23/bess-in-india-what-2026-changed-and-what-2027-holds/
-2. Italy awards 12 GW of battery storage in record capacity auction [12 GW, 35.8 GW]
-   https://www.pv-magazine-india.com/2026/12/24/italy-awards-12-gw-of-battery-storage-in-record-capacity-auction/
-3. Karnataka Floats Consultancy Tender for Solar, Battery Storage Projects
-   https://www.mercomindia.com/karnataka-floats-consultancy-tender-for-solar-battery-storage-projects
-4. SECI Announces Winners of Peak Renewable Power Supply Auction [4,800 MWh, 1,200 MW]
-   https://www.mercomindia.com/seci-announces-winners-of-peak-renewable-power-supply-auction
-5. SPML Infra to procure 1.1 GWh of LFP battery cells from REPT Battero [1.1 GWh, 2.5 GWh]
-   https://www.pv-magazine-india.com/2026/12/24/spml-infra-rept-battero-1-1-gwh-lfp-battery-cells/
-6. US-India Trade Deal Offers Clean Energy Export Hopes Beyond Solar Modules
-   https://www.mercomindia.com/us-india-trade-deal-offers-clean-energy-export-hopes-beyond-solar-modules
-7. Zelenskyy calls for two-week Christmas ceasfire between Ukraine and Russia
-   https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia
-8. US and China agree to extend trade truce for another six months
-   https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce
+1. India’s commissioned grid-scale BESS capacity jumps to 21 GWh from 0.8 GWh in a year: IESA [21 GWh, 0.8 GWh]
+   https://www.pv-magazine-india.com/2026/12/24/india-commissioned-bess-capacity-2026/
+2. Maharashtra’s Renewable Energy Goals Get Regulatory Push from MERC
+   https://www.mercomindia.com/maharashtras-renewable-energy-goals-get-regulatory-push-from-merc
+3. Pace Digitek secures INR 367 crore BESS supply order from G R Infraprojects [400 MWh, FY27]
+   https://www.pv-magazine-india.com/2026/12/24/pace-digitek-secures-inr-367-crore-bess-supply-order-from-g-r-infraprojects/
+4. Japan’s Nuclear Comeback Is Running Out of Time [50 per cent]
+   https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html
+5. MNRE Invites Discoms To Pilot Smart Digital Grids Under INR 2 Crore DERMS Grant Scheme
+   https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUHI1WWNrUVNGZ21DZ0E5V0lMTUlmVmFSS0k4bEVyRlY4X0Y5SFFsQVc0OE9xMjZteC1wNDNhX25IU2Y1NHFGQjlzTkVpV2hmSWgxQk1IZ0Jzd3dKRkYxenhYbHNpYzdoeWNXVnVaZHJoUEU4VlFlMlJWLVV3MVhuV0p1S3A2bGhNSUd6SDR6WWZhVWNIRkdodGIyY2NvbVZwQlktcFVjUkFyZG9sU1hBSy1kNzZtb19qWXViNnRCb24?oc=5
+6. India records 'highest-ever' renewable energy capacity in November; solar leads growth [309.70 GW, 22 per cent]
+   https://energy.economictimes.indiatimes.com/news/renewable/india-records-highest-ever-renewable-energy-capacity-in-november-solar-leads-growth/137035730
+7. Inflation more entrenched, food prices to remain under pressure in Dec: RBI report
+   https://www.livemint.com/economy/inflation-more-entrenched-food-prices-remain-under-pressure-in-december-rbi-state-of-economy-report-11798123848035.html
+8. Russia, Ukraine accuse each other of violating Christmas ceasefire
+   https://www.thehindu.com/news/international/russia-ukraine-accuse-each-other-of-violating-christmas-ceasefire/article71853459.ece
 
-*Full Printable Report:* https://samimj9735262678-droid.github.io/daily-power-briefing/reports/2026-12-24.html
+*Full Printable Report:* https://samimj9735262678-droid.github.io/daily-power-briefing/reports/2026-12-25.html
