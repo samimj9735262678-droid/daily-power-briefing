@@ -1,23 +1,23 @@
-*Daily Power & Energy Briefing — 2026-12-28*
-D / D-1 Only | 28 stories (~9/12 pages)
+*Daily Power & Energy Briefing — 2026-12-29*
+D / D-1 Only | 28 stories (~10/12 pages)
 Mix: Power & Energy 19 | Business 5 | IR 4
 
 *Top Headlines:*
-1. Cheap power is solved. 2027 is about dependable power. [27 GW, 300 GW]
-   https://www.pv-magazine-india.com/2026/12/28/cheap-power-is-solved-2027-is-about-dependable-power/
-2. CERC Approves Transmission Charges for 3 GW Renewable Energy Zone [3 GW, ₹2.7 billion]
-   https://www.mercomindia.com/cerc-approves-transmission-charges-for-3-gw-renewable-energy-zone
-3. Rajasthan to operationalise 1,000 MWh battery storage projects by April to meet peak power demand [1,000 MWh, 250 MWh]
-   https://energy.economictimes.indiatimes.com/news/power/rajasthan-to-operationalise-1000-mwh-battery-storage-projects-by-april-to-meet-peak-power-demand/137100936
-4. MERC Mandates Energy Storage for New Solar and Wind Grid Connectivity
-   https://www.mercomindia.com/merc-mandates-energy-storage-for-new-solar-and-wind-grid-connectivity
-5. SECI’s 1.2 GW assured peak renewable power tender discovers tariffs of INR 6.12–6.15/kWh [1.2 GW, 1,200 MW]
-   https://www.pv-magazine-india.com/2026/12/28/secis-1-2-gw-assured-peak-renewable-power-tender-discovers-tariffs-of-inr-6-12-6-15-kwh/
-6. SECI Announces Winners of Peak Power Supply Auction [1.5 GWh, 500 MW]
-   https://www.mercomindia.com/seci-announces-winners-peak-power-supply-auction
-7. Iran Steps Up Attacks on Ships in the Middle East
-   https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html
-8. Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv
-   https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv
+1. ENGIE secures 300 MW of peak power supply from renewable-plus-storage projects in India [300 MW, 150 MW]
+   https://www.pv-magazine-india.com/2026/12/28/engie-secures-300-mw-of-peak-power-supply-from-renewable-plus-storage-projects-in-india/
+2. Solar curtailment in Spain jumps 130% as grid congestion shifts south [10 GW, 35 GW]
+   https://www.pv-magazine-india.com/2026/12/29/solar-curtailment-in-spain-jumps-130-as-grid-congestion-shifts-south/
+3. MNRE Sets January 15 Deadline for ALMM List-II Exemption Requests
+   https://www.mercomindia.com/mnre-sets-january-15-deadline-for-almm-list-ii-exemption-requests
+4. MERC Introduces Battery Energy Storage Rental Model, Eases Connectivity Norms
+   https://www.mercomindia.com/merc-introduces-battery-energy-storage-rental-model-eases-connectivity-norms
+5. REC Ltd avails ECB loan facility of $300 million from New Development Bank [$300 million, $1,500 million]
+   https://www.pv-magazine-india.com/2026/12/28/rec-ltd-avails-ecb-loan-facility-of-300-million-from-new-development-bank/
+6. From trade to transmission: India’s opportunity in the US power infrastructure market [765 kV]
+   https://www.pv-magazine-india.com/2026/12/29/from-trade-to-transmission-indias-opportunity-in-the-us-power-infrastructure-market/
+7. Trump’s LNG Play to Pull Iraq Out of Iran’s Orbit
+   https://oilprice.com/Energy/Natural-Gas/Trumps-LNG-Play-to-Pull-Iraq-Out-of-Irans-Orbit.html
+8. Stock markets rebound on value buying; Sensex climbs 340 points, Nifty ends near 25,400
+   https://www.thehindu.com/business/markets/stock-markets-rebound-on-value-buying-sensex-climbs-340-points-nifty-ends-near-25400/article71864812.ece
 
-*Full Printable Report:* https://samimj9735262678-droid.github.io/daily-power-briefing/reports/2026-12-28.html
+*Full Printable Report:* https://samimj9735262678-droid.github.io/daily-power-briefing/reports/2026-12-29.html
