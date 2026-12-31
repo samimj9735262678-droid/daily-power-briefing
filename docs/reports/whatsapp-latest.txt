@@ -1,23 +1,23 @@
-*Daily Power & Energy Briefing — 2026-12-30*
-D / D-1 Only | 27 stories (~10/12 pages)
-Mix: Power & Energy 18 | Business 5 | IR 4
+*Daily Power & Energy Briefing — 2026-12-31*
+D / D-1 Only | 28 stories (~10/12 pages)
+Mix: Power & Energy 19 | Business 5 | IR 4
 
 *Top Headlines:*
-1. Juniper Green crosses 7 GWp of contracted capacity with signing of 300 MW hybrid PPA with SJVN [300 MW, 4.4 GWh]
-   https://www.pv-magazine-india.com/2026/12/30/juniper-green-crosses-7-gwp-of-contracted-capacity-with-signing-of-300-mw-hybrid-ppa-with-sjvn/
-2. Pace Digitek raises INR 250 crore through NCD issuance to fund 250 MW solar-plus-storage project [250 MW, 1,100 MWh]
-   https://www.pv-magazine-india.com/2026/12/29/pace-digitek-raises-inr-250-crore-through-ncd-issuance-to-fund-250-mw-solar-plus-storage-project/
-3. India’s renewable energy growth: The big challenge is finding the right people
-   https://www.pv-magazine-india.com/2026/12/30/indias-renewable-energy-growth-the-big-challenge-is-finding-the-right-people/
-4. Solar Cell Manufacturing Capacity Under ALMM-II Nears 50 GW [rs 50, 943 MW]
-   https://www.mercomindia.com/solar-cell-manufacturing-capacity-under-almm-ii-nears-50-gw
-5. Swatten unveils 120 kWh C&I battery storage system [120 kWh, 120kWh]
-   https://www.pv-magazine-india.com/2026/12/30/swatten-unveils-120-kwh-ci-battery-storage-system/
-6. Madhya Pradesh discoms propose power tariff hikes of up to 9.76% to plug ₹4,304 crore gap [₹4,304 crore, 7.06 per cent]
-   https://energy.economictimes.indiatimes.com/news/power/madhya-pradesh-discoms-propose-power-tariff-hikes-of-up-to-9-76-to-plug-4304-crore-gap/137136740
-7. Russia fires missiles on Kyiv, hours before New Year truce
-   https://www.thehindu.com/news/international/russia-fires-missiles-on-kyiv-hours-before-new-year-truce/article71871111.ece
-8. RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026 [₹5,022 crore]
-   https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece
+1. Key trends that shaped India’s solar and energy storage sector in 2026 [0.8 GWh, 21 GWh]
+   https://www.pv-magazine-india.com/2026/12/31/key-trends-that-shaped-indias-solar-and-energy-storage-sector-in-2026/
+2. India’s solar and energy storage sector enters a new growth phase [180.54 GW, 132.85 GW]
+   https://www.pv-magazine-india.com/2026/12/31/indias-solar-and-energy-storage-sectors-enter-a-new-growth-phase/
+3. Daily News Wrap-Up: Top Policies Shaping India’s Battery Storage in 2026
+   https://www.mercomindia.com/daily-news-wrap-up-top-policies-shaping-indias-battery-storage-2026
+4. Saatvik enters ALMM-II with TOPCon G12R cells featuring efficiencies up to 26.3% [187 MW, 305 MW]
+   https://www.pv-magazine-india.com/2026/12/30/saatvik-enters-almm-ii-with-topcon-g12r-cells-featuring-efficiencies-up-to-26-3/
+5. How Maharashtra’s Open Access Reforms Can Change Renewable Project Economics
+   https://www.mercomindia.com/how-maharashtras-open-access-reforms-can-change-renewable-project-economics
+6. SECI Tenders Solar Plus Battery Storage Project in Bihar
+   https://www.mercomindia.com/seci-tenders-solar-plus-battery-storage-project-in-bihar
+7. Chinese engines are powering new wave of Russian drones, experts say
+   https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine
+8. Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners
+   https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece
 
-*Full Printable Report:* https://samimj9735262678-droid.github.io/daily-power-briefing/reports/2026-12-30.html
+*Full Printable Report:* https://samimj9735262678-droid.github.io/daily-power-briefing/reports/2026-12-31.html

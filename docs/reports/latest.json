@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-30",
-  "generated_at_ist": "2026-12-30 15:27 IST",
+  "date": "2026-12-31",
+  "generated_at_ist": "2026-12-31 15:23 IST",
   "window_policy": "D / D-1 only (IST)",
-  "total_words": 3474,
+  "total_words": 3600,
   "reading_time_minutes": 19,
   "estimated_pages": 10,
   "target_pages": 10,
   "max_printable_pages": 12,
   "counts": {
-    "total_curated": 27,
-    "power_energy": 18,
-    "regulatory_orders": 0,
+    "total_curated": 28,
+    "power_energy": 19,
+    "regulatory_orders": 1,
     "business_economy": 5,
     "international_relations": 4,
-    "total_fetched": 328,
-    "duplicates_removed": 58,
+    "total_fetched": 332,
+    "duplicates_removed": 76,
     "sources_ok": 21,
     "sources_total": 22
   },
@@ -26,453 +26,507 @@
     "daily_requests_limit": 20,
     "articles_ai_summarized": 0,
     "articles_cached": 0,
-    "articles_extractive": 27,
+    "articles_extractive": 28,
     "circuit_breaker_triggered": false,
     "notice": "No GEMINI_API_KEY configured; used zero-cost extractive summaries."
   },
   "executive_brief": [
     {
-      "article_id": "6392578edc867f7220be",
-      "title": "Juniper Green crosses 7 GWp of contracted capacity with signing of 300 MW hybrid PPA with SJVN",
-      "url": "https://www.pv-magazine-india.com/2026/12/30/juniper-green-crosses-7-gwp-of-contracted-capacity-with-signing-of-300-mw-hybrid-ppa-with-sjvn/",
+      "article_id": "75608d6dadffae004dad",
+      "title": "Key trends that shaped India’s solar and energy storage sector in 2026",
+      "url": "https://www.pv-magazine-india.com/2026/12/31/key-trends-that-shaped-indias-solar-and-energy-storage-sector-in-2026/",
       "source_id": "pv_magazine_india",
       "source_name": "PV Magazine India",
       "source_type": "open_rss",
       "reliability": "Tier 1 (Indian Specialist, Free)",
       "reliability_score": 5,
-      "published_at": "2026-12-30 11:56 IST",
-      "published_ts": 1798611969.0,
-      "raw_snippet": "Juniper Green Energy has signed a power purchase agreement (PPA) with SJVN Ltd for a 300 MW hybrid power project. With the signing of this PPA, its contracted renewable energy capacity has crossed 7 GWp, alongside 4.4 GWh of battery energy storage system (BESS) capacity. Of this, more than 3 GWp of renewable energy capacity and approximately 700 MWh of BESS capacity are already operational. The PPA with SJVN Ltd has a tenure of 25 years from the scheduled commencement of supply date. The agreement further strengthens Juniper Green Energy’s portfolio of integrated renewable energy projects aimed at supplying power under long-term PPAs. In just over a month, Juniper Green Energy has signed three PPAs aggregating 500 MW, comprising a 300 MW hybrid PPA with SJVN, a 150 MW hybrid PPA with NTPC and a 50 MW wind PPA with Gujarat Urja Vikas Nigam Ltd (GUVNL), with a combined planned installed capacity of 875 MWp of renewable energy and 250 MWh of BESS. Ankush Malik, whole-time director and CEO, Juniper Green Energy, said, “The signing of this PPA with SJVN Limited marks an important step in strengthening our Hybrid renewable energy portfolio. The integration of solar, wind and battery storage enables us to deliver more reliable and flexible renewable power, including during peak demand hours.” The PPA with SJVN Ltd has a tenure of 25 years from the scheduled commencement of supply date. Juniper Green Energy is an independent renewable power producer in India, focused on the development, construction and operation of utility-scale solar, wind, hybrid, and Firm and Dispatchable Renewable Energy (FDRE) projects..",
+      "published_at": "2026-12-31 13:59 IST",
+      "published_ts": 1798705789.0,
+      "raw_snippet": "India’s renewable energy sector in 2026 shifted its focus from simply adding generation capacity to delivering firm, reliable and usable power. Battery energy storage system (BESS) deployments gained significant momentum, while residential and commercial and industrial (C&I) segments witnessed growing adoption of solar energy: 1. Storage became real. No more vanilla solar: solar plus storage now means firm power. India’s grid-scale battery storage capacity grew from 0.8 GWh to about 21 GWh this year, and 197 GWh of storage was tendered, almost double 2025 (IESA). Discoms and industries now want power when they need it, not only when the sun shines. 2. Rooftop went mainstream. Rooftop solar additions more than doubled to 11.2 GW in the first nine months (Mercom), led by PM Surya Ghar. Rising air-conditioning and EV loads are the pull: peak demand hit a record 270.8 GW in May, and the night peak touched 252 GW. 3. Transmission became the bottleneck. ICRA estimates that about a third of recently commissioned renewable capacity faces curtailment. That makes Indian RE look saturated. It is not; it is under-connected. The INR 1.86 lakh crore Green Energy Corridor Phase III, approved in September to evacuate about 135 GW, and new inter-state lines should unlock it. Developers who own their evacuation path have an edge: NGE commissioned 75 MW this year through its own 110 kV substations. 4. Make in India moved to cells. ALMM List-II took effect in June. Enlisted cell capacity reached about 49 GW by November (Mercom), against more than 200 GW of listed module capacity. The shift added INR 70 lakh to INR 1.2 crore per MW to project costs and made lenders cautious about the quality of new domestic cells. 5. C&I buyers got smarter. Open-access solar hit a record 8.4 GW in the first nine months, as per Mercom. But tighter banking rules and time-of-day tariffs changed what customers buy: smaller, load-matched contracts, increasingly paired with storage. Outlook for 2027 2027 will be a year of execution. From January, open-access and net-metered projects must use domestic cells, so costs will reset higher until new cell lines narrow the premium. Storage will move from utility tenders into C&I contracts, especially group captive solar-plus-storage. Curtailment should ease as new transmission lines come up through the year. Rooftop needs early clarity on PM Surya Ghar beyond March 2027 to keep its momentum. The winners will be those who sell firm, delivered power, not just capacity. Storage will become integral to project planning. Tamil Nadu’s new storage policy means that a qualifying 100 MW solar project will now require at least 10 MW of four-hour battery storage, influencing both capital expenditure and the tariffs developers can offer. I expect the next phase of growth to come from industries looking to extend the benefits of inexpensive renewable electricity beyond daylight hours. Take the example of a spinning mill in Tiruppur that operates three shifts. Once solar meets most of its daytime requirements, the opportunity for us lies in bringing down its electricity expenditure during the remaining two shifts. Going forward, I believe developers...",
       "default_category": "power_energy",
       "category": "power_energy",
       "is_regulatory_order": false,
-      "priority_score": 69.62,
+      "priority_score": 84.28,
       "tags": [
         "BESS",
-        "Energy Storage"
+        "Energy Storage",
+        "DISCOM",
+        "ALMM"
       ],
       "summary_bullets": [
-        "Juniper Green Energy has signed a power purchase agreement (PPA) with SJVN Ltd for a 300 MW hybrid power project.",
-        "With the signing of this PPA, its contracted renewable energy capacity has crossed 7 GWp, alongside 4.4 GWh of battery energy storage system (BESS) capacity.",
-        "Of this, more than 3 GWp of renewable energy capacity and approximately 700 MWh of BESS capacity are already operational.",
-        "The PPA with SJVN Ltd has a tenure of 25 years from the scheduled commencement of supply date.",
-        "In just over a month, Juniper Green Energy has signed three PPAs aggregating 500 MW, comprising a 300 MW hybrid PPA with SJVN, a 150 MW hybrid PPA with NTPC and a 50 MW wind PPA with Gujarat Urja Vikas Nigam Ltd (GUVNL), with a combined planned installed capacity of 875 MWp of renewable energy and 250 MWh of BESS.",
-        "The integration of solar, wind and battery storage enables us to deliver more reliable and flexible renewable power, including during peak demand hours.” The PPA with SJVN Ltd has a tenure of 25 years from the scheduled commencement of supply date."
+        "India’s renewable energy sector in 2026 shifted its focus from simply adding generation capacity to delivering firm, reliable and usable power.",
+        "Battery energy storage system (BESS) deployments gained significant momentum, while residential and commercial and industrial (C&I) segments witnessed growing adoption of solar energy: 1.",
+        "India’s grid-scale battery storage capacity grew from 0.8 GWh to about 21 GWh this year, and 197 GWh of storage was tendered, almost double 2025 (IESA).",
+        "Rooftop solar additions more than doubled to 11.2 GW in the first nine months (Mercom), led by PM Surya Ghar.",
+        "The INR 1.86 lakh crore Green Energy Corridor Phase III, approved in September to evacuate about 135 GW, and new inter-state lines should unlock it.",
+        "The shift added INR 70 lakh to INR 1.2 crore per MW to project costs and made lenders cautious about the quality of new domestic cells."
       ],
-      "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-30 11:56 IST. Juniper Green Energy has signed a power purchase agreement (PPA) with SJVN Ltd for a 300 MW hybrid power project. With the signing of this PPA, its contracted renewable energy capacity has crossed 7 GWp, alongside 4.4 GWh of battery energy storage system (BESS) capacity. Of this, more than 3 GWp of renewable energy capacity and approximately 700 MWh of BESS capacity are already operational.",
+      "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-31 13:59 IST. India’s renewable energy sector in 2026 shifted its focus from simply adding generation capacity to delivering firm, reliable and usable power. Battery energy storage system (BESS) deployments gained significant momentum, while residential and commercial and industrial (C&I) segments witnessed growing adoption of solar energy: 1. India’s grid-scale battery storage capacity grew from 0.8 GWh to about 21 GWh this year, and 197 GWh of storage was tendered, almost double 2025 (IESA).",
       "key_figures": [
-        "300 MW",
-        "4.4 GWh",
-        "700 MWh",
-        "500 MW",
-        "150 MW",
-        "50 MW"
+        "0.8 GWh",
+        "21 GWh",
+        "197 GWh",
+        "11.2 GW",
+        "270.8 GW",
+        "252 GW"
       ],
       "fact_status": "Reported development",
       "relevant_mechanisms": [
         "BESS",
-        "Energy Storage"
+        "Energy Storage",
+        "DISCOM",
+        "ALMM"
       ],
       "summarized_by": "extractive"
     },
     {
-      "article_id": "464392c7e630d6c34cf2",
-      "title": "Pace Digitek raises INR 250 crore through NCD issuance to fund 250 MW solar-plus-storage project",
-      "url": "https://www.pv-magazine-india.com/2026/12/29/pace-digitek-raises-inr-250-crore-through-ncd-issuance-to-fund-250-mw-solar-plus-storage-project/",
+      "article_id": "cb4f010f586a249219f9",
+      "title": "India’s solar and energy storage sector enters a new growth phase",
+      "url": "https://www.pv-magazine-india.com/2026/12/31/indias-solar-and-energy-storage-sectors-enter-a-new-growth-phase/",
       "source_id": "pv_magazine_india",
       "source_name": "PV Magazine India",
       "source_type": "open_rss",
       "reliability": "Tier 1 (Indian Specialist, Free)",
       "reliability_score": 5,
-      "published_at": "2026-12-29 13:27 IST",
-      "published_ts": 1798531020.0,
-      "raw_snippet": "Pace Digitek Ltd, an integrated energy and telecom infrastructure solutions provider, has successfully completed its INR 250 crore Non-Convertible Debenture (NCD) issuance through private placement. The proceeds from the NCD issuance will be utilised towards the company’s equity contribution for its build-own-operate (BOO) project awarded by Karnataka Renewable Energy Development Ltd (KREDL), comprising a 250 MW solar power plant integrated with a 250 MW/1,100 MWh battery energy storage system (BESS). The company said the NCDs were allotted in two tranches on November 27, 2026 (INR 150 crore) and December 22, 2026 (INR 100 crore), respectively, following the Board of Directors’ approval on Oct. 12, 2026. The company has allotted 2,50,000 senior, secured, rated, listed, taxable, transferable and redeemable NCDs, each having a face value of INR 10,000. The securities have been listed on the Wholesale Debt Market (WDM) segment of BSE Limited and carry a ‘Crisil A-/Positive’ credit rating. With an integrated presence across manufacturing, product supply, EPC and BOO, Pace Digitek operates across multiple segments of the energy infrastructure value chain. Commenting on the development, Venugopalrao Maddisetty, chairman & managing director, Pace Digitek Ltd, said: “The successful completion of this Rs. 250 crore NCD issuance reflects investor confidence in our business and supports our investment commitments towards long-term renewable energy and storage projects. As we scale our business, our focus remains on strengthening operational capabilities, maintaining disciplined capital allocation and delivering projects efficiently and on time.”",
+      "published_at": "2026-12-31 14:50 IST",
+      "published_ts": 1798708852.0,
+      "raw_snippet": "India’s installed solar power capacity reached 180.54 GW as of November 30, 2026, registering an increase of approximately 36% compared with 132.85 GW in November 2025. The installed capacity comprises 129.64 GW of ground-mounted solar, 38.50 GW of grid-connected rooftop solar, 5.77 GW from the solar component of hybrid projects and 6.63 GW of off-grid solar. The nation added 44.73 GW of solar capacity between January and November 2026, compared with 34.98 GW during the corresponding period last year. The government’s rooftop solar subsidy scheme, PM Surya Ghar: Muft Bijli Yojana (PMSG: MBY), remained a major driver of residential rooftop solar adoption. Since its launch, approximately 75 lakh households had benefited from the scheme as of December 23, 2026. Launched in February 2024 with an outlay of INR 75,021 crore, PMSG: MBY aims to facilitate rooftop solar installations in one crore households in the residential sector across the country by FY 2026-27. India also made significant progress in expanding its domestic solar manufacturing capabilities. Indigenous solar module manufacturing capacity under the Approved List of Models and Manufacturers (ALMM) for solar modules crossed 231 GW per annum, with more than 87 GW added during calendar year 2026 alone. The Ministry of New and Renewable Energy (MNRE) issued ALMM List-II for solar cells on July 31, 2025. Solar cell manufacturing capacity under the list has since crossed 49 GW, with almost half of this capacity added during calendar year 2026, according to data shared by MNRE. Energy storage also saw significant growth during the year. According to the India Energy Storage Alliance (IESA) Annual Report 2026, India’s cumulative commissioned battery energy storage system capacity, including merchant projects, reached approximately 21 GWh by December 2026, up from 0.8 GWh at the end of 2025. Merchant-led projects accounted for 17.7 GWh of the 20.2 GWh of BESS capacity commissioned during the year. According to the IESA report, India currently has 11.3 GWh of battery cell manufacturing capacity across 13 companies and around 50 GWh of BESS assembly capacity across 30 companies. It projects these capacities to increase to 130–150 GWh for battery cells and 280–315 GWh for BESS assembly by 2030. Among the major policy developments of 2026 was the Union Cabinet’s approval of the Pradhan Mantri Surya Sarovar Yojana (PM-SSY) on July 31, 2026. With a total outlay of INR 5,070 crore, the scheme aims to develop 5 GW of floating solar PV projects with co-located energy storage systems (ESS) having a minimum storage capacity of two hours, translating into a targeted cumulative storage capacity of 10 GWh. Also, the Union Cabinet approved the Green Energy Corridor Phase-III scheme on Sep. 30, 2026, to strengthen India’s intra-state transmission infrastructure. The scheme will run until FY 2032-33 and facilitate the evacuation of approximately 135 GW of renewable energy, alongside the deployment of up to 50 GWh of battery energy storage systems. The scheme envisages development of 51,126 circuit kilometers of transmission lines and 2,28,903 MVA of transformation capacity across different states and...",
       "default_category": "power_energy",
       "category": "power_energy",
       "is_regulatory_order": false,
-      "priority_score": 49.39,
+      "priority_score": 67.54,
       "tags": [
+        "MNRE",
         "BESS",
-        "Energy Storage"
+        "Energy Storage",
+        "ALMM"
       ],
       "summary_bullets": [
-        "Pace Digitek Ltd, an integrated energy and telecom infrastructure solutions provider, has successfully completed its INR 250 crore Non-Convertible Debenture (NCD) issuance through private placement.",
-        "The proceeds from the NCD issuance will be utilised towards the company’s equity contribution for its build-own-operate (BOO) project awarded by Karnataka Renewable Energy Development Ltd (KREDL), comprising a 250 MW solar power plant integrated with a 250 MW/1,100 MWh battery energy storage system (BESS).",
-        "The company said the NCDs were allotted in two tranches on November 27, 2026 (INR 150 crore) and December 22, 2026 (INR 100 crore), respectively, following the Board of Directors’ approval on Oct.",
-        "The company has allotted 2,50,000 senior, secured, rated, listed, taxable, transferable and redeemable NCDs, each having a face value of INR 10,000.",
-        "The securities have been listed on the Wholesale Debt Market (WDM) segment of BSE Limited and carry a ‘Crisil A-/Positive’ credit rating.",
-        "250 crore NCD issuance reflects investor confidence in our business and supports our investment commitments towards long-term renewable energy and storage projects."
+        "India’s installed solar power capacity reached 180.54 GW as of November 30, 2026, registering an increase of approximately 36% compared with 132.85 GW in November 2025.",
+        "The installed capacity comprises 129.64 GW of ground-mounted solar, 38.50 GW of grid-connected rooftop solar, 5.77 GW from the solar component of hybrid projects and 6.63 GW of off-grid solar.",
+        "Launched in February 2024 with an outlay of INR 75,021 crore, PMSG: MBY aims to facilitate rooftop solar installations in one crore households in the residential sector across the country by FY 2026-27.",
+        "Indigenous solar module manufacturing capacity under the Approved List of Models and Manufacturers (ALMM) for solar modules crossed 231 GW per annum, with more than 87 GW added during calendar year 2026 alone.",
+        "The Ministry of New and Renewable Energy (MNRE) issued ALMM List-II for solar cells on July 31, 2025.",
+        "According to the IESA report, India currently has 11.3 GWh of battery cell manufacturing capacity across 13 companies and around 50 GWh of BESS assembly capacity across 30 companies."
       ],
-      "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-29 13:27 IST. Pace Digitek Ltd, an integrated energy and telecom infrastructure solutions provider, has successfully completed its INR 250 crore Non-Convertible Debenture (NCD) issuance through private placement. The proceeds from the NCD issuance will be utilised towards the company’s equity contribution for its build-own-operate (BOO) project awarded by Karnataka Renewable Energy Development Ltd (KREDL), comprising a 250 MW solar power plant integrated with a 250 MW/1,100 MWh battery energy storage system (BESS). The company said the NCDs were allotted in two tranches on November 27, 2026 (INR 150 crore) and...",
+      "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-31 14:50 IST. India’s installed solar power capacity reached 180.54 GW as of November 30, 2026, registering an increase of approximately 36% compared with 132.85 GW in November 2025. The installed capacity comprises 129.64 GW of ground-mounted solar, 38.50 GW of grid-connected rooftop solar, 5.77 GW from the solar component of hybrid projects and 6.63 GW of off-grid solar. Launched in February 2024 with an outlay of INR 75,021 crore, PMSG: MBY aims to facilitate rooftop solar installations in one crore households in the residential sector across the country by FY 2026-27.",
       "key_figures": [
-        "250 MW",
-        "1,100 MWh",
-        "Rs. 250 crore"
+        "180.54 GW",
+        "132.85 GW",
+        "129.64 GW",
+        "38.50 GW",
+        "5.77 GW",
+        "6.63 GW"
       ],
       "fact_status": "Reported development",
       "relevant_mechanisms": [
+        "MNRE",
         "BESS",
-        "Energy Storage"
+        "Energy Storage",
+        "ALMM"
       ],
       "summarized_by": "extractive"
     },
     {
-      "article_id": "2f371e14f77d1f0c1369",
-      "title": "India’s renewable energy growth: The big challenge is finding the right people",
-      "url": "https://www.pv-magazine-india.com/2026/12/30/indias-renewable-energy-growth-the-big-challenge-is-finding-the-right-people/",
-      "source_id": "pv_magazine_india",
-      "source_name": "PV Magazine India",
-      "source_type": "open_rss",
-      "reliability": "Tier 1 (Indian Specialist, Free)",
-      "reliability_score": 5,
-      "published_at": "2026-12-30 11:11 IST",
-      "published_ts": 1798609281.0,
-      "raw_snippet": "India’s renewable energy sector is growing, and so is the pressure on companies to find the right people. As businesses expand their operations and take on larger projects, hiring has become a challenge in itself. This is something we are seeing more often in conversations with companies in the sector. The problem is not simply that there aren’t enough people looking for jobs. It is that companies are looking for a fairly specific set of skills and experience, and the pool of people who have them is limited. We are also seeing companies compete for the same candidates. A professional with the right background may have several opportunities to consider, which naturally makes the hiring process more difficult. Salary expectations are another part of the picture. When demand for a particular skill is high and experienced candidates are few, companies often have to stretch their budgets to attract them. This is particularly noticeable when businesses are trying to hire people who can take on responsibility from day one. For employers, it becomes a balancing act between finding the right person, meeting salary expectations and keeping hiring costs under control. The challenge exists at different levels of the organisation. At the specialist level, there is demand for people who understand areas such as battery storage, grid integration, power systems, manufacturing and green hydrogen. These are technical roles, and employers need candidates who can bring more than just theoretical knowledge. Practical experience matters. At the senior level, the requirements are different but no less demanding. Companies need leaders who can build teams, manage projects, handle operations and help businesses grow. Finding someone with the right technical background is one thing; finding someone who can also lead people and manage the demands of a growing business is another. As the sector expands, this need for experienced leadership will become increasingly important. One thing I believe companies may need to rethink is how narrowly they define the talent they are looking for. There is a tendency to prefer candidates who have already worked in renewable energy. While sector experience is certainly useful, it should not be the only consideration. There are people in other industries whose experience could be relevant. Electrical engineers from conventional power and transmission businesses, for instance, may have a strong understanding of power systems. Professionals from oil and gas or refinery backgrounds may bring engineering and process experience that could be useful in areas such as green hydrogen. The automotive and manufacturing sectors also have people with experience in quality, production, supply chains and operations. Of course, moving into renewable energy will require some additional learning. But companies should be willing to look at what a candidate brings to the table, rather than focus only on the industry they come from. Technical fundamentals, problem-solving ability and the willingness to learn can be just as important as having worked in the sector before. Hiring more people is not the only answer, either. Companies need to think about...",
-      "default_category": "power_energy",
-      "category": "power_energy",
-      "is_regulatory_order": false,
-      "priority_score": 41.77,
-      "tags": [
-        "Green Hydrogen"
-      ],
-      "summary_bullets": [
-        "India’s renewable energy sector is growing, and so is the pressure on companies to find the right people.",
-        "As businesses expand their operations and take on larger projects, hiring has become a challenge in itself.",
-        "This is particularly noticeable when businesses are trying to hire people who can take on responsibility from day one.",
-        "At the specialist level, there is demand for people who understand areas such as battery storage, grid integration, power systems, manufacturing and green hydrogen.",
-        "Electrical engineers from conventional power and transmission businesses, for instance, may have a strong understanding of power systems.",
-        "Professionals from oil and gas or refinery backgrounds may bring engineering and process experience that could be useful in areas such as green hydrogen."
-      ],
-      "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-30 11:11 IST. India’s renewable energy sector is growing, and so is the pressure on companies to find the right people. As businesses expand their operations and take on larger projects, hiring has become a challenge in itself. This is particularly noticeable when businesses are trying to hire people who can take on responsibility from day one.",
-      "key_figures": [],
-      "fact_status": "Reported development",
-      "relevant_mechanisms": [
-        "Green Hydrogen"
-      ],
-      "summarized_by": "extractive"
-    },
-    {
-      "article_id": "2d830f3a65893bbba8cd",
-      "title": "Solar Cell Manufacturing Capacity Under ALMM-II Nears 50 GW",
-      "url": "https://www.mercomindia.com/solar-cell-manufacturing-capacity-under-almm-ii-nears-50-gw",
+      "article_id": "2b93f0b81dbc2430cc15",
+      "title": "Daily News Wrap-Up: Top Policies Shaping India’s Battery Storage in 2026",
+      "url": "https://www.mercomindia.com/daily-news-wrap-up-top-policies-shaping-indias-battery-storage-2026",
       "source_id": "mercom_india",
       "source_name": "Mercom India",
       "source_type": "open_rss",
       "reliability": "Tier 1 (Indian Specialist, Free)",
       "reliability_score": 5,
-      "published_at": "2026-12-30 16:52 IST",
-      "published_ts": 1798629725.0,
-      "raw_snippet": "The Ministry of New and Renewable Energy (MNRE) has issued the 16th revision of the Approved List of Models and Manufacturers (ALMM) List-II for solar cells, adding 943 MW of manufacturing capacity and increasing the cumulative enlisted capacity from 49.01 GW to 49.95 GW.",
+      "published_at": "2026-12-31 17:22 IST",
+      "published_ts": 1798717972.0,
+      "raw_snippet": "India’s battery energy storage market gained momentum in 2026, driven by increasing renewable energy curtailment in states that saw a growing mismatch between daytime solar generation and evening peak power demand.",
       "default_category": "power_energy",
       "category": "power_energy",
       "is_regulatory_order": false,
-      "priority_score": 39.39,
+      "priority_score": 48.77,
       "tags": [
-        "MNRE",
-        "ALMM"
+        "Energy Storage"
       ],
       "summary_bullets": [
-        "The Ministry of New and Renewable Energy (MNRE) has issued the 16th revision of the Approved List of Models and Manufacturers (ALMM) List-II for solar cells, adding 943 MW of manufacturing capacity and increasing the cumulative enlisted capacity from 49.01 GW to 49.95 GW."
+        "India’s battery energy storage market gained momentum in 2026, driven by increasing renewable energy curtailment in states that saw a growing mismatch between daytime solar generation and evening peak power demand."
       ],
-      "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-30 16:52 IST. Full details are available in the linked original report.",
-      "key_figures": [
-        "rs 50",
-        "943 MW",
-        "49.01 GW",
-        "49.95 GW"
-      ],
+      "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-31 17:22 IST. Full details are available in the linked original report.",
+      "key_figures": [],
       "fact_status": "Reported development",
       "relevant_mechanisms": [
-        "MNRE",
-        "ALMM"
+        "Energy Storage"
       ],
       "summarized_by": "extractive"
     },
     {
-      "article_id": "62e0d5cf7f2cbd529bd7",
-      "title": "Swatten unveils 120 kWh C&I battery storage system",
-      "url": "https://www.pv-magazine-india.com/2026/12/30/swatten-unveils-120-kwh-ci-battery-storage-system/",
+      "article_id": "601ca846591a37153761",
+      "title": "Saatvik enters ALMM-II with TOPCon G12R cells featuring efficiencies up to 26.3%",
+      "url": "https://www.pv-magazine-india.com/2026/12/30/saatvik-enters-almm-ii-with-topcon-g12r-cells-featuring-efficiencies-up-to-26-3/",
       "source_id": "pv_magazine_india",
       "source_name": "PV Magazine India",
       "source_type": "open_rss",
       "reliability": "Tier 1 (Indian Specialist, Free)",
       "reliability_score": 5,
-      "published_at": "2026-12-30 10:51 IST",
-      "published_ts": 1798608106.0,
-      "raw_snippet": "Chinese inverter and battery manufacturer Swatten has unveiled a new battery energy storage system (BESS) for commercial and industrial (C&I) applications.Dubbed the 120kWh C&I Outdoor ESS Cabinet, the product is available in two models, the SieB-C100K-F and SieB-C120K-F, with rated energy capacities of 100.45 kWh and 120.54 kWh, respectively. “Unlike all-in-one cabinets with a fixed internal inverter, Swatten uses an external power conversion system (PCS) architecture,” the company explained. “This gives installers flexibility to pair the battery cabinet with different hybrid inverter capacities to match site-specific load profiles.” Both models use 314 Ah lithium iron phosphate (LFP) cells with usable energy capacities of 95.42 kWh and 114.51 kWh, respectively. Their maximum charge and discharge current is 157 A. Up to four battery clusters can be connected in parallel. Both models support charging and discharging at temperatures ranging from -20 C to 50 C. They measure 690 mm x 1,335 mm x 2,050 mm and weigh 1,050 kg and 1,200 kg, respectively. Both come with a 10-year warranty. “Swatten’s IP55 + C4-M rating makes it better suited for coastal, humid, or light industrial environments,” the company added. The products feature door-mounted air-conditioning units, aerosol-based fire suppression systems and active explosion venting.",
+      "published_at": "2026-12-30 17:43 IST",
+      "published_ts": 1798632799.0,
+      "raw_snippet": "Saatvik Green Energy has secured inclusion in the Ministry of New and Renewable Energy’s (MNRE) Approved List of Models and Manufacturers (ALMM) List-II for 187 MW of annual manufacturing capacity at its upcoming solar cell manufacturing facility in Gopalpur, Ganjam district, Odisha. Operated by its wholly owned subsidiary, Saatvik Solar Industries, the facility will manufacture bifacial n-type TOPCon G12R solar cells. The approved listing covers bifacial n-type TOPCon half-cut G12R solar cells measuring 182.3 mm × 105 mm and featuring 16-busbar designs. The cells have reported conversion efficiencies ranging from 23% to 26.3%, with rated power outputs ranging from 4.39 W to 5.02 W. The revised ALMM List-II, notified on December 29, 2026, also includes an additional 305 MW of TOPCon cell manufacturing capacity from TP Solar Ltd. This capacity is in addition to the company’s previously listed 4.48 GW of mono-PERC cell manufacturing capacity, included in ALMM List-II dated Sep. 23, 2025. Other additions include 2.27 GW of bifacial mono-PERC cell manufacturing capacity from ReNew Photovoltaic. The ALMM framework aims to strengthen India’s domestic solar manufacturing ecosystem by promoting indigenous production, enhancing supply chain resilience and reducing dependence on imported solar cells. The approval strengthens Saatvik’s ability to cater to the growing demand for locally manufactured solar cells and advances its backward integration strategy by bringing solar cell and module manufacturing capabilities together at its Odisha facility. “The solar manufacturing landscape is evolving, with domestic cell availability becoming an increasingly important part of project execution. Receiving ALCM approval is a significant step towards strengthening our ability to address this requirement,” said Prashant Mathur, CEO, Saatvik Green Energy Ltd. “As we progress with the commissioning and ramp-up of our cell manufacturing line, our focus will remain on building scale, ensuring consistent quality and meeting customer requirements.” Saatvik said its confirmed order book stood at 6.68 GW, valued at approximately INR 8,800 crores, as of Sep. 30, 2026, equivalent to around 110% of its installed module capacity. Domestic Content Requirement (DCR) orders accounted for approximately 60% of the order book. In Sep. 2026, the company secured an INR 1,041.63 crore order from the Solar Energy Corp. of India (SECI) for the supply of solar modules manufactured using domestic cells, with execution scheduled by December 2027. Saatvik Green Energy currently operates a 4.8 GW solar module manufacturing facility in Ambala, Haryana, and has commenced commercial production at its integrated manufacturing facility in Odisha, which comprises 4 GW of module capacity (approximately 1.3 GW operational) and 2.4 GW of solar cell capacity (Phase I), with a further 3.6 GW of cell capacity planned (Phase II), as part of a broader roadmap to build a fully integrated, cell-to-module clean energy platform.",
       "default_category": "power_energy",
       "category": "power_energy",
-      "is_regulatory_order": false,
-      "priority_score": 38.6,
+      "is_regulatory_order": true,
+      "priority_score": 44.49,
       "tags": [
-        "BESS",
-        "Energy Storage"
+        "MNRE",
+        "ALMM"
       ],
       "summary_bullets": [
-        "Chinese inverter and battery manufacturer Swatten has unveiled a new battery energy storage system (BESS) for commercial and industrial (C&I) applications.Dubbed the 120kWh C&I Outdoor ESS Cabinet, the product is available in two models, the SieB-C100K-F and SieB-C120K-F, with rated energy capacities of 100.45 kWh and 120.54 kWh, respectively.",
-        "“This gives installers flexibility to pair the battery cabinet with different hybrid inverter capacities to match site-specific load profiles.” Both models use 314 Ah lithium iron phosphate (LFP) cells with usable energy capacities of 95.42 kWh and 114.51 kWh, respectively.",
-        "Their maximum charge and discharge current is 157 A.",
-        "Both models support charging and discharging at temperatures ranging from -20 C to 50 C.",
-        "They measure 690 mm x 1,335 mm x 2,050 mm and weigh 1,050 kg and 1,200 kg, respectively.",
-        "Both come with a 10-year warranty."
+        "Saatvik Green Energy has secured inclusion in the Ministry of New and Renewable Energy’s (MNRE) Approved List of Models and Manufacturers (ALMM) List-II for 187 MW of annual manufacturing capacity at its upcoming solar cell manufacturing facility in Gopalpur, Ganjam district, Odisha.",
+        "Operated by its wholly owned subsidiary, Saatvik Solar Industries, the facility will manufacture bifacial n-type TOPCon G12R solar cells.",
+        "The approved listing covers bifacial n-type TOPCon half-cut G12R solar cells measuring 182.3 mm × 105 mm and featuring 16-busbar designs.",
+        "The revised ALMM List-II, notified on December 29, 2026, also includes an additional 305 MW of TOPCon cell manufacturing capacity from TP Solar Ltd.",
+        "This capacity is in addition to the company’s previously listed 4.48 GW of mono-PERC cell manufacturing capacity, included in ALMM List-II dated Sep.",
+        "“As we progress with the commissioning and ramp-up of our cell manufacturing line, our focus will remain on building scale, ensuring consistent quality and meeting customer requirements.” Saatvik said its confirmed order book stood at 6.68 GW, valued at approximately INR 8,800 crores, as of Sep."
       ],
-      "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-30 10:51 IST. Chinese inverter and battery manufacturer Swatten has unveiled a new battery energy storage system (BESS) for commercial and industrial (C&I) applications.Dubbed the 120kWh C&I Outdoor ESS Cabinet, the product is available in two models, the SieB-C100K-F and SieB-C120K-F, with rated energy capacities of 100.45 kWh and 120.54 kWh, respectively. “This gives installers flexibility to pair the battery cabinet with different hybrid inverter capacities to match site-specific load profiles.” Both models use 314 Ah lithium iron phosphate (LFP) cells with usable energy capacities of 95.42 kWh and 114.51...",
+      "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-30 17:43 IST. Saatvik Green Energy has secured inclusion in the Ministry of New and Renewable Energy’s (MNRE) Approved List of Models and Manufacturers (ALMM) List-II for 187 MW of annual manufacturing capacity at its upcoming solar cell manufacturing facility in Gopalpur, Ganjam district, Odisha. Operated by its wholly owned subsidiary, Saatvik Solar Industries, the facility will manufacture bifacial n-type TOPCon G12R solar cells. The approved listing covers bifacial n-type TOPCon half-cut G12R solar cells measuring 182.3 mm × 105 mm and featuring 16-busbar designs.",
       "key_figures": [
-        "120 kWh",
-        "120kWh",
-        "100.45 kWh",
-        "120.54 kWh",
-        "95.42 kWh",
-        "114.51 kWh"
+        "187 MW",
+        "305 MW",
+        "4.48 GW",
+        "2.27 GW",
+        "6.68 GW",
+        "4.8 GW"
       ],
       "fact_status": "Reported development",
       "relevant_mechanisms": [
-        "BESS",
-        "Energy Storage"
+        "MNRE",
+        "ALMM"
       ],
       "summarized_by": "extractive"
     },
     {
-      "article_id": "aecd4e29b6f256428dea",
-      "title": "Madhya Pradesh discoms propose power tariff hikes of up to 9.76% to plug ₹4,304 crore gap",
-      "url": "https://energy.economictimes.indiatimes.com/news/power/madhya-pradesh-discoms-propose-power-tariff-hikes-of-up-to-9-76-to-plug-4304-crore-gap/137136740",
-      "source_id": "et_energyworld_power",
-      "source_name": "ET Energyworld – Power",
+      "article_id": "7db66a1d9f4629436df9",
+      "title": "How Maharashtra’s Open Access Reforms Can Change Renewable Project Economics",
+      "url": "https://www.mercomindia.com/how-maharashtras-open-access-reforms-can-change-renewable-project-economics",
+      "source_id": "mercom_india",
+      "source_name": "Mercom India",
       "source_type": "open_rss",
       "reliability": "Tier 1 (Indian Specialist, Free)",
       "reliability_score": 5,
-      "published_at": "2026-12-29 16:04 IST",
-      "published_ts": 1798540461.0,
-      "raw_snippet": "Agriculture and allied consumers, accounting for the largest category by electricity consumption, face a 7.06 per cent increase, translating into an additional ₹1,585 crore in revenue.",
+      "published_at": "2026-12-31 18:35 IST",
+      "published_ts": 1798722356.0,
+      "raw_snippet": "Maharashtra’s revised distribution open access regulations could improve renewable energy utilization and electricity cost savings for commercial and industrial (C&I) consumers, while lower renewable energy contracting limits and mandatory energy storage requirements could influence project sizing, development costs, and tariffs.",
       "default_category": "power_energy",
       "category": "power_energy",
       "is_regulatory_order": false,
-      "priority_score": 37.22,
+      "priority_score": 34.57,
       "tags": [
-        "DISCOM"
+        "Open Access",
+        "Energy Storage"
       ],
       "summary_bullets": [
-        "Agriculture and allied consumers, accounting for the largest category by electricity consumption, face a 7.06 per cent increase, translating into an additional ₹1,585 crore in revenue."
+        "Maharashtra’s revised distribution open access regulations could improve renewable energy utilization and electricity cost savings for commercial and industrial (C&I) consumers, while lower renewable energy contracting limits and mandatory energy storage requirements could influence project sizing, development costs, and tariffs."
       ],
-      "background_context": "Published by ET Energyworld – Power (Tier 1 (Indian Specialist, Free)) on 2026-12-29 16:04 IST. Full details are available in the linked original report.",
-      "key_figures": [
-        "₹4,304 crore",
-        "7.06 per cent",
-        "₹1,585 crore"
-      ],
+      "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-31 18:35 IST. Full details are available in the linked original report.",
+      "key_figures": [],
       "fact_status": "Reported development",
       "relevant_mechanisms": [
-        "DISCOM"
+        "Open Access",
+        "Energy Storage"
       ],
       "summarized_by": "extractive"
     },
     {
-      "article_id": "7512a5c3d7b3d5171748",
-      "title": "Russia fires missiles on Kyiv, hours before New Year truce",
-      "url": "https://www.thehindu.com/news/international/russia-fires-missiles-on-kyiv-hours-before-new-year-truce/article71871111.ece",
-      "source_id": "the_hindu_international",
-      "source_name": "The Hindu – International",
+      "article_id": "fc82e4b66a9555b78d60",
+      "title": "SECI Tenders Solar Plus Battery Storage Project in Bihar",
+      "url": "https://www.mercomindia.com/seci-tenders-solar-plus-battery-storage-project-in-bihar",
+      "source_id": "mercom_india",
+      "source_name": "Mercom India",
       "source_type": "open_rss",
-      "reliability": "Tier 1 (National Daily, Free RSS)",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
       "reliability_score": 5,
-      "published_at": "2026-12-30 06:20 IST",
-      "published_ts": 1798591829.0,
-      "raw_snippet": "A 48-hour pause in the fighting — the second of three Christmas and New Year ceasefires brokered by the United States — is due to come into effect at 2101 GMT on December 30",
+      "published_at": "2026-12-31 18:16 IST",
+      "published_ts": 1798721216.0,
+      "raw_snippet": "The Solar Energy Corporation of India (SECI) has invited bids for the engineering, procurement, and construction (EPC) of a grid-connected solar power project with a battery energy storage system in Aurangabad, Bihar.",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 34.57,
+      "tags": [
+        "Energy Storage"
+      ],
+      "summary_bullets": [
+        "The Solar Energy Corporation of India (SECI) has invited bids for the engineering, procurement, and construction (EPC) of a grid-connected solar power project with a battery energy storage system in Aurangabad, Bihar."
+      ],
+      "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-31 18:16 IST. Full details are available in the linked original report.",
+      "key_figures": [],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "Energy Storage"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "81d7ac7f6810a0bb1fb1",
+      "title": "Chinese engines are powering new wave of Russian drones, experts say",
+      "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
+      "source_id": "guardian_world",
+      "source_name": "The Guardian – World",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (International, No Paywall)",
+      "reliability_score": 5,
+      "published_at": "2026-12-31 10:30 IST",
+      "published_ts": 1798693243.0,
+      "raw_snippet": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts. Russia’s latest model of attack drone can reach speeds of up to 370mph (600km/h), making it extremely difficult for Ukraine’s air defences to intercept. Continue reading...",
       "default_category": "international_relations",
       "category": "international_relations",
       "is_regulatory_order": false,
-      "priority_score": 14.9,
+      "priority_score": 17.96,
       "tags": [],
       "summary_bullets": [
-        "A 48-hour pause in the fighting — the second of three Christmas and New Year ceasefires brokered by the United States — is due to come into effect at 2101 GMT on December 30"
+        "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts.",
+        "Russia’s latest model of attack drone can reach speeds of up to 370mph (600km/h), making it extremely difficult for Ukraine’s air defences to intercept."
       ],
-      "background_context": "Published by The Hindu – International (Tier 1 (National Daily, Free RSS)) on 2026-12-30 06:20 IST. Full details are available in the linked original report.",
+      "background_context": "Published by The Guardian – World (Tier 1 (International, No Paywall)) on 2026-12-31 10:30 IST. Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts. Russia’s latest model of attack drone can reach speeds of up to 370mph (600km/h), making it extremely difficult for Ukraine’s air defences to intercept.",
       "key_figures": [],
       "fact_status": "Reported development",
       "relevant_mechanisms": [],
       "summarized_by": "extractive"
     },
     {
-      "article_id": "815ab7a82d2446b0f50e",
-      "title": "RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026",
-      "url": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece",
-      "source_id": "the_hindu_business",
-      "source_name": "The Hindu – Business",
+      "article_id": "ec5a8f801f2f26eb72a9",
+      "title": "Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+      "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece",
+      "source_id": "the_hindu_international",
+      "source_name": "The Hindu – International",
       "source_type": "open_rss",
       "reliability": "Tier 1 (National Daily, Free RSS)",
       "reliability_score": 5,
-      "published_at": "2026-12-30 09:38 IST",
-      "published_ts": 1798603732.0,
-      "raw_snippet": "With more cyber fraud incidents targeting banks in the news, the central bank’s data shows the volume of fraudulent transactions reported in India’s payment systems jumped 40.6% from 25.03 lakh in 2025 to 35.2 lakh in 2026",
-      "default_category": "business_economy",
-      "category": "business_economy",
+      "published_at": "2026-12-31 13:59 IST",
+      "published_ts": 1798705795.0,
+      "raw_snippet": "Russia and Ukraine accused each other of violating last week’s ceasefire, and the heavy fighting has continued despite compromises on prisoners and short-term holiday truces",
+      "default_category": "international_relations",
+      "category": "international_relations",
       "is_regulatory_order": false,
-      "priority_score": 14.84,
+      "priority_score": 17.68,
       "tags": [],
       "summary_bullets": [
-        "With more cyber fraud incidents targeting banks in the news, the central bank’s data shows the volume of fraudulent transactions reported in India’s payment systems jumped 40.6% from 25.03 lakh in 2025 to 35.2 lakh in 2026"
+        "Russia and Ukraine accused each other of violating last week’s ceasefire, and the heavy fighting has continued despite compromises on prisoners and short-term holiday truces"
       ],
-      "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2026-12-30 09:38 IST. Full details are available in the linked original report.",
-      "key_figures": [
-        "₹5,022 crore"
-      ],
+      "background_context": "Published by The Hindu – International (Tier 1 (National Daily, Free RSS)) on 2026-12-31 13:59 IST. Full details are available in the linked original report.",
+      "key_figures": [],
       "fact_status": "Reported development",
       "relevant_mechanisms": [],
       "summarized_by": "extractive"
     }
   ],
-  "regulatory_orders": [],
+  "regulatory_orders": [
+    {
+      "article_id": "601ca846591a37153761",
+      "title": "Saatvik enters ALMM-II with TOPCon G12R cells featuring efficiencies up to 26.3%",
+      "url": "https://www.pv-magazine-india.com/2026/12/30/saatvik-enters-almm-ii-with-topcon-g12r-cells-featuring-efficiencies-up-to-26-3/",
+      "source_id": "pv_magazine_india",
+      "source_name": "PV Magazine India",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "reliability_score": 5,
+      "published_at": "2026-12-30 17:43 IST",
+      "published_ts": 1798632799.0,
+      "raw_snippet": "Saatvik Green Energy has secured inclusion in the Ministry of New and Renewable Energy’s (MNRE) Approved List of Models and Manufacturers (ALMM) List-II for 187 MW of annual manufacturing capacity at its upcoming solar cell manufacturing facility in Gopalpur, Ganjam district, Odisha. Operated by its wholly owned subsidiary, Saatvik Solar Industries, the facility will manufacture bifacial n-type TOPCon G12R solar cells. The approved listing covers bifacial n-type TOPCon half-cut G12R solar cells measuring 182.3 mm × 105 mm and featuring 16-busbar designs. The cells have reported conversion efficiencies ranging from 23% to 26.3%, with rated power outputs ranging from 4.39 W to 5.02 W. The revised ALMM List-II, notified on December 29, 2026, also includes an additional 305 MW of TOPCon cell manufacturing capacity from TP Solar Ltd. This capacity is in addition to the company’s previously listed 4.48 GW of mono-PERC cell manufacturing capacity, included in ALMM List-II dated Sep. 23, 2025. Other additions include 2.27 GW of bifacial mono-PERC cell manufacturing capacity from ReNew Photovoltaic. The ALMM framework aims to strengthen India’s domestic solar manufacturing ecosystem by promoting indigenous production, enhancing supply chain resilience and reducing dependence on imported solar cells. The approval strengthens Saatvik’s ability to cater to the growing demand for locally manufactured solar cells and advances its backward integration strategy by bringing solar cell and module manufacturing capabilities together at its Odisha facility. “The solar manufacturing landscape is evolving, with domestic cell availability becoming an increasingly important part of project execution. Receiving ALCM approval is a significant step towards strengthening our ability to address this requirement,” said Prashant Mathur, CEO, Saatvik Green Energy Ltd. “As we progress with the commissioning and ramp-up of our cell manufacturing line, our focus will remain on building scale, ensuring consistent quality and meeting customer requirements.” Saatvik said its confirmed order book stood at 6.68 GW, valued at approximately INR 8,800 crores, as of Sep. 30, 2026, equivalent to around 110% of its installed module capacity. Domestic Content Requirement (DCR) orders accounted for approximately 60% of the order book. In Sep. 2026, the company secured an INR 1,041.63 crore order from the Solar Energy Corp. of India (SECI) for the supply of solar modules manufactured using domestic cells, with execution scheduled by December 2027. Saatvik Green Energy currently operates a 4.8 GW solar module manufacturing facility in Ambala, Haryana, and has commenced commercial production at its integrated manufacturing facility in Odisha, which comprises 4 GW of module capacity (approximately 1.3 GW operational) and 2.4 GW of solar cell capacity (Phase I), with a further 3.6 GW of cell capacity planned (Phase II), as part of a broader roadmap to build a fully integrated, cell-to-module clean energy platform.",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": true,
+      "priority_score": 44.49,
+      "tags": [
+        "MNRE",
+        "ALMM"
+      ],
+      "summary_bullets": [
+        "Saatvik Green Energy has secured inclusion in the Ministry of New and Renewable Energy’s (MNRE) Approved List of Models and Manufacturers (ALMM) List-II for 187 MW of annual manufacturing capacity at its upcoming solar cell manufacturing facility in Gopalpur, Ganjam district, Odisha.",
+        "Operated by its wholly owned subsidiary, Saatvik Solar Industries, the facility will manufacture bifacial n-type TOPCon G12R solar cells.",
+        "The approved listing covers bifacial n-type TOPCon half-cut G12R solar cells measuring 182.3 mm × 105 mm and featuring 16-busbar designs.",
+        "The revised ALMM List-II, notified on December 29, 2026, also includes an additional 305 MW of TOPCon cell manufacturing capacity from TP Solar Ltd.",
+        "This capacity is in addition to the company’s previously listed 4.48 GW of mono-PERC cell manufacturing capacity, included in ALMM List-II dated Sep.",
+        "“As we progress with the commissioning and ramp-up of our cell manufacturing line, our focus will remain on building scale, ensuring consistent quality and meeting customer requirements.” Saatvik said its confirmed order book stood at 6.68 GW, valued at approximately INR 8,800 crores, as of Sep."
+      ],
+      "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-30 17:43 IST. Saatvik Green Energy has secured inclusion in the Ministry of New and Renewable Energy’s (MNRE) Approved List of Models and Manufacturers (ALMM) List-II for 187 MW of annual manufacturing capacity at its upcoming solar cell manufacturing facility in Gopalpur, Ganjam district, Odisha. Operated by its wholly owned subsidiary, Saatvik Solar Industries, the facility will manufacture bifacial n-type TOPCon G12R solar cells. The approved listing covers bifacial n-type TOPCon half-cut G12R solar cells measuring 182.3 mm × 105 mm and featuring 16-busbar designs.",
+      "key_figures": [
+        "187 MW",
+        "305 MW",
+        "4.48 GW",
+        "2.27 GW",
+        "6.68 GW",
+        "4.8 GW"
+      ],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "MNRE",
+        "ALMM"
+      ],
+      "summarized_by": "extractive"
+    }
+  ],
   "sections": {
     "power_energy": [
       {
-        "article_id": "6392578edc867f7220be",
-        "title": "Juniper Green crosses 7 GWp of contracted capacity with signing of 300 MW hybrid PPA with SJVN",
-        "url": "https://www.pv-magazine-india.com/2026/12/30/juniper-green-crosses-7-gwp-of-contracted-capacity-with-signing-of-300-mw-hybrid-ppa-with-sjvn/",
+        "article_id": "75608d6dadffae004dad",
+        "title": "Key trends that shaped India’s solar and energy storage sector in 2026",
+        "url": "https://www.pv-magazine-india.com/2026/12/31/key-trends-that-shaped-indias-solar-and-energy-storage-sector-in-2026/",
         "source_id": "pv_magazine_india",
         "source_name": "PV Magazine India",
         "source_type": "open_rss",
         "reliability": "Tier 1 (Indian Specialist, Free)",
         "reliability_score": 5,
-        "published_at": "2026-12-30 11:56 IST",
-        "published_ts": 1798611969.0,
-        "raw_snippet": "Juniper Green Energy has signed a power purchase agreement (PPA) with SJVN Ltd for a 300 MW hybrid power project. With the signing of this PPA, its contracted renewable energy capacity has crossed 7 GWp, alongside 4.4 GWh of battery energy storage system (BESS) capacity. Of this, more than 3 GWp of renewable energy capacity and approximately 700 MWh of BESS capacity are already operational. The PPA with SJVN Ltd has a tenure of 25 years from the scheduled commencement of supply date. The agreement further strengthens Juniper Green Energy’s portfolio of integrated renewable energy projects aimed at supplying power under long-term PPAs. In just over a month, Juniper Green Energy has signed three PPAs aggregating 500 MW, comprising a 300 MW hybrid PPA with SJVN, a 150 MW hybrid PPA with NTPC and a 50 MW wind PPA with Gujarat Urja Vikas Nigam Ltd (GUVNL), with a combined planned installed capacity of 875 MWp of renewable energy and 250 MWh of BESS. Ankush Malik, whole-time director and CEO, Juniper Green Energy, said, “The signing of this PPA with SJVN Limited marks an important step in strengthening our Hybrid renewable energy portfolio. The integration of solar, wind and battery storage enables us to deliver more reliable and flexible renewable power, including during peak demand hours.” The PPA with SJVN Ltd has a tenure of 25 years from the scheduled commencement of supply date. Juniper Green Energy is an independent renewable power producer in India, focused on the development, construction and operation of utility-scale solar, wind, hybrid, and Firm and Dispatchable Renewable Energy (FDRE) projects..",
+        "published_at": "2026-12-31 13:59 IST",
+        "published_ts": 1798705789.0,
+        "raw_snippet": "India’s renewable energy sector in 2026 shifted its focus from simply adding generation capacity to delivering firm, reliable and usable power. Battery energy storage system (BESS) deployments gained significant momentum, while residential and commercial and industrial (C&I) segments witnessed growing adoption of solar energy: 1. Storage became real. No more vanilla solar: solar plus storage now means firm power. India’s grid-scale battery storage capacity grew from 0.8 GWh to about 21 GWh this year, and 197 GWh of storage was tendered, almost double 2025 (IESA). Discoms and industries now want power when they need it, not only when the sun shines. 2. Rooftop went mainstream. Rooftop solar additions more than doubled to 11.2 GW in the first nine months (Mercom), led by PM Surya Ghar. Rising air-conditioning and EV loads are the pull: peak demand hit a record 270.8 GW in May, and the night peak touched 252 GW. 3. Transmission became the bottleneck. ICRA estimates that about a third of recently commissioned renewable capacity faces curtailment. That makes Indian RE look saturated. It is not; it is under-connected. The INR 1.86 lakh crore Green Energy Corridor Phase III, approved in September to evacuate about 135 GW, and new inter-state lines should unlock it. Developers who own their evacuation path have an edge: NGE commissioned 75 MW this year through its own 110 kV substations. 4. Make in India moved to cells. ALMM List-II took effect in June. Enlisted cell capacity reached about 49 GW by November (Mercom), against more than 200 GW of listed module capacity. The shift added INR 70 lakh to INR 1.2 crore per MW to project costs and made lenders cautious about the quality of new domestic cells. 5. C&I buyers got smarter. Open-access solar hit a record 8.4 GW in the first nine months, as per Mercom. But tighter banking rules and time-of-day tariffs changed what customers buy: smaller, load-matched contracts, increasingly paired with storage. Outlook for 2027 2027 will be a year of execution. From January, open-access and net-metered projects must use domestic cells, so costs will reset higher until new cell lines narrow the premium. Storage will move from utility tenders into C&I contracts, especially group captive solar-plus-storage. Curtailment should ease as new transmission lines come up through the year. Rooftop needs early clarity on PM Surya Ghar beyond March 2027 to keep its momentum. The winners will be those who sell firm, delivered power, not just capacity. Storage will become integral to project planning. Tamil Nadu’s new storage policy means that a qualifying 100 MW solar project will now require at least 10 MW of four-hour battery storage, influencing both capital expenditure and the tariffs developers can offer. I expect the next phase of growth to come from industries looking to extend the benefits of inexpensive renewable electricity beyond daylight hours. Take the example of a spinning mill in Tiruppur that operates three shifts. Once solar meets most of its daytime requirements, the opportunity for us lies in bringing down its electricity expenditure during the remaining two shifts. Going forward, I believe developers...",
         "default_category": "power_energy",
         "category": "power_energy",
         "is_regulatory_order": false,
-        "priority_score": 69.62,
+        "priority_score": 84.28,
         "tags": [
           "BESS",
-          "Energy Storage"
+          "Energy Storage",
+          "DISCOM",
+          "ALMM"
         ],
         "summary_bullets": [
-          "Juniper Green Energy has signed a power purchase agreement (PPA) with SJVN Ltd for a 300 MW hybrid power project.",
-          "With the signing of this PPA, its contracted renewable energy capacity has crossed 7 GWp, alongside 4.4 GWh of battery energy storage system (BESS) capacity.",
-          "Of this, more than 3 GWp of renewable energy capacity and approximately 700 MWh of BESS capacity are already operational.",
-          "The PPA with SJVN Ltd has a tenure of 25 years from the scheduled commencement of supply date.",
-          "In just over a month, Juniper Green Energy has signed three PPAs aggregating 500 MW, comprising a 300 MW hybrid PPA with SJVN, a 150 MW hybrid PPA with NTPC and a 50 MW wind PPA with Gujarat Urja Vikas Nigam Ltd (GUVNL), with a combined planned installed capacity of 875 MWp of renewable energy and 250 MWh of BESS.",
-          "The integration of solar, wind and battery storage enables us to deliver more reliable and flexible renewable power, including during peak demand hours.” The PPA with SJVN Ltd has a tenure of 25 years from the scheduled commencement of supply date."
+          "India’s renewable energy sector in 2026 shifted its focus from simply adding generation capacity to delivering firm, reliable and usable power.",
+          "Battery energy storage system (BESS) deployments gained significant momentum, while residential and commercial and industrial (C&I) segments witnessed growing adoption of solar energy: 1.",
+          "India’s grid-scale battery storage capacity grew from 0.8 GWh to about 21 GWh this year, and 197 GWh of storage was tendered, almost double 2025 (IESA).",
+          "Rooftop solar additions more than doubled to 11.2 GW in the first nine months (Mercom), led by PM Surya Ghar.",
+          "The INR 1.86 lakh crore Green Energy Corridor Phase III, approved in September to evacuate about 135 GW, and new inter-state lines should unlock it.",
+          "The shift added INR 70 lakh to INR 1.2 crore per MW to project costs and made lenders cautious about the quality of new domestic cells."
         ],
-        "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-30 11:56 IST. Juniper Green Energy has signed a power purchase agreement (PPA) with SJVN Ltd for a 300 MW hybrid power project. With the signing of this PPA, its contracted renewable energy capacity has crossed 7 GWp, alongside 4.4 GWh of battery energy storage system (BESS) capacity. Of this, more than 3 GWp of renewable energy capacity and approximately 700 MWh of BESS capacity are already operational.",
+        "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-31 13:59 IST. India’s renewable energy sector in 2026 shifted its focus from simply adding generation capacity to delivering firm, reliable and usable power. Battery energy storage system (BESS) deployments gained significant momentum, while residential and commercial and industrial (C&I) segments witnessed growing adoption of solar energy: 1. India’s grid-scale battery storage capacity grew from 0.8 GWh to about 21 GWh this year, and 197 GWh of storage was tendered, almost double 2025 (IESA).",
         "key_figures": [
-          "300 MW",
-          "4.4 GWh",
-          "700 MWh",
-          "500 MW",
-          "150 MW",
-          "50 MW"
+          "0.8 GWh",
+          "21 GWh",
+          "197 GWh",
+          "11.2 GW",
+          "270.8 GW",
+          "252 GW"
         ],
         "fact_status": "Reported development",
         "relevant_mechanisms": [
           "BESS",
-          "Energy Storage"
+          "Energy Storage",
+          "DISCOM",
+          "ALMM"
         ],
         "summarized_by": "extractive"
       },
       {
-        "article_id": "464392c7e630d6c34cf2",
-        "title": "Pace Digitek raises INR 250 crore through NCD issuance to fund 250 MW solar-plus-storage project",
-        "url": "https://www.pv-magazine-india.com/2026/12/29/pace-digitek-raises-inr-250-crore-through-ncd-issuance-to-fund-250-mw-solar-plus-storage-project/",
+        "article_id": "cb4f010f586a249219f9",
+        "title": "India’s solar and energy storage sector enters a new growth phase",
+        "url": "https://www.pv-magazine-india.com/2026/12/31/indias-solar-and-energy-storage-sectors-enter-a-new-growth-phase/",
         "source_id": "pv_magazine_india",
         "source_name": "PV Magazine India",
         "source_type": "open_rss",
         "reliability": "Tier 1 (Indian Specialist, Free)",
         "reliability_score": 5,
-        "published_at": "2026-12-29 13:27 IST",
-        "published_ts": 1798531020.0,
-        "raw_snippet": "Pace Digitek Ltd, an integrated energy and telecom infrastructure solutions provider, has successfully completed its INR 250 crore Non-Convertible Debenture (NCD) issuance through private placement. The proceeds from the NCD issuance will be utilised towards the company’s equity contribution for its build-own-operate (BOO) project awarded by Karnataka Renewable Energy Development Ltd (KREDL), comprising a 250 MW solar power plant integrated with a 250 MW/1,100 MWh battery energy storage system (BESS). The company said the NCDs were allotted in two tranches on November 27, 2026 (INR 150 crore) and December 22, 2026 (INR 100 crore), respectively, following the Board of Directors’ approval on Oct. 12, 2026. The company has allotted 2,50,000 senior, secured, rated, listed, taxable, transferable and redeemable NCDs, each having a face value of INR 10,000. The securities have been listed on the Wholesale Debt Market (WDM) segment of BSE Limited and carry a ‘Crisil A-/Positive’ credit rating. With an integrated presence across manufacturing, product supply, EPC and BOO, Pace Digitek operates across multiple segments of the energy infrastructure value chain. Commenting on the development, Venugopalrao Maddisetty, chairman & managing director, Pace Digitek Ltd, said: “The successful completion of this Rs. 250 crore NCD issuance reflects investor confidence in our business and supports our investment commitments towards long-term renewable energy and storage projects. As we scale our business, our focus remains on strengthening operational capabilities, maintaining disciplined capital allocation and delivering projects efficiently and on time.”",
+        "published_at": "2026-12-31 14:50 IST",
+        "published_ts": 1798708852.0,
+        "raw_snippet": "India’s installed solar power capacity reached 180.54 GW as of November 30, 2026, registering an increase of approximately 36% compared with 132.85 GW in November 2025. The installed capacity comprises 129.64 GW of ground-mounted solar, 38.50 GW of grid-connected rooftop solar, 5.77 GW from the solar component of hybrid projects and 6.63 GW of off-grid solar. The nation added 44.73 GW of solar capacity between January and November 2026, compared with 34.98 GW during the corresponding period last year. The government’s rooftop solar subsidy scheme, PM Surya Ghar: Muft Bijli Yojana (PMSG: MBY), remained a major driver of residential rooftop solar adoption. Since its launch, approximately 75 lakh households had benefited from the scheme as of December 23, 2026. Launched in February 2024 with an outlay of INR 75,021 crore, PMSG: MBY aims to facilitate rooftop solar installations in one crore households in the residential sector across the country by FY 2026-27. India also made significant progress in expanding its domestic solar manufacturing capabilities. Indigenous solar module manufacturing capacity under the Approved List of Models and Manufacturers (ALMM) for solar modules crossed 231 GW per annum, with more than 87 GW added during calendar year 2026 alone. The Ministry of New and Renewable Energy (MNRE) issued ALMM List-II for solar cells on July 31, 2025. Solar cell manufacturing capacity under the list has since crossed 49 GW, with almost half of this capacity added during calendar year 2026, according to data shared by MNRE. Energy storage also saw significant growth during the year. According to the India Energy Storage Alliance (IESA) Annual Report 2026, India’s cumulative commissioned battery energy storage system capacity, including merchant projects, reached approximately 21 GWh by December 2026, up from 0.8 GWh at the end of 2025. Merchant-led projects accounted for 17.7 GWh of the 20.2 GWh of BESS capacity commissioned during the year. According to the IESA report, India currently has 11.3 GWh of battery cell manufacturing capacity across 13 companies and around 50 GWh of BESS assembly capacity across 30 companies. It projects these capacities to increase to 130–150 GWh for battery cells and 280–315 GWh for BESS assembly by 2030. Among the major policy developments of 2026 was the Union Cabinet’s approval of the Pradhan Mantri Surya Sarovar Yojana (PM-SSY) on July 31, 2026. With a total outlay of INR 5,070 crore, the scheme aims to develop 5 GW of floating solar PV projects with co-located energy storage systems (ESS) having a minimum storage capacity of two hours, translating into a targeted cumulative storage capacity of 10 GWh. Also, the Union Cabinet approved the Green Energy Corridor Phase-III scheme on Sep. 30, 2026, to strengthen India’s intra-state transmission infrastructure. The scheme will run until FY 2032-33 and facilitate the evacuation of approximately 135 GW of renewable energy, alongside the deployment of up to 50 GWh of battery energy storage systems. The scheme envisages development of 51,126 circuit kilometers of transmission lines and 2,28,903 MVA of transformation capacity across different states and...",
         "default_category": "power_energy",
         "category": "power_energy",
         "is_regulatory_order": false,
-        "priority_score": 49.39,
+        "priority_score": 67.54,
         "tags": [
+          "MNRE",
           "BESS",
-          "Energy Storage"
+          "Energy Storage",
+          "ALMM"
         ],
         "summary_bullets": [
-          "Pace Digitek Ltd, an integrated energy and telecom infrastructure solutions provider, has successfully completed its INR 250 crore Non-Convertible Debenture (NCD) issuance through private placement.",
-          "The proceeds from the NCD issuance will be utilised towards the company’s equity contribution for its build-own-operate (BOO) project awarded by Karnataka Renewable Energy Development Ltd (KREDL), comprising a 250 MW solar power plant integrated with a 250 MW/1,100 MWh battery energy storage system (BESS).",
-          "The company said the NCDs were allotted in two tranches on November 27, 2026 (INR 150 crore) and December 22, 2026 (INR 100 crore), respectively, following the Board of Directors’ approval on Oct.",
-          "The company has allotted 2,50,000 senior, secured, rated, listed, taxable, transferable and redeemable NCDs, each having a face value of INR 10,000.",
-          "The securities have been listed on the Wholesale Debt Market (WDM) segment of BSE Limited and carry a ‘Crisil A-/Positive’ credit rating.",
-          "250 crore NCD issuance reflects investor confidence in our business and supports our investment commitments towards long-term renewable energy and storage projects."
+          "India’s installed solar power capacity reached 180.54 GW as of November 30, 2026, registering an increase of approximately 36% compared with 132.85 GW in November 2025.",
+          "The installed capacity comprises 129.64 GW of ground-mounted solar, 38.50 GW of grid-connected rooftop solar, 5.77 GW from the solar component of hybrid projects and 6.63 GW of off-grid solar.",
+          "Launched in February 2024 with an outlay of INR 75,021 crore, PMSG: MBY aims to facilitate rooftop solar installations in one crore households in the residential sector across the country by FY 2026-27.",
+          "Indigenous solar module manufacturing capacity under the Approved List of Models and Manufacturers (ALMM) for solar modules crossed 231 GW per annum, with more than 87 GW added during calendar year 2026 alone.",
+          "The Ministry of New and Renewable Energy (MNRE) issued ALMM List-II for solar cells on July 31, 2025.",
+          "According to the IESA report, India currently has 11.3 GWh of battery cell manufacturing capacity across 13 companies and around 50 GWh of BESS assembly capacity across 30 companies."
         ],
-        "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-29 13:27 IST. Pace Digitek Ltd, an integrated energy and telecom infrastructure solutions provider, has successfully completed its INR 250 crore Non-Convertible Debenture (NCD) issuance through private placement. The proceeds from the NCD issuance will be utilised towards the company’s equity contribution for its build-own-operate (BOO) project awarded by Karnataka Renewable Energy Development Ltd (KREDL), comprising a 250 MW solar power plant integrated with a 250 MW/1,100 MWh battery energy storage system (BESS). The company said the NCDs were allotted in two tranches on November 27, 2026 (INR 150 crore) and...",
+        "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-31 14:50 IST. India’s installed solar power capacity reached 180.54 GW as of November 30, 2026, registering an increase of approximately 36% compared with 132.85 GW in November 2025. The installed capacity comprises 129.64 GW of ground-mounted solar, 38.50 GW of grid-connected rooftop solar, 5.77 GW from the solar component of hybrid projects and 6.63 GW of off-grid solar. Launched in February 2024 with an outlay of INR 75,021 crore, PMSG: MBY aims to facilitate rooftop solar installations in one crore households in the residential sector across the country by FY 2026-27.",
         "key_figures": [
-          "250 MW",
-          "1,100 MWh",
-          "Rs. 250 crore"
+          "180.54 GW",
+          "132.85 GW",
+          "129.64 GW",
+          "38.50 GW",
+          "5.77 GW",
+          "6.63 GW"
         ],
         "fact_status": "Reported development",
         "relevant_mechanisms": [
+          "MNRE",
           "BESS",
-          "Energy Storage"
+          "Energy Storage",
+          "ALMM"
         ],
         "summarized_by": "extractive"
       },
       {
-        "article_id": "2f371e14f77d1f0c1369",
-        "title": "India’s renewable energy growth: The big challenge is finding the right people",
-        "url": "https://www.pv-magazine-india.com/2026/12/30/indias-renewable-energy-growth-the-big-challenge-is-finding-the-right-people/",
-        "source_id": "pv_magazine_india",
-        "source_name": "PV Magazine India",
-        "source_type": "open_rss",
-        "reliability": "Tier 1 (Indian Specialist, Free)",
-        "reliability_score": 5,
-        "published_at": "2026-12-30 11:11 IST",
-        "published_ts": 1798609281.0,
-        "raw_snippet": "India’s renewable energy sector is growing, and so is the pressure on companies to find the right people. As businesses expand their operations and take on larger projects, hiring has become a challenge in itself. This is something we are seeing more often in conversations with companies in the sector. The problem is not simply that there aren’t enough people looking for jobs. It is that companies are looking for a fairly specific set of skills and experience, and the pool of people who have them is limited. We are also seeing companies compete for the same candidates. A professional with the right background may have several opportunities to consider, which naturally makes the hiring process more difficult. Salary expectations are another part of the picture. When demand for a particular skill is high and experienced candidates are few, companies often have to stretch their budgets to attract them. This is particularly noticeable when businesses are trying to hire people who can take on responsibility from day one. For employers, it becomes a balancing act between finding the right person, meeting salary expectations and keeping hiring costs under control. The challenge exists at different levels of the organisation. At the specialist level, there is demand for people who understand areas such as battery storage, grid integration, power systems, manufacturing and green hydrogen. These are technical roles, and employers need candidates who can bring more than just theoretical knowledge. Practical experience matters. At the senior level, the requirements are different but no less demanding. Companies need leaders who can build teams, manage projects, handle operations and help businesses grow. Finding someone with the right technical background is one thing; finding someone who can also lead people and manage the demands of a growing business is another. As the sector expands, this need for experienced leadership will become increasingly important. One thing I believe companies may need to rethink is how narrowly they define the talent they are looking for. There is a tendency to prefer candidates who have already worked in renewable energy. While sector experience is certainly useful, it should not be the only consideration. There are people in other industries whose experience could be relevant. Electrical engineers from conventional power and transmission businesses, for instance, may have a strong understanding of power systems. Professionals from oil and gas or refinery backgrounds may bring engineering and process experience that could be useful in areas such as green hydrogen. The automotive and manufacturing sectors also have people with experience in quality, production, supply chains and operations. Of course, moving into renewable energy will require some additional learning. But companies should be willing to look at what a candidate brings to the table, rather than focus only on the industry they come from. Technical fundamentals, problem-solving ability and the willingness to learn can be just as important as having worked in the sector before. Hiring more people is not the only answer, either. Companies need to think about...",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 41.77,
-        "tags": [
-          "Green Hydrogen"
-        ],
-        "summary_bullets": [
-          "India’s renewable energy sector is growing, and so is the pressure on companies to find the right people.",
-          "As businesses expand their operations and take on larger projects, hiring has become a challenge in itself.",
-          "This is particularly noticeable when businesses are trying to hire people who can take on responsibility from day one.",
-          "At the specialist level, there is demand for people who understand areas such as battery storage, grid integration, power systems, manufacturing and green hydrogen.",
-          "Electrical engineers from conventional power and transmission businesses, for instance, may have a strong understanding of power systems.",
-          "Professionals from oil and gas or refinery backgrounds may bring engineering and process experience that could be useful in areas such as green hydrogen."
-        ],
-        "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-30 11:11 IST. India’s renewable energy sector is growing, and so is the pressure on companies to find the right people. As businesses expand their operations and take on larger projects, hiring has become a challenge in itself. This is particularly noticeable when businesses are trying to hire people who can take on responsibility from day one.",
-        "key_figures": [],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [
-          "Green Hydrogen"
-        ],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "2d830f3a65893bbba8cd",
-        "title": "Solar Cell Manufacturing Capacity Under ALMM-II Nears 50 GW",
-        "url": "https://www.mercomindia.com/solar-cell-manufacturing-capacity-under-almm-ii-nears-50-gw",
+        "article_id": "2b93f0b81dbc2430cc15",
+        "title": "Daily News Wrap-Up: Top Policies Shaping India’s Battery Storage in 2026",
+        "url": "https://www.mercomindia.com/daily-news-wrap-up-top-policies-shaping-indias-battery-storage-2026",
         "source_id": "mercom_india",
         "source_name": "Mercom India",
         "source_type": "open_rss",
         "reliability": "Tier 1 (Indian Specialist, Free)",
         "reliability_score": 5,
-        "published_at": "2026-12-30 16:52 IST",
-        "published_ts": 1798629725.0,
-        "raw_snippet": "The Ministry of New and Renewable Energy (MNRE) has issued the 16th revision of the Approved List of Models and Manufacturers (ALMM) List-II for solar cells, adding 943 MW of manufacturing capacity and increasing the cumulative enlisted capacity from 49.01 GW to 49.95 GW.",
+        "published_at": "2026-12-31 17:22 IST",
+        "published_ts": 1798717972.0,
+        "raw_snippet": "India’s battery energy storage market gained momentum in 2026, driven by increasing renewable energy curtailment in states that saw a growing mismatch between daytime solar generation and evening peak power demand.",
         "default_category": "power_energy",
         "category": "power_energy",
         "is_regulatory_order": false,
-        "priority_score": 39.39,
+        "priority_score": 48.77,
+        "tags": [
+          "Energy Storage"
+        ],
+        "summary_bullets": [
+          "India’s battery energy storage market gained momentum in 2026, driven by increasing renewable energy curtailment in states that saw a growing mismatch between daytime solar generation and evening peak power demand."
+        ],
+        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-31 17:22 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "Energy Storage"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "601ca846591a37153761",
+        "title": "Saatvik enters ALMM-II with TOPCon G12R cells featuring efficiencies up to 26.3%",
+        "url": "https://www.pv-magazine-india.com/2026/12/30/saatvik-enters-almm-ii-with-topcon-g12r-cells-featuring-efficiencies-up-to-26-3/",
+        "source_id": "pv_magazine_india",
+        "source_name": "PV Magazine India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-30 17:43 IST",
+        "published_ts": 1798632799.0,
+        "raw_snippet": "Saatvik Green Energy has secured inclusion in the Ministry of New and Renewable Energy’s (MNRE) Approved List of Models and Manufacturers (ALMM) List-II for 187 MW of annual manufacturing capacity at its upcoming solar cell manufacturing facility in Gopalpur, Ganjam district, Odisha. Operated by its wholly owned subsidiary, Saatvik Solar Industries, the facility will manufacture bifacial n-type TOPCon G12R solar cells. The approved listing covers bifacial n-type TOPCon half-cut G12R solar cells measuring 182.3 mm × 105 mm and featuring 16-busbar designs. The cells have reported conversion efficiencies ranging from 23% to 26.3%, with rated power outputs ranging from 4.39 W to 5.02 W. The revised ALMM List-II, notified on December 29, 2026, also includes an additional 305 MW of TOPCon cell manufacturing capacity from TP Solar Ltd. This capacity is in addition to the company’s previously listed 4.48 GW of mono-PERC cell manufacturing capacity, included in ALMM List-II dated Sep. 23, 2025. Other additions include 2.27 GW of bifacial mono-PERC cell manufacturing capacity from ReNew Photovoltaic. The ALMM framework aims to strengthen India’s domestic solar manufacturing ecosystem by promoting indigenous production, enhancing supply chain resilience and reducing dependence on imported solar cells. The approval strengthens Saatvik’s ability to cater to the growing demand for locally manufactured solar cells and advances its backward integration strategy by bringing solar cell and module manufacturing capabilities together at its Odisha facility. “The solar manufacturing landscape is evolving, with domestic cell availability becoming an increasingly important part of project execution. Receiving ALCM approval is a significant step towards strengthening our ability to address this requirement,” said Prashant Mathur, CEO, Saatvik Green Energy Ltd. “As we progress with the commissioning and ramp-up of our cell manufacturing line, our focus will remain on building scale, ensuring consistent quality and meeting customer requirements.” Saatvik said its confirmed order book stood at 6.68 GW, valued at approximately INR 8,800 crores, as of Sep. 30, 2026, equivalent to around 110% of its installed module capacity. Domestic Content Requirement (DCR) orders accounted for approximately 60% of the order book. In Sep. 2026, the company secured an INR 1,041.63 crore order from the Solar Energy Corp. of India (SECI) for the supply of solar modules manufactured using domestic cells, with execution scheduled by December 2027. Saatvik Green Energy currently operates a 4.8 GW solar module manufacturing facility in Ambala, Haryana, and has commenced commercial production at its integrated manufacturing facility in Odisha, which comprises 4 GW of module capacity (approximately 1.3 GW operational) and 2.4 GW of solar cell capacity (Phase I), with a further 3.6 GW of cell capacity planned (Phase II), as part of a broader roadmap to build a fully integrated, cell-to-module clean energy platform.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": true,
+        "priority_score": 44.49,
         "tags": [
           "MNRE",
           "ALMM"
         ],
         "summary_bullets": [
-          "The Ministry of New and Renewable Energy (MNRE) has issued the 16th revision of the Approved List of Models and Manufacturers (ALMM) List-II for solar cells, adding 943 MW of manufacturing capacity and increasing the cumulative enlisted capacity from 49.01 GW to 49.95 GW."
+          "Saatvik Green Energy has secured inclusion in the Ministry of New and Renewable Energy’s (MNRE) Approved List of Models and Manufacturers (ALMM) List-II for 187 MW of annual manufacturing capacity at its upcoming solar cell manufacturing facility in Gopalpur, Ganjam district, Odisha.",
+          "Operated by its wholly owned subsidiary, Saatvik Solar Industries, the facility will manufacture bifacial n-type TOPCon G12R solar cells.",
+          "The approved listing covers bifacial n-type TOPCon half-cut G12R solar cells measuring 182.3 mm × 105 mm and featuring 16-busbar designs.",
+          "The revised ALMM List-II, notified on December 29, 2026, also includes an additional 305 MW of TOPCon cell manufacturing capacity from TP Solar Ltd.",
+          "This capacity is in addition to the company’s previously listed 4.48 GW of mono-PERC cell manufacturing capacity, included in ALMM List-II dated Sep.",
+          "“As we progress with the commissioning and ramp-up of our cell manufacturing line, our focus will remain on building scale, ensuring consistent quality and meeting customer requirements.” Saatvik said its confirmed order book stood at 6.68 GW, valued at approximately INR 8,800 crores, as of Sep."
         ],
-        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-30 16:52 IST. Full details are available in the linked original report.",
+        "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-30 17:43 IST. Saatvik Green Energy has secured inclusion in the Ministry of New and Renewable Energy’s (MNRE) Approved List of Models and Manufacturers (ALMM) List-II for 187 MW of annual manufacturing capacity at its upcoming solar cell manufacturing facility in Gopalpur, Ganjam district, Odisha. Operated by its wholly owned subsidiary, Saatvik Solar Industries, the facility will manufacture bifacial n-type TOPCon G12R solar cells. The approved listing covers bifacial n-type TOPCon half-cut G12R solar cells measuring 182.3 mm × 105 mm and featuring 16-busbar designs.",
         "key_figures": [
-          "rs 50",
-          "943 MW",
-          "49.01 GW",
-          "49.95 GW"
+          "187 MW",
+          "305 MW",
+          "4.48 GW",
+          "2.27 GW",
+          "6.68 GW",
+          "4.8 GW"
         ],
         "fact_status": "Reported development",
         "relevant_mechanisms": [
@@ -482,77 +536,152 @@
         "summarized_by": "extractive"
       },
       {
-        "article_id": "62e0d5cf7f2cbd529bd7",
-        "title": "Swatten unveils 120 kWh C&I battery storage system",
-        "url": "https://www.pv-magazine-india.com/2026/12/30/swatten-unveils-120-kwh-ci-battery-storage-system/",
-        "source_id": "pv_magazine_india",
-        "source_name": "PV Magazine India",
+        "article_id": "7db66a1d9f4629436df9",
+        "title": "How Maharashtra’s Open Access Reforms Can Change Renewable Project Economics",
+        "url": "https://www.mercomindia.com/how-maharashtras-open-access-reforms-can-change-renewable-project-economics",
+        "source_id": "mercom_india",
+        "source_name": "Mercom India",
         "source_type": "open_rss",
         "reliability": "Tier 1 (Indian Specialist, Free)",
         "reliability_score": 5,
-        "published_at": "2026-12-30 10:51 IST",
-        "published_ts": 1798608106.0,
-        "raw_snippet": "Chinese inverter and battery manufacturer Swatten has unveiled a new battery energy storage system (BESS) for commercial and industrial (C&I) applications.Dubbed the 120kWh C&I Outdoor ESS Cabinet, the product is available in two models, the SieB-C100K-F and SieB-C120K-F, with rated energy capacities of 100.45 kWh and 120.54 kWh, respectively. “Unlike all-in-one cabinets with a fixed internal inverter, Swatten uses an external power conversion system (PCS) architecture,” the company explained. “This gives installers flexibility to pair the battery cabinet with different hybrid inverter capacities to match site-specific load profiles.” Both models use 314 Ah lithium iron phosphate (LFP) cells with usable energy capacities of 95.42 kWh and 114.51 kWh, respectively. Their maximum charge and discharge current is 157 A. Up to four battery clusters can be connected in parallel. Both models support charging and discharging at temperatures ranging from -20 C to 50 C. They measure 690 mm x 1,335 mm x 2,050 mm and weigh 1,050 kg and 1,200 kg, respectively. Both come with a 10-year warranty. “Swatten’s IP55 + C4-M rating makes it better suited for coastal, humid, or light industrial environments,” the company added. The products feature door-mounted air-conditioning units, aerosol-based fire suppression systems and active explosion venting.",
+        "published_at": "2026-12-31 18:35 IST",
+        "published_ts": 1798722356.0,
+        "raw_snippet": "Maharashtra’s revised distribution open access regulations could improve renewable energy utilization and electricity cost savings for commercial and industrial (C&I) consumers, while lower renewable energy contracting limits and mandatory energy storage requirements could influence project sizing, development costs, and tariffs.",
         "default_category": "power_energy",
         "category": "power_energy",
         "is_regulatory_order": false,
-        "priority_score": 38.6,
+        "priority_score": 34.57,
         "tags": [
-          "BESS",
+          "Open Access",
           "Energy Storage"
         ],
         "summary_bullets": [
-          "Chinese inverter and battery manufacturer Swatten has unveiled a new battery energy storage system (BESS) for commercial and industrial (C&I) applications.Dubbed the 120kWh C&I Outdoor ESS Cabinet, the product is available in two models, the SieB-C100K-F and SieB-C120K-F, with rated energy capacities of 100.45 kWh and 120.54 kWh, respectively.",
-          "“This gives installers flexibility to pair the battery cabinet with different hybrid inverter capacities to match site-specific load profiles.” Both models use 314 Ah lithium iron phosphate (LFP) cells with usable energy capacities of 95.42 kWh and 114.51 kWh, respectively.",
-          "Their maximum charge and discharge current is 157 A.",
-          "Both models support charging and discharging at temperatures ranging from -20 C to 50 C.",
-          "They measure 690 mm x 1,335 mm x 2,050 mm and weigh 1,050 kg and 1,200 kg, respectively.",
-          "Both come with a 10-year warranty."
+          "Maharashtra’s revised distribution open access regulations could improve renewable energy utilization and electricity cost savings for commercial and industrial (C&I) consumers, while lower renewable energy contracting limits and mandatory energy storage requirements could influence project sizing, development costs, and tariffs."
         ],
-        "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-30 10:51 IST. Chinese inverter and battery manufacturer Swatten has unveiled a new battery energy storage system (BESS) for commercial and industrial (C&I) applications.Dubbed the 120kWh C&I Outdoor ESS Cabinet, the product is available in two models, the SieB-C100K-F and SieB-C120K-F, with rated energy capacities of 100.45 kWh and 120.54 kWh, respectively. “This gives installers flexibility to pair the battery cabinet with different hybrid inverter capacities to match site-specific load profiles.” Both models use 314 Ah lithium iron phosphate (LFP) cells with usable energy capacities of 95.42 kWh and 114.51...",
-        "key_figures": [
-          "120 kWh",
-          "120kWh",
-          "100.45 kWh",
-          "120.54 kWh",
-          "95.42 kWh",
-          "114.51 kWh"
-        ],
+        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-31 18:35 IST. Full details are available in the linked original report.",
+        "key_figures": [],
         "fact_status": "Reported development",
         "relevant_mechanisms": [
-          "BESS",
+          "Open Access",
           "Energy Storage"
         ],
         "summarized_by": "extractive"
       },
       {
-        "article_id": "aecd4e29b6f256428dea",
-        "title": "Madhya Pradesh discoms propose power tariff hikes of up to 9.76% to plug ₹4,304 crore gap",
-        "url": "https://energy.economictimes.indiatimes.com/news/power/madhya-pradesh-discoms-propose-power-tariff-hikes-of-up-to-9-76-to-plug-4304-crore-gap/137136740",
+        "article_id": "fc82e4b66a9555b78d60",
+        "title": "SECI Tenders Solar Plus Battery Storage Project in Bihar",
+        "url": "https://www.mercomindia.com/seci-tenders-solar-plus-battery-storage-project-in-bihar",
+        "source_id": "mercom_india",
+        "source_name": "Mercom India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-31 18:16 IST",
+        "published_ts": 1798721216.0,
+        "raw_snippet": "The Solar Energy Corporation of India (SECI) has invited bids for the engineering, procurement, and construction (EPC) of a grid-connected solar power project with a battery energy storage system in Aurangabad, Bihar.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 34.57,
+        "tags": [
+          "Energy Storage"
+        ],
+        "summary_bullets": [
+          "The Solar Energy Corporation of India (SECI) has invited bids for the engineering, procurement, and construction (EPC) of a grid-connected solar power project with a battery energy storage system in Aurangabad, Bihar."
+        ],
+        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-31 18:16 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "Energy Storage"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "f3d82aba421ac2496d4a",
+        "title": "Bharat Coking Coal Awards Contract for 25 MW Solar Power Project in Jharkhand",
+        "url": "https://www.mercomindia.com/bharat-coking-coal-awards-contract-for-25-mw-solar-power-project-in-jharkhand",
+        "source_id": "mercom_india",
+        "source_name": "Mercom India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-31 19:27 IST",
+        "published_ts": 1798725463.0,
+        "raw_snippet": "Bharat Coking Coal (BCCL), a subsidiary of Coal India, has awarded a contract for the engineering, procurement, and construction (EPC) of a 25 MW grid-connected solar power project at the Dugdha Coal Washery in Dhanbad, Jharkhand. KPI Green Energy won the contract for ₹1.3 billion (~$13.86 million), including GST and 10 years of comprehensive operation and maintenance (O&M).",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 30.32,
+        "tags": [],
+        "summary_bullets": [
+          "Bharat Coking Coal (BCCL), a subsidiary of Coal India, has awarded a contract for the engineering, procurement, and construction (EPC) of a 25 MW grid-connected solar power project at the Dugdha Coal Washery in Dhanbad, Jharkhand.",
+          "KPI Green Energy won the contract for ₹1.3 billion (~$13.86 million), including GST and 10 years of comprehensive operation and maintenance (O&M)."
+        ],
+        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-31 19:27 IST. Bharat Coking Coal (BCCL), a subsidiary of Coal India, has awarded a contract for the engineering, procurement, and construction (EPC) of a 25 MW grid-connected solar power project at the Dugdha Coal Washery in Dhanbad, Jharkhand. KPI Green Energy won the contract for ₹1.3 billion (~$13.86 million), including GST and 10 years of comprehensive operation and maintenance (O&M).",
+        "key_figures": [
+          "25 MW",
+          "₹1.3 billion",
+          "$13.86 million"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "e122543e47cc83b11a7b",
+        "title": "SECI Announces Winners of Battery Energy Storage Auction",
+        "url": "https://www.mercomindia.com/seci-announces-winners-battery-storage-auction",
+        "source_id": "mercom_india",
+        "source_name": "Mercom India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-31 16:30 IST",
+        "published_ts": 1798714859.0,
+        "raw_snippet": "The Solar Energy Corporation of India (SECI) has announced the winners of the auction for developers to supply energy from standalone battery energy storage systems in India for on-demand use, under SECI-ESS-IV.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 28.58,
+        "tags": [
+          "Energy Storage"
+        ],
+        "summary_bullets": [
+          "The Solar Energy Corporation of India (SECI) has announced the winners of the auction for developers to supply energy from standalone battery energy storage systems in India for on-demand use, under SECI-ESS-IV."
+        ],
+        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-31 16:30 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "Energy Storage"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "dcb14dd5ebc17b06577b",
+        "title": "A digital roadmap for India's discoms",
+        "url": "https://energy.economictimes.indiatimes.com/news/power/a-digital-roadmap-for-indias-discoms/137190251",
         "source_id": "et_energyworld_power",
         "source_name": "ET Energyworld – Power",
         "source_type": "open_rss",
         "reliability": "Tier 1 (Indian Specialist, Free)",
         "reliability_score": 5,
-        "published_at": "2026-12-29 16:04 IST",
-        "published_ts": 1798540461.0,
-        "raw_snippet": "Agriculture and allied consumers, accounting for the largest category by electricity consumption, face a 7.06 per cent increase, translating into an additional ₹1,585 crore in revenue.",
+        "published_at": "2026-12-31 12:08 IST",
+        "published_ts": 1798699096.0,
+        "raw_snippet": "Future discom grids are expected to have capabilities such as data-driven automated operations and asset monitoring, multi-way communication and control, hardware-agnostic cloud platforms, and robust data analytics for planning.",
         "default_category": "power_energy",
         "category": "power_energy",
         "is_regulatory_order": false,
-        "priority_score": 37.22,
+        "priority_score": 28.2,
         "tags": [
           "DISCOM"
         ],
         "summary_bullets": [
-          "Agriculture and allied consumers, accounting for the largest category by electricity consumption, face a 7.06 per cent increase, translating into an additional ₹1,585 crore in revenue."
+          "Future discom grids are expected to have capabilities such as data-driven automated operations and asset monitoring, multi-way communication and control, hardware-agnostic cloud platforms, and robust data analytics for planning."
         ],
-        "background_context": "Published by ET Energyworld – Power (Tier 1 (Indian Specialist, Free)) on 2026-12-29 16:04 IST. Full details are available in the linked original report.",
-        "key_figures": [
-          "₹4,304 crore",
-          "7.06 per cent",
-          "₹1,585 crore"
-        ],
+        "background_context": "Published by ET Energyworld – Power (Tier 1 (Indian Specialist, Free)) on 2026-12-31 12:08 IST. Full details are available in the linked original report.",
+        "key_figures": [],
         "fact_status": "Reported development",
         "relevant_mechanisms": [
           "DISCOM"
@@ -560,352 +689,301 @@
         "summarized_by": "extractive"
       },
       {
-        "article_id": "8f8d4b7fc4157b9055c2",
-        "title": "India’s role in the global solar manufacturing landscape",
-        "url": "https://www.pv-magazine-india.com/2026/12/30/indias-role-in-the-global-solar-manufacturing-landscape/",
+        "article_id": "0517ba9655fac48e0c0f",
+        "title": "Waaree Energies, Vishakha Renewables to set up 900 tpd solar glass factory through JV",
+        "url": "https://www.pv-magazine-india.com/2026/12/30/waaree-energies-vishakha-renewables-to-set-up-900-tpd-solar-glass-factory-through-jv/",
         "source_id": "pv_magazine_india",
         "source_name": "PV Magazine India",
         "source_type": "open_rss",
         "reliability": "Tier 1 (Indian Specialist, Free)",
         "reliability_score": 5,
-        "published_at": "2026-12-30 14:26 IST",
-        "published_ts": 1798620989.0,
-        "raw_snippet": "The global energy landscape is undergoing a significant transformation as countries accelerate their shift towards cleaner power sources. Solar has emerged as a key driver of this transition, meeting growing energy requirements across economies. But this expansion is changing more than how the world produces electricity. It is also reshaping global manufacturing. As demand grows, the ability to manufacture products for the solar industry at scale and supply international markets is becoming increasingly important. For years, solar manufacturing has been concentrated in a few geographies, with China establishing a dominant position across the value chain. This has shaped global production, trade and sourcing patterns. However, countries are increasingly looking to diversify their supply chains and reduce dependence on a limited number of manufacturing centres. This creates an opportunity for India to emerge as a significant manufacturing base, not just to meet domestic requirements but also to contribute to global supply. India’s progress in this space has been considerable. From a solar module manufacturing capacity of around 2.3 GW in 2014, the country has expanded its capacity nearly 100 times, reaching approximately 225 GW by October 2026. The expansion of domestic cell manufacturing and investments across other stages of production have further strengthened this position. India has emerged as the largest solar PV manufacturing hub outside China, reflecting the scale of change in its manufacturing capabilities. This growing capacity gives India a stronger position in international markets. Solar module exports increased from approximately USD 83 million in FY 2021-22 to over USD 1 billion in FY 2025-26, and the country became a net exporter during the latter year. It shows that Indian manufacturers are becoming active participants in global supply chains. As global buyers look to diversify their sourcing networks, India can offer scale, a growing supplier base and the ability to serve both domestic and international markets. I believe India’s opportunity goes beyond supplying finished modules. The next phase of growth will depend on building capabilities across the wider manufacturing value chain, including polysilicon, ingots, wafers and cells. While the industry is now focusing on expanding ingot and wafer manufacturing, supported by the extension of the ALMM framework to these stages, greater attention is also needed on developing domestic polysilicon capabilities. These stages influence the cost, quality and efficiency of the final product. Building capabilities across the entire chain will reduce dependence on imported components, strengthen supplier networks and give international buyers a broader sourcing base. India’s domestic market provides a strong foundation for this expansion. Growing electricity demand, industrial development, data centres and the adoption of rooftop solar will continue to support manufacturing growth. However, domestic demand alone cannot define the scale of our ambition. We must also build manufacturing capabilities with international markets in mind. This means maintaining consistent product quality,...",
+        "published_at": "2026-12-30 16:30 IST",
+        "published_ts": 1798628418.0,
+        "raw_snippet": "Waaree Energies’ board of directors has approved a joint venture with Vishakha Renewables to establish and operate a solar glass manufacturing facility with a production capacity of 900 tonnes per day (tpd) in India. The board has also decided not to proceed with the previously approved INR 3,900 crore capital expenditure for its 2,500 tpd greenfield solar glass project, which was approved at its meeting held on March 24, 2026. The proposed JV facility is expected to provide Waaree with a committed solar glass supply sufficient to support 6 GW of solar module manufacturing capacity annually. In addition, the company will have access to a committed solar glass supply equivalent to 2 GW per annum from Vishakha Renewables’ other manufacturing facilities. Together, these arrangements will provide Waaree with access to an aggregate supply equivalent to approximately 8 GW per annum, strengthening its supply chain security. Under the proposed arrangement, Waaree Energies will hold a 26% equity stake in the joint venture company, while Vishakha Renewables will own the remaining 74%. In a stock exchange filing, Waaree disclosed that it would initially subscribe to 65,000 equity shares of the proposed JV company for a total consideration of INR 6.5 lakh, representing 26% of its paid-up capital. The company may further subscribe to equity capital of up to INR 155 crore, depending on the project requirements. The JV company will operate as a dedicated facility sized for roughly 6 GW a year with committed offtake obligations on Waaree for equivalent capacity. Vishakha Renewables manufactures critical products across the solar component ecosystem, comprising solar glass, aluminium frames, encapsulants such as ethylene vinyl acetate and expandable polyethylene, and back sheets for solar panels. Waaree said the proposed joint venture is aimed at enabling Waaree to foray into the solar glass manufacturing segment by leveraging Vishakha Renewables’s technical expertise and manufacturing capabilities, along with Waaree’s established presence in the solar manufacturing sector. It is also expected to give Waaree supply chain assurance for solar glass for its PV module manufacturing facilities. Separately, Waaree’s board also approved additional capital expenditure of up to INR 400 crore towards power and infrastructure development, over and above the INR 3,250 crore approved earlier. The additional expenditure will be undertaken through Waaree Green Data Centers Private Limited, a wholly owned subsidiary of the company. The board further approved capital expenditure of INR 60 crore for a manufacturing unit in Gujarat to produce and supply diodes for junction boxes, a key solar module component, along with other semiconductor-related products. The facility will be developed through Waaree Semicon Private Limited, a step-down subsidiary of the company. The board also approved the sale of Waaree Energies’ 49% equity stake in Waasang Solar One Private Limited, a step-down subsidiary, to Waaree Renewable Technologies. Waaree Renewable Technologies currently holds the remaining 51% stake in Waasang Solar One. Upon completion of the proposed transaction, Waasang...",
         "default_category": "power_energy",
         "category": "power_energy",
         "is_regulatory_order": false,
-        "priority_score": 35.47,
-        "tags": [
-          "ALMM"
-        ],
+        "priority_score": 27.9,
+        "tags": [],
         "summary_bullets": [
-          "The global energy landscape is undergoing a significant transformation as countries accelerate their shift towards cleaner power sources.",
-          "Solar has emerged as a key driver of this transition, meeting growing energy requirements across economies.",
-          "As demand grows, the ability to manufacture products for the solar industry at scale and supply international markets is becoming increasingly important.",
-          "For years, solar manufacturing has been concentrated in a few geographies, with China establishing a dominant position across the value chain.",
-          "From a solar module manufacturing capacity of around 2.3 GW in 2014, the country has expanded its capacity nearly 100 times, reaching approximately 225 GW by October 2026.",
-          "India has emerged as the largest solar PV manufacturing hub outside China, reflecting the scale of change in its manufacturing capabilities."
+          "Waaree Energies’ board of directors has approved a joint venture with Vishakha Renewables to establish and operate a solar glass manufacturing facility with a production capacity of 900 tonnes per day (tpd) in India.",
+          "The board has also decided not to proceed with the previously approved INR 3,900 crore capital expenditure for its 2,500 tpd greenfield solar glass project, which was approved at its meeting held on March 24, 2026.",
+          "The proposed JV facility is expected to provide Waaree with a committed solar glass supply sufficient to support 6 GW of solar module manufacturing capacity annually.",
+          "In addition, the company will have access to a committed solar glass supply equivalent to 2 GW per annum from Vishakha Renewables’ other manufacturing facilities.",
+          "Together, these arrangements will provide Waaree with access to an aggregate supply equivalent to approximately 8 GW per annum, strengthening its supply chain security.",
+          "The board further approved capital expenditure of INR 60 crore for a manufacturing unit in Gujarat to produce and supply diodes for junction boxes, a key solar module component, along with other semiconductor-related products."
         ],
-        "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-30 14:26 IST. The global energy landscape is undergoing a significant transformation as countries accelerate their shift towards cleaner power sources. Solar has emerged as a key driver of this transition, meeting growing energy requirements across economies. As demand grows, the ability to manufacture products for the solar industry at scale and supply international markets is becoming increasingly important.",
+        "background_context": "Published by PV Magazine India (Tier 1 (Indian Specialist, Free)) on 2026-12-30 16:30 IST. Waaree Energies’ board of directors has approved a joint venture with Vishakha Renewables to establish and operate a solar glass manufacturing facility with a production capacity of 900 tonnes per day (tpd) in India. The board has also decided not to proceed with the previously approved INR 3,900 crore capital expenditure for its 2,500 tpd greenfield solar glass project, which was approved at its meeting held on March 24, 2026. The proposed JV facility is expected to provide Waaree with a committed solar glass supply sufficient to support 6 GW of solar module manufacturing capacity annually.",
         "key_figures": [
-          "2.3 GW",
-          "225 GW",
-          "USD 83 million",
-          "FY 2021",
-          "USD 1 billion",
-          "FY 2025"
-        ],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [
-          "ALMM"
-        ],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "b4f7731f6f9b3f7392b7",
-        "title": "Daily News Wrap-Up: Lowest Standalone Storage Auctions in 2026",
-        "url": "https://www.mercomindia.com/daily-news-wrap-up-lowest-standalone-storage-auctions-in-2026",
-        "source_id": "mercom_india",
-        "source_name": "Mercom India",
-        "source_type": "open_rss",
-        "reliability": "Tier 1 (Indian Specialist, Free)",
-        "reliability_score": 5,
-        "published_at": "2026-12-30 17:08 IST",
-        "published_ts": 1798630720.0,
-        "raw_snippet": "India’s energy storage market has expanded significantly in recent years, driven by the growing need for renewable energy integration, peak demand management, and grid stability. The lowest standalone battery energy storage system auction tariff in 2026 was 22.3% higher than in 2025.",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 33.27,
-        "tags": [
-          "Energy Storage"
-        ],
-        "summary_bullets": [
-          "India’s energy storage market has expanded significantly in recent years, driven by the growing need for renewable energy integration, peak demand management, and grid stability.",
-          "The lowest standalone battery energy storage system auction tariff in 2026 was 22.3% higher than in 2025."
-        ],
-        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-30 17:08 IST. India’s energy storage market has expanded significantly in recent years, driven by the growing need for renewable energy integration, peak demand management, and grid stability. The lowest standalone battery energy storage system auction tariff in 2026 was 22.3% higher than in 2025.",
-        "key_figures": [],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [
-          "Energy Storage"
-        ],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "5a94c7a5edef026971ae",
-        "title": "‘Sell every fear-driven rally': PL Capital sees crude oil prices falling up to 30% in 2027",
-        "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/sell-every-fear-driven-rally-pl-capital-sees-crude-oil-prices-falling-up-to-30-in-2027/137141252",
-        "source_id": "et_energyworld_oil_gas",
-        "source_name": "ET Energyworld – Oil & Gas",
-        "source_type": "open_rss",
-        "reliability": "Tier 2 (Indian Specialist, Free)",
-        "reliability_score": 4,
-        "published_at": "2026-12-29 18:28 IST",
-        "published_ts": 1798549124.0,
-        "raw_snippet": "The brokerage expects Brent crude to drop 20-30% to $63-72 a barrel over the next two to three quarters.",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 29.72,
-        "tags": [],
-        "summary_bullets": [
-          "The brokerage expects Brent crude to drop 20-30% to $63-72 a barrel over the next two to three quarters."
-        ],
-        "background_context": "Published by ET Energyworld – Oil & Gas (Tier 2 (Indian Specialist, Free)) on 2026-12-29 18:28 IST. Full details are available in the linked original report.",
-        "key_figures": [
-          "$63"
+          "6 GW",
+          "2 GW",
+          "8 GW"
         ],
         "fact_status": "Reported development",
         "relevant_mechanisms": [],
         "summarized_by": "extractive"
       },
       {
-        "article_id": "0e47f0cd2ea2959dad76",
-        "title": "Tata Power eyes over 3.8 GW of data centre opportunities in 2027",
-        "url": "https://energy.economictimes.indiatimes.com/news/power/tata-power-eyes-over-3-8-gw-of-data-centre-opportunities-in-2027/137160741",
-        "source_id": "et_energyworld_power",
-        "source_name": "ET Energyworld – Power",
-        "source_type": "open_rss",
-        "reliability": "Tier 1 (Indian Specialist, Free)",
-        "reliability_score": 5,
-        "published_at": "2026-12-30 11:55 IST",
-        "published_ts": 1798611918.0,
-        "raw_snippet": "The company is pursuing opportunities across renewable energy, transmission and distribution as AI and cloud computing drive electricity demand.",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 29.6,
-        "tags": [],
-        "summary_bullets": [
-          "The company is pursuing opportunities across renewable energy, transmission and distribution as AI and cloud computing drive electricity demand."
-        ],
-        "background_context": "Published by ET Energyworld – Power (Tier 1 (Indian Specialist, Free)) on 2026-12-30 11:55 IST. Full details are available in the linked original report.",
-        "key_figures": [
-          "3.8 GW"
-        ],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "c8e0c49eb731c0099921",
-        "title": "India Clears Rs 1.40 Lakh Crore Renewable Energy-Linked Interstate Transmission Projects With 77.5 GW Capacity In First 10 Months Of 2026",
-        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxONW5wdGJZY2VMb3VJWllLUjJXdDVmaVBMWDZDeFFUZVRhX29ScTJBYnIxeE5SSk9nR3daVjdyYTREbUNha2xUVC14b29yamVTVUt6d3FveVFRNkRxTUQ0RDlabU1NNzduY3g3VWxIdWcyOE1NTFZmclVSWUtxRnNGX2Z3YlR6Znh5ZFRyc0ZOVUM2bllYOHgxcXRtQlk5MEJRa05RQTV6czhoMk1INXFObU5IVzBOclpCc0MxTUZJUHlVd0I3cE1hNFZLczdYQ2pVM1NDdl9uUHBRaENYSlNMeGgwcDI5U1pwcEZlek1jR19lR3hyLS1DSFF1RHFST3FzVUpxZ9IBlAJBVV95cUxQNi1lbDJKM0JINU5VQ0RISkMyRWJ5TkRzdFlCQ09zVF9xSDgtWURYQ05vdDJYdWJWWjZpWHgtMnd1c2ZnY0J0VTc5NUpiSDAtM3RaZ1JoNjYyWVozUTVIalVPdkVueXIzdjByUXJHVGNSQ0d2dG5KRk1aR3ZKZlFneWcxLUJSaVZoOE00RV93TW5OUU9JeHE0UkVWRDV0VDNXcEZET1IwTWJhZGdWanYyMk9ieDlQdFh3anIxa0NfT1ZVQkJEQTBGUTBBUFVrNXZyVzNjUmpsUE54TnQwSER2NzlQaWhLSkU2a1RrcW5wYjdURnNVVEZoVGt3QlFIRXBtZGtUT0lmWGFjeHZQRGZ1X2dNRUc?oc=5",
-        "source_id": "gnews_india_power_d1",
-        "source_name": "Swarajya (via India Power & Energy Headlines)",
-        "source_type": "open_aggregator",
-        "reliability": "Tier 2 (Aggregated Headlines, Free)",
-        "reliability_score": 4,
-        "published_at": "2026-12-30 13:32 IST",
-        "published_ts": 1798617774.0,
-        "raw_snippet": "",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 29.12,
-        "tags": [],
-        "summary_bullets": [
-          "Reported by Swarajya (via India Power & Energy Headlines) on 2026-12-30 13:32 IST: India Clears Rs 1.40 Lakh Crore Renewable Energy-Linked Interstate Transmission Projects With 77.5 GW Capacity In First 10 Months Of 2026.",
-          "This feed provides headline metadata only; open the original source link for complete figures and statements."
-        ],
-        "background_context": "Indexed from Swarajya (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2026-12-30 13:32 IST.",
-        "key_figures": [
-          "Rs 1.40 Lakh",
-          "77.5 GW"
-        ],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "bd9221336dc0726c24e4",
-        "title": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html",
-        "source_id": "oilprice_main",
-        "source_name": "OilPrice.com – Global Energy Markets",
-        "source_type": "open_rss",
-        "reliability": "Tier 2 (International Specialist, Free)",
-        "reliability_score": 4,
-        "published_at": "2026-12-30 11:30 IST",
-        "published_ts": 1798610400.0,
-        "raw_snippet": "Crude oil prices ticked lower today, following the latest weekly inventory estimate by the American Petroleum Institute, which showed on Tuesday a sizable build of 8.5 million barrels, trumping continued attacks on tankers in the Persian Gulf. At the time of writing, Brent crude was trading at $88.50 per barrel, with West Texas Intermediate at $78.11 per barrel, even after the Yemeni Houthis reported more attacks on Saudi energy infrastructure. The latest attacks targeted sites in Jazan and Najran, plus a pumping station close to the port of Yanbu…",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 29.05,
-        "tags": [],
-        "summary_bullets": [
-          "Crude oil prices ticked lower today, following the latest weekly inventory estimate by the American Petroleum Institute, which showed on Tuesday a sizable build of 8.5 million barrels, trumping continued attacks on tankers in the Persian Gulf.",
-          "At the time of writing, Brent crude was trading at $88.50 per barrel, with West Texas Intermediate at $78.11 per barrel, even after the Yemeni Houthis reported more attacks on Saudi energy infrastructure.",
-          "The latest attacks targeted sites in Jazan and Najran, plus a pumping station close to the port of Yanbu…"
-        ],
-        "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-30 11:30 IST. Crude oil prices ticked lower today, following the latest weekly inventory estimate by the American Petroleum Institute, which showed on Tuesday a sizable build of 8.5 million barrels, trumping continued attacks on tankers in the Persian Gulf. At the time of writing, Brent crude was trading at $88.50 per barrel, with West Texas Intermediate at $78.11 per barrel, even after the Yemeni Houthis reported more attacks on Saudi energy infrastructure. The latest attacks targeted sites in Jazan and Najran, plus a pumping station close to the port of Yanbu…",
-        "key_figures": [
-          "$88.50",
-          "$78.11"
-        ],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "c401320e93e1c13a2ffe",
-        "title": "Purvah Green Power Completes Acquisition of 1.4 GW ReNew Portfolio",
-        "url": "https://www.mercomindia.com/purvah-green-power-completes-acquisition-of-1-4-gw-renew-portfolio",
-        "source_id": "mercom_india",
-        "source_name": "Mercom India",
-        "source_type": "open_rss",
-        "reliability": "Tier 1 (Indian Specialist, Free)",
-        "reliability_score": 5,
-        "published_at": "2026-12-30 16:46 IST",
-        "published_ts": 1798629365.0,
-        "raw_snippet": "Renewable energy developer Purvah Green Power has completed the acquisition of six renewable energy companies from ReNew Solar Power, having a cumulative installed capacity of approximately 1.4 GW",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 28.26,
-        "tags": [],
-        "summary_bullets": [
-          "Renewable energy developer Purvah Green Power has completed the acquisition of six renewable energy companies from ReNew Solar Power, having a cumulative installed capacity of approximately 1.4 GW"
-        ],
-        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-30 16:46 IST. Full details are available in the linked original report.",
-        "key_figures": [
-          "1.4 GW"
-        ],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "06b180324147b344a4fe",
-        "title": "NLC India Floats BoS Tender for Solar Project in Gujarat",
-        "url": "https://www.mercomindia.com/nlc-india-floats-bos-tender-for-solar-project-in-gujarat",
-        "source_id": "mercom_india",
-        "source_name": "Mercom India",
-        "source_type": "open_rss",
-        "reliability": "Tier 1 (Indian Specialist, Free)",
-        "reliability_score": 5,
-        "published_at": "2026-12-30 20:12 IST",
-        "published_ts": 1798641730.0,
-        "raw_snippet": "NLC India, on behalf of its subsidiary NLC India Renewables (NIRL), has invited bids for balance of system (BoS) works to develop a state transmission utility (STU) connected solar power project in Gujarat, excluding the supply of solar modules.",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 27.4,
-        "tags": [],
-        "summary_bullets": [
-          "NLC India, on behalf of its subsidiary NLC India Renewables (NIRL), has invited bids for balance of system (BoS) works to develop a state transmission utility (STU) connected solar power project in Gujarat, excluding the supply of solar modules."
-        ],
-        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-30 20:12 IST. Full details are available in the linked original report.",
-        "key_figures": [],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "d01ce8d112045b06490c",
-        "title": "Assam Floats Forecasting and Scheduling Tender for Solar Project",
-        "url": "https://www.mercomindia.com/assam-floats-forecasting-and-scheduling-tender-for-solar-project",
-        "source_id": "mercom_india",
-        "source_name": "Mercom India",
-        "source_type": "open_rss",
-        "reliability": "Tier 1 (Indian Specialist, Free)",
-        "reliability_score": 5,
-        "published_at": "2026-12-30 20:09 IST",
-        "published_ts": 1798641583.0,
-        "raw_snippet": "APGCL Oil Green Power (AOGPL), a joint venture between Assam Power Generation Corporation and Oil India, has invited bids to appoint a qualified coordinating agency (QCA) for its solar power project in Namrup, Assam’s Dibrugarh district.",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 26.3,
-        "tags": [],
-        "summary_bullets": [
-          "APGCL Oil Green Power (AOGPL), a joint venture between Assam Power Generation Corporation and Oil India, has invited bids to appoint a qualified coordinating agency (QCA) for its solar power project in Namrup, Assam’s Dibrugarh district."
-        ],
-        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-30 20:09 IST. Full details are available in the linked original report.",
-        "key_figures": [],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "8359e320c29cd4baa4ca",
-        "title": "ITI Invites EoI for Distributed Solar Power Projects in Karnataka",
-        "url": "https://www.mercomindia.com/iti-invites-eoi-for-distributed-solar-power-projects-in-karnataka",
-        "source_id": "mercom_india",
-        "source_name": "Mercom India",
-        "source_type": "open_rss",
-        "reliability": "Tier 1 (Indian Specialist, Free)",
-        "reliability_score": 5,
-        "published_at": "2026-12-30 19:45 IST",
-        "published_ts": 1798640104.0,
-        "raw_snippet": "The Indian Telephone Industries (ITI) has invited expressions of interest (EOI) from solar power generators to develop grid-connected distributed solar power projects for the solarization of agricultural feeders in areas under the Gulbarga Electricity Supply Company’s jurisdiction in Karnataka.",
-        "default_category": "power_energy",
-        "category": "power_energy",
-        "is_regulatory_order": false,
-        "priority_score": 25.45,
-        "tags": [],
-        "summary_bullets": [
-          "The Indian Telephone Industries (ITI) has invited expressions of interest (EOI) from solar power generators to develop grid-connected distributed solar power projects for the solarization of agricultural feeders in areas under the Gulbarga Electricity Supply Company’s jurisdiction in Karnataka."
-        ],
-        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-30 19:45 IST. Full details are available in the linked original report.",
-        "key_figures": [],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "dd72b9f4d31305352210",
-        "title": "Juniper Green Energy signs 25-year PPA with SJVN for 300 MW hybrid project",
-        "url": "https://energy.economictimes.indiatimes.com/news/renewable/juniper-green-energy-signs-25-year-ppa-with-sjvn-for-300-mw-hybrid-project/137160224",
+        "article_id": "12fcaa3d4c99d1f1c0d4",
+        "title": "NTPC Green Energy's installed capacity rises to 11,452.64 MW",
+        "url": "https://energy.economictimes.indiatimes.com/news/renewable/ntpc-green-energys-installed-capacity-rises-to-11452-64-mw/137193701",
         "source_id": "et_energyworld_renewable",
         "source_name": "ET Energyworld – Renewable",
         "source_type": "open_rss",
         "reliability": "Tier 1 (Indian Specialist, Free)",
         "reliability_score": 5,
-        "published_at": "2026-12-30 11:33 IST",
-        "published_ts": 1798610622.0,
-        "raw_snippet": "The agreement takes the company’s contracted renewable energy capacity past 7 GWp, of which over 3 GWp is operational.",
+        "published_at": "2026-12-31 14:04 IST",
+        "published_ts": 1798706099.0,
+        "raw_snippet": "The company commissions another 15.75 MW at its Vanki wind project in Gujarat and is looking to raise ₹3,000 crore through a 10-year bond issue.",
         "default_category": "power_energy",
         "category": "power_energy",
         "is_regulatory_order": false,
-        "priority_score": 25.4,
+        "priority_score": 26.54,
         "tags": [],
         "summary_bullets": [
-          "The agreement takes the company’s contracted renewable energy capacity past 7 GWp, of which over 3 GWp is operational."
+          "The company commissions another 15.75 MW at its Vanki wind project in Gujarat and is looking to raise ₹3,000 crore through a 10-year bond issue."
         ],
-        "background_context": "Published by ET Energyworld – Renewable (Tier 1 (Indian Specialist, Free)) on 2026-12-30 11:33 IST. Full details are available in the linked original report.",
+        "background_context": "Published by ET Energyworld – Renewable (Tier 1 (Indian Specialist, Free)) on 2026-12-31 14:04 IST. Full details are available in the linked original report.",
         "key_figures": [
-          "300 MW"
+          "11,452.64 MW",
+          "15.75 MW",
+          "₹3,000 crore"
         ],
         "fact_status": "Reported development",
         "relevant_mechanisms": [],
         "summarized_by": "extractive"
       },
       {
-        "article_id": "c63426f92d16b711531b",
-        "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
-        "url": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
-        "source_id": "guardian_energy",
-        "source_name": "The Guardian – Energy",
+        "article_id": "c813ad97bb85360aede5",
+        "title": "IRFC inks ₹8,000 crore loan agreements with NTPC Mining, Sinnar Thermal Power",
+        "url": "https://energy.economictimes.indiatimes.com/news/power/irfc-signs-8000-cr-loan-agreements-with-ntpc-mining-sinnar-thermal-power/137187675",
+        "source_id": "et_energyworld_power",
+        "source_name": "ET Energyworld – Power",
         "source_type": "open_rss",
-        "reliability": "Tier 1 (International, No Paywall)",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
         "reliability_score": 5,
-        "published_at": "2026-12-29 16:06 IST",
-        "published_ts": 1798540607.0,
-        "raw_snippet": "Households face record annual bill to cover firing up gas plants and turning off windfarms to rebalance network The government’s crisis-hit grid operator is poised to spend almost £5bn to keep the lights on this year after paying high-cost gas plants to take the place of renewable energy generation. Households are likely to foot a record £4.7bn bill this year to cover the cost of balancing the grid, which includes firing up idle gas generators when windfarms are paid to turn off to avoid overloading gridlocked areas of the electricity network. Continue reading...",
+        "published_at": "2026-12-31 09:36 IST",
+        "published_ts": 1798689964.0,
+        "raw_snippet": "The financing includes ₹3,000 crore for NTPC Mining and ₹5,000 crore for Sinnar Thermal Power, supporting its strategy of financing infrastructure projects linked to the Indian Railways ecosystem.",
         "default_category": "power_energy",
         "category": "power_energy",
         "is_regulatory_order": false,
-        "priority_score": 25.3,
+        "priority_score": 26.52,
         "tags": [],
         "summary_bullets": [
-          "Households face record annual bill to cover firing up gas plants and turning off windfarms to rebalance network The government’s crisis-hit grid operator is poised to spend almost £5bn to keep the lights on this year after paying high-cost gas plants to take the place of renewable energy generation.",
-          "Households are likely to foot a record £4.7bn bill this year to cover the cost of balancing the grid, which includes firing up idle gas generators when windfarms are paid to turn off to avoid overloading gridlocked areas of the electricity network."
+          "The financing includes ₹3,000 crore for NTPC Mining and ₹5,000 crore for Sinnar Thermal Power, supporting its strategy of financing infrastructure projects linked to the Indian Railways ecosystem."
         ],
-        "background_context": "Published by The Guardian – Energy (Tier 1 (International, No Paywall)) on 2026-12-29 16:06 IST. Households face record annual bill to cover firing up gas plants and turning off windfarms to rebalance network The government’s crisis-hit grid operator is poised to spend almost £5bn to keep the lights on this year after paying high-cost gas plants to take the place of renewable energy generation. Households are likely to foot a record £4.7bn bill this year to cover the cost of balancing the grid, which includes firing up idle gas generators when windfarms are paid to turn off to avoid overloading gridlocked areas of the electricity network.",
+        "background_context": "Published by ET Energyworld – Power (Tier 1 (Indian Specialist, Free)) on 2026-12-31 09:36 IST. Full details are available in the linked original report.",
+        "key_figures": [
+          "₹8,000 crore",
+          "₹3,000 crore",
+          "₹5,000 crore"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "3893b884911dceeb9373",
+        "title": "ONGC explores sale/lease of 51-MW Hazira gas power plant",
+        "url": "https://energy.economictimes.indiatimes.com/news/power/ongc-explores-sale/lease-of-51-mw-hazira-gas-power-plant/137192008",
+        "source_id": "et_energyworld_power",
+        "source_name": "ET Energyworld – Power",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-31 12:50 IST",
+        "published_ts": 1798701618.0,
+        "raw_snippet": "The plant, located at ONGC's Hazira facility in Surat, has an installed capacity of 51 MW, comprising a 33-MW gas turbine and an 18-MW steam turbine generator.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 26.21,
+        "tags": [],
+        "summary_bullets": [
+          "The plant, located at ONGC's Hazira facility in Surat, has an installed capacity of 51 MW, comprising a 33-MW gas turbine and an 18-MW steam turbine generator."
+        ],
+        "background_context": "Published by ET Energyworld – Power (Tier 1 (Indian Specialist, Free)) on 2026-12-31 12:50 IST. Full details are available in the linked original report.",
+        "key_figures": [
+          "51 MW"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "f8704a81e982a51de21f",
+        "title": "Top Five States for Utility-Scale Solar in 2026 [Infographics]",
+        "url": "https://www.mercomindia.com/top-five-states-for-utility-scale-solar-in-2026-infographics",
+        "source_id": "mercom_india",
+        "source_name": "Mercom India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-31 16:59 IST",
+        "published_ts": 1798716563.0,
+        "raw_snippet": "India installed 27.3 GW of large-scale solar capacity in the first nine months (9M) of 2026, up 21% from 22.5 GW in 9M 2025, according to Mercom India Research. Utility-scale solar installations continue to grow, supported by government policies, competitive tariffs and rising demand for clean energy. A handful of states account for most installed capacity, supported by favorable solar resources, land availability, and established transmission infrastructure.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 25.27,
+        "tags": [],
+        "summary_bullets": [
+          "India installed 27.3 GW of large-scale solar capacity in the first nine months (9M) of 2026, up 21% from 22.5 GW in 9M 2025, according to Mercom India Research.",
+          "Utility-scale solar installations continue to grow, supported by government policies, competitive tariffs and rising demand for clean energy.",
+          "A handful of states account for most installed capacity, supported by favorable solar resources, land availability, and established transmission infrastructure."
+        ],
+        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-31 16:59 IST. India installed 27.3 GW of large-scale solar capacity in the first nine months (9M) of 2026, up 21% from 22.5 GW in 9M 2025, according to Mercom India Research. Utility-scale solar installations continue to grow, supported by government policies, competitive tariffs and rising demand for clean energy. A handful of states account for most installed capacity, supported by favorable solar resources, land availability, and established transmission infrastructure.",
+        "key_figures": [
+          "27.3 GW",
+          "22.5 GW"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "f8fd021aa6ce6d32a026",
+        "title": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html",
+        "source_id": "oilprice_main",
+        "source_name": "OilPrice.com – Global Energy Markets",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (International Specialist, Free)",
+        "reliability_score": 4,
+        "published_at": "2026-12-31 14:58 IST",
+        "published_ts": 1798709280.0,
+        "raw_snippet": "Oil prices climbed more than 5% on Thursday, the last trading day of 2026, after reports that President Donald Trump is considering a return to major military strikes on Iran. Brent crude rose $4.70, or 5.57%, to $89.02 a barrel, while West Texas Intermediate gained $4.38, or 5.74%, to $80.74. The rebound comes a day after a heavy selloff that left WTI down 3.3% at Wednesday's close. According to The New York Times, Trump is seriously weighing new strikes but has yet to make a final decision, and the scale and timing of any operation are still…",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 25.23,
+        "tags": [],
+        "summary_bullets": [
+          "Oil prices climbed more than 5% on Thursday, the last trading day of 2026, after reports that President Donald Trump is considering a return to major military strikes on Iran.",
+          "Brent crude rose $4.70, or 5.57%, to $89.02 a barrel, while West Texas Intermediate gained $4.38, or 5.74%, to $80.74.",
+          "The rebound comes a day after a heavy selloff that left WTI down 3.3% at Wednesday's close.",
+          "According to The New York Times, Trump is seriously weighing new strikes but has yet to make a final decision, and the scale and timing of any operation are still…"
+        ],
+        "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-31 14:58 IST. Oil prices climbed more than 5% on Thursday, the last trading day of 2026, after reports that President Donald Trump is considering a return to major military strikes on Iran. Brent crude rose $4.70, or 5.57%, to $89.02 a barrel, while West Texas Intermediate gained $4.38, or 5.74%, to $80.74. The rebound comes a day after a heavy selloff that left WTI down 3.3% at Wednesday's close.",
+        "key_figures": [
+          "$4.70",
+          "$89.02",
+          "$4.38",
+          "$80.74"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "2a603fa15ee5b7371144",
+        "title": "Madhya Pradesh Power Utility Invites Bids for Battery Energy Storage Projects",
+        "url": "https://www.mercomindia.com/madhya-pradesh-power-utility-invites-bids-for-battery-energy-storage-projects",
+        "source_id": "mercom_india",
+        "source_name": "Mercom India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-31 16:45 IST",
+        "published_ts": 1798715747.0,
+        "raw_snippet": "The Madhya Pradesh Power Management Company (MPPMCL) has invited bids to set up standalone battery energy storage systems in the state with viability gap funding (VGF).",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 25.18,
+        "tags": [
+          "Energy Storage"
+        ],
+        "summary_bullets": [
+          "The Madhya Pradesh Power Management Company (MPPMCL) has invited bids to set up standalone battery energy storage systems in the state with viability gap funding (VGF)."
+        ],
+        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-31 16:45 IST. Full details are available in the linked original report.",
         "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "Energy Storage"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "f3ba819e2a0973f4ce12",
+        "title": "SECI Invites Bids to Lease Land for Renewable Projects in Maharashtra",
+        "url": "https://www.mercomindia.com/seci-invites-bids-to-lease-land-for-renewable-projects-in-maharashtra",
+        "source_id": "mercom_india",
+        "source_name": "Mercom India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-31 01:02 IST",
+        "published_ts": 1798659166.0,
+        "raw_snippet": "The Solar Energy Corporation of India (SECI) has invited bids to select a land aggregator to facilitate leasing at least 250 acres of land for renewable energy projects in Maharashtra.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 24.68,
+        "tags": [],
+        "summary_bullets": [
+          "The Solar Energy Corporation of India (SECI) has invited bids to select a land aggregator to facilitate leasing at least 250 acres of land for renewable energy projects in Maharashtra."
+        ],
+        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-31 01:02 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "a3b10ecf1428f9b46b51",
+        "title": "POWERGRID, Resonia Take Over Two Karnataka Transmission Projects",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE81bjNUS3BfeUF6ODV5WDdEUzhhY0lfTnU0OTUyekxDUTlsSjIxZWJuekE5U1g3bFYwUDVFTUxJQzc5SFRCY3phSm9hR1RZYkpDZXRFUk9mZk5jRm00TVJoN3ZRNA?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "Wire & Cable India (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2026-12-31 14:52 IST",
+        "published_ts": 1798708926.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 24.3,
+        "tags": [],
+        "summary_bullets": [
+          "Reported by Wire & Cable India (via India Power & Energy Headlines) on 2026-12-31 14:52 IST: POWERGRID, Resonia Take Over Two Karnataka Transmission Projects.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from Wire & Cable India (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2026-12-31 14:52 IST.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "d164bcc2e58650e0929f",
+        "title": "POWERGRID Acquires Humnabad Power Transmission SPV for Rs 6.26 Crore to Develop Karnataka Transmission Project",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcFYzdDUwX3RBNERMaVU2bFFSRzFVc0stRk43Smt3TU5iLXZ6aHpCQTVTWTNTWVBBRFVzMU5RMmRCWThuaTZ6YU14NGRVZzEzdlAtM1BnWGdIMkUwTENhbXJURVh4SmJPSUdXQk1lX2F2TFJSR3h6b1FhWWVOWG9sVXZsdDROMVp5cmNRV201ajNaVlVjRGdNWFFLaWx0R3lCQzFrOVBENVJoUWo5RFBNVA?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "Indian Masterminds (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2026-12-31 14:42 IST",
+        "published_ts": 1798708343.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 24.3,
+        "tags": [],
+        "summary_bullets": [
+          "Reported by Indian Masterminds (via India Power & Energy Headlines) on 2026-12-31 14:42 IST: POWERGRID Acquires Humnabad Power Transmission SPV for Rs 6.26 Crore to Develop Karnataka Transmission Project.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from Indian Masterminds (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2026-12-31 14:42 IST.",
+        "key_figures": [
+          "Rs 6.26 Crore"
+        ],
         "fact_status": "Reported development",
         "relevant_mechanisms": [],
         "summarized_by": "extractive"
@@ -913,140 +991,136 @@
     ],
     "business_economy": [
       {
-        "article_id": "815ab7a82d2446b0f50e",
-        "title": "RBI report shows that payment frauds jumped nearly 30% to ₹5,022 crore in 2026",
-        "url": "https://www.thehindu.com/data/rbi-report-shows-that-payment-frauds-jumped-nearly-30-to-5022-crore-in-2026/article71870456.ece",
+        "article_id": "5a96186aded0b26e551f",
+        "title": "AI boom running increasingly on debt; RBI report calls out emerging financial stability risks",
+        "url": "https://www.thehindu.com/business/ai-boom-running-increasingly-on-debt-rbi-report-calls-out-emerging-financial-stability-risks/article71873015.ece",
         "source_id": "the_hindu_business",
         "source_name": "The Hindu – Business",
         "source_type": "open_rss",
         "reliability": "Tier 1 (National Daily, Free RSS)",
         "reliability_score": 5,
-        "published_at": "2026-12-30 09:38 IST",
-        "published_ts": 1798603732.0,
-        "raw_snippet": "With more cyber fraud incidents targeting banks in the news, the central bank’s data shows the volume of fraudulent transactions reported in India’s payment systems jumped 40.6% from 25.03 lakh in 2025 to 35.2 lakh in 2026",
+        "published_at": "2026-12-30 19:02 IST",
+        "published_ts": 1798637534.0,
+        "raw_snippet": "The RBI’s Financial Stability Report says tech companies are funding AI infrastructure through borrowing, off-balance-sheet structures and circular deals, and warns of spillovers across credit and equity markets",
         "default_category": "business_economy",
         "category": "business_economy",
         "is_regulatory_order": false,
-        "priority_score": 14.84,
+        "priority_score": 17.56,
         "tags": [],
         "summary_bullets": [
-          "With more cyber fraud incidents targeting banks in the news, the central bank’s data shows the volume of fraudulent transactions reported in India’s payment systems jumped 40.6% from 25.03 lakh in 2025 to 35.2 lakh in 2026"
+          "The RBI’s Financial Stability Report says tech companies are funding AI infrastructure through borrowing, off-balance-sheet structures and circular deals, and warns of spillovers across credit and equity markets"
         ],
-        "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2026-12-30 09:38 IST. Full details are available in the linked original report.",
-        "key_figures": [
-          "₹5,022 crore"
-        ],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "8121f6ac9d7ed415d79a",
-        "title": "Households account for 58.3% of deposits, banks remained ‘resilient’ amid global uncertainties: RBI",
-        "url": "https://www.thehindu.com/business/Economy/households-account-for-583-of-deposits-banks-remained-resilient-amid-global-uncertainties-rbi/article71868156.ece",
-        "source_id": "the_hindu_business",
-        "source_name": "The Hindu – Business",
-        "source_type": "open_rss",
-        "reliability": "Tier 1 (National Daily, Free RSS)",
-        "reliability_score": 5,
-        "published_at": "2026-12-29 15:45 IST",
-        "published_ts": 1798539338.0,
-        "raw_snippet": "While deposit mobilisation gathered pace, credit growth continued to outstrip deposit growth, pushing banks to increasingly rely on certificates of deposit (CDs) to bridge the funding gap.",
-        "default_category": "business_economy",
-        "category": "business_economy",
-        "is_regulatory_order": false,
-        "priority_score": 14.84,
-        "tags": [],
-        "summary_bullets": [
-          "While deposit mobilisation gathered pace, credit growth continued to outstrip deposit growth, pushing banks to increasingly rely on certificates of deposit (CDs) to bridge the funding gap."
-        ],
-        "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2026-12-29 15:45 IST. Full details are available in the linked original report.",
+        "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2026-12-30 19:02 IST. Full details are available in the linked original report.",
         "key_figures": [],
         "fact_status": "Reported development",
         "relevant_mechanisms": [],
         "summarized_by": "extractive"
       },
       {
-        "article_id": "dc758247390de7879af4",
-        "title": "Government eyes bigger disinvestment deals in 2027",
-        "url": "https://www.livemint.com/economy/disinvestment-a-policy-framework-born-under-vajpayee-govt-gains-momentum-under-modi-centre-eyes-bigger-deals-in-2027-11796402842242.html",
-        "source_id": "livemint_economy",
-        "source_name": "Mint – Economy",
-        "source_type": "open_rss",
-        "reliability": "Tier 2 (Financial Daily, Free RSS)",
-        "reliability_score": 4,
-        "published_at": "2026-12-30 08:30 IST",
-        "published_ts": 1798599600.0,
-        "raw_snippet": "After a sharp rebound in FY27, the government is preparing a new round of PSU stake sales and strategic disinvestment deals, with the proposed IDBI Bank sale emerging as a key test. Officials are evaluating companies like RVNL, Mazagon Dock, GRSE and RailTel for stake sales.",
-        "default_category": "business_economy",
-        "category": "business_economy",
-        "is_regulatory_order": false,
-        "priority_score": 14.71,
-        "tags": [],
-        "summary_bullets": [
-          "After a sharp rebound in FY27, the government is preparing a new round of PSU stake sales and strategic disinvestment deals, with the proposed IDBI Bank sale emerging as a key test.",
-          "Officials are evaluating companies like RVNL, Mazagon Dock, GRSE and RailTel for stake sales."
-        ],
-        "background_context": "Published by Mint – Economy (Tier 2 (Financial Daily, Free RSS)) on 2026-12-30 08:30 IST. After a sharp rebound in FY27, the government is preparing a new round of PSU stake sales and strategic disinvestment deals, with the proposed IDBI Bank sale emerging as a key test. Officials are evaluating companies like RVNL, Mazagon Dock, GRSE and RailTel for stake sales.",
-        "key_figures": [
-          "FY27"
-        ],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "d7adeb22448aee1e7198",
-        "title": "Stock markets rebound sharply in early trade amid easing crude oil prices, foreign fund inflows",
-        "url": "https://www.thehindu.com/business/Industry/stock-markets-rebound-sharply-in-early-trade-amid-easing-crude-oil-prices-foreign-fund-inflows/article71871329.ece",
+        "article_id": "d46564f6e382dc44b9ec",
+        "title": "Indian economy, financial system remain exposed to geopolitical shocks, emerging cyber, AI-related risks: RBI’s Financial Stability Report",
+        "url": "https://www.thehindu.com/business/indian-economy-financial-system-remain-exposed-to-geopolitical-shocks-emerging-cyber-ai-related-risks-rbis-financial-stability-report/article71873781.ece",
         "source_id": "the_hindu_business",
         "source_name": "The Hindu – Business",
         "source_type": "open_rss",
         "reliability": "Tier 1 (National Daily, Free RSS)",
         "reliability_score": 5,
-        "published_at": "2026-12-30 10:26 IST",
-        "published_ts": 1798606596.0,
-        "raw_snippet": "The 30-share BSE Sensex jumped 564.86 points to 82,746.84 in early trade. The 50-share NSE Nifty rallied 161.45 points to 25,436.30",
+        "published_at": "2026-12-30 21:28 IST",
+        "published_ts": 1798646330.0,
+        "raw_snippet": "",
         "default_category": "business_economy",
         "category": "business_economy",
         "is_regulatory_order": false,
-        "priority_score": 14.49,
+        "priority_score": 16.68,
         "tags": [],
         "summary_bullets": [
-          "The 30-share BSE Sensex jumped 564.86 points to 82,746.84 in early trade.",
-          "The 50-share NSE Nifty rallied 161.45 points to 25,436.30"
+          "Reported by The Hindu – Business on 2026-12-30 21:28 IST: Indian economy, financial system remain exposed to geopolitical shocks, emerging cyber, AI-related risks: RBI’s Financial Stability Report.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
         ],
-        "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2026-12-30 10:26 IST. The 30-share BSE Sensex jumped 564.86 points to 82,746.84 in early trade. The 50-share NSE Nifty rallied 161.45 points to 25,436.30",
+        "background_context": "Indexed from The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2026-12-30 21:28 IST.",
         "key_figures": [],
         "fact_status": "Reported development",
         "relevant_mechanisms": [],
         "summarized_by": "extractive"
       },
       {
-        "article_id": "ddb4d5612faefe5ed701",
-        "title": "Stock Market LIVE Updates, Sensex Today: Sensex Drops 500 Points Amid Mixed Global Cues",
-        "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-30-december-us-cuba-oil-price-12528644#publisher=newsstand",
+        "article_id": "3da4b4ec48fa616937bc",
+        "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+        "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+        "source_id": "guardian_business",
+        "source_name": "The Guardian – Business",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (International, No Paywall)",
+        "reliability_score": 5,
+        "published_at": "2026-12-31 02:50 IST",
+        "published_ts": 1798665602.0,
+        "raw_snippet": "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes ⁠of the two-day session. The Fed unanimously ⁠approved a quarter-point policy rate increase ​to a 4-4.25% range at its last meeting of the year, with new economic projections showing officials split between the likely need for two or three more similar rate increases in coming months. Continue reading...",
+        "default_category": "business_economy",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 16.21,
+        "tags": [],
+        "summary_bullets": [
+          "‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes ⁠of the two-day session.",
+          "The Fed unanimously ⁠approved a quarter-point policy rate increase ​to a 4-4.25% range at its last meeting of the year, with new economic projections showing officials split between the likely need for two or three more similar rate increases in coming months."
+        ],
+        "background_context": "Published by The Guardian – Business (Tier 1 (International, No Paywall)) on 2026-12-31 02:50 IST. ‘Almost all’ policymakers suggest further rate increases to come – and some open to more than quarter-point rises Nearly all US Federal Reserve officials ⁠at the central bank’s 8-9 December meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes ⁠of the two-day session. The Fed unanimously ⁠approved a quarter-point policy rate increase ​to a 4-4.25% range at its last meeting of the year, with new economic projections showing officials split...",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "21e1936235d29887b033",
+        "title": "Stock Market LIVE Updates, Sensex Today: Sensex Jumps 250 Points On Year's Final Trading Day, Asian Stocks Slip",
+        "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-31-december-oil-price-12533030#publisher=newsstand",
         "source_id": "ndtv_top_stories",
         "source_name": "NDTV – Top Stories",
         "source_type": "open_rss",
         "reliability": "Tier 2 (Indian Media, Free)",
         "reliability_score": 4,
-        "published_at": "2026-12-30 13:59 IST",
-        "published_ts": 1798619389.0,
-        "raw_snippet": "Stock Market, Sensex, Share Market, Nifty LIVE Updates: Brent crude futures settled at $89.37 a barrel, while US WTI fell to $78.93.",
+        "published_at": "2026-12-31 13:57 IST",
+        "published_ts": 1798705635.0,
+        "raw_snippet": "Stock Market, Sensex, Share Market, Nifty LIVE Updates: Brent futures settled lower at $87.03 a barrel, while US WTI fell to $76.36.",
         "default_category": "business_economy",
         "category": "business_economy",
         "is_regulatory_order": false,
         "priority_score": 14.46,
         "tags": [],
         "summary_bullets": [
-          "Stock Market, Sensex, Share Market, Nifty LIVE Updates: Brent crude futures settled at $89.37 a barrel, while US WTI fell to $78.93."
+          "Stock Market, Sensex, Share Market, Nifty LIVE Updates: Brent futures settled lower at $87.03 a barrel, while US WTI fell to $76.36."
         ],
-        "background_context": "Published by NDTV – Top Stories (Tier 2 (Indian Media, Free)) on 2026-12-30 13:59 IST. Full details are available in the linked original report.",
+        "background_context": "Published by NDTV – Top Stories (Tier 2 (Indian Media, Free)) on 2026-12-31 13:57 IST. Full details are available in the linked original report.",
         "key_figures": [
-          "$89.37",
-          "$78.93"
+          "$87.03",
+          "$76.36"
         ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "f5b97413418e50527a2f",
+        "title": "Rupee falls 14 paise to 93.85 against U.S. dollar",
+        "url": "https://www.thehindu.com/business/markets/rupee-falls-14-paise-to-9385-against-us-dollar/article71875291.ece",
+        "source_id": "the_hindu_business",
+        "source_name": "The Hindu – Business",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability_score": 5,
+        "published_at": "2026-12-31 09:50 IST",
+        "published_ts": 1798690801.0,
+        "raw_snippet": "Forex traders said the broad strength of the American currency with the dollar index approaching a 22-month high, elevated crude oil prices, lingering geopolitical uncertainty, and strong expectations of a Federal Reserve rate hike next month kept underlying pressure on the domestic unit",
+        "default_category": "business_economy",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 13.02,
+        "tags": [],
+        "summary_bullets": [
+          "Forex traders said the broad strength of the American currency with the dollar index approaching a 22-month high, elevated crude oil prices, lingering geopolitical uncertainty, and strong expectations of a Federal Reserve rate hike next month kept underlying pressure on the domestic unit"
+        ],
+        "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2026-12-31 09:50 IST. Full details are available in the linked original report.",
+        "key_figures": [],
         "fact_status": "Reported development",
         "relevant_mechanisms": [],
         "summarized_by": "extractive"
@@ -1054,108 +1128,107 @@
     ],
     "international_relations": [
       {
-        "article_id": "7512a5c3d7b3d5171748",
-        "title": "Russia fires missiles on Kyiv, hours before New Year truce",
-        "url": "https://www.thehindu.com/news/international/russia-fires-missiles-on-kyiv-hours-before-new-year-truce/article71871111.ece",
-        "source_id": "the_hindu_international",
-        "source_name": "The Hindu – International",
-        "source_type": "open_rss",
-        "reliability": "Tier 1 (National Daily, Free RSS)",
-        "reliability_score": 5,
-        "published_at": "2026-12-30 06:20 IST",
-        "published_ts": 1798591829.0,
-        "raw_snippet": "A 48-hour pause in the fighting — the second of three Christmas and New Year ceasefires brokered by the United States — is due to come into effect at 2101 GMT on December 30",
-        "default_category": "international_relations",
-        "category": "international_relations",
-        "is_regulatory_order": false,
-        "priority_score": 14.9,
-        "tags": [],
-        "summary_bullets": [
-          "A 48-hour pause in the fighting — the second of three Christmas and New Year ceasefires brokered by the United States — is due to come into effect at 2101 GMT on December 30"
-        ],
-        "background_context": "Published by The Hindu – International (Tier 1 (National Daily, Free RSS)) on 2026-12-30 06:20 IST. Full details are available in the linked original report.",
-        "key_figures": [],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "f8f7d838e807e85ee279",
-        "title": "PM e-Drive scheme: Heavy Industries Ministry sanctions ₹1,177 crore for installation of 11,864 EV chargers",
-        "url": "https://www.thehindu.com/business/Industry/pm-e-drive-scheme-heavy-industries-ministry-sanctions-1177-crore-for-installation-of-11864-ev-chargers/article71870079.ece",
-        "source_id": "the_hindu_business",
-        "source_name": "The Hindu – Business",
-        "source_type": "open_rss",
-        "reliability": "Tier 1 (National Daily, Free RSS)",
-        "reliability_score": 5,
-        "published_at": "2026-12-29 22:52 IST",
-        "published_ts": 1798564975.0,
-        "raw_snippet": "“The scheme provides an allocation of ₹2,000 crore for the deployment of public EV charging infrastructure across the country,” Minister of State for Heavy Industries and Steel Bhupathiraju Srinivasa Varma said",
-        "default_category": "business_economy",
-        "category": "international_relations",
-        "is_regulatory_order": false,
-        "priority_score": 14.6,
-        "tags": [],
-        "summary_bullets": [
-          "“The scheme provides an allocation of ₹2,000 crore for the deployment of public EV charging infrastructure across the country,” Minister of State for Heavy Industries and Steel Bhupathiraju Srinivasa Varma said"
-        ],
-        "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2026-12-29 22:52 IST. Full details are available in the linked original report.",
-        "key_figures": [
-          "₹1,177 crore",
-          "₹2,000 crore"
-        ],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "86bb2aa3cdeef5de360a",
-        "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
-        "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
-        "source_id": "aljazeera_english",
-        "source_name": "Al Jazeera English",
-        "source_type": "open_rss",
-        "reliability": "Tier 2 (International, No Paywall)",
-        "reliability_score": 4,
-        "published_at": "2026-12-30 14:40 IST",
-        "published_ts": 1798621803.0,
-        "raw_snippet": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.",
-        "default_category": "international_relations",
-        "category": "international_relations",
-        "is_regulatory_order": false,
-        "priority_score": 14.48,
-        "tags": [],
-        "summary_bullets": [
-          "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect."
-        ],
-        "background_context": "Published by Al Jazeera English (Tier 2 (International, No Paywall)) on 2026-12-30 14:40 IST. Full details are available in the linked original report.",
-        "key_figures": [],
-        "fact_status": "Reported development",
-        "relevant_mechanisms": [],
-        "summarized_by": "extractive"
-      },
-      {
-        "article_id": "7276094a9f47081836c7",
-        "title": "AI agents could be tasked with running disinformation drives, experts warn",
-        "url": "https://www.theguardian.com/technology/2026/dec/30/ai-agents-artificial-intelligence-automated-disinformation",
+        "article_id": "81d7ac7f6810a0bb1fb1",
+        "title": "Chinese engines are powering new wave of Russian drones, experts say",
+        "url": "https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine",
         "source_id": "guardian_world",
         "source_name": "The Guardian – World",
         "source_type": "open_rss",
         "reliability": "Tier 1 (International, No Paywall)",
         "reliability_score": 5,
-        "published_at": "2026-12-30 13:30 IST",
-        "published_ts": 1798617616.0,
-        "raw_snippet": "Bots already used in influence operations and researcher says automated disinformation is becoming feasible How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories Networks of bots could be tasked with running tailored disinformation drives, according to the UK’s leading AI research institute, amid evidence automation is already being deployed in deception campaigns. Anthropic, the company behind the chatbot Claude, has revealed in recent months that its agents – software systems that carry out tasks autonomously – were used in an influence operation run by the Iranian opposition and in a sophisticated scam to lure African men to the Russian frontline in Ukraine . Continue reading...",
+        "published_at": "2026-12-31 10:30 IST",
+        "published_ts": 1798693243.0,
+        "raw_snippet": "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts. Russia’s latest model of attack drone can reach speeds of up to 370mph (600km/h), making it extremely difficult for Ukraine’s air defences to intercept. Continue reading...",
         "default_category": "international_relations",
         "category": "international_relations",
         "is_regulatory_order": false,
-        "priority_score": 14.38,
+        "priority_score": 17.96,
         "tags": [],
         "summary_bullets": [
-          "Bots already used in influence operations and researcher says automated disinformation is becoming feasible How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories Networks of bots could be tasked with running tailored disinformation drives, according to the UK’s leading AI research institute, amid evidence automation is already being deployed in deception campaigns.",
-          "Anthropic, the company behind the chatbot Claude, has revealed in recent months that its agents – software systems that carry out tasks autonomously – were used in an influence operation run by the Iranian opposition and in a sophisticated scam to lure African men to the Russian frontline in Ukraine ."
+          "Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts.",
+          "Russia’s latest model of attack drone can reach speeds of up to 370mph (600km/h), making it extremely difficult for Ukraine’s air defences to intercept."
         ],
-        "background_context": "Published by The Guardian – World (Tier 1 (International, No Paywall)) on 2026-12-30 13:30 IST. Bots already used in influence operations and researcher says automated disinformation is becoming feasible How ‘insidious’ nostalgia networks hook UK social media users into disinformation and conspiracy theories Networks of bots could be tasked with running tailored disinformation drives, according to the UK’s leading AI research institute, amid evidence automation is already being deployed in deception campaigns. Anthropic, the company behind the chatbot Claude, has revealed in recent months that its agents – software systems that carry out tasks autonomously – were used in an influence...",
+        "background_context": "Published by The Guardian – World (Tier 1 (International, No Paywall)) on 2026-12-31 10:30 IST. Many of latest jet-powered drones wreaking havoc in Ukraine appear to include Chinese dual-use technologies A new generation of jet-powered drones wreaking havoc on Ukraine are powered by engines that mostly come from China, according to experts. Russia’s latest model of attack drone can reach speeds of up to 370mph (600km/h), making it extremely difficult for Ukraine’s air defences to intercept.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "ec5a8f801f2f26eb72a9",
+        "title": "Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+        "url": "https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece",
+        "source_id": "the_hindu_international",
+        "source_name": "The Hindu – International",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability_score": 5,
+        "published_at": "2026-12-31 13:59 IST",
+        "published_ts": 1798705795.0,
+        "raw_snippet": "Russia and Ukraine accused each other of violating last week’s ceasefire, and the heavy fighting has continued despite compromises on prisoners and short-term holiday truces",
+        "default_category": "international_relations",
+        "category": "international_relations",
+        "is_regulatory_order": false,
+        "priority_score": 17.68,
+        "tags": [],
+        "summary_bullets": [
+          "Russia and Ukraine accused each other of violating last week’s ceasefire, and the heavy fighting has continued despite compromises on prisoners and short-term holiday truces"
+        ],
+        "background_context": "Published by The Hindu – International (Tier 1 (National Daily, Free RSS)) on 2026-12-31 13:59 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "a138ff96f3a9bc127c0f",
+        "title": "Xi Jinping tells Vladimir Putin will ‘maintain close exchanges’ in 2027: state media",
+        "url": "https://www.thehindu.com/news/international/xi-jinping-tells-vladimir-putin-will-maintain-close-exchanges-in-2027-state-media/article71875178.ece",
+        "source_id": "the_hindu_international",
+        "source_name": "The Hindu – International",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability_score": 5,
+        "published_at": "2026-12-31 08:34 IST",
+        "published_ts": 1798686266.0,
+        "raw_snippet": "China is Russia’s most important foreign partner, with the European Union calling Beijing a “decisive enabler” of Moscow’s war in Ukraine",
+        "default_category": "international_relations",
+        "category": "international_relations",
+        "is_regulatory_order": false,
+        "priority_score": 17.0,
+        "tags": [],
+        "summary_bullets": [
+          "China is Russia’s most important foreign partner, with the European Union calling Beijing a “decisive enabler” of Moscow’s war in Ukraine"
+        ],
+        "background_context": "Published by The Hindu – International (Tier 1 (National Daily, Free RSS)) on 2026-12-31 08:34 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "b883a25f237207703068",
+        "title": "Russia Pounds Ukraine’s Power Grid Hours Before New Year Cease-Fire",
+        "url": "https://oilprice.com/Energy/Energy-General/Russia-Pounds-Ukraines-Power-Grid-Hours-Before-New-Year-Cease-Fire.html",
+        "source_id": "oilprice_main",
+        "source_name": "OilPrice.com – Global Energy Markets",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (International Specialist, Free)",
+        "reliability_score": 4,
+        "published_at": "2026-12-30 20:30 IST",
+        "published_ts": 1798642800.0,
+        "raw_snippet": "Russia launched attacks on Ukraine overnight, including ballistic missiles targeting Kyiv, just hours before the second phase of an agreed cease-fire was due to begin and another prisoner-of-war (POW) exchange between the two countries was scheduled to take place. Five people, including a 14-year-old girl, were injured in the ongoing attack on the capital, which also damaged civilian infrastructure, according to preliminary reports from the Kyiv authorities on December 30. The strikes also caused temporary water supply disruptions in some districts…",
+        "default_category": "power_energy",
+        "category": "international_relations",
+        "is_regulatory_order": false,
+        "priority_score": 16.28,
+        "tags": [],
+        "summary_bullets": [
+          "Russia launched attacks on Ukraine overnight, including ballistic missiles targeting Kyiv, just hours before the second phase of an agreed cease-fire was due to begin and another prisoner-of-war (POW) exchange between the two countries was scheduled to take place.",
+          "Five people, including a 14-year-old girl, were injured in the ongoing attack on the capital, which also damaged civilian infrastructure, according to preliminary reports from the Kyiv authorities on December 30.",
+          "The strikes also caused temporary water supply disruptions in some districts…"
+        ],
+        "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-30 20:30 IST. Russia launched attacks on Ukraine overnight, including ballistic missiles targeting Kyiv, just hours before the second phase of an agreed cease-fire was due to begin and another prisoner-of-war (POW) exchange between the two countries was scheduled to take place. Five people, including a 14-year-old girl, were injured in the ongoing attack on the capital, which also damaged civilian infrastructure, according to preliminary reports from the Kyiv authorities on December 30. The strikes also caused temporary water supply disruptions in some districts…",
         "key_figures": [],
         "fact_status": "Reported development",
         "relevant_mechanisms": [],
@@ -1165,46 +1238,74 @@
   },
   "what_to_watch": [
     {
-      "title": "Juniper Green crosses 7 GWp of contracted capacity with signing of 300 MW hybrid PPA with SJVN",
+      "title": "Key trends that shaped India’s solar and energy storage sector in 2026",
       "source": "PV Magazine India",
       "category": "power_energy",
       "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
-      "url": "https://www.pv-magazine-india.com/2026/12/30/juniper-green-crosses-7-gwp-of-contracted-capacity-with-signing-of-300-mw-hybrid-ppa-with-sjvn/"
+      "url": "https://www.pv-magazine-india.com/2026/12/31/key-trends-that-shaped-indias-solar-and-energy-storage-sector-in-2026/"
     },
     {
-      "title": "India’s renewable energy growth: The big challenge is finding the right people",
+      "title": "India’s solar and energy storage sector enters a new growth phase",
       "source": "PV Magazine India",
       "category": "power_energy",
       "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
-      "url": "https://www.pv-magazine-india.com/2026/12/30/indias-renewable-energy-growth-the-big-challenge-is-finding-the-right-people/"
+      "url": "https://www.pv-magazine-india.com/2026/12/31/indias-solar-and-energy-storage-sectors-enter-a-new-growth-phase/"
     },
     {
-      "title": "India’s role in the global solar manufacturing landscape",
+      "title": "Saatvik enters ALMM-II with TOPCon G12R cells featuring efficiencies up to 26.3%",
+      "source": "PV Magazine India",
+      "category": "power_energy",
+      "reason": "Regulatory / policy item noted in D or D-1 news.",
+      "url": "https://www.pv-magazine-india.com/2026/12/30/saatvik-enters-almm-ii-with-topcon-g12r-cells-featuring-efficiencies-up-to-26-3/"
+    },
+    {
+      "title": "SECI Tenders Solar Plus Battery Storage Project in Bihar",
+      "source": "Mercom India",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://www.mercomindia.com/seci-tenders-solar-plus-battery-storage-project-in-bihar"
+    },
+    {
+      "title": "SECI Announces Winners of Battery Energy Storage Auction",
+      "source": "Mercom India",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://www.mercomindia.com/seci-announces-winners-battery-storage-auction"
+    },
+    {
+      "title": "Waaree Energies, Vishakha Renewables to set up 900 tpd solar glass factory through JV",
       "source": "PV Magazine India",
       "category": "power_energy",
       "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
-      "url": "https://www.pv-magazine-india.com/2026/12/30/indias-role-in-the-global-solar-manufacturing-landscape/"
+      "url": "https://www.pv-magazine-india.com/2026/12/30/waaree-energies-vishakha-renewables-to-set-up-900-tpd-solar-glass-factory-through-jv/"
     },
     {
-      "title": "Daily News Wrap-Up: Lowest Standalone Storage Auctions in 2026",
+      "title": "NTPC Green Energy's installed capacity rises to 11,452.64 MW",
+      "source": "ET Energyworld – Renewable",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://energy.economictimes.indiatimes.com/news/renewable/ntpc-green-energys-installed-capacity-rises-to-11452-64-mw/137193701"
+    },
+    {
+      "title": "Madhya Pradesh Power Utility Invites Bids for Battery Energy Storage Projects",
       "source": "Mercom India",
       "category": "power_energy",
       "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
-      "url": "https://www.mercomindia.com/daily-news-wrap-up-lowest-standalone-storage-auctions-in-2026"
+      "url": "https://www.mercomindia.com/madhya-pradesh-power-utility-invites-bids-for-battery-energy-storage-projects"
     },
     {
-      "title": "NLC India Floats BoS Tender for Solar Project in Gujarat",
+      "title": "SECI Invites Bids to Lease Land for Renewable Projects in Maharashtra",
       "source": "Mercom India",
       "category": "power_energy",
       "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
-      "url": "https://www.mercomindia.com/nlc-india-floats-bos-tender-for-solar-project-in-gujarat"
+      "url": "https://www.mercomindia.com/seci-invites-bids-to-lease-land-for-renewable-projects-in-maharashtra"
     },
     {
-      "title": "Assam Floats Forecasting and Scheduling Tender for Solar Project",
-      "source": "Mercom India",
-      "category": "power_energy",
+      "title": "Fed officials see further rate hikes amid US inflation concern, minutes show",
+      "source": "The Guardian – Business",
+      "category": "business_economy",
       "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
-      "url": "https://www.mercomindia.com/assam-floats-forecasting-and-scheduling-tender-for-solar-project"
+      "url": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation"
     }
   ],
   "source_statuses": [
@@ -1224,8 +1325,8 @@
       "reliability": "Tier 1 (Indian Specialist, Free)",
       "status": "ok",
       "fetched_entries": 20,
-      "kept_entries": 10,
-      "dropped_old": 10,
+      "kept_entries": 13,
+      "dropped_old": 7,
       "error": null
     },
     {
@@ -1234,8 +1335,8 @@
       "reliability": "Tier 1 (Indian Specialist, Free)",
       "status": "ok",
       "fetched_entries": 20,
-      "kept_entries": 6,
-      "dropped_old": 14,
+      "kept_entries": 5,
+      "dropped_old": 15,
       "error": null
     },
     {
@@ -1244,8 +1345,8 @@
       "reliability": "Tier 2 (Indian Specialist, Free)",
       "status": "ok",
       "fetched_entries": 20,
-      "kept_entries": 8,
-      "dropped_old": 12,
+      "kept_entries": 6,
+      "dropped_old": 14,
       "error": null
     },
     {
@@ -1254,8 +1355,8 @@
       "reliability": "Tier 2 (Indian Specialist, Free)",
       "status": "ok",
       "fetched_entries": 20,
-      "kept_entries": 7,
-      "dropped_old": 13,
+      "kept_entries": 6,
+      "dropped_old": 14,
       "error": null
     },
     {
@@ -1274,8 +1375,8 @@
       "reliability": "Tier 1 (Indian Specialist, Free)",
       "status": "ok",
       "fetched_entries": 10,
-      "kept_entries": 10,
-      "dropped_old": 0,
+      "kept_entries": 9,
+      "dropped_old": 1,
       "error": null
     },
     {
@@ -1284,8 +1385,8 @@
       "reliability": "Tier 1 (International, No Paywall)",
       "status": "ok",
       "fetched_entries": 20,
-      "kept_entries": 4,
-      "dropped_old": 16,
+      "kept_entries": 0,
+      "dropped_old": 20,
       "error": null
     },
     {
@@ -1304,8 +1405,8 @@
       "reliability": "Tier 2 (International, Free)",
       "status": "ok",
       "fetched_entries": 30,
-      "kept_entries": 1,
-      "dropped_old": 29,
+      "kept_entries": 3,
+      "dropped_old": 27,
       "error": null
     },
     {
@@ -1334,8 +1435,8 @@
       "reliability": "Tier 1 (National Daily, Free RSS)",
       "status": "ok",
       "fetched_entries": 60,
-      "kept_entries": 31,
-      "dropped_old": 29,
+      "kept_entries": 27,
+      "dropped_old": 33,
       "error": null
     },
     {
@@ -1364,8 +1465,8 @@
       "reliability": "Tier 1 (International, No Paywall)",
       "status": "ok",
       "fetched_entries": 19,
-      "kept_entries": 0,
-      "dropped_old": 19,
+      "kept_entries": 4,
+      "dropped_old": 15,
       "error": null
     },
     {
@@ -1384,8 +1485,8 @@
       "reliability": "Tier 1 (International, No Paywall)",
       "status": "ok",
       "fetched_entries": 45,
-      "kept_entries": 27,
-      "dropped_old": 18,
+      "kept_entries": 35,
+      "dropped_old": 9,
       "error": null
     },
     {
@@ -1393,9 +1494,9 @@
       "source_name": "BBC News – World",
       "reliability": "Tier 1 (Public Broadcaster, Free)",
       "status": "ok",
-      "fetched_entries": 31,
-      "kept_entries": 27,
-      "dropped_old": 4,
+      "fetched_entries": 30,
+      "kept_entries": 30,
+      "dropped_old": 0,
       "error": null
     },
     {
@@ -1414,8 +1515,8 @@
       "reliability": "Tier 1 (Public Broadcaster, Free)",
       "status": "ok",
       "fetched_entries": 12,
-      "kept_entries": 10,
-      "dropped_old": 2,
+      "kept_entries": 7,
+      "dropped_old": 5,
       "error": null
     },
     {
