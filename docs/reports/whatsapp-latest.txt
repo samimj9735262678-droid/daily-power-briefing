@@ -1,23 +1,23 @@
-*Daily Power & Energy Briefing — 2026-12-31*
-D / D-1 Only | 28 stories (~10/12 pages)
-Mix: Power & Energy 19 | Business 5 | IR 4
+*Daily Power & Energy Briefing — 2027-01-01*
+D / D-1 Only | 35 stories (~9/12 pages)
+Mix: Power & Energy 24 | Business 6 | IR 5
 
 *Top Headlines:*
-1. Key trends that shaped India’s solar and energy storage sector in 2026 [0.8 GWh, 21 GWh]
-   https://www.pv-magazine-india.com/2026/12/31/key-trends-that-shaped-indias-solar-and-energy-storage-sector-in-2026/
-2. India’s solar and energy storage sector enters a new growth phase [180.54 GW, 132.85 GW]
-   https://www.pv-magazine-india.com/2026/12/31/indias-solar-and-energy-storage-sectors-enter-a-new-growth-phase/
-3. Daily News Wrap-Up: Top Policies Shaping India’s Battery Storage in 2026
-   https://www.mercomindia.com/daily-news-wrap-up-top-policies-shaping-indias-battery-storage-2026
-4. Saatvik enters ALMM-II with TOPCon G12R cells featuring efficiencies up to 26.3% [187 MW, 305 MW]
-   https://www.pv-magazine-india.com/2026/12/30/saatvik-enters-almm-ii-with-topcon-g12r-cells-featuring-efficiencies-up-to-26-3/
-5. How Maharashtra’s Open Access Reforms Can Change Renewable Project Economics
-   https://www.mercomindia.com/how-maharashtras-open-access-reforms-can-change-renewable-project-economics
-6. SECI Tenders Solar Plus Battery Storage Project in Bihar
-   https://www.mercomindia.com/seci-tenders-solar-plus-battery-storage-project-in-bihar
-7. Chinese engines are powering new wave of Russian drones, experts say
-   https://www.theguardian.com/world/2026/dec/31/russia-drones-engines-made-china-ukraine
-8. Russia, Ukraine enter 2-day New Year ceasefire, set to swap more prisoners
-   https://www.thehindu.com/news/international/russia-ukraine-new-year-ceasefire/article71875093.ece
+1. CERC Allows Compensation for GST Impact on Solar Projects’ O&M Costs
+   https://www.mercomindia.com/cerc-allows-compensation-for-gst-impact-on-solar-projects-om-costs
+2. KPI Green Energy shares jump nearly 5% on 525 MW solar orders from NTPC, Coal India arm [525 MW]
+   https://news.google.com/rss/articles/CBMi4gFBVV95cUxObml4cXU3RUExUUdScmhBTXUtMXl3eG82dWtRR1dIUmpvbm5nZkl3T2JSRG91MEotSHQwakZyMDYwS01FRFJIMm5EeFI5bW1Sa1JNY19UTVdDUmdKZnhMRVZzTWhKX0NsT0VSN01YVkg3WFBTVy1ucjlSbENEZmcyYXZoazF2YkREdWRJLWZNMmhPX0ZWWF9iUnlHeXFwbUVjN0VHM1hUQkhkT2ZzSUFUTVp3QWdWN2RtSWk2eGxjcUNlRTFlVmZTYWR3OWJnNURJWnA3dl83Q3ZWdHpod0F6Nkp3?oc=5
+3. NTPC Green Energy Invites Bids for Battery Storage Projects
+   https://www.mercomindia.com/ntpc-green-energy-invites-bids-for-battery-storage-projects
+4. MNRE Launches Portal to Facilitate Domestic Solar Cell Procurement
+   https://www.mercomindia.com/mnre-launches-portal-to-facilitate-domestic-solar-cell-procurement
+5. MNRE Launches ₹12 Billion Green Hydrogen Production Incentive Program [₹12 Billion, ₹12.06 billion]
+   https://www.mercomindia.com/mnre-launches-₹12-billion-green-hydrogen-production-incentive-program
+6. Bajel Projects wins transmission line project worth over ₹350 crore from POWERGRID [₹350 crore, 400 kV]
+   https://energy.economictimes.indiatimes.com/news/power/bajel-projects-wins-transmission-line-project-worth-over-350-crore-from-powergrid/137216509
+7. Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027
+   https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy
+8. Europe’s New Russia Sanctions Reveal a Deeper Security Fear
+   https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html
 
-*Full Printable Report:* https://samimj9735262678-droid.github.io/daily-power-briefing/reports/2026-12-31.html
+*Full Printable Report:* https://samimj9735262678-droid.github.io/daily-power-briefing/reports/2027-01-01.html

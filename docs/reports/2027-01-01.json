@@ -1,0 +1,1542 @@
+{
+  "date": "2027-01-01",
+  "generated_at_ist": "2027-01-01 15:49 IST",
+  "window_policy": "D / D-1 only (IST)",
+  "total_words": 3214,
+  "reading_time_minutes": 17,
+  "estimated_pages": 9,
+  "target_pages": 10,
+  "max_printable_pages": 12,
+  "counts": {
+    "total_curated": 35,
+    "power_energy": 24,
+    "regulatory_orders": 0,
+    "business_economy": 6,
+    "international_relations": 5,
+    "total_fetched": 325,
+    "duplicates_removed": 86,
+    "sources_ok": 21,
+    "sources_total": 22
+  },
+  "ai_meta": {
+    "mode": "extractive_fallback",
+    "model": null,
+    "requests_made_this_run": 0,
+    "daily_requests_total": 0,
+    "daily_requests_limit": 20,
+    "articles_ai_summarized": 0,
+    "articles_cached": 0,
+    "articles_extractive": 35,
+    "circuit_breaker_triggered": false,
+    "notice": "No GEMINI_API_KEY configured; used zero-cost extractive summaries."
+  },
+  "executive_brief": [
+    {
+      "article_id": "1c6a227ebb20a4cfb868",
+      "title": "CERC Allows Compensation for GST Impact on Solar Projects’ O&M Costs",
+      "url": "https://www.mercomindia.com/cerc-allows-compensation-for-gst-impact-on-solar-projects-om-costs",
+      "source_id": "mercom_india",
+      "source_name": "Mercom India",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "reliability_score": 5,
+      "published_at": "2026-12-31 22:10 IST",
+      "published_ts": 1798735243.0,
+      "raw_snippet": "The Central Electricity Regulatory Commission (CERC) has ruled that solar power developers are entitled to compensation for additional operation and maintenance (O&M) expenditure arising from the introduction of the Goods and Services Tax (GST), along with the associated carrying costs.",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 38.12,
+      "tags": [
+        "CERC"
+      ],
+      "summary_bullets": [
+        "The Central Electricity Regulatory Commission (CERC) has ruled that solar power developers are entitled to compensation for additional operation and maintenance (O&M) expenditure arising from the introduction of the Goods and Services Tax (GST), along with the associated carrying costs."
+      ],
+      "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-31 22:10 IST. Full details are available in the linked original report.",
+      "key_figures": [],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "CERC"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "9ddd17bf5e1a0391e8f3",
+      "title": "KPI Green Energy shares jump nearly 5% on 525 MW solar orders from NTPC, Coal India arm",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObml4cXU3RUExUUdScmhBTXUtMXl3eG82dWtRR1dIUmpvbm5nZkl3T2JSRG91MEotSHQwakZyMDYwS01FRFJIMm5EeFI5bW1Sa1JNY19UTVdDUmdKZnhMRVZzTWhKX0NsT0VSN01YVkg3WFBTVy1ucjlSbENEZmcyYXZoazF2YkREdWRJLWZNMmhPX0ZWWF9iUnlHeXFwbUVjN0VHM1hUQkhkT2ZzSUFUTVp3QWdWN2RtSWk2eGxjcUNlRTFlVmZTYWR3OWJnNURJWnA3dl83Q3ZWdHpod0F6Nkp3?oc=5",
+      "source_id": "gnews_india_power_d1",
+      "source_name": "TradingView (via India Power & Energy Headlines)",
+      "source_type": "open_aggregator",
+      "reliability": "Tier 2 (Aggregated Headlines, Free)",
+      "reliability_score": 4,
+      "published_at": "2027-01-01 13:52 IST",
+      "published_ts": 1798791728.0,
+      "raw_snippet": "",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 36.62,
+      "tags": [],
+      "summary_bullets": [
+        "Reported by TradingView (via India Power & Energy Headlines) on 2027-01-01 13:52 IST: KPI Green Energy shares jump nearly 5% on 525 MW solar orders from NTPC, Coal India arm.",
+        "This feed provides headline metadata only; open the original source link for complete figures and statements."
+      ],
+      "background_context": "Indexed from TradingView (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2027-01-01 13:52 IST.",
+      "key_figures": [
+        "525 MW"
+      ],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "84c82cb2d0c452a794f4",
+      "title": "NTPC Green Energy Invites Bids for Battery Storage Projects",
+      "url": "https://www.mercomindia.com/ntpc-green-energy-invites-bids-for-battery-storage-projects",
+      "source_id": "mercom_india",
+      "source_name": "Mercom India",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "reliability_score": 5,
+      "published_at": "2026-12-31 23:59 IST",
+      "published_ts": 1798741764.0,
+      "raw_snippet": "NTPC Green Energy (NGEL) has invited bids for the engineering, procurement, and construction (EPC) of battery energy storage systems across India, under Tranche II.",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 36.16,
+      "tags": [
+        "Energy Storage"
+      ],
+      "summary_bullets": [
+        "NTPC Green Energy (NGEL) has invited bids for the engineering, procurement, and construction (EPC) of battery energy storage systems across India, under Tranche II."
+      ],
+      "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-31 23:59 IST. Full details are available in the linked original report.",
+      "key_figures": [],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "Energy Storage"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "729b9d888ba73e322823",
+      "title": "MNRE Launches Portal to Facilitate Domestic Solar Cell Procurement",
+      "url": "https://www.mercomindia.com/mnre-launches-portal-to-facilitate-domestic-solar-cell-procurement",
+      "source_id": "mercom_india",
+      "source_name": "Mercom India",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "reliability_score": 5,
+      "published_at": "2027-01-01 01:24 IST",
+      "published_ts": 1798746865.0,
+      "raw_snippet": "The Ministry of New and Renewable Energy (MNRE) has launched an online portal to help solar module manufacturers procure domestically manufactured solar cells.",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 33.0,
+      "tags": [
+        "MNRE"
+      ],
+      "summary_bullets": [
+        "The Ministry of New and Renewable Energy (MNRE) has launched an online portal to help solar module manufacturers procure domestically manufactured solar cells."
+      ],
+      "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2027-01-01 01:24 IST. Full details are available in the linked original report.",
+      "key_figures": [],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "MNRE"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "4afbaff0ec7452940dfb",
+      "title": "MNRE Launches ₹12 Billion Green Hydrogen Production Incentive Program",
+      "url": "https://www.mercomindia.com/mnre-launches-₹12-billion-green-hydrogen-production-incentive-program",
+      "source_id": "mercom_india",
+      "source_name": "Mercom India",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "reliability_score": 5,
+      "published_at": "2026-12-31 21:44 IST",
+      "published_ts": 1798733689.0,
+      "raw_snippet": "The Ministry of New and Renewable Energy (MNRE) has issued guidelines for a ₹12.06 billion (~$128.71 million) incentive program to support 100,000 metric tons per annum (TPA) of green hydrogen production capacity for developers with secured offtake agreements or captive consumption requirements.",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 32.8,
+      "tags": [
+        "MNRE",
+        "Green Hydrogen"
+      ],
+      "summary_bullets": [
+        "The Ministry of New and Renewable Energy (MNRE) has issued guidelines for a ₹12.06 billion (~$128.71 million) incentive program to support 100,000 metric tons per annum (TPA) of green hydrogen production capacity for developers with secured offtake agreements or captive consumption requirements."
+      ],
+      "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-31 21:44 IST. Full details are available in the linked original report.",
+      "key_figures": [
+        "₹12 Billion",
+        "₹12.06 billion",
+        "$128.71 million"
+      ],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "MNRE",
+        "Green Hydrogen"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "1acefeaff02fa32d5fc5",
+      "title": "Bajel Projects wins transmission line project worth over ₹350 crore from POWERGRID",
+      "url": "https://energy.economictimes.indiatimes.com/news/power/bajel-projects-wins-transmission-line-project-worth-over-350-crore-from-powergrid/137216509",
+      "source_id": "et_energyworld_power",
+      "source_name": "ET Energyworld – Power",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "reliability_score": 5,
+      "published_at": "2027-01-01 11:00 IST",
+      "published_ts": 1798781405.0,
+      "raw_snippet": "The 400 kV line in Karnataka's Bidar district will help move renewable power to the grid.",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 31.22,
+      "tags": [],
+      "summary_bullets": [
+        "The 400 kV line in Karnataka's Bidar district will help move renewable power to the grid."
+      ],
+      "background_context": "Published by ET Energyworld – Power (Tier 1 (Indian Specialist, Free)) on 2027-01-01 11:00 IST. Full details are available in the linked original report.",
+      "key_figures": [
+        "₹350 crore",
+        "400 kV"
+      ],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "159a25a262add319ecb1",
+      "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+      "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+      "source_id": "guardian_world",
+      "source_name": "The Guardian – World",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (International, No Paywall)",
+      "reliability_score": 5,
+      "published_at": "2027-01-01 10:30 IST",
+      "published_ts": 1798779610.0,
+      "raw_snippet": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy remains relatively resilient, central banks will raise interest rates further and stock markets will climb as corporate profits rise. This is the consensus view from financial experts. But it may not be that simple. After all, as Charles-Henry Monchau, the chief investment officer of Syz Group, points out: “A year ago, few forecasters had the strait of Hormuz closing in their scenarios.” Continue reading...",
+      "default_category": "international_relations",
+      "category": "business_economy",
+      "is_regulatory_order": false,
+      "priority_score": 22.27,
+      "tags": [],
+      "summary_bullets": [
+        "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US.",
+        "As the global economy remains relatively resilient, central banks will raise interest rates further and stock markets will climb as corporate profits rise.",
+        "This is the consensus view from financial experts.",
+        "After all, as Charles-Henry Monchau, the chief investment officer of Syz Group, points out: “A year ago, few forecasters had the strait of Hormuz closing in their scenarios.” Continue reading..."
+      ],
+      "background_context": "Published by The Guardian – World (Tier 1 (International, No Paywall)) on 2027-01-01 10:30 IST. The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy remains relatively resilient, central banks will raise interest rates further and stock markets will climb as corporate profits rise. This is the consensus view from financial experts.",
+      "key_figures": [],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "e38a8bc8609088efbc19",
+      "title": "Europe’s New Russia Sanctions Reveal a Deeper Security Fear",
+      "url": "https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html",
+      "source_id": "oilprice_main",
+      "source_name": "OilPrice.com – Global Energy Markets",
+      "source_type": "open_rss",
+      "reliability": "Tier 2 (International Specialist, Free)",
+      "reliability_score": 4,
+      "published_at": "2026-12-31 16:06 IST",
+      "published_ts": 1798713411.0,
+      "raw_snippet": "Two key elements form the core view of the leadership of the ‘Five Eyes’ security collective (U.S., Great Britain, Canada, Australia and New Zealand) and the European Union (EU) of 27 member states regarding Russia. First, that the weak collective security response to Russia’s invasion of the independent European sovereign country Georgia in 2008 and to its subsequent first invasion of the independent European sovereign country Ukraine (and forced annexation of Crimea) in 2014 was effectively interpreted by Russian President Vladimir…",
+      "default_category": "power_energy",
+      "category": "international_relations",
+      "is_regulatory_order": false,
+      "priority_score": 22.22,
+      "tags": [],
+      "summary_bullets": [
+        "Two key elements form the core view of the leadership of the ‘Five Eyes’ security collective (U.S., Great Britain, Canada, Australia and New Zealand) and the European Union (EU) of 27 member states regarding Russia.",
+        "First, that the weak collective security response to Russia’s invasion of the independent European sovereign country Georgia in 2008 and to its subsequent first invasion of the independent European sovereign country Ukraine (and forced annexation of Crimea) in 2014 was effectively interpreted by Russian President Vladimir…"
+      ],
+      "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-31 16:06 IST. Two key elements form the core view of the leadership of the ‘Five Eyes’ security collective (U.S., Great Britain, Canada, Australia and New Zealand) and the European Union (EU) of 27 member states regarding Russia. First, that the weak collective security response to Russia’s invasion of the independent European sovereign country Georgia in 2008 and to its subsequent first invasion of the independent European sovereign country Ukraine (and forced annexation of Crimea) in 2014 was effectively interpreted by Russian President Vladimir…",
+      "key_figures": [],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [],
+      "summarized_by": "extractive"
+    }
+  ],
+  "regulatory_orders": [],
+  "sections": {
+    "power_energy": [
+      {
+        "article_id": "1c6a227ebb20a4cfb868",
+        "title": "CERC Allows Compensation for GST Impact on Solar Projects’ O&M Costs",
+        "url": "https://www.mercomindia.com/cerc-allows-compensation-for-gst-impact-on-solar-projects-om-costs",
+        "source_id": "mercom_india",
+        "source_name": "Mercom India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-31 22:10 IST",
+        "published_ts": 1798735243.0,
+        "raw_snippet": "The Central Electricity Regulatory Commission (CERC) has ruled that solar power developers are entitled to compensation for additional operation and maintenance (O&M) expenditure arising from the introduction of the Goods and Services Tax (GST), along with the associated carrying costs.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 38.12,
+        "tags": [
+          "CERC"
+        ],
+        "summary_bullets": [
+          "The Central Electricity Regulatory Commission (CERC) has ruled that solar power developers are entitled to compensation for additional operation and maintenance (O&M) expenditure arising from the introduction of the Goods and Services Tax (GST), along with the associated carrying costs."
+        ],
+        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-31 22:10 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "CERC"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "9ddd17bf5e1a0391e8f3",
+        "title": "KPI Green Energy shares jump nearly 5% on 525 MW solar orders from NTPC, Coal India arm",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObml4cXU3RUExUUdScmhBTXUtMXl3eG82dWtRR1dIUmpvbm5nZkl3T2JSRG91MEotSHQwakZyMDYwS01FRFJIMm5EeFI5bW1Sa1JNY19UTVdDUmdKZnhMRVZzTWhKX0NsT0VSN01YVkg3WFBTVy1ucjlSbENEZmcyYXZoazF2YkREdWRJLWZNMmhPX0ZWWF9iUnlHeXFwbUVjN0VHM1hUQkhkT2ZzSUFUTVp3QWdWN2RtSWk2eGxjcUNlRTFlVmZTYWR3OWJnNURJWnA3dl83Q3ZWdHpod0F6Nkp3?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "TradingView (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-01 13:52 IST",
+        "published_ts": 1798791728.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 36.62,
+        "tags": [],
+        "summary_bullets": [
+          "Reported by TradingView (via India Power & Energy Headlines) on 2027-01-01 13:52 IST: KPI Green Energy shares jump nearly 5% on 525 MW solar orders from NTPC, Coal India arm.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from TradingView (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2027-01-01 13:52 IST.",
+        "key_figures": [
+          "525 MW"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "84c82cb2d0c452a794f4",
+        "title": "NTPC Green Energy Invites Bids for Battery Storage Projects",
+        "url": "https://www.mercomindia.com/ntpc-green-energy-invites-bids-for-battery-storage-projects",
+        "source_id": "mercom_india",
+        "source_name": "Mercom India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-31 23:59 IST",
+        "published_ts": 1798741764.0,
+        "raw_snippet": "NTPC Green Energy (NGEL) has invited bids for the engineering, procurement, and construction (EPC) of battery energy storage systems across India, under Tranche II.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 36.16,
+        "tags": [
+          "Energy Storage"
+        ],
+        "summary_bullets": [
+          "NTPC Green Energy (NGEL) has invited bids for the engineering, procurement, and construction (EPC) of battery energy storage systems across India, under Tranche II."
+        ],
+        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-31 23:59 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "Energy Storage"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "729b9d888ba73e322823",
+        "title": "MNRE Launches Portal to Facilitate Domestic Solar Cell Procurement",
+        "url": "https://www.mercomindia.com/mnre-launches-portal-to-facilitate-domestic-solar-cell-procurement",
+        "source_id": "mercom_india",
+        "source_name": "Mercom India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2027-01-01 01:24 IST",
+        "published_ts": 1798746865.0,
+        "raw_snippet": "The Ministry of New and Renewable Energy (MNRE) has launched an online portal to help solar module manufacturers procure domestically manufactured solar cells.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 33.0,
+        "tags": [
+          "MNRE"
+        ],
+        "summary_bullets": [
+          "The Ministry of New and Renewable Energy (MNRE) has launched an online portal to help solar module manufacturers procure domestically manufactured solar cells."
+        ],
+        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2027-01-01 01:24 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "MNRE"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "4afbaff0ec7452940dfb",
+        "title": "MNRE Launches ₹12 Billion Green Hydrogen Production Incentive Program",
+        "url": "https://www.mercomindia.com/mnre-launches-₹12-billion-green-hydrogen-production-incentive-program",
+        "source_id": "mercom_india",
+        "source_name": "Mercom India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-31 21:44 IST",
+        "published_ts": 1798733689.0,
+        "raw_snippet": "The Ministry of New and Renewable Energy (MNRE) has issued guidelines for a ₹12.06 billion (~$128.71 million) incentive program to support 100,000 metric tons per annum (TPA) of green hydrogen production capacity for developers with secured offtake agreements or captive consumption requirements.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 32.8,
+        "tags": [
+          "MNRE",
+          "Green Hydrogen"
+        ],
+        "summary_bullets": [
+          "The Ministry of New and Renewable Energy (MNRE) has issued guidelines for a ₹12.06 billion (~$128.71 million) incentive program to support 100,000 metric tons per annum (TPA) of green hydrogen production capacity for developers with secured offtake agreements or captive consumption requirements."
+        ],
+        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2026-12-31 21:44 IST. Full details are available in the linked original report.",
+        "key_figures": [
+          "₹12 Billion",
+          "₹12.06 billion",
+          "$128.71 million"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "MNRE",
+          "Green Hydrogen"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "1acefeaff02fa32d5fc5",
+        "title": "Bajel Projects wins transmission line project worth over ₹350 crore from POWERGRID",
+        "url": "https://energy.economictimes.indiatimes.com/news/power/bajel-projects-wins-transmission-line-project-worth-over-350-crore-from-powergrid/137216509",
+        "source_id": "et_energyworld_power",
+        "source_name": "ET Energyworld – Power",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2027-01-01 11:00 IST",
+        "published_ts": 1798781405.0,
+        "raw_snippet": "The 400 kV line in Karnataka's Bidar district will help move renewable power to the grid.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 31.22,
+        "tags": [],
+        "summary_bullets": [
+          "The 400 kV line in Karnataka's Bidar district will help move renewable power to the grid."
+        ],
+        "background_context": "Published by ET Energyworld – Power (Tier 1 (Indian Specialist, Free)) on 2027-01-01 11:00 IST. Full details are available in the linked original report.",
+        "key_figures": [
+          "₹350 crore",
+          "400 kV"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "4354c30b78941492c085",
+        "title": "Petronet LNG declares force majeure for supplies to IOCL, BPCL and GAIL",
+        "url": "https://www.thehindu.com/business/Economy/petronet-lng-declares-force-majeure-for-supplies-to-iocl-bpcl-and-gail/article71876467.ece",
+        "source_id": "the_hindu_business",
+        "source_name": "The Hindu – Business",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability_score": 5,
+        "published_at": "2026-12-31 19:55 IST",
+        "published_ts": 1798727125.0,
+        "raw_snippet": "Before the conflict, Qatar was traditionally India’s largest and most reliable LNG supplier.",
+        "default_category": "business_economy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 29.54,
+        "tags": [
+          "LNG"
+        ],
+        "summary_bullets": [
+          "Before the conflict, Qatar was traditionally India’s largest and most reliable LNG supplier."
+        ],
+        "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2026-12-31 19:55 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "LNG"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "1eff0e2b0ecccbbe3c66",
+        "title": "NVVN Invites Bids to Procure Peak Power from Energy Storage Projects",
+        "url": "https://www.mercomindia.com/nvvn-invites-bids-to-procure-peak-power-from-energy-storage-projects",
+        "source_id": "mercom_india",
+        "source_name": "Mercom India",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2027-01-01 00:09 IST",
+        "published_ts": 1798742394.0,
+        "raw_snippet": "NTPC Vidyut Vyapar Nigam (NVVN) has invited bids on behalf of GRIDCO to procure peak power from already commissioned energy storage systems (ESS) for 10 years.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 29.21,
+        "tags": [
+          "Energy Storage"
+        ],
+        "summary_bullets": [
+          "NTPC Vidyut Vyapar Nigam (NVVN) has invited bids on behalf of GRIDCO to procure peak power from already commissioned energy storage systems (ESS) for 10 years."
+        ],
+        "background_context": "Published by Mercom India (Tier 1 (Indian Specialist, Free)) on 2027-01-01 00:09 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "Energy Storage"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "3be09c208c2bff6dc21b",
+        "title": "Crude oil prices retreat from highs, India's fuel price relief hinges on 2027 outlook",
+        "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/crude-oil-prices-retreat-from-highs-indias-fuel-price-relief-hinges-on-2027-outlook/137216774",
+        "source_id": "et_energyworld_oil_gas",
+        "source_name": "ET Energyworld – Oil & Gas",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (Indian Specialist, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-01 11:14 IST",
+        "published_ts": 1798782286.0,
+        "raw_snippet": "The gradual recovery in global oil supplies and the use of alternative export routes by major oil-producing nations helped ease supply concerns towards the end of the year.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 27.7,
+        "tags": [],
+        "summary_bullets": [
+          "The gradual recovery in global oil supplies and the use of alternative export routes by major oil-producing nations helped ease supply concerns towards the end of the year."
+        ],
+        "background_context": "Published by ET Energyworld – Oil & Gas (Tier 2 (Indian Specialist, Free)) on 2027-01-01 11:14 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "b3ee7a2da1b159ca35ef",
+        "title": "KPI Green Energy Awarded 500 MW Solar BoS Project From NTPC",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcGhvb0h2YUtUV1ptNDhjYzFkSm1LYXVINUVMVDlFNnFGY3FwSS1OV2gwUGQ5OGdCOFh0S3ZRTEloR0Y2aWU4WjYwWEVNNVFkYUVNaDloSUpDeVNLRzg2cEpucXgwSTJSdEJHSWQyUlc3cC1UZUpESWIyekFQRDJtY1h6T0hKMXpkcGFORWN3?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "Sahi (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-01 13:01 IST",
+        "published_ts": 1798788670.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 25.84,
+        "tags": [],
+        "summary_bullets": [
+          "Reported by Sahi (via India Power & Energy Headlines) on 2027-01-01 13:01 IST: KPI Green Energy Awarded 500 MW Solar BoS Project From NTPC.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from Sahi (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2027-01-01 13:01 IST.",
+        "key_figures": [
+          "500 MW"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "b8f2bcb07fc4b58a1b6d",
+        "title": "KPI Green Energy KPIGREEN Solar LOA NTPC BCCL 525 MW",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLV9Id3lqbXA1VG43RWVuM1NYQmhZdnVuZ0NyZllMLUJ6OFFOdUdnS2JESXNtZzAzR2pTOEI3elRTU1M2enV3VkV1OTJ1ZlRQVnhTdnN4a1NXSzUzWnZPTmhQcWZ5UWFLSThrNmtmNmN6UEJyZGF5Z1B4c3YySVU2VmZWc3N6V2dlOVVmSlFaMU1PYWtfSzlQRER1MnpnRml2aHNlUjdJV05SczlLMWQ3VVNuY3c3Ri01aE9USjVjRUVYNE1HaXc?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "Kalkine India (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-01 12:41 IST",
+        "published_ts": 1798787460.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 25.84,
+        "tags": [],
+        "summary_bullets": [
+          "Reported by Kalkine India (via India Power & Energy Headlines) on 2027-01-01 12:41 IST: KPI Green Energy KPIGREEN Solar LOA NTPC BCCL 525 MW.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from Kalkine India (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2027-01-01 12:41 IST.",
+        "key_figures": [
+          "525 MW"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "bf7d6836fe5900b89f15",
+        "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
+        "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
+        "source_id": "guardian_energy",
+        "source_name": "The Guardian – Energy",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (International, No Paywall)",
+        "reliability_score": 5,
+        "published_at": "2026-12-31 21:08 IST",
+        "published_ts": 1798731486.0,
+        "raw_snippet": "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of solar technology by giving people tax breaks if they green their homes. Solar installation increased from a national capacity of 6.3GW in 2018 to 41.7GW in 2025 with solar now surpassing wind. Renewables represent 60% of Spain’s power capacity, resulting in Spain’s electricity prices remaining low and stable during the current energy crisis. Continue reading...",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 25.08,
+        "tags": [],
+        "summary_bullets": [
+          "The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of solar technology by giving people tax breaks if they green their homes.",
+          "Solar installation increased from a national capacity of 6.3GW in 2018 to 41.7GW in 2025 with solar now surpassing wind.",
+          "Renewables represent 60% of Spain’s power capacity, resulting in Spain’s electricity prices remaining low and stable during the current energy crisis."
+        ],
+        "background_context": "Published by The Guardian – Energy (Tier 1 (International, No Paywall)) on 2026-12-31 21:08 IST. The government has offered innovative tax breaks as home installation of renewables technology has grown rapidly As wars in Ukraine and Iran continue to drive up energy prices Spain has gone all out on making the most of its greatest resource, sunlight, encouraging the use of solar technology by giving people tax breaks if they green their homes. Solar installation increased from a national capacity of 6.3GW in 2018 to 41.7GW in 2025 with solar now surpassing wind. Renewables represent 60% of Spain’s power capacity, resulting in Spain’s electricity prices remaining low and stable during the...",
+        "key_figures": [
+          "6.3GW",
+          "41.7GW"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "c6258a8b5b38bc40d5f9",
+        "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+        "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
+        "source_id": "guardian_business",
+        "source_name": "The Guardian – Business",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (International, No Paywall)",
+        "reliability_score": 5,
+        "published_at": "2026-12-31 22:35 IST",
+        "published_ts": 1798736715.0,
+        "raw_snippet": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of Hormuz. The price of Brent crude, the international oil benchmark, rose by more than 6% on Thursday to about $90 a barrel as the US news reports suggested the president was planning to end the year by resuming military strikes on Iran. Continue reading...",
+        "default_category": "business_economy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 24.43,
+        "tags": [],
+        "summary_bullets": [
+          "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of Hormuz.",
+          "The price of Brent crude, the international oil benchmark, rose by more than 6% on Thursday to about $90 a barrel as the US news reports suggested the president was planning to end the year by resuming military strikes on Iran."
+        ],
+        "background_context": "Published by The Guardian – Business (Tier 1 (International, No Paywall)) on 2026-12-31 22:35 IST. Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of Hormuz. The price of Brent crude, the international oil benchmark, rose by more than 6% on Thursday to about $90 a barrel as the US news reports suggested the president was planning to end the year by resuming military strikes on Iran.",
+        "key_figures": [
+          "$90"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "b4328f737ec3c8f04a11",
+        "title": "Oil and gas navigated ‘dire Straits’ in 2026 as import costs surge 48%",
+        "url": "https://www.thehindu.com/business/Economy/oil-and-gas-navigated-dire-straits-in-2026-as-import-costs-surge-48/article71873608.ece",
+        "source_id": "the_hindu_business",
+        "source_name": "The Hindu – Business",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability_score": 5,
+        "published_at": "2026-12-31 22:16 IST",
+        "published_ts": 1798735612.0,
+        "raw_snippet": "India pursued major overhauls in their import dynamics for crude oil and natural gas seeking to move away from importing via the Strait of Hormuz.",
+        "default_category": "business_economy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 23.32,
+        "tags": [],
+        "summary_bullets": [
+          "India pursued major overhauls in their import dynamics for crude oil and natural gas seeking to move away from importing via the Strait of Hormuz."
+        ],
+        "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2026-12-31 22:16 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "1c0ee45e06eaa77c6641",
+        "title": "AI, Nuclear Energy: Gautam Adani Outlines 5 Big Bets For India's Future",
+        "url": "https://www.ndtv.com/india-news/ai-nuclear-energy-gautam-adani-outlines-5-big-bets-for-indias-future-12538008#publisher=newsstand",
+        "source_id": "ndtv_top_stories",
+        "source_name": "NDTV – Top Stories",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (Indian Media, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-01 14:55 IST",
+        "published_ts": 1798795504.0,
+        "raw_snippet": "Identifying energy, infrastructure and intelligence as the new currency of national power, Gautam Adani highlighted India's opportunity to emerge as a global force in industries that will shape the coming decades.",
+        "default_category": "business_economy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 22.52,
+        "tags": [],
+        "summary_bullets": [
+          "Identifying energy, infrastructure and intelligence as the new currency of national power, Gautam Adani highlighted India's opportunity to emerge as a global force in industries that will shape the coming decades."
+        ],
+        "background_context": "Published by NDTV – Top Stories (Tier 2 (Indian Media, Free)) on 2027-01-01 14:55 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "ad18cbed81f02fcc221d",
+        "title": "Energy investing outlook for 2027: Four themes to watch",
+        "url": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+        "source_id": "cnbc_energy",
+        "source_name": "CNBC – Energy",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (International, Free)",
+        "reliability_score": 4,
+        "published_at": "2026-12-31 22:32 IST",
+        "published_ts": 1798736525.0,
+        "raw_snippet": "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 21.25,
+        "tags": [],
+        "summary_bullets": [
+          "Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027?",
+          "A stock screen shows how far selected shares sit below analysts’ median price targets."
+        ],
+        "background_context": "Published by CNBC – Energy (Tier 2 (International, Free)) on 2026-12-31 22:32 IST. Can solar, wind, nuclear and battery storage stocks draw buyers back in 2027? A stock screen shows how far selected shares sit below analysts’ median price targets.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "b761f5480530f26f4be3",
+        "title": "Oil’s War Premium Returns With a Vengeance",
+        "url": "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html",
+        "source_id": "oilprice_main",
+        "source_name": "OilPrice.com – Global Energy Markets",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (International Specialist, Free)",
+        "reliability_score": 4,
+        "published_at": "2026-12-31 16:42 IST",
+        "published_ts": 1798715520.0,
+        "raw_snippet": "Oil traders had several reasons to put a war premium into crude this week. Until Thursday, they had even more reason to take it back out. The U.S. strike on Cuba briefly brought in buyers, tanker attacks kept the Strait of Hormuz in focus, and Yemen’s Houthis claimed new strikes on Saudi energy facilities. However, reports that President Donald Trump is considering renewed major military action against Iran sent oil prices surging more than 5% on Thursday, the final trading day of 2026. Brent crude rose $4.70, or 5.57%, to $89.02 a barrel,…",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 20.83,
+        "tags": [],
+        "summary_bullets": [
+          "Oil traders had several reasons to put a war premium into crude this week.",
+          "Until Thursday, they had even more reason to take it back out.",
+          "The U.S. strike on Cuba briefly brought in buyers, tanker attacks kept the Strait of Hormuz in focus, and Yemen’s Houthis claimed new strikes on Saudi energy facilities.",
+          "However, reports that President Donald Trump is considering renewed major military action against Iran sent oil prices surging more than 5% on Thursday, the final trading day of 2026.",
+          "Brent crude rose $4.70, or 5.57%, to $89.02 a barrel,…"
+        ],
+        "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-31 16:42 IST. Oil traders had several reasons to put a war premium into crude this week. Until Thursday, they had even more reason to take it back out. The U.S. strike on Cuba briefly brought in buyers, tanker attacks kept the Strait of Hormuz in focus, and Yemen’s Houthis claimed new strikes on Saudi energy facilities.",
+        "key_figures": [
+          "$4.70",
+          "$89.02"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "5114878c9ba86b47b7b3",
+        "title": "NTPC announces 15.75 MW wind capacity project in Gujarat",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcGJIenhGZjN0Z0lSbzZDc2NIT1FBLXBEdjd6ZGtoMmJoZ0xLdE00N1dueDVEdGRGcnNNS2pSNlg0bGhTdDJPTDNjYkhjbElOcXh6MDVpUGZYUTFWRWdHTm4zTkpKMmQ2cGpkUUtUNDBEeEJOekNJZjM4cW1tZVVWSXhnRVZ5UkJBUzB3S3NVMNIBnAFBVV95cUxORU5ienlpQUFRWlJDbnVrbVN3SGIwRHZwUmMtNzZoQWpzZ3l1ZThfZ3YtaXdReDJSYjJqa1ZKQXp4NU9FNS1hNktrcE5ZQkUwX0N6bkVQZ2swZmtXRjRMUk8wWUM5Z3FwVE5qeVFYTldFazZ4aUhJUHNGR1Rhc29kZE0yNVBTMVNldV9RLXdJV1ZLQjVqTU1OVk1RQUI?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "The Pioneer (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-01 08:42 IST",
+        "published_ts": 1798773170.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 20.24,
+        "tags": [],
+        "summary_bullets": [
+          "Reported by The Pioneer (via India Power & Energy Headlines) on 2027-01-01 08:42 IST: NTPC announces 15.75 MW wind capacity project in Gujarat.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from The Pioneer (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2027-01-01 08:42 IST.",
+        "key_figures": [
+          "15.75 MW"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "0ba2ab95efdf77f82e6f",
+        "title": "India's GK Energy gains after receiving letter of intent for Rajasthan BESS projects",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZTZ4WWlnR2YzVi1BYVUwOGVRS20xQXZIQ1Y3WE96X0NSSHh4U3VYOUhBTEM5d0tTOWh4X1VUZVRFTGFoZG1fcUVBcXh3V2dXbGR1ZVhBbEhJc3Y4V1hValhidVFfTTRzNldRYllGazlhRlpORmRZMTFNTmgtbWEtak42QnlsR1pvZ3o4OHh4VlphSlo1QW5lRjdKVWE3djRid0xUS0hNclJKdnM2V3FmanBXMFNtUlVMZ21zcy02dDMxMWRGdEdQb2VXTWkwaVdKelhtd0lxV2lmWkZMODRUQmpfZy1UbUI3dXc?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "TradingView (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-01 09:42 IST",
+        "published_ts": 1798776720.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 20.1,
+        "tags": [
+          "BESS"
+        ],
+        "summary_bullets": [
+          "Reported by TradingView (via India Power & Energy Headlines) on 2027-01-01 09:42 IST: India's GK Energy gains after receiving letter of intent for Rajasthan BESS projects.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from TradingView (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2027-01-01 09:42 IST.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "BESS"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "cf7d5f1d477cded435de",
+        "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+        "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+        "source_id": "cnbc_energy",
+        "source_name": "CNBC – Energy",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (International, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-01 01:37 IST",
+        "published_ts": 1798747676.0,
+        "raw_snippet": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 19.6,
+        "tags": [],
+        "summary_bullets": [
+          "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran."
+        ],
+        "background_context": "Published by CNBC – Energy (Tier 2 (International, Free)) on 2027-01-01 01:37 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "4eb9a146f4d5760a3e6f",
+        "title": "Coal India's production rises 8.6% in December; offtake jumps 16.1%",
+        "url": "https://energy.economictimes.indiatimes.com/news/coal/coal-indias-production-rises-8-6-in-december-offtake-jumps-16-1/137219799",
+        "source_id": "et_energyworld_coal",
+        "source_name": "ET Energyworld – Coal",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (Indian Specialist, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-01 14:05 IST",
+        "published_ts": 1798792523.0,
+        "raw_snippet": "The PSU had produced 75.7 MT of coal in December last fiscal year, according to provisional data from Coal India Ltd (CIL).",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 19.18,
+        "tags": [],
+        "summary_bullets": [
+          "The PSU had produced 75.7 MT of coal in December last fiscal year, according to provisional data from Coal India Ltd (CIL)."
+        ],
+        "background_context": "Published by ET Energyworld – Coal (Tier 2 (Indian Specialist, Free)) on 2027-01-01 14:05 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "a5bcdea6e57126e09bad",
+        "title": "NTPC Appoints Virendra Malik as New CFO",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd1lJMVc1Q0ZDTUpWUEFKM3FqR1RQZEs5YVdybm1NbWk4cFZqOFZiSTB6V1dZaDFUMTFBSTRjQXA5WnhuYUhHYTNzRE9MQjlPSFVURXhxMmlSeFZCMnhXS0F1Wm1nQk1rWndocU5FdEdSek9FT2MyU1laZ180cjNVVjNqa3dzTFcycVhaYnlpalA3eUhiMnfSAZsBQVVfeXFMTkc4ZldFV0l4UFZUaWdMU1RFb1poWEhia1ZSbkY5cGxVS05lQXYyTUtmR3hMRXVvaWZrVlQxMHFDcVFTZjRER2c0SVZEc0hNamtlMURVUU1rS2VqTURhUnhjS295TjROcUhvdnl1Sk5kaHBDVDVnY0ZQbXpRMklzNzA3RjhQaU9xaHJfaHNhZ3Zid2g5d3RmWVQ0RlU?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "Rediff MoneyWiz (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-01 15:45 IST",
+        "published_ts": 1798798551.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 17.72,
+        "tags": [],
+        "summary_bullets": [
+          "Reported by Rediff MoneyWiz (via India Power & Energy Headlines) on 2027-01-01 15:45 IST: NTPC Appoints Virendra Malik as New CFO.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from Rediff MoneyWiz (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2027-01-01 15:45 IST.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "531e86a460bcce076011",
+        "title": "Transrail Lighting secures ₹674 crore orders across T&D, solar and railways",
+        "url": "https://energy.economictimes.indiatimes.com/news/power/transrail-lighting-secures-674-crore-orders-across-td-solar-and-railways/137197090",
+        "source_id": "et_energyworld_power",
+        "source_name": "ET Energyworld – Power",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2026-12-31 16:18 IST",
+        "published_ts": 1798714122.0,
+        "raw_snippet": "With these orders, Transrail's cumulative order intake for the year has reached ₹4,030 crore. The company has also been declared the lowest bidder (L1) for additional orders worth ₹232 crore.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 17.2,
+        "tags": [],
+        "summary_bullets": [
+          "With these orders, Transrail's cumulative order intake for the year has reached ₹4,030 crore.",
+          "The company has also been declared the lowest bidder (L1) for additional orders worth ₹232 crore."
+        ],
+        "background_context": "Published by ET Energyworld – Power (Tier 1 (Indian Specialist, Free)) on 2026-12-31 16:18 IST. With these orders, Transrail's cumulative order intake for the year has reached ₹4,030 crore. The company has also been declared the lowest bidder (L1) for additional orders worth ₹232 crore.",
+        "key_figures": [
+          "₹674 crore",
+          "₹4,030 crore",
+          "₹232 crore"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "bf67f674ce30037be42d",
+        "title": "ICICI Bank latest to face digital outage; disruption affects bank’s mobile app, internet banking services",
+        "url": "https://www.thehindu.com/business/Industry/icici-bank-latest-to-face-digital-outage-disruption-affects-banks-mobile-app-internet-banking-services/article71876959.ece",
+        "source_id": "the_hindu_business",
+        "source_name": "The Hindu – Business",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability_score": 5,
+        "published_at": "2026-12-31 19:37 IST",
+        "published_ts": 1798726042.0,
+        "raw_snippet": "The outage comes amid heightened cybersecurity concerns across India's banking sector, following a succession of incidents involving suspected unauthorised access, malicious traffic, compromised credentials and precautionary suspension of digital banking facilities",
+        "default_category": "business_economy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 16.92,
+        "tags": [],
+        "summary_bullets": [
+          "The outage comes amid heightened cybersecurity concerns across India's banking sector, following a succession of incidents involving suspected unauthorised access, malicious traffic, compromised credentials and precautionary suspension of digital banking facilities"
+        ],
+        "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2026-12-31 19:37 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      }
+    ],
+    "business_economy": [
+      {
+        "article_id": "159a25a262add319ecb1",
+        "title": "Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027",
+        "url": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+        "source_id": "guardian_world",
+        "source_name": "The Guardian – World",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (International, No Paywall)",
+        "reliability_score": 5,
+        "published_at": "2027-01-01 10:30 IST",
+        "published_ts": 1798779610.0,
+        "raw_snippet": "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy remains relatively resilient, central banks will raise interest rates further and stock markets will climb as corporate profits rise. This is the consensus view from financial experts. But it may not be that simple. After all, as Charles-Henry Monchau, the chief investment officer of Syz Group, points out: “A year ago, few forecasters had the strait of Hormuz closing in their scenarios.” Continue reading...",
+        "default_category": "international_relations",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 22.27,
+        "tags": [],
+        "summary_bullets": [
+          "The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US.",
+          "As the global economy remains relatively resilient, central banks will raise interest rates further and stock markets will climb as corporate profits rise.",
+          "This is the consensus view from financial experts.",
+          "After all, as Charles-Henry Monchau, the chief investment officer of Syz Group, points out: “A year ago, few forecasters had the strait of Hormuz closing in their scenarios.” Continue reading..."
+        ],
+        "background_context": "Published by The Guardian – World (Tier 1 (International, No Paywall)) on 2027-01-01 10:30 IST. The consensus is optimistic, but some believe a belligerent White House and uncertainty over AI could mean a painful crash for the global economy The coming year will bring steady global growth, disinflation and a soft landing for the AI boom in the US. As the global economy remains relatively resilient, central banks will raise interest rates further and stock markets will climb as corporate profits rise. This is the consensus view from financial experts.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "b812509419eb3fba7bad",
+        "title": "Rupee poised for muted kickoff to 2027, 94 support tipped to draw RBI defence",
+        "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/rupee-poised-for-muted-kickoff-to-2027-94-support-tipped-to-draw-rbi-defence/137216586",
+        "source_id": "et_energyworld_oil_gas",
+        "source_name": "ET Energyworld – Oil & Gas",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (Indian Specialist, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-01 11:03 IST",
+        "published_ts": 1798781614.0,
+        "raw_snippet": "The currency shed about four per cent in 2026 as Iran discussions and Houthi strikes lifted oil, while state-bank sales and currency swaps helped ease liquidity and forward-premium pressures.",
+        "default_category": "power_energy",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 16.94,
+        "tags": [],
+        "summary_bullets": [
+          "The currency shed about four per cent in 2026 as Iran discussions and Houthi strikes lifted oil, while state-bank sales and currency swaps helped ease liquidity and forward-premium pressures."
+        ],
+        "background_context": "Published by ET Energyworld – Oil & Gas (Tier 2 (Indian Specialist, Free)) on 2027-01-01 11:03 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "46e000fd7084ae28dc4b",
+        "title": "Stock markets begin first trading session of 2027 on bearish note amid sharp rally in oil prices",
+        "url": "https://www.thehindu.com/business/markets/stock-markets-first-trading-day-of-2027/article71879052.ece",
+        "source_id": "the_hindu_business",
+        "source_name": "The Hindu – Business",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability_score": 5,
+        "published_at": "2027-01-01 10:25 IST",
+        "published_ts": 1798779340.0,
+        "raw_snippet": "From the Sensex pack, Adani Ports, HCL Tech, Bajaj Finance, Bharat Electronics, Power Grid and NTPC were among the firms trading lower",
+        "default_category": "business_economy",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 16.37,
+        "tags": [],
+        "summary_bullets": [
+          "From the Sensex pack, Adani Ports, HCL Tech, Bajaj Finance, Bharat Electronics, Power Grid and NTPC were among the firms trading lower"
+        ],
+        "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2027-01-01 10:25 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "e7755bc0c9b0e5d6cf89",
+        "title": "Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Trade Flat, Oil Prices Rise",
+        "url": "https://www.ndtv.com/business-news/stock-market-sensex-share-market-nifty-live-updates-today-1-january-new-year-oil-price-12537010#publisher=newsstand",
+        "source_id": "ndtv_top_stories",
+        "source_name": "NDTV – Top Stories",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (Indian Media, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-01 14:09 IST",
+        "published_ts": 1798792778.0,
+        "raw_snippet": "Stock Market, Sensex, Share Market, Nifty LIVE Updates: Brent crude futures surged to $90.33 a barrel, while US WTI crude was at $80.87 a barrel.",
+        "default_category": "business_economy",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 15.84,
+        "tags": [],
+        "summary_bullets": [
+          "Stock Market, Sensex, Share Market, Nifty LIVE Updates: Brent crude futures surged to $90.33 a barrel, while US WTI crude was at $80.87 a barrel."
+        ],
+        "background_context": "Published by NDTV – Top Stories (Tier 2 (Indian Media, Free)) on 2027-01-01 14:09 IST. Full details are available in the linked original report.",
+        "key_figures": [
+          "$90.33",
+          "$80.87"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "0b90819e061a5de4b937",
+        "title": "India's April-November fiscal deficit at 63.2% of full-year target on rising subsidy spend",
+        "url": "https://www.livemint.com/economy/india-fiscal-deficit-november-revenue-receipts-subsidy-spending-government-finances-11798698634916.html",
+        "source_id": "livemint_economy",
+        "source_name": "Mint – Economy",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (Financial Daily, Free RSS)",
+        "reliability_score": 4,
+        "published_at": "2026-12-31 16:58 IST",
+        "published_ts": 1798716523.0,
+        "raw_snippet": "The higher proportion of the budgeted fiscal deficit already incurred in the first eight months of FY27 points to pressure on government finances, with expenditure utilization outpacing revenue collection.",
+        "default_category": "business_economy",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 14.31,
+        "tags": [],
+        "summary_bullets": [
+          "The higher proportion of the budgeted fiscal deficit already incurred in the first eight months of FY27 points to pressure on government finances, with expenditure utilization outpacing revenue collection."
+        ],
+        "background_context": "Published by Mint – Economy (Tier 2 (Financial Daily, Free RSS)) on 2026-12-31 16:58 IST. Full details are available in the linked original report.",
+        "key_figures": [
+          "FY27"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "ce417b06bafad12e7c20",
+        "title": "Nifty snaps 10-year winning run, ends 2026 down 3%",
+        "url": "https://www.thehindu.com/business/markets/markets-wrap-up-last-trading-session-of-2026-on-bullish-note-sensex-nifty-down-over-3-annually/article71876382.ece",
+        "source_id": "the_hindu_business",
+        "source_name": "The Hindu – Business",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability_score": 5,
+        "published_at": "2026-12-31 18:31 IST",
+        "published_ts": 1798722072.0,
+        "raw_snippet": "The 30-share BSE Sensex jumped 702.77 points, or 0.86%, to settle at 82,249.19; during the day, it surged 716.88 points, or 0.87%, to 82,263.30",
+        "default_category": "business_economy",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 13.35,
+        "tags": [],
+        "summary_bullets": [
+          "The 30-share BSE Sensex jumped 702.77 points, or 0.86%, to settle at 82,249.19; during the day, it surged 716.88 points, or 0.87%, to 82,263.30"
+        ],
+        "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2026-12-31 18:31 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      }
+    ],
+    "international_relations": [
+      {
+        "article_id": "e38a8bc8609088efbc19",
+        "title": "Europe’s New Russia Sanctions Reveal a Deeper Security Fear",
+        "url": "https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html",
+        "source_id": "oilprice_main",
+        "source_name": "OilPrice.com – Global Energy Markets",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (International Specialist, Free)",
+        "reliability_score": 4,
+        "published_at": "2026-12-31 16:06 IST",
+        "published_ts": 1798713411.0,
+        "raw_snippet": "Two key elements form the core view of the leadership of the ‘Five Eyes’ security collective (U.S., Great Britain, Canada, Australia and New Zealand) and the European Union (EU) of 27 member states regarding Russia. First, that the weak collective security response to Russia’s invasion of the independent European sovereign country Georgia in 2008 and to its subsequent first invasion of the independent European sovereign country Ukraine (and forced annexation of Crimea) in 2014 was effectively interpreted by Russian President Vladimir…",
+        "default_category": "power_energy",
+        "category": "international_relations",
+        "is_regulatory_order": false,
+        "priority_score": 22.22,
+        "tags": [],
+        "summary_bullets": [
+          "Two key elements form the core view of the leadership of the ‘Five Eyes’ security collective (U.S., Great Britain, Canada, Australia and New Zealand) and the European Union (EU) of 27 member states regarding Russia.",
+          "First, that the weak collective security response to Russia’s invasion of the independent European sovereign country Georgia in 2008 and to its subsequent first invasion of the independent European sovereign country Ukraine (and forced annexation of Crimea) in 2014 was effectively interpreted by Russian President Vladimir…"
+        ],
+        "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2026-12-31 16:06 IST. Two key elements form the core view of the leadership of the ‘Five Eyes’ security collective (U.S., Great Britain, Canada, Australia and New Zealand) and the European Union (EU) of 27 member states regarding Russia. First, that the weak collective security response to Russia’s invasion of the independent European sovereign country Georgia in 2008 and to its subsequent first invasion of the independent European sovereign country Ukraine (and forced annexation of Crimea) in 2014 was effectively interpreted by Russian President Vladimir…",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "7ed4e32b7f548ca0498d",
+        "title": "Turkey expects U.S. to start lifting sanctions, restrictions as Russian-made S-400s removed",
+        "url": "https://www.thehindu.com/news/international/turkey-expects-us-to-start-lifting-sanctions-restrictions-as-russian-made-s-400s-removed/article71878823.ece",
+        "source_id": "the_hindu_international",
+        "source_name": "The Hindu – International",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability_score": 5,
+        "published_at": "2027-01-01 05:44 IST",
+        "published_ts": 1798762484.0,
+        "raw_snippet": "Washington ⁠had said the Russian-made defence systems received by Ankara in 2019 ⁠posed a security risk to its F-35 jets and U.S. law still bars Turkey from rejoining Lockheed Martin’s joint jet programme or buying them as long as it possesses the system",
+        "default_category": "international_relations",
+        "category": "international_relations",
+        "is_regulatory_order": false,
+        "priority_score": 18.52,
+        "tags": [],
+        "summary_bullets": [
+          "Washington ⁠had said the Russian-made defence systems received by Ankara in 2019 ⁠posed a security risk to its F-35 jets and U.S. law still bars Turkey from rejoining Lockheed Martin’s joint jet programme or buying them as long as it possesses the system"
+        ],
+        "background_context": "Published by The Hindu – International (Tier 1 (National Daily, Free RSS)) on 2027-01-01 05:44 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "080f3e3d1071872f45c4",
+        "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
+        "url": "https://www.thehindu.com/news/international/russia-ukraine-trade-accusations-of-breaking-new-year-truce-as-700-pows-are-exchanged/article71878011.ece",
+        "source_id": "the_hindu_international",
+        "source_name": "The Hindu – International",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability_score": 5,
+        "published_at": "2027-01-01 05:07 IST",
+        "published_ts": 1798760228.0,
+        "raw_snippet": "With the second of three holiday ceasefires in effect and with ⁠the hours ticking down to the New Year, many Ukrainians were preparing to celebrate amid recurring power cuts linked to recent Russian attacks on infrastructure",
+        "default_category": "international_relations",
+        "category": "international_relations",
+        "is_regulatory_order": false,
+        "priority_score": 17.68,
+        "tags": [],
+        "summary_bullets": [
+          "With the second of three holiday ceasefires in effect and with ⁠the hours ticking down to the New Year, many Ukrainians were preparing to celebrate amid recurring power cuts linked to recent Russian attacks on infrastructure"
+        ],
+        "background_context": "Published by The Hindu – International (Tier 1 (National Daily, Free RSS)) on 2027-01-01 05:07 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "183c960fa1268d417844",
+        "title": "USTR Greer lists trade deal with India among concrete wins in 2026",
+        "url": "https://www.thehindu.com/news/national/ustr-greer-lists-trade-deal-with-india-among-concrete-wins-in-2026/article71878862.ece",
+        "source_id": "the_hindu_international",
+        "source_name": "The Hindu – International",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability_score": 5,
+        "published_at": "2027-01-01 08:04 IST",
+        "published_ts": 1798770867.0,
+        "raw_snippet": "Prime Minister Narendra Modi and Mr. Trump announced the substantial conclusion of the interim bilateral trade agreement negotiations on the sidelines of the G20 summit in Miami on December 14",
+        "default_category": "international_relations",
+        "category": "international_relations",
+        "is_regulatory_order": false,
+        "priority_score": 17.53,
+        "tags": [],
+        "summary_bullets": [
+          "Prime Minister Narendra Modi and Mr.",
+          "Trump announced the substantial conclusion of the interim bilateral trade agreement negotiations on the sidelines of the G20 summit in Miami on December 14"
+        ],
+        "background_context": "Published by The Hindu – International (Tier 1 (National Daily, Free RSS)) on 2027-01-01 08:04 IST. Prime Minister Narendra Modi and Mr. Trump announced the substantial conclusion of the interim bilateral trade agreement negotiations on the sidelines of the G20 summit in Miami on December 14",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "70cd18eaec806406ac18",
+        "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
+        "source_id": "aljazeera_english",
+        "source_name": "Al Jazeera English",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (International, No Paywall)",
+        "reliability_score": 4,
+        "published_at": "2027-01-01 11:24 IST",
+        "published_ts": 1798782882.0,
+        "raw_snippet": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion.",
+        "default_category": "international_relations",
+        "category": "international_relations",
+        "is_regulatory_order": false,
+        "priority_score": 14.48,
+        "tags": [],
+        "summary_bullets": [
+          "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion."
+        ],
+        "background_context": "Published by Al Jazeera English (Tier 2 (International, No Paywall)) on 2027-01-01 11:24 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      }
+    ]
+  },
+  "what_to_watch": [
+    {
+      "title": "CERC Allows Compensation for GST Impact on Solar Projects’ O&M Costs",
+      "source": "Mercom India",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://www.mercomindia.com/cerc-allows-compensation-for-gst-impact-on-solar-projects-om-costs"
+    },
+    {
+      "title": "NTPC Green Energy Invites Bids for Battery Storage Projects",
+      "source": "Mercom India",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://www.mercomindia.com/ntpc-green-energy-invites-bids-for-battery-storage-projects"
+    },
+    {
+      "title": "Bajel Projects wins transmission line project worth over ₹350 crore from POWERGRID",
+      "source": "ET Energyworld – Power",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://energy.economictimes.indiatimes.com/news/power/bajel-projects-wins-transmission-line-project-worth-over-350-crore-from-powergrid/137216509"
+    },
+    {
+      "title": "NVVN Invites Bids to Procure Peak Power from Energy Storage Projects",
+      "source": "Mercom India",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://www.mercomindia.com/nvvn-invites-bids-to-procure-peak-power-from-energy-storage-projects"
+    },
+    {
+      "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+      "source": "The Guardian – Business",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+    },
+    {
+      "title": "Transrail Lighting secures ₹674 crore orders across T&D, solar and railways",
+      "source": "ET Energyworld – Power",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://energy.economictimes.indiatimes.com/news/power/transrail-lighting-secures-674-crore-orders-across-td-solar-and-railways/137197090"
+    }
+  ],
+  "source_statuses": [
+    {
+      "source_id": "gdelt_india_power_energy",
+      "source_name": "GDELT Open News API – India Power & Energy",
+      "reliability": "Tier 2 (Open-Source Global Index)",
+      "status": "failed",
+      "fetched_entries": 0,
+      "kept_entries": 0,
+      "dropped_old": 0,
+      "error": "HTTP 429"
+    },
+    {
+      "source_id": "et_energyworld_power",
+      "source_name": "ET Energyworld – Power",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 11,
+      "dropped_old": 9,
+      "error": null
+    },
+    {
+      "source_id": "et_energyworld_renewable",
+      "source_name": "ET Energyworld – Renewable",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 3,
+      "dropped_old": 17,
+      "error": null
+    },
+    {
+      "source_id": "et_energyworld_oil_gas",
+      "source_name": "ET Energyworld – Oil & Gas",
+      "reliability": "Tier 2 (Indian Specialist, Free)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 8,
+      "dropped_old": 12,
+      "error": null
+    },
+    {
+      "source_id": "et_energyworld_coal",
+      "source_name": "ET Energyworld – Coal",
+      "reliability": "Tier 2 (Indian Specialist, Free)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 5,
+      "dropped_old": 15,
+      "error": null
+    },
+    {
+      "source_id": "mercom_india",
+      "source_name": "Mercom India",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "status": "ok",
+      "fetched_entries": 10,
+      "kept_entries": 10,
+      "dropped_old": 0,
+      "error": null
+    },
+    {
+      "source_id": "pv_magazine_india",
+      "source_name": "PV Magazine India",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "status": "ok",
+      "fetched_entries": 10,
+      "kept_entries": 2,
+      "dropped_old": 8,
+      "error": null
+    },
+    {
+      "source_id": "guardian_energy",
+      "source_name": "The Guardian – Energy",
+      "reliability": "Tier 1 (International, No Paywall)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 3,
+      "dropped_old": 17,
+      "error": null
+    },
+    {
+      "source_id": "oilprice_main",
+      "source_name": "OilPrice.com – Global Energy Markets",
+      "reliability": "Tier 2 (International Specialist, Free)",
+      "status": "ok",
+      "fetched_entries": 15,
+      "kept_entries": 9,
+      "dropped_old": 6,
+      "error": null
+    },
+    {
+      "source_id": "cnbc_energy",
+      "source_name": "CNBC – Energy",
+      "reliability": "Tier 2 (International, Free)",
+      "status": "ok",
+      "fetched_entries": 30,
+      "kept_entries": 7,
+      "dropped_old": 23,
+      "error": null
+    },
+    {
+      "source_id": "gnews_india_power_d1",
+      "source_name": "India Power & Energy Headlines (Open Index, D/D-1)",
+      "reliability": "Tier 2 (Aggregated Headlines, Free)",
+      "status": "ok",
+      "fetched_entries": 100,
+      "kept_entries": 25,
+      "dropped_old": 0,
+      "error": null
+    },
+    {
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu – National",
+      "reliability": "Tier 1 (National Daily, Free RSS)",
+      "status": "ok",
+      "fetched_entries": 60,
+      "kept_entries": 35,
+      "dropped_old": 0,
+      "error": null
+    },
+    {
+      "source_id": "the_hindu_business",
+      "source_name": "The Hindu – Business",
+      "reliability": "Tier 1 (National Daily, Free RSS)",
+      "status": "ok",
+      "fetched_entries": 60,
+      "kept_entries": 31,
+      "dropped_old": 29,
+      "error": null
+    },
+    {
+      "source_id": "livemint_economy",
+      "source_name": "Mint – Economy",
+      "reliability": "Tier 2 (Financial Daily, Free RSS)",
+      "status": "ok",
+      "fetched_entries": 35,
+      "kept_entries": 11,
+      "dropped_old": 24,
+      "error": null
+    },
+    {
+      "source_id": "ndtv_top_stories",
+      "source_name": "NDTV – Top Stories",
+      "reliability": "Tier 2 (Indian Media, Free)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 20,
+      "dropped_old": 0,
+      "error": null
+    },
+    {
+      "source_id": "guardian_business",
+      "source_name": "The Guardian – Business",
+      "reliability": "Tier 1 (International, No Paywall)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 8,
+      "dropped_old": 12,
+      "error": null
+    },
+    {
+      "source_id": "the_hindu_international",
+      "source_name": "The Hindu – International",
+      "reliability": "Tier 1 (National Daily, Free RSS)",
+      "status": "ok",
+      "fetched_entries": 60,
+      "kept_entries": 35,
+      "dropped_old": 0,
+      "error": null
+    },
+    {
+      "source_id": "guardian_world",
+      "source_name": "The Guardian – World",
+      "reliability": "Tier 1 (International, No Paywall)",
+      "status": "ok",
+      "fetched_entries": 45,
+      "kept_entries": 35,
+      "dropped_old": 7,
+      "error": null
+    },
+    {
+      "source_id": "bbc_world",
+      "source_name": "BBC News – World",
+      "reliability": "Tier 1 (Public Broadcaster, Free)",
+      "status": "ok",
+      "fetched_entries": 37,
+      "kept_entries": 27,
+      "dropped_old": 10,
+      "error": null
+    },
+    {
+      "source_id": "aljazeera_english",
+      "source_name": "Al Jazeera English",
+      "reliability": "Tier 2 (International, No Paywall)",
+      "status": "ok",
+      "fetched_entries": 25,
+      "kept_entries": 25,
+      "dropped_old": 0,
+      "error": null
+    },
+    {
+      "source_id": "dw_world",
+      "source_name": "Deutsche Welle (DW) – World",
+      "reliability": "Tier 1 (Public Broadcaster, Free)",
+      "status": "ok",
+      "fetched_entries": 12,
+      "kept_entries": 5,
+      "dropped_old": 7,
+      "error": null
+    },
+    {
+      "source_id": "npr_world",
+      "source_name": "NPR News",
+      "reliability": "Tier 1 (Public Broadcaster, Free)",
+      "status": "ok",
+      "fetched_entries": 10,
+      "kept_entries": 10,
+      "dropped_old": 0,
+      "error": null
+    }
+  ]
+}
