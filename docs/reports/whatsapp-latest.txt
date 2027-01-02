@@ -1,23 +1,18 @@
-*Daily Power & Energy Briefing — 2027-01-01*
-D / D-1 Only | 35 stories (~9/12 pages)
+*Daily Power & Energy Briefing — 2027-01-02*
+D / D-1 Only | 35 stories (~10/12 pages)
 Mix: Power & Energy 24 | Business 6 | IR 5
 
 *Top Headlines:*
-1. CERC Allows Compensation for GST Impact on Solar Projects’ O&M Costs
-   https://www.mercomindia.com/cerc-allows-compensation-for-gst-impact-on-solar-projects-om-costs
-2. KPI Green Energy shares jump nearly 5% on 525 MW solar orders from NTPC, Coal India arm [525 MW]
-   https://news.google.com/rss/articles/CBMi4gFBVV95cUxObml4cXU3RUExUUdScmhBTXUtMXl3eG82dWtRR1dIUmpvbm5nZkl3T2JSRG91MEotSHQwakZyMDYwS01FRFJIMm5EeFI5bW1Sa1JNY19UTVdDUmdKZnhMRVZzTWhKX0NsT0VSN01YVkg3WFBTVy1ucjlSbENEZmcyYXZoazF2YkREdWRJLWZNMmhPX0ZWWF9iUnlHeXFwbUVjN0VHM1hUQkhkT2ZzSUFUTVp3QWdWN2RtSWk2eGxjcUNlRTFlVmZTYWR3OWJnNURJWnA3dl83Q3ZWdHpod0F6Nkp3?oc=5
-3. NTPC Green Energy Invites Bids for Battery Storage Projects
-   https://www.mercomindia.com/ntpc-green-energy-invites-bids-for-battery-storage-projects
-4. MNRE Launches Portal to Facilitate Domestic Solar Cell Procurement
-   https://www.mercomindia.com/mnre-launches-portal-to-facilitate-domestic-solar-cell-procurement
-5. MNRE Launches ₹12 Billion Green Hydrogen Production Incentive Program [₹12 Billion, ₹12.06 billion]
-   https://www.mercomindia.com/mnre-launches-₹12-billion-green-hydrogen-production-incentive-program
-6. Bajel Projects wins transmission line project worth over ₹350 crore from POWERGRID [₹350 crore, 400 kV]
-   https://energy.economictimes.indiatimes.com/news/power/bajel-projects-wins-transmission-line-project-worth-over-350-crore-from-powergrid/137216509
-7. Steady growth or rough landing? What City and Wall Street analysts are predicting for 2027
-   https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy
-8. Europe’s New Russia Sanctions Reveal a Deeper Security Fear
-   https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html
-
-*Full Printable Report:* https://samimj9735262678-droid.github.io/daily-power-briefing/reports/2027-01-01.html
+1. Karan Vasudev Katariya of IIT Kharagpur develops tool to detect electricity grid problems in real time, receives GRID-INDIA Power System Award 2026
+   https://news.google.com/rss/articles/CBMitwJBVV95cUxQaWVpckVncFBaazJiNXlxMHdVVDNrS0ZJbzRCN1p6UVh5WjBGQV82T0d5SjFUeS1qS3o4NExXZTdrNl8zUnRrQ1B4WDdjQmdmcDFydGpIZG9iX2s5YVdMN0IxUENMNEVJdXd5R3JSN2EyTElCaktRUlRaajhsUnZLNG8ycTMyYURScGJ3RXA2YktLY010YjZJTE1PRDB4Y1R1c2FMRHNQbHV0Rms4WTZZa0hYQ05JaE43TDRRLXNmc1QxeWtrY0dzYVVZV05VbzRialltc25CQ3NfMUtkWTdaSV9pbk5hVVhpWHdGZmp2MjUweUJpT1E1RUQ4bTI0Y3F3ZTlFenM2RTJqUFVjZE1ZQjhvbks1a0ZqZFBUWWwxc1BvWXBpOUcxYlZURHhpV3FZVTdBc2dtVdIBvAJBVV95cUxNZ2RhbE05R242UTZ2REFRNW00V0Y2Vm42QUFKS2dZTG9Nc0h1ZTNqSzQ0ckZhemxrNU9GU1Z1d2xLalhFdHUxMlpDbkdQRnB6eDZmN3dCZlVEV3pySm5KRVd1eDBic0xBdkZ2d0ZnS1ZTNTcyLVZtYzVfd0o1Rzl2aU9EOVRVbXdrbmM3X0pVTGdiWUY4a2dFV2pxaXpEWlVmSTc2ZkZJU1V3WkxYMEY3czJLRzFzQWVaRnBQYVRfU1hQSmVmS1NFVkRrRjE1dmtBdjdTU1JNaHNndjFSOVpzZmtoNm54Q19TbDBDU1F5Mi1Zd1hSbnh4OHNDR1FMc2FFX203VFRUQXlGOHFFRzZlWm5CbHJjckZQRlJoSnVpc2dMazJuQUxoYXpYQzdWS1loWTNLNmdQRGVFMzRz?oc=5
+2. NTPC Green Energy Invites Bids For 6,310 MW Battery Energy Storage Project Across Five Blocks [6,310 MW]
+   https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRkdTeEtBM2JEcS0xazBxNG5TWkhJcUs1ejRMaWtnUXJ5T2RnSVdRVUxCeWk3b1pBYzh3c3loN2x3a09MYVFNZ0pFTjBzTXhmc0ZpNC0wZ0ppOHVuYm5FOWV1eVBXNDhEV2hwLXZ6NmcwVmctUHcwMUR3alBMRUozSVRWZzA4T1U1MnRZS0FSakIwQndmZFd3cTd5S2otaHdhOEpqNWJLVTlCcGY4ZDZXRjl1Snl5N09LVE9iS29vTjJidDlNMTExNg?oc=5
+3. Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance
+   https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html
+4. Petronet LNG extends force majeure notices to GAIL, IOCL and BPCL amid Qatar supply disruptions
+   https://energy.economictimes.indiatimes.com/news/oil-and-gas/petronet-lng-extends-force-majeure-notices-to-gail-iocl-and-bpcl-amid-qatar-supply-disruptions/137216622
+5. Vibrant Gujarat 2027: Nuclear Energy to Green Hydrogen, 6 Major Investment Opportunities in Focus
+   https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVVVkZnRmWVhEQWpIaEI1U2ZocTJabGdFV3JqeFo2LTRMV3RyU0hKNk40VUJRTWI3SDNVNkEtWW5wTUhTUVBsZGNkdGN0aFJmMEVfSU11YjRaS1Jwb0g1bDlqSkJNbzBjeXl0a213bVNoZlFJNlZDRjRrX1JDNTJjNFNzaGhqYV95ZzRVQVg1NFQxc0k0LWVPb2RZTVJKaTBTVGFMRUZmMHhxZlhFVV9DY2EwOU9yaUIyUU82ZU93ZmItQnM2b0NJUGVmc3VCa2FJLWMtb3BIdldzRWdGeGlDMWVOSVBjZ3BrR1HSAe8BQVVfeXFMTl9GR29reHd2M1N2R3Q3S0xndlVYMmgwS05nMkU0cGRuU3Y0LUxHRXcyYUViLVRaaHpqLTczVUMzaEl5MW9OR3RKZ3BNZHMtYlJTM3UtSFMwck1QZG9idDNpQ1dReEJKNk8yTDBpWDd3N18xNEtmSEFtNHppRVBGN2R4SWVzc0s0V1Z4TmtCQkc3dk9MU1VfdlVQRThBemNKV2d5a1lZWW10LW43dzJDNGJxOEZrUGZjcDUybjRJQWhQS0RaTzBwdU1oa1U2N2dzQXFiNy1QY0hCZjNRek1CT2dDeGk5YURyV2RNbjBIR2s?oc=5
+6. Nuclear plant could be built in south Wales without UK government signoff
+   https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff
+7. Democrats Prepare to Challenge Trump’s Grip on US Foreign Policy...

@@ -1,0 +1,1537 @@
+{
+  "date": "2027-01-02",
+  "generated_at_ist": "2027-01-02 15:09 IST",
+  "window_policy": "D / D-1 only (IST)",
+  "total_words": 3616,
+  "reading_time_minutes": 20,
+  "estimated_pages": 10,
+  "target_pages": 10,
+  "max_printable_pages": 12,
+  "counts": {
+    "total_curated": 35,
+    "power_energy": 24,
+    "regulatory_orders": 0,
+    "business_economy": 6,
+    "international_relations": 5,
+    "total_fetched": 280,
+    "duplicates_removed": 64,
+    "sources_ok": 21,
+    "sources_total": 22
+  },
+  "ai_meta": {
+    "mode": "extractive_fallback",
+    "model": null,
+    "requests_made_this_run": 0,
+    "daily_requests_total": 0,
+    "daily_requests_limit": 20,
+    "articles_ai_summarized": 0,
+    "articles_cached": 0,
+    "articles_extractive": 35,
+    "circuit_breaker_triggered": false,
+    "notice": "No GEMINI_API_KEY configured; used zero-cost extractive summaries."
+  },
+  "executive_brief": [
+    {
+      "article_id": "8d4b34af35b97e9d9525",
+      "title": "Karan Vasudev Katariya of IIT Kharagpur develops tool to detect electricity grid problems in real time, receives GRID-INDIA Power System Award 2026",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQaWVpckVncFBaazJiNXlxMHdVVDNrS0ZJbzRCN1p6UVh5WjBGQV82T0d5SjFUeS1qS3o4NExXZTdrNl8zUnRrQ1B4WDdjQmdmcDFydGpIZG9iX2s5YVdMN0IxUENMNEVJdXd5R3JSN2EyTElCaktRUlRaajhsUnZLNG8ycTMyYURScGJ3RXA2YktLY010YjZJTE1PRDB4Y1R1c2FMRHNQbHV0Rms4WTZZa0hYQ05JaE43TDRRLXNmc1QxeWtrY0dzYVVZV05VbzRialltc25CQ3NfMUtkWTdaSV9pbk5hVVhpWHdGZmp2MjUweUJpT1E1RUQ4bTI0Y3F3ZTlFenM2RTJqUFVjZE1ZQjhvbks1a0ZqZFBUWWwxc1BvWXBpOUcxYlZURHhpV3FZVTdBc2dtVdIBvAJBVV95cUxNZ2RhbE05R242UTZ2REFRNW00V0Y2Vm42QUFKS2dZTG9Nc0h1ZTNqSzQ0ckZhemxrNU9GU1Z1d2xLalhFdHUxMlpDbkdQRnB6eDZmN3dCZlVEV3pySm5KRVd1eDBic0xBdkZ2d0ZnS1ZTNTcyLVZtYzVfd0o1Rzl2aU9EOVRVbXdrbmM3X0pVTGdiWUY4a2dFV2pxaXpEWlVmSTc2ZkZJU1V3WkxYMEY3czJLRzFzQWVaRnBQYVRfU1hQSmVmS1NFVkRrRjE1dmtBdjdTU1JNaHNndjFSOVpzZmtoNm54Q19TbDBDU1F5Mi1Zd1hSbnh4OHNDR1FMc2FFX203VFRUQXlGOHFFRzZlWm5CbHJjckZQRlJoSnVpc2dMazJuQUxoYXpYQzdWS1loWTNLNmdQRGVFMzRz?oc=5",
+      "source_id": "gnews_india_power_d1",
+      "source_name": "Education Times (via India Power & Energy Headlines)",
+      "source_type": "open_aggregator",
+      "reliability": "Tier 2 (Aggregated Headlines, Free)",
+      "reliability_score": 4,
+      "published_at": "2027-01-02 13:41 IST",
+      "published_ts": 1798877460.0,
+      "raw_snippet": "",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 37.18,
+      "tags": [
+        "GRID-INDIA"
+      ],
+      "summary_bullets": [
+        "Reported by Education Times (via India Power & Energy Headlines) on 2027-01-02 13:41 IST: Karan Vasudev Katariya of IIT Kharagpur develops tool to detect electricity grid problems in real time, receives GRID-INDIA Power System Award 2026.",
+        "This feed provides headline metadata only; open the original source link for complete figures and statements."
+      ],
+      "background_context": "Indexed from Education Times (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2027-01-02 13:41 IST.",
+      "key_figures": [],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "GRID-INDIA"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "e24372585b66910a0d35",
+      "title": "NTPC Green Energy Invites Bids For 6,310 MW Battery Energy Storage Project Across Five Blocks",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRkdTeEtBM2JEcS0xazBxNG5TWkhJcUs1ejRMaWtnUXJ5T2RnSVdRVUxCeWk3b1pBYzh3c3loN2x3a09MYVFNZ0pFTjBzTXhmc0ZpNC0wZ0ppOHVuYm5FOWV1eVBXNDhEV2hwLXZ6NmcwVmctUHcwMUR3alBMRUozSVRWZzA4T1U1MnRZS0FSakIwQndmZFd3cTd5S2otaHdhOEpqNWJLVTlCcGY4ZDZXRjl1Snl5N09LVE9iS29vTjJidDlNMTExNg?oc=5",
+      "source_id": "gnews_india_power_d1",
+      "source_name": "SolarQuarter (via India Power & Energy Headlines)",
+      "source_type": "open_aggregator",
+      "reliability": "Tier 2 (Aggregated Headlines, Free)",
+      "reliability_score": 4,
+      "published_at": "2027-01-02 10:17 IST",
+      "published_ts": 1798865266.0,
+      "raw_snippet": "",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 33.82,
+      "tags": [
+        "Energy Storage"
+      ],
+      "summary_bullets": [
+        "Reported by SolarQuarter (via India Power & Energy Headlines) on 2027-01-02 10:17 IST: NTPC Green Energy Invites Bids For 6,310 MW Battery Energy Storage Project Across Five Blocks.",
+        "This feed provides headline metadata only; open the original source link for complete figures and statements."
+      ],
+      "background_context": "Indexed from SolarQuarter (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2027-01-02 10:17 IST.",
+      "key_figures": [
+        "6,310 MW"
+      ],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "Energy Storage"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "9c2d0a0128cd574e187e",
+      "title": "Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance",
+      "url": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html",
+      "source_id": "oilprice_main",
+      "source_name": "OilPrice.com – Global Energy Markets",
+      "source_type": "open_rss",
+      "reliability": "Tier 2 (International Specialist, Free)",
+      "reliability_score": 4,
+      "published_at": "2027-01-01 23:30 IST",
+      "published_ts": 1798826400.0,
+      "raw_snippet": "Mexico is getting on track to expand its renewable energy capacity, but after spending the last few years focusing mainly on oil and gas development, the Latin American country is now playing catch-up with several other states in clean energy. However, recent policy changes and renewed investment could help accelerate the transition, provided that grid infrastructure and regulatory certainty keep pace with growing generation capacity. Mexico has significant potential to develop its renewable energy sector, thanks to its high solar radiation, wind…",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 31.7,
+      "tags": [],
+      "summary_bullets": [
+        "Mexico is getting on track to expand its renewable energy capacity, but after spending the last few years focusing mainly on oil and gas development, the Latin American country is now playing catch-up with several other states in clean energy.",
+        "However, recent policy changes and renewed investment could help accelerate the transition, provided that grid infrastructure and regulatory certainty keep pace with growing generation capacity.",
+        "Mexico has significant potential to develop its renewable energy sector, thanks to its high solar radiation, wind…"
+      ],
+      "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2027-01-01 23:30 IST. Mexico is getting on track to expand its renewable energy capacity, but after spending the last few years focusing mainly on oil and gas development, the Latin American country is now playing catch-up with several other states in clean energy. However, recent policy changes and renewed investment could help accelerate the transition, provided that grid infrastructure and regulatory certainty keep pace with growing generation capacity. Mexico has significant potential to develop its renewable energy sector, thanks to its high solar radiation, wind…",
+      "key_figures": [],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "c602d87a238a726f2304",
+      "title": "Petronet LNG extends force majeure notices to GAIL, IOCL and BPCL amid Qatar supply disruptions",
+      "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/petronet-lng-extends-force-majeure-notices-to-gail-iocl-and-bpcl-amid-qatar-supply-disruptions/137216622",
+      "source_id": "et_energyworld_oil_gas",
+      "source_name": "ET Energyworld – Oil & Gas",
+      "source_type": "open_rss",
+      "reliability": "Tier 2 (Indian Specialist, Free)",
+      "reliability_score": 4,
+      "published_at": "2027-01-01 11:07 IST",
+      "published_ts": 1798781867.0,
+      "raw_snippet": "Petronet also issued another force majeure notice to QatarEnergy concerning its LNG tankers, citing continuing hostilities in the region and the blockage of the Strait of Hormuz.",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 29.94,
+      "tags": [
+        "LNG"
+      ],
+      "summary_bullets": [
+        "Petronet also issued another force majeure notice to QatarEnergy concerning its LNG tankers, citing continuing hostilities in the region and the blockage of the Strait of Hormuz."
+      ],
+      "background_context": "Published by ET Energyworld – Oil & Gas (Tier 2 (Indian Specialist, Free)) on 2027-01-01 11:07 IST. Full details are available in the linked original report.",
+      "key_figures": [],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "LNG"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "c2a13de16ff19ae7b5d5",
+      "title": "Vibrant Gujarat 2027: Nuclear Energy to Green Hydrogen, 6 Major Investment Opportunities in Focus",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVVVkZnRmWVhEQWpIaEI1U2ZocTJabGdFV3JqeFo2LTRMV3RyU0hKNk40VUJRTWI3SDNVNkEtWW5wTUhTUVBsZGNkdGN0aFJmMEVfSU11YjRaS1Jwb0g1bDlqSkJNbzBjeXl0a213bVNoZlFJNlZDRjRrX1JDNTJjNFNzaGhqYV95ZzRVQVg1NFQxc0k0LWVPb2RZTVJKaTBTVGFMRUZmMHhxZlhFVV9DY2EwOU9yaUIyUU82ZU93ZmItQnM2b0NJUGVmc3VCa2FJLWMtb3BIdldzRWdGeGlDMWVOSVBjZ3BrR1HSAe8BQVVfeXFMTl9GR29reHd2M1N2R3Q3S0xndlVYMmgwS05nMkU0cGRuU3Y0LUxHRXcyYUViLVRaaHpqLTczVUMzaEl5MW9OR3RKZ3BNZHMtYlJTM3UtSFMwck1QZG9idDNpQ1dReEJKNk8yTDBpWDd3N18xNEtmSEFtNHppRVBGN2R4SWVzc0s0V1Z4TmtCQkc3dk9MU1VfdlVQRThBemNKV2d5a1lZWW10LW43dzJDNGJxOEZrUGZjcDUybjRJQWhQS0RaTzBwdU1oa1U2N2dzQXFiNy1QY0hCZjNRek1CT2dDeGk5YURyV2RNbjBIR2s?oc=5",
+      "source_id": "gnews_india_power_d1",
+      "source_name": "Asianet Newsable (via India Power & Energy Headlines)",
+      "source_type": "open_aggregator",
+      "reliability": "Tier 2 (Aggregated Headlines, Free)",
+      "reliability_score": 4,
+      "published_at": "2027-01-02 10:56 IST",
+      "published_ts": 1798867564.0,
+      "raw_snippet": "",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 27.72,
+      "tags": [
+        "Green Hydrogen"
+      ],
+      "summary_bullets": [
+        "Reported by Asianet Newsable (via India Power & Energy Headlines) on 2027-01-02 10:56 IST: Vibrant Gujarat 2027: Nuclear Energy to Green Hydrogen, 6 Major Investment Opportunities in Focus.",
+        "This feed provides headline metadata only; open the original source link for complete figures and statements."
+      ],
+      "background_context": "Indexed from Asianet Newsable (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2027-01-02 10:56 IST.",
+      "key_figures": [],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [
+        "Green Hydrogen"
+      ],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "3e80f87a3610a7798402",
+      "title": "Nuclear plant could be built in south Wales without UK government signoff",
+      "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+      "source_id": "guardian_energy",
+      "source_name": "The Guardian – Energy",
+      "source_type": "open_rss",
+      "reliability": "Tier 1 (International, No Paywall)",
+      "reliability_score": 5,
+      "published_at": "2027-01-01 18:30 IST",
+      "published_ts": 1798808420.0,
+      "raw_snippet": "Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concerns A “micro” nuclear energy plant could be built in south Wales without UK government permission under an untested area of devolution law, raising concerns about national oversight. Plans for the privately funded plant at Llynfi, a former coal-fired power station between Bridgend and Maesteg, were announced in October 2024 by the US company Last Energy. Last year it began the first new UK licence process for nuclear energy production on a new site, rather than an existing site such as Sizewell C or Hinkley Point, in nearly 50 years. Continue reading...",
+      "default_category": "power_energy",
+      "category": "power_energy",
+      "is_regulatory_order": false,
+      "priority_score": 27.66,
+      "tags": [],
+      "summary_bullets": [
+        "Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concerns A “micro” nuclear energy plant could be built in south Wales without UK government permission under an untested area of devolution law, raising concerns about national oversight.",
+        "Plans for the privately funded plant at Llynfi, a former coal-fired power station between Bridgend and Maesteg, were announced in October 2024 by the US company Last Energy.",
+        "Last year it began the first new UK licence process for nuclear energy production on a new site, rather than an existing site such as Sizewell C or Hinkley Point, in nearly 50 years."
+      ],
+      "background_context": "Published by The Guardian – Energy (Tier 1 (International, No Paywall)) on 2027-01-01 18:30 IST. Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concerns A “micro” nuclear energy plant could be built in south Wales without UK government permission under an untested area of devolution law, raising concerns about national oversight. Plans for the privately funded plant at Llynfi, a former coal-fired power station between Bridgend and Maesteg, were announced in October 2024 by the US company Last Energy. Last year it began the first new UK licence process for nuclear energy production on a new site, rather than an existing site...",
+      "key_figures": [],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "5a58ec80df25e35f9b53",
+      "title": "Democrats Prepare to Challenge Trump’s Grip on US Foreign Policy",
+      "url": "https://oilprice.com/Energy/Energy-General/Democrats-Prepare-to-Challenge-Trumps-Grip-on-US-Foreign-Policy.html",
+      "source_id": "oilprice_main",
+      "source_name": "OilPrice.com – Global Energy Markets",
+      "source_type": "open_rss",
+      "reliability": "Tier 2 (International Specialist, Free)",
+      "reliability_score": 4,
+      "published_at": "2027-01-02 03:30 IST",
+      "published_ts": 1798840800.0,
+      "raw_snippet": "When the 120th US Congress is sworn in on January 3, Democrats will take control of both chambers with their largest House majority in decades and their largest Senate majority since 2009, opening a new front in Washington's increasingly contentious debate over President Donald Trump's foreign and defense policies. After spending much of the past two years with limited influence under a Republican-controlled Congress, Democrats are preparing to use their newfound power to scrutinize the administration's decisions on Ukraine, Russia, Iran, China,…",
+      "default_category": "power_energy",
+      "category": "international_relations",
+      "is_regulatory_order": false,
+      "priority_score": 20.9,
+      "tags": [],
+      "summary_bullets": [
+        "When the 120th US Congress is sworn in on January 3, Democrats will take control of both chambers with their largest House majority in decades and their largest Senate majority since 2009, opening a new front in Washington's increasingly contentious debate over President Donald Trump's foreign and defense policies.",
+        "After spending much of the past two years with limited influence under a Republican-controlled Congress, Democrats are preparing to use their newfound power to scrutinize the administration's decisions on Ukraine, Russia, Iran, China,…"
+      ],
+      "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2027-01-02 03:30 IST. When the 120th US Congress is sworn in on January 3, Democrats will take control of both chambers with their largest House majority in decades and their largest Senate majority since 2009, opening a new front in Washington's increasingly contentious debate over President Donald Trump's foreign and defense policies. After spending much of the past two years with limited influence under a Republican-controlled Congress, Democrats are preparing to use their newfound power to scrutinize the administration's decisions on Ukraine, Russia, Iran, China,…",
+      "key_figures": [],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [],
+      "summarized_by": "extractive"
+    },
+    {
+      "article_id": "0c311361252d8ec14b82",
+      "title": "Union Budget 2027-28: Higher tax deductions, more jobs and affordable healthcare — what are the key expectations?",
+      "url": "https://www.livemint.com/economy/union-budget-2027-28-higher-tax-deductions-more-jobs-and-affordable-healthcare-what-are-the-key-expectations-11798808247494.html",
+      "source_id": "livemint_economy",
+      "source_name": "Mint – Economy",
+      "source_type": "open_rss",
+      "reliability": "Tier 2 (Financial Daily, Free RSS)",
+      "reliability_score": 4,
+      "published_at": "2027-01-01 19:10 IST",
+      "published_ts": 1798810848.0,
+      "raw_snippet": "Union Budget 2027-28: Taxpayers seek higher deductions and tax relief, businesses want hiring and manufacturing incentives, while healthcare leaders push for more infrastructure spending, wider insurance coverage and a ₹5,000 crore MedTech R&D boost.",
+      "default_category": "business_economy",
+      "category": "business_economy",
+      "is_regulatory_order": false,
+      "priority_score": 17.76,
+      "tags": [],
+      "summary_bullets": [
+        "Union Budget 2027-28: Taxpayers seek higher deductions and tax relief, businesses want hiring and manufacturing incentives, while healthcare leaders push for more infrastructure spending, wider insurance coverage and a ₹5,000 crore MedTech R&D boost."
+      ],
+      "background_context": "Published by Mint – Economy (Tier 2 (Financial Daily, Free RSS)) on 2027-01-01 19:10 IST. Full details are available in the linked original report.",
+      "key_figures": [
+        "2027-28",
+        "₹5,000 crore"
+      ],
+      "fact_status": "Reported development",
+      "relevant_mechanisms": [],
+      "summarized_by": "extractive"
+    }
+  ],
+  "regulatory_orders": [],
+  "sections": {
+    "power_energy": [
+      {
+        "article_id": "8d4b34af35b97e9d9525",
+        "title": "Karan Vasudev Katariya of IIT Kharagpur develops tool to detect electricity grid problems in real time, receives GRID-INDIA Power System Award 2026",
+        "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQaWVpckVncFBaazJiNXlxMHdVVDNrS0ZJbzRCN1p6UVh5WjBGQV82T0d5SjFUeS1qS3o4NExXZTdrNl8zUnRrQ1B4WDdjQmdmcDFydGpIZG9iX2s5YVdMN0IxUENMNEVJdXd5R3JSN2EyTElCaktRUlRaajhsUnZLNG8ycTMyYURScGJ3RXA2YktLY010YjZJTE1PRDB4Y1R1c2FMRHNQbHV0Rms4WTZZa0hYQ05JaE43TDRRLXNmc1QxeWtrY0dzYVVZV05VbzRialltc25CQ3NfMUtkWTdaSV9pbk5hVVhpWHdGZmp2MjUweUJpT1E1RUQ4bTI0Y3F3ZTlFenM2RTJqUFVjZE1ZQjhvbks1a0ZqZFBUWWwxc1BvWXBpOUcxYlZURHhpV3FZVTdBc2dtVdIBvAJBVV95cUxNZ2RhbE05R242UTZ2REFRNW00V0Y2Vm42QUFKS2dZTG9Nc0h1ZTNqSzQ0ckZhemxrNU9GU1Z1d2xLalhFdHUxMlpDbkdQRnB6eDZmN3dCZlVEV3pySm5KRVd1eDBic0xBdkZ2d0ZnS1ZTNTcyLVZtYzVfd0o1Rzl2aU9EOVRVbXdrbmM3X0pVTGdiWUY4a2dFV2pxaXpEWlVmSTc2ZkZJU1V3WkxYMEY3czJLRzFzQWVaRnBQYVRfU1hQSmVmS1NFVkRrRjE1dmtBdjdTU1JNaHNndjFSOVpzZmtoNm54Q19TbDBDU1F5Mi1Zd1hSbnh4OHNDR1FMc2FFX203VFRUQXlGOHFFRzZlWm5CbHJjckZQRlJoSnVpc2dMazJuQUxoYXpYQzdWS1loWTNLNmdQRGVFMzRz?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "Education Times (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-02 13:41 IST",
+        "published_ts": 1798877460.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 37.18,
+        "tags": [
+          "GRID-INDIA"
+        ],
+        "summary_bullets": [
+          "Reported by Education Times (via India Power & Energy Headlines) on 2027-01-02 13:41 IST: Karan Vasudev Katariya of IIT Kharagpur develops tool to detect electricity grid problems in real time, receives GRID-INDIA Power System Award 2026.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from Education Times (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2027-01-02 13:41 IST.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "GRID-INDIA"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "e24372585b66910a0d35",
+        "title": "NTPC Green Energy Invites Bids For 6,310 MW Battery Energy Storage Project Across Five Blocks",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRkdTeEtBM2JEcS0xazBxNG5TWkhJcUs1ejRMaWtnUXJ5T2RnSVdRVUxCeWk3b1pBYzh3c3loN2x3a09MYVFNZ0pFTjBzTXhmc0ZpNC0wZ0ppOHVuYm5FOWV1eVBXNDhEV2hwLXZ6NmcwVmctUHcwMUR3alBMRUozSVRWZzA4T1U1MnRZS0FSakIwQndmZFd3cTd5S2otaHdhOEpqNWJLVTlCcGY4ZDZXRjl1Snl5N09LVE9iS29vTjJidDlNMTExNg?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "SolarQuarter (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-02 10:17 IST",
+        "published_ts": 1798865266.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 33.82,
+        "tags": [
+          "Energy Storage"
+        ],
+        "summary_bullets": [
+          "Reported by SolarQuarter (via India Power & Energy Headlines) on 2027-01-02 10:17 IST: NTPC Green Energy Invites Bids For 6,310 MW Battery Energy Storage Project Across Five Blocks.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from SolarQuarter (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2027-01-02 10:17 IST.",
+        "key_figures": [
+          "6,310 MW"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "Energy Storage"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "9c2d0a0128cd574e187e",
+        "title": "Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance",
+        "url": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html",
+        "source_id": "oilprice_main",
+        "source_name": "OilPrice.com – Global Energy Markets",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (International Specialist, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-01 23:30 IST",
+        "published_ts": 1798826400.0,
+        "raw_snippet": "Mexico is getting on track to expand its renewable energy capacity, but after spending the last few years focusing mainly on oil and gas development, the Latin American country is now playing catch-up with several other states in clean energy. However, recent policy changes and renewed investment could help accelerate the transition, provided that grid infrastructure and regulatory certainty keep pace with growing generation capacity. Mexico has significant potential to develop its renewable energy sector, thanks to its high solar radiation, wind…",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 31.7,
+        "tags": [],
+        "summary_bullets": [
+          "Mexico is getting on track to expand its renewable energy capacity, but after spending the last few years focusing mainly on oil and gas development, the Latin American country is now playing catch-up with several other states in clean energy.",
+          "However, recent policy changes and renewed investment could help accelerate the transition, provided that grid infrastructure and regulatory certainty keep pace with growing generation capacity.",
+          "Mexico has significant potential to develop its renewable energy sector, thanks to its high solar radiation, wind…"
+        ],
+        "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2027-01-01 23:30 IST. Mexico is getting on track to expand its renewable energy capacity, but after spending the last few years focusing mainly on oil and gas development, the Latin American country is now playing catch-up with several other states in clean energy. However, recent policy changes and renewed investment could help accelerate the transition, provided that grid infrastructure and regulatory certainty keep pace with growing generation capacity. Mexico has significant potential to develop its renewable energy sector, thanks to its high solar radiation, wind…",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "c602d87a238a726f2304",
+        "title": "Petronet LNG extends force majeure notices to GAIL, IOCL and BPCL amid Qatar supply disruptions",
+        "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/petronet-lng-extends-force-majeure-notices-to-gail-iocl-and-bpcl-amid-qatar-supply-disruptions/137216622",
+        "source_id": "et_energyworld_oil_gas",
+        "source_name": "ET Energyworld – Oil & Gas",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (Indian Specialist, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-01 11:07 IST",
+        "published_ts": 1798781867.0,
+        "raw_snippet": "Petronet also issued another force majeure notice to QatarEnergy concerning its LNG tankers, citing continuing hostilities in the region and the blockage of the Strait of Hormuz.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 29.94,
+        "tags": [
+          "LNG"
+        ],
+        "summary_bullets": [
+          "Petronet also issued another force majeure notice to QatarEnergy concerning its LNG tankers, citing continuing hostilities in the region and the blockage of the Strait of Hormuz."
+        ],
+        "background_context": "Published by ET Energyworld – Oil & Gas (Tier 2 (Indian Specialist, Free)) on 2027-01-01 11:07 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "LNG"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "c2a13de16ff19ae7b5d5",
+        "title": "Vibrant Gujarat 2027: Nuclear Energy to Green Hydrogen, 6 Major Investment Opportunities in Focus",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNVVVkZnRmWVhEQWpIaEI1U2ZocTJabGdFV3JqeFo2LTRMV3RyU0hKNk40VUJRTWI3SDNVNkEtWW5wTUhTUVBsZGNkdGN0aFJmMEVfSU11YjRaS1Jwb0g1bDlqSkJNbzBjeXl0a213bVNoZlFJNlZDRjRrX1JDNTJjNFNzaGhqYV95ZzRVQVg1NFQxc0k0LWVPb2RZTVJKaTBTVGFMRUZmMHhxZlhFVV9DY2EwOU9yaUIyUU82ZU93ZmItQnM2b0NJUGVmc3VCa2FJLWMtb3BIdldzRWdGeGlDMWVOSVBjZ3BrR1HSAe8BQVVfeXFMTl9GR29reHd2M1N2R3Q3S0xndlVYMmgwS05nMkU0cGRuU3Y0LUxHRXcyYUViLVRaaHpqLTczVUMzaEl5MW9OR3RKZ3BNZHMtYlJTM3UtSFMwck1QZG9idDNpQ1dReEJKNk8yTDBpWDd3N18xNEtmSEFtNHppRVBGN2R4SWVzc0s0V1Z4TmtCQkc3dk9MU1VfdlVQRThBemNKV2d5a1lZWW10LW43dzJDNGJxOEZrUGZjcDUybjRJQWhQS0RaTzBwdU1oa1U2N2dzQXFiNy1QY0hCZjNRek1CT2dDeGk5YURyV2RNbjBIR2s?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "Asianet Newsable (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-02 10:56 IST",
+        "published_ts": 1798867564.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 27.72,
+        "tags": [
+          "Green Hydrogen"
+        ],
+        "summary_bullets": [
+          "Reported by Asianet Newsable (via India Power & Energy Headlines) on 2027-01-02 10:56 IST: Vibrant Gujarat 2027: Nuclear Energy to Green Hydrogen, 6 Major Investment Opportunities in Focus.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from Asianet Newsable (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2027-01-02 10:56 IST.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "Green Hydrogen"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "3e80f87a3610a7798402",
+        "title": "Nuclear plant could be built in south Wales without UK government signoff",
+        "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+        "source_id": "guardian_energy",
+        "source_name": "The Guardian – Energy",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (International, No Paywall)",
+        "reliability_score": 5,
+        "published_at": "2027-01-01 18:30 IST",
+        "published_ts": 1798808420.0,
+        "raw_snippet": "Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concerns A “micro” nuclear energy plant could be built in south Wales without UK government permission under an untested area of devolution law, raising concerns about national oversight. Plans for the privately funded plant at Llynfi, a former coal-fired power station between Bridgend and Maesteg, were announced in October 2024 by the US company Last Energy. Last year it began the first new UK licence process for nuclear energy production on a new site, rather than an existing site such as Sizewell C or Hinkley Point, in nearly 50 years. Continue reading...",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 27.66,
+        "tags": [],
+        "summary_bullets": [
+          "Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concerns A “micro” nuclear energy plant could be built in south Wales without UK government permission under an untested area of devolution law, raising concerns about national oversight.",
+          "Plans for the privately funded plant at Llynfi, a former coal-fired power station between Bridgend and Maesteg, were announced in October 2024 by the US company Last Energy.",
+          "Last year it began the first new UK licence process for nuclear energy production on a new site, rather than an existing site such as Sizewell C or Hinkley Point, in nearly 50 years."
+        ],
+        "background_context": "Published by The Guardian – Energy (Tier 1 (International, No Paywall)) on 2027-01-01 18:30 IST. Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concerns A “micro” nuclear energy plant could be built in south Wales without UK government permission under an untested area of devolution law, raising concerns about national oversight. Plans for the privately funded plant at Llynfi, a former coal-fired power station between Bridgend and Maesteg, were announced in October 2024 by the US company Last Energy. Last year it began the first new UK licence process for nuclear energy production on a new site, rather than an existing site...",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "63d008f24ee74cbd6763",
+        "title": "SECI Invites Bids For 150 MW Solar Project With 300 MWh Battery Storage In Bihar",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY190eVhDRUpzbmg2Q3Ytc3JuVTF4QzhoVkgxREY4d2NTSUsxZjRmVEtQOEFSdEtuQk51UE9KTFVPLXVPc0NrUHVVQWZnaGR4VmN6bTRXLS1uUXkyVmt0Z1ZzZzlfaTA0OU5IRm5HeGgteWdhekVTZjduak1vR0xaaXZaeW1oMUluYUk1OEtJSmpWY3ZxaFo1XzRRckdDSlNFLTFJeGJhSER5VHdXZHNaN0pPcjRMR3Br?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "SolarQuarter (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-02 10:43 IST",
+        "published_ts": 1798866823.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 26.6,
+        "tags": [],
+        "summary_bullets": [
+          "Reported by SolarQuarter (via India Power & Energy Headlines) on 2027-01-02 10:43 IST: SECI Invites Bids For 150 MW Solar Project With 300 MWh Battery Storage In Bihar.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from SolarQuarter (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2027-01-02 10:43 IST.",
+        "key_figures": [
+          "150 MW",
+          "300 MWh"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "5fdd1340ba95b1448f8e",
+        "title": "Coal India incorporates subsidiary for renewable projects in Uttar Pradesh",
+        "url": "https://energy.economictimes.indiatimes.com/news/renewable/coal-india-incorporates-subsidiary-for-renewable-projects-in-uttar-pradesh/137222082",
+        "source_id": "et_energyworld_renewable",
+        "source_name": "ET Energyworld – Renewable",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2027-01-01 16:15 IST",
+        "published_ts": 1798800301.0,
+        "raw_snippet": "CIL holds 51 per cent of the company and Uttar Pradesh Rajya Vidyut Utpadan Nigam Ltd (UPRVUNL) holds the remaining 49 per cent.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 26.18,
+        "tags": [],
+        "summary_bullets": [
+          "CIL holds 51 per cent of the company and Uttar Pradesh Rajya Vidyut Utpadan Nigam Ltd (UPRVUNL) holds the remaining 49 per cent."
+        ],
+        "background_context": "Published by ET Energyworld – Renewable (Tier 1 (Indian Specialist, Free)) on 2027-01-01 16:15 IST. Full details are available in the linked original report.",
+        "key_figures": [
+          "51 per cent",
+          "49 per cent"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "fcdde94fc7b157714a67",
+        "title": "Sunsure Energy to supply 130 MW hybrid renewable power to SJVN",
+        "url": "https://energy.economictimes.indiatimes.com/news/renewable/sunsure-energy-to-supply-130-mw-hybrid-renewable-power-to-sjvn/137237314",
+        "source_id": "et_energyworld_renewable",
+        "source_name": "ET Energyworld – Renewable",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2027-01-02 07:37 IST",
+        "published_ts": 1798855625.0,
+        "raw_snippet": "It will supply solar energy from its 150 MW Bikaner facility in Rajasthan and 50 MW wind energy from its upcoming wind farm in Tumkur, Karnataka.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 25.14,
+        "tags": [],
+        "summary_bullets": [
+          "It will supply solar energy from its 150 MW Bikaner facility in Rajasthan and 50 MW wind energy from its upcoming wind farm in Tumkur, Karnataka."
+        ],
+        "background_context": "Published by ET Energyworld – Renewable (Tier 1 (Indian Specialist, Free)) on 2027-01-02 07:37 IST. Full details are available in the linked original report.",
+        "key_figures": [
+          "130 MW",
+          "150 MW",
+          "50 MW"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "955502b8c750c86fe40e",
+        "title": "India’s Renewable Energy Sector To Prioritise Storage, Grid Reliability And Project Execution In 2027 – Year-End Story",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQb2hUOVZnR1JwcFJFaVZxNFlmVjJvN01ReFVGWUlyMFE0ZXBHdkkyeTFlUm9tQjByMVh4ZG5kSHBsZnNHMDhyNWF0RkQxNWNMRndCMUs5Tmt0M2FYTXoyOWYzWHp1NkpLUkk3RmNXd2p1WU1iZXVfeGpvbTdvTzNLUnJrS3YyYkRPeGJpbHRCbDkyZi1OemlweDdOZ0dCNm10Zm52RTNSdWk0bmZONkVib0hKcFhOOXd5OW9xQkZtelNfZjZRT0o4dWRnaXRTRzcxbmJ5UEU4N2Y4aFF5cUZHMG42dzZrdw?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "SolarQuarter (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-02 12:20 IST",
+        "published_ts": 1798872648.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 24.22,
+        "tags": [],
+        "summary_bullets": [
+          "Reported by SolarQuarter (via India Power & Energy Headlines) on 2027-01-02 12:20 IST: India’s Renewable Energy Sector To Prioritise Storage, Grid Reliability And Project Execution In 2027 – Year-End Story.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from SolarQuarter (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2027-01-02 12:20 IST.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "5c0f8dc513bedc1e9d52",
+        "title": "India Adds Record 51.69 GW Renewable Energy Capacity in 2026, Takes Non-Fossil Capacity to 318.48 GW",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPN3RuUjJ3VzVRSE5DT09ZZjg5YVpLTGdBQkZjSDRFakk1UVduR08wdWhSTnh3RnlFWW1mZmgyOWhFQi1RbjFuNlhwLUdPTmJlSEtPRlVRdldkZWlKNHlja2szemJxZk9zMEVVSFJXQmRpb01BaGhkejdCNWF6YS1lLTcwa01LSmhqVmFVNTdsb2ZlRC0tZUNDU3FHbmVRTmVONGxXWThsblk4Y2RQRV9vU2Z5aTBzRzAwQ0FDN3R4RmdIbmROX1hLamhqWFVSdm1vOEZ1VzVubFY?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "SolarQuarter (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-02 12:39 IST",
+        "published_ts": 1798873759.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 23.52,
+        "tags": [],
+        "summary_bullets": [
+          "Reported by SolarQuarter (via India Power & Energy Headlines) on 2027-01-02 12:39 IST: India Adds Record 51.69 GW Renewable Energy Capacity in 2026, Takes Non-Fossil Capacity to 318.48 GW.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from SolarQuarter (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2027-01-02 12:39 IST.",
+        "key_figures": [
+          "51.69 GW",
+          "318.48 GW"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "4b8355f0785b899f0894",
+        "title": "NTPC Invites Bids for Three-Year O&M Contract for 5 MWp Solar Project in Andaman and Nicobar Islands",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRUV4MU5YaE5IYlNkVGxxcXVnQnBteHpuanBTRXdPQWRnMTFzZHlHeU9NRGxaSFBhbEsyQTNPcjZTWE9VQl9ROGw4QWhwM0tzSEp6R3RBdGFGNzVmOG9TdHBuSjdrSkZnbWRGOFB4aGtIUDdxVHVDQnZubW05NEctSi1yMUhreFNlTWtLRG9SZ0Y4SXRGM05QR3NFY0YwcWgtQTI3cnJJanRKRm44UXIxX3F0RGhsdTRsMGVYVlJELWtqVW5TWXVzbmktc244YXNHRWc?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "SolarQuarter (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-02 11:07 IST",
+        "published_ts": 1798868245.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 23.32,
+        "tags": [],
+        "summary_bullets": [
+          "Reported by SolarQuarter (via India Power & Energy Headlines) on 2027-01-02 11:07 IST: NTPC Invites Bids for Three-Year O&M Contract for 5 MWp Solar Project in Andaman and Nicobar Islands.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from SolarQuarter (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2027-01-02 11:07 IST.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "617ff9757df40e7748fc",
+        "title": "Power availability, grid infrastructure emerge as major constraints on global AI expansion: Goldman Sachs",
+        "url": "https://energy.economictimes.indiatimes.com/news/power/power-availability-grid-infrastructure-emerge-as-major-constraints-on-global-ai-expansion-goldman-sachs/137243667",
+        "source_id": "et_energyworld_power",
+        "source_name": "ET Energyworld – Power",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2027-01-02 14:19 IST",
+        "published_ts": 1798879742.0,
+        "raw_snippet": "The report also highlighted the emergence of standalone power generation facilities, known as islanded data centres, which operate independently of the conventional electricity grid.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 22.5,
+        "tags": [],
+        "summary_bullets": [
+          "The report also highlighted the emergence of standalone power generation facilities, known as islanded data centres, which operate independently of the conventional electricity grid."
+        ],
+        "background_context": "Published by ET Energyworld – Power (Tier 1 (Indian Specialist, Free)) on 2027-01-02 14:19 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "2c088d8220e797989a36",
+        "title": "MNRE Approves INR 1,206 Crore SAHAS Scheme To Accelerate Green Hydrogen Production In India",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZnVTVTZmZmZDeHdIVThFXy1vYVc1TGF1dzU3czZkeEFHRVFyb1NDTGlFbXlHVHY4QU5RWldrV3dqSWlsd3k5eDdtUDJKYWItMkt3UDVUMUhtTmtRZUFFMGxCR01mcURycUdtVGNpQ2JhSU1HdkhzTmtJVjAzMjJOVFdFZDRIal9tVURjdEFTVnlVUEJYanY4NnVPUWdCaUswLVktRzNuc2lCbjN1VEZLNXEzaTFrb3pDVUotQkFkVnpkNU9mUEE?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "SolarQuarter (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-02 09:55 IST",
+        "published_ts": 1798863928.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 22.12,
+        "tags": [
+          "MNRE",
+          "Green Hydrogen"
+        ],
+        "summary_bullets": [
+          "Reported by SolarQuarter (via India Power & Energy Headlines) on 2027-01-02 09:55 IST: MNRE Approves INR 1,206 Crore SAHAS Scheme To Accelerate Green Hydrogen Production In India.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from SolarQuarter (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2027-01-02 09:55 IST.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "MNRE",
+          "Green Hydrogen"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "76e338f2596c936072fc",
+        "title": "Experts say Oil prices set to rise after renewed Iran strikes as global buffers wear thin",
+        "url": "https://energy.economictimes.indiatimes.com/news/oil-and-gas/experts-say-oil-prices-set-to-rise-after-renewed-iran-strikes-as-global-buffers-wear-thin/137241974",
+        "source_id": "et_energyworld_oil_gas",
+        "source_name": "ET Energyworld – Oil & Gas",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (Indian Specialist, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-02 12:42 IST",
+        "published_ts": 1798873943.0,
+        "raw_snippet": "Politico reported that strategic petroleum reserves and commercial inventories, which helped cushion prices after the initial February strikes by the US and Israel, now stand largely depleted.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 21.4,
+        "tags": [],
+        "summary_bullets": [
+          "Politico reported that strategic petroleum reserves and commercial inventories, which helped cushion prices after the initial February strikes by the US and Israel, now stand largely depleted."
+        ],
+        "background_context": "Published by ET Energyworld – Oil & Gas (Tier 2 (Indian Specialist, Free)) on 2027-01-02 12:42 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "c4dfc0c4cdd2fbe2c9fd",
+        "title": "Coal India Q3FY27 production rises 46% QoQ to 220.9 mt, offtake up 17%: Emkay Research",
+        "url": "https://energy.economictimes.indiatimes.com/news/coal/coal-india-q3fy27-production-rises-46-qoq-to-220-9-mt-offtake-up-17-emkay-research/137240153",
+        "source_id": "et_energyworld_coal",
+        "source_name": "ET Energyworld – Coal",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (Indian Specialist, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-02 11:03 IST",
+        "published_ts": 1798867984.0,
+        "raw_snippet": "Data from the report showed that year-to-date (YTD) offtake for FY27 exceeded production by 55.8 mt, which pointed to continued liquidation of accumulated mine inventories.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 20.98,
+        "tags": [],
+        "summary_bullets": [
+          "Data from the report showed that year-to-date (YTD) offtake for FY27 exceeded production by 55.8 mt, which pointed to continued liquidation of accumulated mine inventories."
+        ],
+        "background_context": "Published by ET Energyworld – Coal (Tier 2 (Indian Specialist, Free)) on 2027-01-02 11:03 IST. Full details are available in the linked original report.",
+        "key_figures": [
+          "FY27"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "ce3aceb4ab123a2a89c9",
+        "title": "Coal India output rises 9% to 82.2 MT in December",
+        "url": "https://www.thehindu.com/business/Industry/coal-india-output-rises-9-to-822-mt-in-december/article71879737.ece",
+        "source_id": "the_hindu_business",
+        "source_name": "The Hindu – Business",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability_score": 5,
+        "published_at": "2027-01-01 20:23 IST",
+        "published_ts": 1798815237.0,
+        "raw_snippet": "Coal India has a production target of 815 MT for the ongoing fiscal.",
+        "default_category": "business_economy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 20.58,
+        "tags": [],
+        "summary_bullets": [
+          "Coal India has a production target of 815 MT for the ongoing fiscal."
+        ],
+        "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2027-01-01 20:23 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "f15784d55350332f0047",
+        "title": "Renewables to account for over half of India's 835-845 GW power capacity by FY2031: Report",
+        "url": "https://energy.economictimes.indiatimes.com/news/renewable/renewables-to-account-for-over-half-of-indias-835-845-gw-power-capacity-by-fy2031-report/137242060",
+        "source_id": "et_energyworld_renewable",
+        "source_name": "ET Energyworld – Renewable",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2027-01-02 12:45 IST",
+        "published_ts": 1798874104.0,
+        "raw_snippet": "Renewables will account for more than half of India's total installed power generation capacity, which is projected to reach 835-845 GW by FY2031, according to a CRISIL report.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 20.0,
+        "tags": [],
+        "summary_bullets": [
+          "Renewables will account for more than half of India's total installed power generation capacity, which is projected to reach 835-845 GW by FY2031, according to a CRISIL report."
+        ],
+        "background_context": "Published by ET Energyworld – Renewable (Tier 1 (Indian Specialist, Free)) on 2027-01-02 12:45 IST. Full details are available in the linked original report.",
+        "key_figures": [
+          "845 GW",
+          "FY2031"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "9366241a47b356d3931f",
+        "title": "India turns up the solar power as renewable generation rises 11.7% in FY27",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUGNuRlJ2UDYtS0dVdDg3NXBfOGhZVmFqRzFEdDI4SllnUklMYzRNWjNVdWRSSDU1ME9yUFFDVFVLUzN4NmlfSDg5QmxOUlBPZjZsWjlaX18wRkY5UUg4MElkbldLS0RaZUdiYUt5WFk5YUlkcnVrZVZiblc5NllQYThkTkk0QXU0TkZXYzRJYXhJZzN0d3hRUUx3RzUtZ2NUSjB0SzlNLVFsc1htVHZj?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "AL Circle (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-02 14:00 IST",
+        "published_ts": 1798878600.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 19.6,
+        "tags": [],
+        "summary_bullets": [
+          "Reported by AL Circle (via India Power & Energy Headlines) on 2027-01-02 14:00 IST: India turns up the solar power as renewable generation rises 11.7% in FY27.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from AL Circle (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2027-01-02 14:00 IST.",
+        "key_figures": [
+          "FY27"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "1971467c546d564be171",
+        "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+        "url": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+        "source_id": "guardian_world",
+        "source_name": "The Guardian – World",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (International, No Paywall)",
+        "reliability_score": 5,
+        "published_at": "2027-01-02 13:30 IST",
+        "published_ts": 1798876845.0,
+        "raw_snippet": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis A global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over existing tax arrangements among leading countries, the Guardian has learned. If talks are successful, the new UN Framework Convention on International Tax Cooperation could generate billions of dollars a year in climate finance for poor and vulnerable communities stricken by the impacts of extreme weather out of the profits of the oil and gas industries . Continue reading...",
+        "default_category": "international_relations",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 17.9,
+        "tags": [],
+        "summary_bullets": [
+          "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis A global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over existing tax arrangements among leading countries, the Guardian has learned.",
+          "If talks are successful, the new UN Framework Convention on International Tax Cooperation could generate billions of dollars a year in climate finance for poor and vulnerable communities stricken by the impacts of extreme weather out of the profits of the oil and gas industries ."
+        ],
+        "background_context": "Published by The Guardian – World (Tier 1 (International, No Paywall)) on 2027-01-02 13:30 IST. UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis A global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over existing tax arrangements among leading countries, the Guardian has learned. If talks are successful, the new UN Framework Convention on International Tax Cooperation could generate billions of dollars a year in climate finance for poor and vulnerable communities stricken by the impacts of extreme weather out of the profits of the oil and gas industries .",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "9258bdf0a5c9ea004c15",
+        "title": "NTPC appoints Virendra Malik as CFO",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcE5VZjRJUEFGM3diT2o3ZXF5NEN2TE9NaVAtbHU0RlBkbDNvanozdFE2TlF5TmZDNkJoT0liWlZnU2V3S2ZqSkwtM0d2YjVJTkNnQkMtODFnVVNzN2R0Y0NwNjRrLTFBRDd3UElVMldrczh5dW1IcWtNeFlVd0NSdHpVR3dYeFpqZmZZMXBvNlFjaDlRSC1rNS1ITHA4SEpOSmxHV9IBqgFBVV95cUxNb1IxTm5rTTFzT1hCNFJfR2RMaEVaTGdjb1EwTHFwQlNtS195ZDN0bE4zMVduOFRicTdURzVaQUJOTWRqUnpEOGxwSjUyaUdnVUVBbVNpdUxlRlZMQkc3QmZBN2Njb1VrbXFRaGdzNzEycFBkWE1vbEIwMVdybXVLOXFvMERWMEtNUW93VFR4TWYtaVgtWWZWb3gwZDRmb0hYQnhzdFFYbUtKdw?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "cfo.economictimes.indiatimes.com (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-02 09:56 IST",
+        "published_ts": 1798864019.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 17.72,
+        "tags": [],
+        "summary_bullets": [
+          "Reported by cfo.economictimes.indiatimes.com (via India Power & Energy Headlines) on 2027-01-02 09:56 IST: NTPC appoints Virendra Malik as CFO.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from cfo.economictimes.indiatimes.com (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2027-01-02 09:56 IST.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "ca35f6f803ecbf7271a6",
+        "title": "Eisenkot says Iran strikes target nuclear capacity, seek long-term change",
+        "url": "https://www.thehindu.com/news/international/eisenkot-says-iran-strikes-target-nuclear-capacity-seek-long-term-change/article71882530.ece",
+        "source_id": "the_hindu_international",
+        "source_name": "The Hindu – International",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability_score": 5,
+        "published_at": "2027-01-02 09:28 IST",
+        "published_ts": 1798862285.0,
+        "raw_snippet": "Eisenkot, less than a month into the job, said he agreed on the strikes with U.S. President Donald Trump after Washington concluded that diplomacy had “run its course” on Iran",
+        "default_category": "international_relations",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 17.2,
+        "tags": [],
+        "summary_bullets": [
+          "Eisenkot, less than a month into the job, said he agreed on the strikes with U.S.",
+          "President Donald Trump after Washington concluded that diplomacy had “run its course” on Iran"
+        ],
+        "background_context": "Published by The Hindu – International (Tier 1 (National Daily, Free RSS)) on 2027-01-02 09:28 IST. Eisenkot, less than a month into the job, said he agreed on the strikes with U.S. President Donald Trump after Washington concluded that diplomacy had “run its course” on Iran",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "1d72810adb9aa4001e88",
+        "title": "India's power consumption rises 7.4% to 147.20 billion units in December",
+        "url": "https://energy.economictimes.indiatimes.com/news/power/indias-power-consumption-rises-7-4-to-147-20-billion-units-in-december/137223220",
+        "source_id": "et_energyworld_power",
+        "source_name": "ET Energyworld – Power",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Indian Specialist, Free)",
+        "reliability_score": 5,
+        "published_at": "2027-01-01 16:59 IST",
+        "published_ts": 1798802987.0,
+        "raw_snippet": "Peak demand hit 253.06 GW, compared with 241.20 GW a year earlier, officials see demand reaching 300 GW in summer 2027, amid EV growth, data centres and changing winter conditions.",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 17.12,
+        "tags": [],
+        "summary_bullets": [
+          "Peak demand hit 253.06 GW, compared with 241.20 GW a year earlier, officials see demand reaching 300 GW in summer 2027, amid EV growth, data centres and changing winter conditions."
+        ],
+        "background_context": "Published by ET Energyworld – Power (Tier 1 (Indian Specialist, Free)) on 2027-01-01 16:59 IST. Full details are available in the linked original report.",
+        "key_figures": [
+          "253.06 GW",
+          "241.20 GW",
+          "300 GW"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "854fb9732956e1c5242e",
+        "title": "India Targets 50-55 GW Energy Storage Capacity By FY31: Crisil",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1ZsVzVFaGpISmZPX3VELUxURmcwRlBneVUzSUc5QVQyeFI1aV91Yng1dExjMFVYZnhxeWVIaWl3RzM2ZzVlbnJBbjZRSjljRXdvUFBpdW90ZHpVQU1zRldRNjVJYzlhLU5hTTI4U3M0cjNKQnlKdFJfelNPRkRCY1ptcjFGR2pNTXppcmt0bUp5SFozZXdOTzUwelpfNUJDOXpPVWltcnpublFqMmc?oc=5",
+        "source_id": "gnews_india_power_d1",
+        "source_name": "KNN India (via India Power & Energy Headlines)",
+        "source_type": "open_aggregator",
+        "reliability": "Tier 2 (Aggregated Headlines, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-02 14:47 IST",
+        "published_ts": 1798881458.0,
+        "raw_snippet": "",
+        "default_category": "power_energy",
+        "category": "power_energy",
+        "is_regulatory_order": false,
+        "priority_score": 17.08,
+        "tags": [
+          "Energy Storage"
+        ],
+        "summary_bullets": [
+          "Reported by KNN India (via India Power & Energy Headlines) on 2027-01-02 14:47 IST: India Targets 50-55 GW Energy Storage Capacity By FY31: Crisil.",
+          "This feed provides headline metadata only; open the original source link for complete figures and statements."
+        ],
+        "background_context": "Indexed from KNN India (via India Power & Energy Headlines) (Tier 2 (Aggregated Headlines, Free)) on 2027-01-02 14:47 IST.",
+        "key_figures": [
+          "55 GW",
+          "FY31"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "Energy Storage"
+        ],
+        "summarized_by": "extractive"
+      }
+    ],
+    "business_economy": [
+      {
+        "article_id": "0c311361252d8ec14b82",
+        "title": "Union Budget 2027-28: Higher tax deductions, more jobs and affordable healthcare — what are the key expectations?",
+        "url": "https://www.livemint.com/economy/union-budget-2027-28-higher-tax-deductions-more-jobs-and-affordable-healthcare-what-are-the-key-expectations-11798808247494.html",
+        "source_id": "livemint_economy",
+        "source_name": "Mint – Economy",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (Financial Daily, Free RSS)",
+        "reliability_score": 4,
+        "published_at": "2027-01-01 19:10 IST",
+        "published_ts": 1798810848.0,
+        "raw_snippet": "Union Budget 2027-28: Taxpayers seek higher deductions and tax relief, businesses want hiring and manufacturing incentives, while healthcare leaders push for more infrastructure spending, wider insurance coverage and a ₹5,000 crore MedTech R&D boost.",
+        "default_category": "business_economy",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 17.76,
+        "tags": [],
+        "summary_bullets": [
+          "Union Budget 2027-28: Taxpayers seek higher deductions and tax relief, businesses want hiring and manufacturing incentives, while healthcare leaders push for more infrastructure spending, wider insurance coverage and a ₹5,000 crore MedTech R&D boost."
+        ],
+        "background_context": "Published by Mint – Economy (Tier 2 (Financial Daily, Free RSS)) on 2027-01-01 19:10 IST. Full details are available in the linked original report.",
+        "key_figures": [
+          "2027-28",
+          "₹5,000 crore"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "befd73ba0395997b7e52",
+        "title": "Adani Group bets $100 billion on AI data centres, energy and manufacturing",
+        "url": "https://www.thehindu.com/business/adani-group-bets-100-billion-on-ai-data-centres-energy-and-manufacturing/article71881345.ece",
+        "source_id": "the_hindu_business",
+        "source_name": "The Hindu – Business",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability_score": 5,
+        "published_at": "2027-01-01 22:19 IST",
+        "published_ts": 1798822174.0,
+        "raw_snippet": "The Group plans to develop 5 GW of green-powered AI data centre capacity by 2035, with 3 GW targeted by 2030. Partnerships with Google in Visakhapatnam and Jabil for AI hardware will be key to realising the ambition",
+        "default_category": "business_economy",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 14.0,
+        "tags": [],
+        "summary_bullets": [
+          "The Group plans to develop 5 GW of green-powered AI data centre capacity by 2035, with 3 GW targeted by 2030.",
+          "Partnerships with Google in Visakhapatnam and Jabil for AI hardware will be key to realising the ambition"
+        ],
+        "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2027-01-01 22:19 IST. The Group plans to develop 5 GW of green-powered AI data centre capacity by 2035, with 3 GW targeted by 2030. Partnerships with Google in Visakhapatnam and Jabil for AI hardware will be key to realising the ambition",
+        "key_figures": [
+          "$100 billion",
+          "5 GW",
+          "3 GW"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "94c54da25dce2e25fe40",
+        "title": "Pawan Hans plans fixed wing foray next fiscal; eyes ₹2,500-crore turnover in five years",
+        "url": "https://www.thehindu.com/business/Industry/pawan-hans-plans-fixed-wing-foray-next-fiscal-eyes-2500-crore-turnover-in-five-years/article71876787.ece",
+        "source_id": "the_hindu_business",
+        "source_name": "The Hindu – Business",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability_score": 5,
+        "published_at": "2027-01-01 21:53 IST",
+        "published_ts": 1798820618.0,
+        "raw_snippet": "The Pawan Hans Board gives in-principle approval for the proposed aircraft venture; Prime Minister Narendra Modi has a vision for a ‘Made in India’ passenger aircraft, but global original equipment manufacturers want a firm aircraft order",
+        "default_category": "business_economy",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 13.16,
+        "tags": [],
+        "summary_bullets": [
+          "The Pawan Hans Board gives in-principle approval for the proposed aircraft venture; Prime Minister Narendra Modi has a vision for a ‘Made in India’ passenger aircraft, but global original equipment manufacturers want a firm aircraft order"
+        ],
+        "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2027-01-01 21:53 IST. Full details are available in the linked original report.",
+        "key_figures": [
+          "₹2,500"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "0c3de2a872e31f4e97a9",
+        "title": "RBI to issue ₹10 and ₹20 denomination notes with enhanced security features",
+        "url": "https://www.thehindu.com/business/Economy/rbi-to-issue-10-and-20-denomination-notes-with-enhanced-security-features/article71879918.ece",
+        "source_id": "the_hindu_business",
+        "source_name": "The Hindu – Business",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability_score": 5,
+        "published_at": "2027-01-01 17:05 IST",
+        "published_ts": 1798803313.0,
+        "raw_snippet": "In addition to the improved security features, the new ₹10 and ₹20 banknotes will be slightly thicker for improved durability",
+        "default_category": "business_economy",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 13.04,
+        "tags": [],
+        "summary_bullets": [
+          "In addition to the improved security features, the new ₹10 and ₹20 banknotes will be slightly thicker for improved durability"
+        ],
+        "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2027-01-01 17:05 IST. Full details are available in the linked original report.",
+        "key_figures": [
+          "₹10",
+          "₹20"
+        ],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "42a207d6736bb52bdb5d",
+        "title": "Rupee ends 2027’s first session weaker at 93.55 as crude, dollar weigh",
+        "url": "https://www.thehindu.com/business/markets/rupee-closes-first-trading-session-of-2027-down-10-paise-at-9356/article71879984.ece",
+        "source_id": "the_hindu_business",
+        "source_name": "The Hindu – Business",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability_score": 5,
+        "published_at": "2027-01-01 21:00 IST",
+        "published_ts": 1798817420.0,
+        "raw_snippet": "“Overall, the rupee ended marginally weaker, with the strong dollar and elevated crude prices continuing to pose challenges,” said Anil Kumar Bhansali, head of treasury at Finrex Treasury LLP.",
+        "default_category": "business_economy",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 13.02,
+        "tags": [],
+        "summary_bullets": [
+          "“Overall, the rupee ended marginally weaker, with the strong dollar and elevated crude prices continuing to pose challenges,” said Anil Kumar Bhansali, head of treasury at Finrex Treasury LLP."
+        ],
+        "background_context": "Published by The Hindu – Business (Tier 1 (National Daily, Free RSS)) on 2027-01-01 21:00 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "212e8bb88e3f3a6237bb",
+        "title": "Telangana’s urban transformation gathers pace with CURE Act",
+        "url": "https://www.thehindu.com/news/national/telangana/telanganas-urban-transformation-gathers-pace-with-cure-act/article71881012.ece",
+        "source_id": "the_hindu_national",
+        "source_name": "The Hindu – National",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability_score": 5,
+        "published_at": "2027-01-02 13:12 IST",
+        "published_ts": 1798875750.0,
+        "raw_snippet": "A sweeping civic overhaul, an expanded infrastructure pipeline and ambitious plans for Bharat Future City defined Telangana’s urban development story in 2026. The CURE Act restructured Hyderabad’s governance, while the Metro takeover, new flyovers, lake restoration, underground power lines and drinking water projects marked significant progress",
+        "default_category": "business_economy",
+        "category": "business_economy",
+        "is_regulatory_order": false,
+        "priority_score": 12.24,
+        "tags": [],
+        "summary_bullets": [
+          "A sweeping civic overhaul, an expanded infrastructure pipeline and ambitious plans for Bharat Future City defined Telangana’s urban development story in 2026.",
+          "The CURE Act restructured Hyderabad’s governance, while the Metro takeover, new flyovers, lake restoration, underground power lines and drinking water projects marked significant progress"
+        ],
+        "background_context": "Published by The Hindu – National (Tier 1 (National Daily, Free RSS)) on 2027-01-02 13:12 IST. A sweeping civic overhaul, an expanded infrastructure pipeline and ambitious plans for Bharat Future City defined Telangana’s urban development story in 2026. The CURE Act restructured Hyderabad’s governance, while the Metro takeover, new flyovers, lake restoration, underground power lines and drinking water projects marked significant progress",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      }
+    ],
+    "international_relations": [
+      {
+        "article_id": "5a58ec80df25e35f9b53",
+        "title": "Democrats Prepare to Challenge Trump’s Grip on US Foreign Policy",
+        "url": "https://oilprice.com/Energy/Energy-General/Democrats-Prepare-to-Challenge-Trumps-Grip-on-US-Foreign-Policy.html",
+        "source_id": "oilprice_main",
+        "source_name": "OilPrice.com – Global Energy Markets",
+        "source_type": "open_rss",
+        "reliability": "Tier 2 (International Specialist, Free)",
+        "reliability_score": 4,
+        "published_at": "2027-01-02 03:30 IST",
+        "published_ts": 1798840800.0,
+        "raw_snippet": "When the 120th US Congress is sworn in on January 3, Democrats will take control of both chambers with their largest House majority in decades and their largest Senate majority since 2009, opening a new front in Washington's increasingly contentious debate over President Donald Trump's foreign and defense policies. After spending much of the past two years with limited influence under a Republican-controlled Congress, Democrats are preparing to use their newfound power to scrutinize the administration's decisions on Ukraine, Russia, Iran, China,…",
+        "default_category": "power_energy",
+        "category": "international_relations",
+        "is_regulatory_order": false,
+        "priority_score": 20.9,
+        "tags": [],
+        "summary_bullets": [
+          "When the 120th US Congress is sworn in on January 3, Democrats will take control of both chambers with their largest House majority in decades and their largest Senate majority since 2009, opening a new front in Washington's increasingly contentious debate over President Donald Trump's foreign and defense policies.",
+          "After spending much of the past two years with limited influence under a Republican-controlled Congress, Democrats are preparing to use their newfound power to scrutinize the administration's decisions on Ukraine, Russia, Iran, China,…"
+        ],
+        "background_context": "Published by OilPrice.com – Global Energy Markets (Tier 2 (International Specialist, Free)) on 2027-01-02 03:30 IST. When the 120th US Congress is sworn in on January 3, Democrats will take control of both chambers with their largest House majority in decades and their largest Senate majority since 2009, opening a new front in Washington's increasingly contentious debate over President Donald Trump's foreign and defense policies. After spending much of the past two years with limited influence under a Republican-controlled Congress, Democrats are preparing to use their newfound power to scrutinize the administration's decisions on Ukraine, Russia, Iran, China,…",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "5bf1da245f5530011b2f",
+        "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+        "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine",
+        "source_id": "guardian_world",
+        "source_name": "The Guardian – World",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (International, No Paywall)",
+        "reliability_score": 5,
+        "published_at": "2027-01-01 18:56 IST",
+        "published_ts": 1798809996.0,
+        "raw_snippet": "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s resolve in the face of Russian aggression and despite what he called “betrayal” by “some people” . The new year ceasefire is due to end at 9.01pm GMT on Friday (11.01pm in Kyiv, 00.01am on Saturday in Moscow). It follows a two-day truce over Christmas, with a third ceasefire due to take place from 6-8 January, to coincide with Christmas celebrations in Russia according to the Orthodox calendar. Continue reading...",
+        "default_category": "international_relations",
+        "category": "international_relations",
+        "is_regulatory_order": false,
+        "priority_score": 17.68,
+        "tags": [],
+        "summary_bullets": [
+          "Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s resolve in the face of Russian aggression and despite what he called “betrayal” by “some people” .",
+          "The new year ceasefire is due to end at 9.01pm GMT on Friday (11.01pm in Kyiv, 00.01am on Saturday in Moscow).",
+          "It follows a two-day truce over Christmas, with a third ceasefire due to take place from 6-8 January, to coincide with Christmas celebrations in Russia according to the Orthodox calendar."
+        ],
+        "background_context": "Published by The Guardian – World (Tier 1 (International, No Paywall)) on 2027-01-01 18:56 IST. Army reports local attacks across frontline as Zelenskyy praises Ukrainian resolve despite ‘betrayal’ by ‘some people’ Russia has violated a new year ceasefire and killed six people, Ukraine has said, as Volodymyr Zelenskyy praised his country’s resolve in the face of Russian aggression and despite what he called “betrayal” by “some people” . The new year ceasefire is due to end at 9.01pm GMT on Friday (11.01pm in Kyiv, 00.01am on Saturday in Moscow). It follows a two-day truce over Christmas, with a third ceasefire due to take place from 6-8 January, to coincide with Christmas celebrations in...",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "4a93cd846fff8736ea09",
+        "title": "EU ban on Russian LNG imports comes into effect",
+        "url": "https://www.thehindu.com/news/international/eu-ban-on-russian-lng-imports-comes-into-effect/article71880752.ece",
+        "source_id": "the_hindu_international",
+        "source_name": "The Hindu – International",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (National Daily, Free RSS)",
+        "reliability_score": 5,
+        "published_at": "2027-01-01 20:01 IST",
+        "published_ts": 1798813898.0,
+        "raw_snippet": "The EU has taken significant steps to reduce its longstanding dependence on Russian pipeline gas and sap Moscow's war chest since it invaded Ukraine in February 2022",
+        "default_category": "international_relations",
+        "category": "international_relations",
+        "is_regulatory_order": false,
+        "priority_score": 15.92,
+        "tags": [
+          "LNG"
+        ],
+        "summary_bullets": [
+          "The EU has taken significant steps to reduce its longstanding dependence on Russian pipeline gas and sap Moscow's war chest since it invaded Ukraine in February 2022"
+        ],
+        "background_context": "Published by The Hindu – International (Tier 1 (National Daily, Free RSS)) on 2027-01-01 20:01 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [
+          "LNG"
+        ],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "625b3e48ba8d39f2e8bd",
+        "title": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
+        "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
+        "source_id": "bbc_world",
+        "source_name": "BBC News – World",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (Public Broadcaster, Free)",
+        "reliability_score": 5,
+        "published_at": "2027-01-02 11:31 IST",
+        "published_ts": 1798869682.0,
+        "raw_snippet": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+        "default_category": "international_relations",
+        "category": "international_relations",
+        "is_regulatory_order": false,
+        "priority_score": 14.38,
+        "tags": [],
+        "summary_bullets": [
+          "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine."
+        ],
+        "background_context": "Published by BBC News – World (Tier 1 (Public Broadcaster, Free)) on 2027-01-02 11:31 IST. Full details are available in the linked original report.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      },
+      {
+        "article_id": "429190cd0b18ed952f25",
+        "title": "Albanese says resumption of Middle East conflict ‘deeply concerning’ while calling on Iran to halt attacks",
+        "url": "https://www.theguardian.com/australia-news/2027/jan/02/albanese-says-resumption-of-middle-east-conflict-deeply-concerning-while-calling-on-iran-to-halt-attacks-ntwnfb",
+        "source_id": "guardian_world",
+        "source_name": "The Guardian – World",
+        "source_type": "open_rss",
+        "reliability": "Tier 1 (International, No Paywall)",
+        "reliability_score": 5,
+        "published_at": "2027-01-02 09:22 IST",
+        "published_ts": 1798861926.0,
+        "raw_snippet": "Australian PM steps up language criticising war, while Greens accuse US and Israel of ‘more unlawful bombing’ Get our breaking news email , free app or daily news podcast The Australian prime minister, Anthony Albanese, has called for an end to the Middle East conflict, describing the resumption of hostilities as “deeply concerning” and telling Iran to “immediately halt their continued attacks on commercial shipping and infrastructure”. Donald Trump announced the latest strikes – a joint attack with Israel – on Saturday morning, Australian time, re-escalating the ongoing war. Continue reading...",
+        "default_category": "international_relations",
+        "category": "international_relations",
+        "is_regulatory_order": false,
+        "priority_score": 13.76,
+        "tags": [],
+        "summary_bullets": [
+          "Australian PM steps up language criticising war, while Greens accuse US and Israel of ‘more unlawful bombing’ Get our breaking news email , free app or daily news podcast The Australian prime minister, Anthony Albanese, has called for an end to the Middle East conflict, describing the resumption of hostilities as “deeply concerning” and telling Iran to “immediately halt their continued attacks on commercial shipping and infrastructure”.",
+          "Donald Trump announced the latest strikes – a joint attack with Israel – on Saturday morning, Australian time, re-escalating the ongoing war."
+        ],
+        "background_context": "Published by The Guardian – World (Tier 1 (International, No Paywall)) on 2027-01-02 09:22 IST. Australian PM steps up language criticising war, while Greens accuse US and Israel of ‘more unlawful bombing’ Get our breaking news email , free app or daily news podcast The Australian prime minister, Anthony Albanese, has called for an end to the Middle East conflict, describing the resumption of hostilities as “deeply concerning” and telling Iran to “immediately halt their continued attacks on commercial shipping and infrastructure”. Donald Trump announced the latest strikes – a joint attack with Israel – on Saturday morning, Australian time, re-escalating the ongoing war.",
+        "key_figures": [],
+        "fact_status": "Reported development",
+        "relevant_mechanisms": [],
+        "summarized_by": "extractive"
+      }
+    ]
+  },
+  "what_to_watch": [
+    {
+      "title": "NTPC Green Energy Invites Bids For 6,310 MW Battery Energy Storage Project Across Five Blocks",
+      "source": "SolarQuarter (via India Power & Energy Headlines)",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRkdTeEtBM2JEcS0xazBxNG5TWkhJcUs1ejRMaWtnUXJ5T2RnSVdRVUxCeWk3b1pBYzh3c3loN2x3a09MYVFNZ0pFTjBzTXhmc0ZpNC0wZ0ppOHVuYm5FOWV1eVBXNDhEV2hwLXZ6NmcwVmctUHcwMUR3alBMRUozSVRWZzA4T1U1MnRZS0FSakIwQndmZFd3cTd5S2otaHdhOEpqNWJLVTlCcGY4ZDZXRjl1Snl5N09LVE9iS29vTjJidDlNMTExNg?oc=5"
+    },
+    {
+      "title": "SECI Invites Bids For 150 MW Solar Project With 300 MWh Battery Storage In Bihar",
+      "source": "SolarQuarter (via India Power & Energy Headlines)",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQY190eVhDRUpzbmg2Q3Ytc3JuVTF4QzhoVkgxREY4d2NTSUsxZjRmVEtQOEFSdEtuQk51UE9KTFVPLXVPc0NrUHVVQWZnaGR4VmN6bTRXLS1uUXkyVmt0Z1ZzZzlfaTA0OU5IRm5HeGgteWdhekVTZjduak1vR0xaaXZaeW1oMUluYUk1OEtJSmpWY3ZxaFo1XzRRckdDSlNFLTFJeGJhSER5VHdXZHNaN0pPcjRMR3Br?oc=5"
+    },
+    {
+      "title": "Sunsure Energy to supply 130 MW hybrid renewable power to SJVN",
+      "source": "ET Energyworld – Renewable",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://energy.economictimes.indiatimes.com/news/renewable/sunsure-energy-to-supply-130-mw-hybrid-renewable-power-to-sjvn/137237314"
+    },
+    {
+      "title": "NTPC Invites Bids for Three-Year O&M Contract for 5 MWp Solar Project in Andaman and Nicobar Islands",
+      "source": "SolarQuarter (via India Power & Energy Headlines)",
+      "category": "power_energy",
+      "reason": "Upcoming tender, deadline, meeting, or milestone noted in reporting.",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRUV4MU5YaE5IYlNkVGxxcXVnQnBteHpuanBTRXdPQWRnMTFzZHlHeU9NRGxaSFBhbEsyQTNPcjZTWE9VQl9ROGw4QWhwM0tzSEp6R3RBdGFGNzVmOG9TdHBuSjdrSkZnbWRGOFB4aGtIUDdxVHVDQnZubW05NEctSi1yMUhreFNlTWtLRG9SZ0Y4SXRGM05QR3NFY0YwcWgtQTI3cnJJanRKRm44UXIxX3F0RGhsdTRsMGVYVlJELWtqVW5TWXVzbmktc244YXNHRWc?oc=5"
+    }
+  ],
+  "source_statuses": [
+    {
+      "source_id": "gdelt_india_power_energy",
+      "source_name": "GDELT Open News API – India Power & Energy",
+      "reliability": "Tier 2 (Open-Source Global Index)",
+      "status": "degraded",
+      "fetched_entries": 0,
+      "kept_entries": 0,
+      "dropped_old": 0,
+      "error": "No entries returned"
+    },
+    {
+      "source_id": "et_energyworld_power",
+      "source_name": "ET Energyworld – Power",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 5,
+      "dropped_old": 15,
+      "error": null
+    },
+    {
+      "source_id": "et_energyworld_renewable",
+      "source_name": "ET Energyworld – Renewable",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 5,
+      "dropped_old": 15,
+      "error": null
+    },
+    {
+      "source_id": "et_energyworld_oil_gas",
+      "source_name": "ET Energyworld – Oil & Gas",
+      "reliability": "Tier 2 (Indian Specialist, Free)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 10,
+      "dropped_old": 10,
+      "error": null
+    },
+    {
+      "source_id": "et_energyworld_coal",
+      "source_name": "ET Energyworld – Coal",
+      "reliability": "Tier 2 (Indian Specialist, Free)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 4,
+      "dropped_old": 16,
+      "error": null
+    },
+    {
+      "source_id": "mercom_india",
+      "source_name": "Mercom India",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "status": "ok",
+      "fetched_entries": 10,
+      "kept_entries": 2,
+      "dropped_old": 8,
+      "error": null
+    },
+    {
+      "source_id": "pv_magazine_india",
+      "source_name": "PV Magazine India",
+      "reliability": "Tier 1 (Indian Specialist, Free)",
+      "status": "ok",
+      "fetched_entries": 10,
+      "kept_entries": 0,
+      "dropped_old": 10,
+      "error": null
+    },
+    {
+      "source_id": "guardian_energy",
+      "source_name": "The Guardian – Energy",
+      "reliability": "Tier 1 (International, No Paywall)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 3,
+      "dropped_old": 17,
+      "error": null
+    },
+    {
+      "source_id": "oilprice_main",
+      "source_name": "OilPrice.com – Global Energy Markets",
+      "reliability": "Tier 2 (International Specialist, Free)",
+      "status": "ok",
+      "fetched_entries": 15,
+      "kept_entries": 6,
+      "dropped_old": 9,
+      "error": null
+    },
+    {
+      "source_id": "cnbc_energy",
+      "source_name": "CNBC – Energy",
+      "reliability": "Tier 2 (International, Free)",
+      "status": "ok",
+      "fetched_entries": 30,
+      "kept_entries": 4,
+      "dropped_old": 26,
+      "error": null
+    },
+    {
+      "source_id": "gnews_india_power_d1",
+      "source_name": "India Power & Energy Headlines (Open Index, D/D-1)",
+      "reliability": "Tier 2 (Aggregated Headlines, Free)",
+      "status": "ok",
+      "fetched_entries": 85,
+      "kept_entries": 25,
+      "dropped_old": 0,
+      "error": null
+    },
+    {
+      "source_id": "the_hindu_national",
+      "source_name": "The Hindu – National",
+      "reliability": "Tier 1 (National Daily, Free RSS)",
+      "status": "ok",
+      "fetched_entries": 60,
+      "kept_entries": 35,
+      "dropped_old": 0,
+      "error": null
+    },
+    {
+      "source_id": "the_hindu_business",
+      "source_name": "The Hindu – Business",
+      "reliability": "Tier 1 (National Daily, Free RSS)",
+      "status": "ok",
+      "fetched_entries": 60,
+      "kept_entries": 26,
+      "dropped_old": 34,
+      "error": null
+    },
+    {
+      "source_id": "livemint_economy",
+      "source_name": "Mint – Economy",
+      "reliability": "Tier 2 (Financial Daily, Free RSS)",
+      "status": "ok",
+      "fetched_entries": 35,
+      "kept_entries": 3,
+      "dropped_old": 32,
+      "error": null
+    },
+    {
+      "source_id": "ndtv_top_stories",
+      "source_name": "NDTV – Top Stories",
+      "reliability": "Tier 2 (Indian Media, Free)",
+      "status": "ok",
+      "fetched_entries": 20,
+      "kept_entries": 20,
+      "dropped_old": 0,
+      "error": null
+    },
+    {
+      "source_id": "guardian_business",
+      "source_name": "The Guardian – Business",
+      "reliability": "Tier 1 (International, No Paywall)",
+      "status": "ok",
+      "fetched_entries": 19,
+      "kept_entries": 1,
+      "dropped_old": 18,
+      "error": null
+    },
+    {
+      "source_id": "the_hindu_international",
+      "source_name": "The Hindu – International",
+      "reliability": "Tier 1 (National Daily, Free RSS)",
+      "status": "ok",
+      "fetched_entries": 60,
+      "kept_entries": 35,
+      "dropped_old": 0,
+      "error": null
+    },
+    {
+      "source_id": "guardian_world",
+      "source_name": "The Guardian – World",
+      "reliability": "Tier 1 (International, No Paywall)",
+      "status": "ok",
+      "fetched_entries": 45,
+      "kept_entries": 31,
+      "dropped_old": 14,
+      "error": null
+    },
+    {
+      "source_id": "bbc_world",
+      "source_name": "BBC News – World",
+      "reliability": "Tier 1 (Public Broadcaster, Free)",
+      "status": "ok",
+      "fetched_entries": 41,
+      "kept_entries": 23,
+      "dropped_old": 18,
+      "error": null
+    },
+    {
+      "source_id": "aljazeera_english",
+      "source_name": "Al Jazeera English",
+      "reliability": "Tier 2 (International, No Paywall)",
+      "status": "ok",
+      "fetched_entries": 25,
+      "kept_entries": 25,
+      "dropped_old": 0,
+      "error": null
+    },
+    {
+      "source_id": "dw_world",
+      "source_name": "Deutsche Welle (DW) – World",
+      "reliability": "Tier 1 (Public Broadcaster, Free)",
+      "status": "ok",
+      "fetched_entries": 11,
+      "kept_entries": 7,
+      "dropped_old": 4,
+      "error": null
+    },
+    {
+      "source_id": "npr_world",
+      "source_name": "NPR News",
+      "reliability": "Tier 1 (Public Broadcaster, Free)",
+      "status": "ok",
+      "fetched_entries": 10,
+      "kept_entries": 10,
+      "dropped_old": 0,
+      "error": null
+    }
+  ]
+}
